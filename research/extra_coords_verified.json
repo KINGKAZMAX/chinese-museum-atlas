@@ -1,0 +1,634 @@
+[
+  {
+    "id": "jx-jingdezhen-imperial-kiln-museum",
+    "name_zh": "景德镇御窑博物馆",
+    "province": "江西省",
+    "lat": 29.29917,
+    "lng": 117.20167,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjs2WpcCLRnFtLp0EBj7UCxbHO5F35qQqGl1IJ0HuggDWB2zKkOJUPsi3uNI2TSnHprgl24eFGxISYoIMoWwPWsWMFMdiaUIXeME0pyZa24FYcZ8_H-3B10nuuPfsuA_D_864_bjwCnswzVTHehHabRd8InacDgPQN7Po8AXeL0NK0p32V7yg6gIkC-bbrum-0x0gt2rMkzOA7gKgok6kVDIhzy7-NMV2rgXCNihhYJANYMjot9eqEpA=="
+  },
+  {
+    "id": "zj-liangzhu-museum",
+    "name_zh": "良渚博物院",
+    "province": "浙江省",
+    "lat": 30.37944,
+    "lng": 120.02333,
+    "source": "https://www.wikidata.org/wiki/Q11978829"
+  },
+  {
+    "id": "ah-anhui-museum",
+    "name_zh": "安徽博物院",
+    "province": "安徽省",
+    "lat": 31.804,
+    "lng": 117.2149,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErne9-PHnXAzJUkjejgb-q3B1qx97Y5s_KBBqvV_bItpD2Yux8hPR-AkOQgvwU4f0TGQpkp8IugLWO4cRbmC2KnDz1l-6acJ3maFkOpg_Q4A2gMfUonkN1CF30s0xHOiBNffSguhKlyWtNfJ8QwwLOGHzhJXnPgPVIXeFzCXDQdnYD"
+  },
+  {
+    "id": "ah-geological-museum",
+    "name_zh": "安徽省地质博物馆",
+    "province": "安徽省",
+    "lat": 31.80556,
+    "lng": 117.21611,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHktvzOx4VQ1vKfxMVybnx9_gO6hGYBrobkG0OWAaSp5WVaehz7H1MwUufVPjZ9OIy7ZPfkTDfZ2kiBBX6SFzsIh4nYkaXzjmsoQbBFinh1mx-nuHpxcmG1HXO-zaMkAEooV410PPzztVum1X2RMftVWqMZA_8Z6-LGqqQhz1M="
+  },
+  {
+    "id": "gs-gansu-provincial-museum",
+    "name_zh": "甘肃省博物馆",
+    "province": "甘肃省",
+    "lat": 36.06694,
+    "lng": 103.77194,
+    "source": "https://www.wikidata.org/wiki/Q2114104"
+  },
+  {
+    "id": "gs-wuwei-museum",
+    "name_zh": "武威市博物馆",
+    "province": "甘肃省",
+    "lat": 37.94186,
+    "lng": 102.62118,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfigtx26aK6BxlIOBy61yExVGZVkwxHfq-L9jlzIe6vIUQeQE14RmT1AmMR_Vptu2Aie0qEpD5XgSpfjxTMLmoMIcwMFb9nqfOmP4q-gQqP3GnykahuLTV60k="
+  },
+  {
+    "id": "zj-zhejiang-museum-zhijiang",
+    "name_zh": "浙江省博物馆（之江馆区）",
+    "province": "浙江省",
+    "lat": 30.16197,
+    "lng": 120.09699,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBD7incCPiLn6286ru_XR1wxzvA6cgxuAX_jFER4mLojQGf2CYskYNByls89M6z5w2ubeOK7fa6e8adNRjtxxCnVyXN6gDI3aB77vWBYmjxYnl8YJfKw=="
+  },
+  {
+    "id": "zj-zhejiang-natural-history-hangzhou",
+    "name_zh": "浙江自然博物院（杭州馆）",
+    "province": "浙江省",
+    "lat": 30.27889,
+    "lng": 120.15944,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUNAUSMhYg5w1tRTt1DMZFY0KpeWCY_kO5WEr3x2pnR3XWsJkMFCj-WuSPG-2XVRsQ39xYhqf3_g5DPmLFvojEeSxTftYidl7u7MmCbL2N4qUvn-SCPZSbPG0dUTVmXJ2VC6n8FRLUk03__AEYrOeSRKp7ivo="
+  },
+  {
+    "id": "zj-zhejiang-natural-history-anji",
+    "name_zh": "浙江自然博物院（安吉馆）",
+    "province": "浙江省",
+    "lat": 30.67457,
+    "lng": 119.64069,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgfhBIhvR9Y6G2qe4_JPd_jX05TAYNvxA0X1i28PtkedCT_dzN4rwHmC5hWXrorw4SvQ4qUKjFu3ELnBiztKPywsVp36Iwr2ipFqp0woxxpvMh9WdPx-98ewv93l8Vca4JFuLu1rOvZXaPWru6ldwjDpof8dljVHcF7A=="
+  },
+  {
+    "id": "zj-tianyige-museum",
+    "name_zh": "天一阁博物院",
+    "province": "浙江省",
+    "lat": 29.8735,
+    "lng": 121.5358,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvzCPiI_okOyAKvCwu88F5rkJPpIpamOHSLiVjN_PLQ2HPpgvtZQuuRGEo-_voA9qGFYG-BvSoX-Efr-6qnD7ZkD6PNyEJTQtHY4JaER6VweERmpb-KAJZYSjiQAmQm6r_0lG9"
+  },
+  {
+    "id": "zj-china-national-tea-museum",
+    "name_zh": "中国茶叶博物馆",
+    "province": "浙江省",
+    "lat": 30.2347,
+    "lng": 120.1156,
+    "source": "https://www.wikidata.org/wiki/Q1514687"
+  },
+  {
+    "id": "zj-hangzhou-museum",
+    "name_zh": "杭州博物馆",
+    "province": "浙江省",
+    "lat": 30.24147,
+    "lng": 120.16156,
+    "source": "https://en.wikipedia.org/wiki/Hangzhou_Museum"
+  },
+  {
+    "id": "zj-zju-art-and-archaeology-museum",
+    "name_zh": "浙江大学艺术与考古博物馆",
+    "province": "浙江省",
+    "lat": 30.30016,
+    "lng": 120.0668,
+    "source": "https://www.wikidata.org/wiki/Q82952331"
+  },
+  {
+    "id": "zj-nanhu-revolutionary-memorial",
+    "name_zh": "南湖革命纪念馆",
+    "province": "浙江省",
+    "lat": 30.74986,
+    "lng": 120.75693,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFRn_aW0etsH3O5VHW2Ft8SlYAU76YKGj1KW0_jfGixTm00KkeVX2ox2cR_6dH_XS-Jjwf9l5OzFywQVGumaKbt-dOgOBP5wut0byT2C6G-bBsky-A"
+  },
+  {
+    "id": "zj-ningbo-china-port-museum",
+    "name_zh": "宁波中国港口博物馆",
+    "province": "浙江省",
+    "lat": 29.7586,
+    "lng": 121.9056,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtS-shRJc7h_ssmMsIR5-5mDkFxVIv7TzEkHx3Le83f4PLrq3SZqunAhy_cMjCmv4emn8JWMhf3doFurMtaOz66C2CkuCdS6Ch2iqbEOP227TpphGRze1buDrRxzs="
+  },
+  {
+    "id": "jx-haihunhou-museum",
+    "name_zh": "南昌汉代海昏侯国遗址博物馆",
+    "province": "江西省",
+    "lat": 29.03358,
+    "lng": 115.94293,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_e1Hgv92HjBDQKqBwjv_jPJi1ixLzaoqeJavs6jksROxMqC5VebN-Ah7lKjSKu7nr8SNLH_FRwraOqrAhIMnuTQLOibR4Kn0HKn5yjqjtcxCftESdvkv_VUJ14W02FiHDjGfwTGtXE18jHMgE9ANAU4kDz4yY1VMa"
+  },
+  {
+    "id": "jx-ganzhou-museum",
+    "name_zh": "赣州市博物馆",
+    "province": "江西省",
+    "lat": 25.8142,
+    "lng": 114.9142,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXPB4RP09hTCgPHczxiyx1wkgWwc_zqaNPVel4TtPsrqM6dPlHl0cg0lrpSF1ctS-xrEvh7lJegfFAfXhoURSYR44C5qSjxbnXLga8rTaBUhcM8-RMc99IjoqJdw=="
+  },
+  {
+    "id": "fj-quanzhou-maritime-museum",
+    "name_zh": "福建省泉州海外交通史博物馆",
+    "province": "福建省",
+    "lat": 24.91293,
+    "lng": 118.60694,
+    "source": "https://www.wikidata.org/wiki/Q17163836"
+  },
+  {
+    "id": "js-imperial-examination-museum",
+    "name_zh": "南京中国科举博物馆（江南贡院）",
+    "province": "江苏省",
+    "lat": 32.0219,
+    "lng": 118.79038,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGu1vMOO1xm_VGIbg7GZs_ndNDysW4BDvrcmMOdBtzs4fWFoWscK0MuxEnEKMjLMAeAITSi8nyqmeeAIIUf5QNx71lx-FBMEFlRa_7NS8CpNAx4NH6dpfFkPEbk1uxiJBPVqrPlrz4kxHSG6aY="
+  },
+  {
+    "id": "js-nanjing-city-wall-museum",
+    "name_zh": "南京城墙博物馆",
+    "province": "江苏省",
+    "lat": 32.0201,
+    "lng": 118.7864,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZlt_wVIrHiOCIQXFKHE9Vxl-NEsXMXPE40T8S3uphyCzEfbaseSDNin_hj7zF6WAYB0zRAYyHBu6wmMA3GfEBaUtSubgASaiuLiaXRFYllV_kGdgbw_I="
+  },
+  {
+    "id": "js-dabaoen-temple-museum",
+    "name_zh": "南京大报恩寺遗址博物馆",
+    "province": "江苏省",
+    "lat": 32.01117,
+    "lng": 118.77804,
+    "source": "https://www.wikidata.org/wiki/Q113147257"
+  },
+  {
+    "id": "js-nantong-museum",
+    "name_zh": "南通博物苑",
+    "province": "江苏省",
+    "lat": 32.01322,
+    "lng": 120.86481,
+    "source": "https://www.wikidata.org/wiki/Q3329740"
+  },
+  {
+    "id": "js-yangzhou-museum",
+    "name_zh": "扬州博物馆（扬州中国雕版印刷博物馆）",
+    "province": "江苏省",
+    "lat": 32.39444,
+    "lng": 119.36472,
+    "source": "https://www.wikidata.org/wiki/Q12073312"
+  },
+  {
+    "id": "js-suzhou-silk-museum",
+    "name_zh": "苏州丝绸博物馆",
+    "province": "江苏省",
+    "lat": 31.32556,
+    "lng": 120.61417,
+    "source": "https://www.wikidata.org/wiki/Q4806827"
+  },
+  {
+    "id": "js-wuzhong-museum",
+    "name_zh": "吴文化博物馆（苏州市吴中区博物馆）",
+    "province": "江苏省",
+    "lat": 31.25582,
+    "lng": 120.64421,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyt4BVmAcW1uEvozkwud1VIn3dEicJPqmCszJ9tzvUeH4SV4_1rm-jrcUNmyT-acgrK9jVWECgo2RThFNmBqU5sCVBgmmTpsFB2D8snwjnZ8BbvQJZZA=="
+  },
+  {
+    "id": "js-zhenjiang-museum",
+    "name_zh": "镇江博物馆",
+    "province": "江苏省",
+    "lat": 32.21541,
+    "lng": 119.42677,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnTyudfLEPt7ZA8jfwxQ7t857ObHNfdltLDAxLfMQ8jin7Ostm4Cvmeu9aRRxRCKISUWFe9J9jMlt9oV6FjNbZU5e4y17_WcfsQwfyZDhaKlU84c4UbQ=="
+  },
+  {
+    "id": "js-lianyungang-museum",
+    "name_zh": "连云港市博物馆",
+    "province": "江苏省",
+    "lat": 34.59496,
+    "lng": 119.21845,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCkaHH7nsbWn2zWFk_2sPm39fTHkQqAZW9uuVgHbekaoktRI3a5xYFM9Q_n9fbp8smshcpirsuIK-Hj-Km-bZDOMylog84UloRo3DRrbMzhWZbOjN-fCJnhEN09AMy2DY="
+  },
+  {
+    "id": "sd-tsingtao-beer-museum",
+    "name_zh": "青岛啤酒博物馆",
+    "province": "山东省",
+    "lat": 36.07889,
+    "lng": 120.34139,
+    "source": "https://www.wikidata.org/wiki/Q15914948"
+  },
+  {
+    "id": "sd-zibo-ceramic-glass-museum",
+    "name_zh": "淄博陶瓷琉璃博物馆",
+    "province": "山东省",
+    "lat": 36.80269,
+    "lng": 118.035,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFAjzige8YOfldr1-oivEPqmm_XSKBNdTuX8ke2LJREn27f9Q1-6kn4ZxnVJ0CgUPASPJJE-owh8pF9-77zLZDV8hDH8izfoNJ719eOclwKpdtjjA5Bg=="
+  },
+  {
+    "id": "sh-longhua-martyrs-memorial",
+    "name_zh": "上海市龙华烈士纪念馆",
+    "province": "上海市",
+    "lat": 31.17983,
+    "lng": 121.44728,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtk0VFleBiKiOZZNG0rCZ3dJcvk8WMZOL-ZzBbQ1DQ9mK67ECtAkPoxFMGh9ou0IXqrIr8tm55siwonmKi3a2-FvVhgxkhqopIRBjlEz9fa-gnj53O3xLdDeL7TAvyXrxaPTCtbUQAfBVVrO5lPp2tGPGssLzv-NmWnvON7STZPnoIb43p-hC33SuikeijXoBa2MH9YJZeEevK1ABBg3gHj6ZORPn"
+  },
+  {
+    "id": "nm-hohhot-museum",
+    "name_zh": "呼和浩特博物院（呼和浩特博物馆）",
+    "province": "内蒙古自治区",
+    "lat": 40.82104,
+    "lng": 111.66936,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFm2QoorT07uNrVVudBoKPMMQYtXiz2if0IeGRlTC-kzaMSOSXTlfPEIj2AdHdQ3eahoNat4ptH3T4qtAQpUyKZ-g1pfFwW1tIhpSOciE-Gdlq-vgEvxA=="
+  },
+  {
+    "id": "henan-chinese-writing-museum",
+    "name_zh": "中国文字博物馆",
+    "province": "河南省",
+    "lat": 36.11238,
+    "lng": 114.39383,
+    "source": "https://www.wikidata.org/wiki/Q4306360"
+  },
+  {
+    "id": "henan-natural-history-museum",
+    "name_zh": "河南自然博物馆",
+    "province": "河南省",
+    "lat": 34.76526,
+    "lng": 113.75246,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEoeoYw_dnOnWHzuaYm2_oDlRwtXqZBxJxPyEUozKVzFy1ioq3b8XWlGeJ4IC4b536wkFZLb5ICaxtaAGsdN_Ecs5DPMtp52-jCVIzgkgcmxTx493kfeJaUG_QRFlLn3roU8y_4oXc8zdFOoekYc1IpO5x4jSI1SgcB1klZ0zTYu2PGCQez_bbiAjXlEmXtQACyDD36"
+  },
+  {
+    "id": "henan-luoyang-ancient-tombs",
+    "name_zh": "洛阳古墓博物馆（河南古代壁画馆）",
+    "province": "河南省",
+    "lat": 34.7331,
+    "lng": 112.4145,
+    "source": "https://www.wikidata.org/wiki/Q6704640"
+  },
+  {
+    "id": "henan-nanyang-han-painting-museum",
+    "name_zh": "南阳汉画馆",
+    "province": "河南省",
+    "lat": 32.97305,
+    "lng": 112.50055,
+    "source": "https://www.wikidata.org/wiki/Q10909224"
+  },
+  {
+    "id": "henan-anyang-museum",
+    "name_zh": "安阳博物馆",
+    "province": "河南省",
+    "lat": 36.1068,
+    "lng": 114.357,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBmwWZRlsuwPuN-Bk_m8QFOiARVaxUotH_5_rYlgUmVG9wVuNOowNDadphIlKsIHysypvrPdhY4rKJj9iD0-4fKMXil1OZuPUQciw0r6WZ0R_aUYI="
+  },
+  {
+    "id": "hubei-wuhan-revolutionary-museum",
+    "name_zh": "武汉革命博物馆",
+    "province": "湖北省",
+    "lat": 30.55584,
+    "lng": 114.29481,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFz3rm1uI__WYb2VAWXGfGWnAUiflUGZ2KGrmyXwkXvFEH6NsTMdn-07WkbgNquodljfLabJV7QKgzcZ51bZWNVXaPCNvHgvpKt3T1GrNSNOvwDrAHlwQSWCTYb9iYsvVasf5VhTKSdItESDVUAZsr1KWqgsvSKUB2KcGUCJwAHsZs2WeudsIMz7ttyognoRqX_3Eo="
+  },
+  {
+    "id": "hubei-1911-revolution-museum",
+    "name_zh": "辛亥革命博物院",
+    "province": "湖北省",
+    "lat": 30.5397,
+    "lng": 114.3003,
+    "source": "https://www.wikidata.org/wiki/Q30946741"
+  },
+  {
+    "id": "hubei-yangtze-civilization-museum",
+    "name_zh": "长江文明馆（武汉自然博物馆）",
+    "province": "湖北省",
+    "lat": 30.6255,
+    "lng": 114.2164,
+    "source": "https://en.wikivoyage.org/wiki/Wuhan/Hankou"
+  },
+  {
+    "id": "hubei-yichang-museum",
+    "name_zh": "宜昌博物馆",
+    "province": "湖北省",
+    "lat": 30.63593,
+    "lng": 111.37452,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7585TtQYOi5mfsF7WDg6B7Ce0uxqDmFwwFFrtJzo5iMNhkzMxnd6fZ_aAmDqe8k93idCsTxVJQBWcVkq9oUzz2O2TIFk6lHEmhytuCyMBpdyLGBq"
+  },
+  {
+    "id": "hubei-zhongshan-warship-museum",
+    "name_zh": "武汉市中山舰博物馆",
+    "province": "湖北省",
+    "lat": 30.34833,
+    "lng": 114.12944,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLeNKLTg1MdHewyQr6nZ5JGUgixSyoHtEoRuiMR68deMmM7TlwmT6nT1yhAlDXxrqnNaK3dIHm91fRSnm9oIdt6NkyqzREBliG09slTM2JmtHpGqVDWKNGjS0ciw=="
+  },
+  {
+    "id": "hunan-changsha-museum",
+    "name_zh": "长沙市博物馆",
+    "province": "湖南省",
+    "lat": 28.24868,
+    "lng": 112.98645,
+    "source": "https://www.wikidata.org/wiki/Q28837838"
+  },
+  {
+    "id": "hunan-shaoshan-mao-memorial",
+    "name_zh": "韶山毛泽东同志纪念馆",
+    "province": "湖南省",
+    "lat": 27.90833,
+    "lng": 112.48639,
+    "source": "https://www.wikidata.org/wiki/Q15920738"
+  },
+  {
+    "id": "hunan-liu-shaoqi-memorial",
+    "name_zh": "刘少奇同志纪念馆",
+    "province": "湖南省",
+    "lat": 28.03218,
+    "lng": 112.64561,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2NI-PMBeLelO9w3wNBZ7RgTtgbraHfJzpSXTtEMvQ83_hpoiPIAA1U6SB080FR4epBeTN9jYGa1OuYpL5gY6DkxPgrQvfD9AqpkjAOlpccESBAIKP5ctSDFsG1KNbidVgX35I6IUJbWZHXqGSV5SwHw=="
+  },
+  {
+    "id": "hunan-geological-museum",
+    "name_zh": "湖南省地质博物馆",
+    "province": "湖南省",
+    "lat": 28.11312,
+    "lng": 112.98884,
+    "source": "https://en.wikipedia.org/wiki/Hunan_Museum_of_Geology"
+  },
+  {
+    "id": "hunan-zhuzhou-museum",
+    "name_zh": "株洲博物馆",
+    "province": "湖南省",
+    "lat": 27.82769,
+    "lng": 113.10942,
+    "source": "https://www.wikidata.org/wiki/Q141645643"
+  },
+  {
+    "id": "gd-guangzhou-museum",
+    "name_zh": "广州博物馆（镇海楼展区）",
+    "province": "广东省",
+    "lat": 23.1406,
+    "lng": 113.26028,
+    "source": "https://www.openstreetmap.org/way/146688561"
+  },
+  {
+    "id": "gd-guangzhou-museum-of-art-new",
+    "name_zh": "广州艺术博物院（广州美术馆）新馆",
+    "province": "广东省",
+    "lat": 23.10373,
+    "lng": 113.3205,
+    "source": "https://www.openstreetmap.org/way/847909993"
+  },
+  {
+    "id": "gd-foshan-ancestral-temple",
+    "name_zh": "佛山市祖庙博物馆",
+    "province": "广东省",
+    "lat": 23.03162,
+    "lng": 113.10783,
+    "source": "https://www.wikidata.org/wiki/Q3081382"
+  },
+  {
+    "id": "gd-sun-yat-sen-former-residence",
+    "name_zh": "孙中山故居纪念馆",
+    "province": "广东省",
+    "lat": 22.44467,
+    "lng": 113.53674,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrsxnUWzRuIxy5Uvk--Ospdy0QeRHc64yNDarzhqBVa6WHywbN0wWpFB4S0VimdwSfblKqnLywf7MfHX91DepVlxCZamoL9XCfASTb3mk4mlWr9wbLc5-EFoB5"
+  },
+  {
+    "id": "gd-sun-yat-sen-generalissimo-mansion",
+    "name_zh": "孙中山大元帅府纪念馆",
+    "province": "广东省",
+    "lat": 23.1125,
+    "lng": 113.27389,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBl2KAKn1SSizYHntOHR4q0IklsyMtKiCqDJ5z2OlMUcyGMqgYmc81ZOBzgzy4hlwNDO1pdFthV2Nh2jMRAGrnw49nISa22hcc42X2V3l14FEy2VXV5uMvoMHErxU="
+  },
+  {
+    "id": "gd-revolutionary-history-museum",
+    "name_zh": "广东革命历史博物馆",
+    "province": "广东省",
+    "lat": 23.13118,
+    "lng": 113.27809,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2n_KArK0Od1xVVgg_TZg34N8ZozLll-HUFjKjU-8F4IeBe72EVGe8gYzb6w0i3HTFAhn7oVShFTwlYDBjN3xTB8ZkYzLtUxjGdwU7VP0wbuBaFYTL733RC84Z44HI7S-01Lm8a1a3hpaWSBrWRG-F6IpUnBDhZqZJgEgwyMqiXNIGeHIGeeGxBSSzzUI8tCr3hlE7wsazlXd1vI2EdEmNb643HOo="
+  },
+  {
+    "id": "gd-xinhai-revolution-memorial-gz",
+    "name_zh": "辛亥革命纪念馆",
+    "province": "广东省",
+    "lat": 23.0747,
+    "lng": 113.41519,
+    "source": "https://www.wikidata.org/wiki/Q32171643"
+  },
+  {
+    "id": "gd-hakka-museum",
+    "name_zh": "广东中国客家博物馆",
+    "province": "广东省",
+    "lat": 24.31303,
+    "lng": 116.12734,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdH2_Evd5sgi7zwkX-1W5HDc3akjo3qTWwTovDhSnHjh_2YuGLzIaXYkFuG4Ajhrkr4f_dlSCKsLPWl3pigu4n3LoU2NgB36EHk2s3DBwZNxF3WJYc"
+  },
+  {
+    "id": "gx-ethnic-museum",
+    "name_zh": "广西民族博物馆",
+    "province": "广西壮族自治区",
+    "lat": 22.77308,
+    "lng": 108.40069,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESuJmyaZe6StRF6QOwuw_tm_mNxOiAPar7ExTPhYbD11VG4g_tnNyV6DLJqj-OpHmiNnBWcuBMK5AtBviRvcvdt3xUkTffQLzcWTcy8k74jt-Qwu0Z"
+  },
+  {
+    "id": "hainan-nanhai-museum",
+    "name_zh": "中国（海南）南海博物馆",
+    "province": "海南省",
+    "lat": 19.2315,
+    "lng": 110.5996,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEztyIitpI7JG21L41I5_HyLa-MOlfO4mdS7f989QVG_50HXaD4G8JpAgLdnn1WtHsMw54oXdZZeSSkBbnmAiXoweCR8Naj9O8LxBXqVS34EnCUR6jrU8nNUR0rng=="
+  },
+  {
+    "id": "sc-zigong-dinosaur-museum",
+    "name_zh": "自贡恐龙博物馆",
+    "province": "四川省",
+    "lat": 29.3989,
+    "lng": 104.8261,
+    "source": "https://www.wikidata.org/wiki/Q827778"
+  },
+  {
+    "id": "sc-zigong-salt-museum",
+    "name_zh": "自贡市盐业历史博物馆",
+    "province": "四川省",
+    "lat": 29.35167,
+    "lng": 104.76861,
+    "source": "https://www.wikidata.org/wiki/Q48880979"
+  },
+  {
+    "id": "sc-sichuan-university-museum",
+    "name_zh": "四川大学博物馆（新馆）",
+    "province": "四川省",
+    "lat": 30.63901,
+    "lng": 104.08822,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvcmsgmM6dgPXaYH1SSDY5OdFIioTV3NN0601AC6FI8Z5Ju5ZfTr-wn5qQu_7CVQTdYLcCT4WstBgFdBd2Fv5vhCCh4dPoQ9rVWv8Emm_zIv3kdNxDOx0xvbvx_Q=="
+  },
+  {
+    "id": "sc-jianchuan-museum-cluster",
+    "name_zh": "四川省建川博物馆（建川博物馆聚落）",
+    "province": "四川省",
+    "lat": 30.5032,
+    "lng": 103.618,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHrnmXnGd4MWMxBinzY3qm2kCE5UtmZjCJhUz23sthjul0lzBFkM38wjjTp6A68Fk_1H1eOU7J5sO6XS2j8l3DTVc96HaSvGO3Ok2lEjjYBNjzWybEvaNIfwiRUA=="
+  },
+  {
+    "id": "sc-sansu-shrine-museum",
+    "name_zh": "眉山三苏祠博物馆",
+    "province": "四川省",
+    "lat": 30.04321,
+    "lng": 103.82968,
+    "source": "https://www.wikidata.org/wiki/Q10866733"
+  },
+  {
+    "id": "sc-wenchuan-earthquake-memorial",
+    "name_zh": "5·12汶川特大地震纪念馆",
+    "province": "四川省",
+    "lat": 31.81165,
+    "lng": 104.44847,
+    "source": "https://www.openstreetmap.org/way/598298480"
+  },
+  {
+    "id": "sc-deng-xiaoping-memorial",
+    "name_zh": "邓小平故居陈列馆",
+    "province": "四川省",
+    "lat": 30.52446,
+    "lng": 106.64381,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxtc1brPnYUHysbMYM4HjqMaadPBcCdoaaPAlMyPVcAfLrbfUEigaitT4jtdoB0U6hJnfHl7oFoJTA2avQjvFoQybRtvznA0sCD31pJVWDNbR4wtN5GdLLZGW45tuSKqcXr5L_-Kq9WiP0fEd1ZJliA8N3g=="
+  },
+  {
+    "id": "sc-zhu-de-memorial",
+    "name_zh": "朱德同志故居纪念馆",
+    "province": "四川省",
+    "lat": 31.46557,
+    "lng": 106.61548,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEogKsVN3s5BS0xBEe4J16hfNW8Cu_zwusEJCpf2ZCXcUJ_GR-R2_ltY9JlQhb_52O_qwRG8vpUgxFHSwBpyU7FOLus50OcK5BZFzQsLjPNK6CR8M--_DJeBQP1ci8JRKyTPiatPWj3D2cQzagAEQ=="
+  },
+  {
+    "id": "cq-hongyan-museum",
+    "name_zh": "重庆红岩革命历史博物馆",
+    "province": "重庆市",
+    "lat": 29.55395,
+    "lng": 106.49919,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSnMddDVUrCDxVPmdmgEmer6d0JLfQiAXVgYaR671nXup5s4IBhu1mdbl-siGcDSaCXM-Int0VlYx6jyFy97HckI8j30twxJMr6jN7rgR0LY7IJpXayi0mJsbl_RcFJNy8UVT2gQrf9GFPgQ=="
+  },
+  {
+    "id": "yn-chengjiang-fossil-museum",
+    "name_zh": "澄江化石地世界自然遗产博物馆（云南省自然博物馆）",
+    "province": "云南省",
+    "lat": 24.6345,
+    "lng": 102.9674,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7gOhIAPmlD-kMImOL3QAtJEHMOr4wU-UY1v1vqkzON-91zVukI6IhMmcM6WwLX6th-Vbw052EGVJtryvpS7EerwihcEiseoO33p3WtM3TI0d2wlI="
+  },
+  {
+    "id": "yn-kunming-museum",
+    "name_zh": "昆明市博物馆",
+    "province": "云南省",
+    "lat": 25.03529,
+    "lng": 102.72688,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEovrTWGPsElL_qxFRDB8Ul1n4AhDeXdszNoGU4h2PgLfnBxR2LQF2sr_71d61lugI91oZxd29xYggkcsuvge3bIdS6SSeFlscD4WgMGDtrVSwvQ15M1w=="
+  },
+  {
+    "id": "sn-xian-museum",
+    "name_zh": "西安博物院",
+    "province": "陕西省",
+    "lat": 34.2389,
+    "lng": 108.9361,
+    "source": "https://www.wikidata.org/wiki/Q15928831"
+  },
+  {
+    "id": "sn-qianling-museum",
+    "name_zh": "乾陵博物馆",
+    "province": "陕西省",
+    "lat": 34.56241,
+    "lng": 108.23402,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGk9vcU_wOrui4ITkvaAi1DVs38TFo7StLMKemrYGQdOjga02Zow1EhtTCdrIT9lFkIbx0JkrK7C4IIlDX44Y1sHT1eYGr5k870-Oq-lTJdzNyq3NC_e-rBI-43s4YDWrIXI2c-Yazmp8ZMEQCCiWg6vH6loEO3qjPBsG9g5cHJ0S6qvMK"
+  },
+  {
+    "id": "sn-famen-temple-museum",
+    "name_zh": "法门寺博物馆",
+    "province": "陕西省",
+    "lat": 34.44167,
+    "lng": 107.89972,
+    "source": "https://www.wikidata.org/wiki/Q614916"
+  },
+  {
+    "id": "sn-xianyang-museum",
+    "name_zh": "咸阳博物院",
+    "province": "陕西省",
+    "lat": 34.33586,
+    "lng": 108.72005,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuu3ZioQjKMp6gE_DK_UMLXy4Z0n9ZM3UdkbCabERQjVymSq1GOqeWpAOKtWNdG0je28kv2IeEZfllYN3-4oz23397dZvKDSqgMN1Eee-5pvMLDMci"
+  },
+  {
+    "id": "qh-tibetan-culture-museum",
+    "name_zh": "青海藏文化博物院（青海藏医药文化博物馆）",
+    "province": "青海省",
+    "lat": 36.6894,
+    "lng": 101.7479,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDLNrV207qqJh9ZNGs4JDY4cZhqQozkZwlUB9LRlT68EmLeA-FIgobIqEJNuSTHZJgOVVj28ok0crhT9WRlOyPL7cMavX4jW7VIN4L3NmEBofxMVay"
+  },
+  {
+    "id": "bj-beijing-stone-carving-art-museum",
+    "name_zh": "北京石刻艺术博物馆（五塔寺）",
+    "province": "北京市",
+    "lat": 39.94492,
+    "lng": 116.33035,
+    "source": "https://www.wikidata.org/wiki/Q1208573"
+  },
+  {
+    "id": "sh-west-bund-museum",
+    "name_zh": "西岸美术馆",
+    "province": "上海市",
+    "lat": 31.17328,
+    "lng": 121.45847,
+    "source": "https://www.wikidata.org/wiki/Q85852944"
+  },
+  {
+    "id": "sh-long-museum-west-bund",
+    "name_zh": "龙美术馆（西岸馆）",
+    "province": "上海市",
+    "lat": 31.18588,
+    "lng": 121.46019,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHA8tCE0UYRyhUg_aAXw7gfM6cp5RflBo6FRYhRx2Y7d-T35IONT0iHSHJn6qLp_BcHEzuaQ2zz2O9d83WTQw9Djj5xwwAuZ8pEZ57y8jEYUadJqbJ4tYGXzNiHKGFfan6ktwYJ0suoSXETaFIdsQa3T90q"
+  },
+  {
+    "id": "js-suzhou-museum-west",
+    "name_zh": "苏州博物馆西馆",
+    "province": "江苏省",
+    "lat": 31.291,
+    "lng": 120.543,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHabbHhdlxuIGz9TYqi3R938hRL5DdRmh94mKnF_5KTM20UTpfrVJkG9vJldbcbx79vmjZaBXcPqLYaTnC_LPqzO_Bx1YzzMpiLe4SgWaDWr-mYJsnj5ZhIRrBGrtNJCeKx-o68d0pO8xbRHUNfJPE9ApNxO4M0UtvhmO5lr5rL3Cte6cEO2yicNOXN7pqA2bROrHyU9QjE-V8KTTzeLD0SHfmuxbcdvJmvnPGQhLPg3KeRQtDwmlErqCSK4ShlTJmySbshVc="
+  },
+  {
+    "id": "cq-baiheliang-underwater-museum",
+    "name_zh": "重庆白鹤梁水下博物馆",
+    "province": "重庆市",
+    "lat": 29.71639,
+    "lng": 107.385,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4eYnBGqR-l1Gq_KOeISZr10UMDqyqdZm6lt54FCLmdYcCvtI3ITqy8AKlk3zDxjT1KM68CZXNWEsaVJxhHvfdOujNRRYsYGosZ6cda-dkN8BBYNiqNbK0Jt0D8w=="
+  },
+  {
+    "id": "tw-museum-of-world-religions",
+    "name_zh": "世界宗教博物馆",
+    "province": "台湾省",
+    "lat": 25.008,
+    "lng": 121.50778,
+    "source": "https://www.wikidata.org/wiki/Q6941061"
+  },
+  {
+    "id": "tw-academia-sinica-ihp-museum",
+    "name_zh": "中央研究院历史语言研究所历史文物陈列馆",
+    "province": "台湾省",
+    "lat": 25.03952,
+    "lng": 121.61619,
+    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKHjEkmDAZg3OtLMHj67cqijKbJ_KxhvwsF_ZjvSos7exAhWqOcUn1svIIhkVU5oSiyGgl9UGbrhffVs-sGpuZhhEPHtMc6w5yt7DigbsnJ_brEzs9w2S0QNmuvH8="
+  }
+]

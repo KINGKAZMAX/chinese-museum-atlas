@@ -43,19 +43,21 @@ export function projectDistrictScaled(
   return chinaLngLatToWorld(lng, lat);
 }
 
-/** Smooth 3D camera targets for every macro-region of China */
+/** Smooth 3D camera targets for every macro-region of China.
+ * Macro presets pull back ~18% and shift target slightly west/north so the
+ * extruded region sits cleanly in the unoccluded center-right of 1440×900 frames. */
 export const CHINA_CAMERA_PRESETS: Record<
   AtlasFocusMode,
   { pos: [number, number, number]; target: [number, number, number] }
 > = {
-  china: { pos: [0.5, 36, 30], target: [0.5, 0, 1.8] },
-  华北: { pos: [6.8, 17, 13], target: [6.0, 0, -4.2] },
-  东北: { pos: [12.5, 18, 11], target: [11.2, 0, -8.0] },
-  华东: { pos: [10.5, 16, 17], target: [9.0, 0, 3.8] },
-  华中: { pos: [6.0, 15, 17], target: [4.8, 0, 3.6] },
-  华南: { pos: [6.0, 16, 22], target: [4.6, 0, 10.2] },
-  西南: { pos: [-3.5, 19, 20], target: [-4.5, 0, 5.2] },
-  西北: { pos: [-6.5, 22, 16], target: [-7.0, 0, -2.2] },
+  china: { pos: [-0.8, 37.5, 31.5], target: [-0.8, 0, 1.2] },
+  华北: { pos: [5.6, 20.2, 15.2], target: [4.6, 0, -5.0] },
+  东北: { pos: [11.1, 21.5, 13.6], target: [9.6, 0, -8.8] },
+  华东: { pos: [9.4, 19.2, 18.6], target: [7.6, 0, 2.6] },
+  华中: { pos: [4.8, 18.0, 18.5], target: [3.4, 0, 2.5] },
+  华南: { pos: [5.0, 19.2, 23.6], target: [3.4, 0, 9.2] },
+  西南: { pos: [-4.8, 22.8, 21.8], target: [-6.0, 0, 4.0] },
+  西北: { pos: [-8.2, 26.2, 18.4], target: [-8.8, 0, -3.4] },
   hong_kong: { pos: [0, 18.5, 19.5], target: [0, 0, 0] },
   macau: { pos: [0, 16.5, 18.5], target: [0, 0, 0] },
   taiwan: { pos: [2.5, 19.5, 19.5], target: [0, 0, 0] },

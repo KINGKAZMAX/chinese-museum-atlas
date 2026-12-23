@@ -116,6 +116,7 @@ const LOCAL_STORE_KEY = 'museum_atlas_local_db_v1';
 // Detect once if we're hosted on a static domain (*.github.io) to avoid needless 404 console noise
 let backendMode: 'unknown' | 'sqlite' | 'local' =
   typeof window !== 'undefined' && window.location.hostname.endsWith('.github.io') ? 'local' : 'unknown';
+let backendProbePromise: Promise<'sqlite' | 'local'> | null = null;
 
 export function getBackendMode() {
   return backendMode;
@@ -162,10 +163,10 @@ function makeSeedLocalDB(): LocalDB {
         pen_name: '林修远 · 示范题跋',
         view: 'portal',
         focus: 'china',
-        x_pct: 23,
-        y_pct: 40,
+        x_pct: 86,
+        y_pct: 18,
         ink_color: '#9b3328',
-        content: '初展全国铜版舆图：三十四省区九百余座真实馆舍由此落笔。点击右下「随处题跋」即可在任意坐标留下您的边注。',
+        content: '初展全国铜版舆图：三十四省区九百余座真实馆舍由此落笔。点击右上「随处题跋」即可在任意坐标留下您的边注。',
         likes: 6,
         is_seed: 1,
         created_at: now,
@@ -177,8 +178,8 @@ function makeSeedLocalDB(): LocalDB {
         view: 'atlas',
         focus: 'china',
         museum_name: '故宫博物院',
-        x_pct: 66,
-        y_pct: 44,
+        x_pct: 86,
+        y_pct: 64,
         ink_color: '#8c3b32',
         content: '点击顶栏八大片区可立体抬升对应矿物水彩版图；点击香港、澳门或台湾将自动潜入高精度海岸线海图。',
         likes: 4,
@@ -192,10 +193,10 @@ function makeSeedLocalDB(): LocalDB {
         view: 'pavilions',
         focus: 'china',
         museum_name: '苏州博物馆（本馆）',
-        x_pct: 70,
-        y_pct: 32,
+        x_pct: 93,
+        y_pct: 18,
         ink_color: '#537473',
-        content: '右下角可随时在「铜版蚀刻线稿」与「实景材质」之间切换，22 座地标均附本地高清实景对照。',
+        content: '右下角可随时在「铜版蚀刻线稿」与「实景材质」之间切换，32 座地标均附本地高清实景对照。',
         likes: 5,
         is_seed: 1,
         created_at: now,
@@ -233,10 +234,53 @@ function makeSeedLocalDB(): LocalDB {
   };
 }
 
+function normalizeLegacySeedNotes(db: LocalDB): LocalDB {
+  if (!Array.isArray(db.notes)) return db;
+  let changed = false;
+  db.notes = db.notes.map((n) => {
+    if (n.id === 'seed-note-1') {
+      const needsPos =
+        (n.x_pct === 23 && n.y_pct === 40) || (n.x_pct === 83 && n.y_pct === 26);
+      const needsCopy = n.content.includes('点击右下「随处题跋」');
+      if (needsPos || needsCopy) {
+        changed = true;
+        return {
+          ...n,
+          ...(needsPos ? { x_pct: 86, y_pct: 18 } : {}),
+          ...(needsCopy
+            ? { content: n.content.replace('点击右下「随处题跋」', '点击右上「随处题跋」') }
+            : {}),
+        };
+      }
+    }
+    if (n.id === 'seed-note-2' && n.x_pct === 66 && n.y_pct === 44) {
+      changed = true;
+      return { ...n, x_pct: 86, y_pct: 64 };
+    }
+    if (n.id === 'seed-note-3') {
+      const needsPos = n.x_pct === 70 && n.y_pct === 32;
+      const needsCopy = n.content.includes('22 座地标均附本地高清实景对照');
+      if (needsPos || needsCopy) {
+        changed = true;
+        return {
+          ...n,
+          ...(needsPos ? { x_pct: 93, y_pct: 18 } : {}),
+          ...(needsCopy
+            ? { content: n.content.replace('22 座地标均附本地高清实景对照', '32 座地标均附本地高清实景对照') }
+            : {}),
+        };
+      }
+    }
+    return n;
+  });
+  if (changed) writeLocalDB(db);
+  return db;
+}
+
 function readLocalDB(): LocalDB {
   try {
     const raw = localStorage.getItem(LOCAL_STORE_KEY);
-    if (raw) return JSON.parse(raw) as LocalDB;
+    if (raw) return normalizeLegacySeedNotes(JSON.parse(raw) as LocalDB);
   } catch {
     /* ignore */
   }
@@ -291,6 +335,19 @@ function pushUnique(arr: string[], val: string) {
 
 async function reqJson<T>(url: string, options?: RequestInit): Promise<T | null> {
   if (backendMode === 'local') return null;
+  if (backendMode === 'unknown' && backendProbePromise) {
+    const resolved = await backendProbePromise;
+    if (resolved === 'local') return null;
+  }
+
+  const isProbeLeader = backendMode === 'unknown' && !backendProbePromise;
+  let resolveProbe: (mode: 'sqlite' | 'local') => void = () => {};
+  if (isProbeLeader) {
+    backendProbePromise = new Promise<'sqlite' | 'local'>((resolve) => {
+      resolveProbe = resolve;
+    });
+  }
+
   try {
     const res = await fetch(url, {
       ...options,
@@ -302,13 +359,19 @@ async function reqJson<T>(url: string, options?: RequestInit): Promise<T | null>
     const ct = res.headers.get('content-type') || '';
     if (!res.ok || !ct.includes('application/json')) {
       backendMode = 'local';
+      resolveProbe('local');
       return null;
     }
+    const data = (await res.json()) as T;
     backendMode = 'sqlite';
-    return (await res.json()) as T;
+    resolveProbe('sqlite');
+    return data;
   } catch {
     backendMode = 'local';
+    resolveProbe('local');
     return null;
+  } finally {
+    if (isProbeLeader) backendProbePromise = null;
   }
 }
 

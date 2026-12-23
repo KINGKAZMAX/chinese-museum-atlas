@@ -68,6 +68,12 @@ export const App: React.FC = () => {
       .catch((err) => console.error('Failed to load atlas data:', err));
   }, []);
 
+  // Reset scroll position and close mobile navigation drawer whenever view switches
+  useEffect(() => {
+    window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
+    setDrawerOpen(false);
+  }, [view]);
+
   // Automatic backend view trace logging
   useEffect(() => {
     void logTrace({ event_type: 'page_view', view, region: view === 'atlas' ? focus : undefined }).then((r) => {
@@ -199,6 +205,7 @@ export const App: React.FC = () => {
             className="nav-brand"
             onClick={() => {
               setView('portal');
+              setDrawerOpen(false);
               atlasAudio.playPaperBrush();
             }}
           >
@@ -256,13 +263,19 @@ export const App: React.FC = () => {
           </nav>
 
           <div className="nav-right">
+            <div id="guestbook-header-slot" className="gb-header-slot" />
             <button
               className="quest-nav-btn"
-              onClick={() => setQuestDrawerOpen(true)}
+              onClick={() => {
+                setDrawerOpen(false);
+                setQuestDrawerOpen(true);
+              }}
               title="打开《山海图谱修复师》剧情、探索印谱与导览路线"
+              aria-label={`探索·剧情 (${progress?.stamps.length ?? 0}/6)`}
             >
               <Sparkles size={13} strokeWidth={1.3} />
-              <span>探索·剧情 ({progress?.stamps.length ?? 0}/6)</span>
+              <span className="quest-label-text">探索·剧情</span>
+              <span className="quest-count-text">({progress?.stamps.length ?? 0}/6)</span>
             </button>
             <button
               className={`audio-toggle ${audioOn ? 'on' : ''}`}
@@ -275,7 +288,8 @@ export const App: React.FC = () => {
             <button
               className="mobile-menu-btn"
               onClick={() => setDrawerOpen((v) => !v)}
-              aria-label="展开菜单"
+              aria-label={drawerOpen ? '关闭菜单' : '展开菜单'}
+              aria-expanded={drawerOpen}
             >
               {drawerOpen ? <X size={18} /> : <Menu size={18} />}
             </button>
@@ -299,6 +313,7 @@ export const App: React.FC = () => {
               activeCategory={activeCategory}
               gradeFilter={gradeFilter}
               searchQuery={searchQuery}
+              suspended={Boolean(selectedMuseum || questDrawerOpen)}
             />
 
             {/* Floating top-left parchment title & national region diving controls */}
@@ -496,8 +511,11 @@ export const App: React.FC = () => {
           </button>
         </div>
 
-        <div className="bottom-center">
-          <span>数据来源：国家文物局一级名录 · 故宫/各省博物院 · 香港康文署 · 澳门文化局 · 台湾文化部 · Wikimedia Commons · DataV GeoAtlas</span>
+        <div
+          className="bottom-center"
+          title="数据来源：国家文物局一级名录 · 故宫/各省博物院 · 香港康文署 · 澳门文化局 · 台湾文化部 · Wikimedia Commons · DataV GeoAtlas"
+        >
+          <span>国家文物局 · 各省博物院 · Wikimedia · DataV</span>
         </div>
 
         <div className="bottom-right">
@@ -545,6 +563,7 @@ export const App: React.FC = () => {
         currentFocus={focus}
         activeMuseumId={selectedMuseum?.id}
         activeMuseumName={selectedMuseum?.name_zh}
+        drawerOpen={Boolean(selectedMuseum || questDrawerOpen)}
         onProgressUpdate={refreshVisitor}
       />
     </div>

@@ -80,6 +80,42 @@ const LANDMARK_ITEMS: LandmarkCard[] = [
     matchKeywords: ['湖北省博物馆'],
   },
   {
+    preset: 'cn-hunan-museum',
+    title: '湖南省博物馆（湖南博物院）',
+    subtitle: 'Hunan Museum · Arata Isozaki',
+    region: 'hunan',
+    architect: '矶崎新（2017 新馆）',
+    note: '取意「鼎盛洞庭」，暗铜百叶基座上悬挑通透纯白巨大鼎盖，典藏马王堆汉墓辛追奇珍。',
+    matchKeywords: ['湖南博物院', '湖南省博物馆'],
+  },
+  {
+    preset: 'cn-chengdu-jinsha',
+    title: '成都金沙遗址博物馆',
+    subtitle: 'Jinsha Site Museum',
+    region: 'sichuan',
+    architect: '张兴国 / 2007 开馆',
+    note: '下沉圆形水环环抱原木与玻璃太阳神鸟陈列馆，弧形祭祀遗迹罩棚呼应古蜀太阳崇拜。',
+    matchKeywords: ['金沙遗址'],
+  },
+  {
+    preset: 'cn-tianjin-maritime',
+    title: '国家海洋博物馆',
+    subtitle: 'National Maritime Museum of China',
+    region: 'tianjin',
+    architect: '澳洲 Cox Architecture + 天津院（2019）',
+    note: '渤海湾畔四座如折纸巨鲸与海浪般错落悬挑的银白飞翼体量，被誉为“海上故宫”。',
+    matchKeywords: ['国家海洋博物馆'],
+  },
+  {
+    preset: 'cn-zhejiang-zhijiang',
+    title: '浙江省博物馆（之江馆区）',
+    subtitle: 'Zhejiang Provincial Museum · Zhijiang',
+    region: 'zhejiang',
+    architect: '程泰宁 / 之江文化中心（2023）',
+    note: '宋韵极简对称高台庭院与浅灰石材柱廊，中庭静水映照富春山居与越地青瓷。',
+    matchKeywords: ['浙江省博物馆之江', '之江馆区'],
+  },
+  {
     preset: 'cn-liangzhu-museum',
     title: '良渚博物院',
     subtitle: 'Liangzhu Museum',
@@ -488,7 +524,11 @@ export const PavilionsView: React.FC<PavilionsViewProps> = ({
                 <p>{activeLandmark.note}</p>
               </div>
               {matchedMuseum && (
-                <button className="ink-button active" onClick={() => onSelectMuseum(matchedMuseum)}>
+                <button
+                  className="ink-button active"
+                  style={{ whiteSpace: 'nowrap', flexShrink: 0 }}
+                  onClick={() => onSelectMuseum(matchedMuseum)}
+                >
                   查阅该馆完整档案 <ArrowRight size={13} strokeWidth={1.4} />
                 </button>
               )}
@@ -522,6 +562,7 @@ export const PavilionsView: React.FC<PavilionsViewProps> = ({
               </div>
               <a
                 className="ink-button"
+                style={{ whiteSpace: 'nowrap', flexShrink: 0 }}
                 href={activeOpenModel.source_url}
                 target="_blank"
                 rel="noopener noreferrer"

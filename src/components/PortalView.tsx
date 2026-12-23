@@ -1,4 +1,4 @@
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect, useMemo, useRef } from 'react';
 import { drawCopperplatePlate } from '../utils/etchingTexture';
 import { AtlasDataset, AppView, AtlasFocusMode } from '../types/museum';
 import { MACRO_COLORS } from '../utils/geo';
@@ -21,6 +21,135 @@ const MACRO_KEYS: { key: AtlasFocusMode; label: string; colorKey: string }[] = [
   { key: 'taiwan', label: '台湾', colorKey: '港澳台' },
 ];
 
+const NauticalCompassRose: React.FC = () => {
+  const ticks = useMemo(() => {
+    const items: { x1: number; y1: number; x2: number; y2: number; major: boolean; mid: boolean }[] = [];
+    for (let deg = 0; deg < 360; deg += 5) {
+      const rad = (deg * Math.PI) / 180;
+      const major = deg % 90 === 0;
+      const mid = deg % 30 === 0;
+      const outer = 166;
+      const inner = major ? 148 : mid ? 155 : 160;
+      items.push({
+        x1: 200 + Math.cos(rad) * inner,
+        y1: 200 + Math.sin(rad) * inner,
+        x2: 200 + Math.cos(rad) * outer,
+        y2: 200 + Math.sin(rad) * outer,
+        major,
+        mid,
+      });
+    }
+    return items;
+  }, []);
+
+  const rhumbLines = useMemo(() => {
+    const lines: { x1: number; y1: number; x2: number; y2: number; cardinal: boolean }[] = [];
+    for (let i = 0; i < 16; i++) {
+      const rad = ((i * 22.5 - 90) * Math.PI) / 180;
+      const cardinal = i % 4 === 0;
+      lines.push({
+        x1: 200 + Math.cos(rad) * 34,
+        y1: 200 + Math.sin(rad) * 34,
+        x2: 200 + Math.cos(rad) * (cardinal ? 186 : 154),
+        y2: 200 + Math.sin(rad) * (cardinal ? 186 : 154),
+        cardinal,
+      });
+    }
+    return lines;
+  }, []);
+
+  return (
+    <div className="portal-compass-wrap" aria-hidden="true">
+      <svg className="portal-compass-rose" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+        {/* Outer fine chart rings */}
+        <circle cx="200" cy="200" r="176" stroke="#5b432c" strokeWidth="0.6" strokeDasharray="2 4" opacity="0.55" />
+        <circle cx="200" cy="200" r="166" stroke="#4f3a25" strokeWidth="0.9" opacity="0.7" />
+        <circle cx="200" cy="200" r="154" stroke="#6c5238" strokeWidth="0.55" opacity="0.6" />
+        <circle cx="200" cy="200" r="126" stroke="#7d6143" strokeWidth="0.5" strokeDasharray="3 3" opacity="0.5" />
+        <circle cx="200" cy="200" r="68" stroke="#5e462f" strokeWidth="0.6" opacity="0.65" />
+        <circle cx="200" cy="200" r="34" stroke="#5e462f" strokeWidth="0.7" opacity="0.72" />
+
+        {/* Degree ticks */}
+        {ticks.map((t, i) => (
+          <line
+            key={i}
+            x1={t.x1}
+            y1={t.y1}
+            x2={t.x2}
+            y2={t.y2}
+            stroke={t.major ? '#9e3d30' : '#4e3924'}
+            strokeWidth={t.major ? '1.15' : t.mid ? '0.8' : '0.45'}
+            opacity={t.major ? 0.78 : t.mid ? 0.6 : 0.4}
+          />
+        ))}
+
+        {/* 16-wind rhumb lines */}
+        {rhumbLines.map((l, i) => (
+          <line
+            key={i}
+            x1={l.x1}
+            y1={l.y1}
+            x2={l.x2}
+            y2={l.y2}
+            stroke={l.cardinal ? '#523b26' : '#7b6044'}
+            strokeWidth={l.cardinal ? '0.65' : '0.4'}
+            opacity={l.cardinal ? 0.48 : 0.28}
+          />
+        ))}
+
+        {/* Secondary intercardinal 4-point star (rotated 45°) */}
+        <g transform="rotate(45 200 200)">
+          <polygon points="200,90 211,189 200,200" fill="#6b5137" fillOpacity="0.34" stroke="#4f3a25" strokeWidth="0.6" />
+          <polygon points="200,90 189,189 200,200" fill="#e8dcc1" fillOpacity="0.4" stroke="#4f3a25" strokeWidth="0.6" />
+          <polygon points="310,200 211,211 200,200" fill="#6b5137" fillOpacity="0.34" stroke="#4f3a25" strokeWidth="0.6" />
+          <polygon points="310,200 211,189 200,200" fill="#e8dcc1" fillOpacity="0.4" stroke="#4f3a25" strokeWidth="0.6" />
+          <polygon points="200,310 189,211 200,200" fill="#6b5137" fillOpacity="0.34" stroke="#4f3a25" strokeWidth="0.6" />
+          <polygon points="200,310 211,211 200,200" fill="#e8dcc1" fillOpacity="0.4" stroke="#4f3a25" strokeWidth="0.6" />
+          <polygon points="90,200 189,189 200,200" fill="#6b5137" fillOpacity="0.34" stroke="#4f3a25" strokeWidth="0.6" />
+          <polygon points="90,200 189,211 200,200" fill="#e8dcc1" fillOpacity="0.4" stroke="#4f3a25" strokeWidth="0.6" />
+        </g>
+
+        {/* Primary cardinal 4-point star with delicate cinnabar north blade */}
+        <g>
+          {/* North */}
+          <polygon points="200,56 216,184 200,200" fill="#9e3d30" fillOpacity="0.62" stroke="#7c2b20" strokeWidth="0.65" />
+          <polygon points="200,56 184,184 200,200" fill="#f5ecd6" fillOpacity="0.52" stroke="#7c2b20" strokeWidth="0.65" />
+          {/* East */}
+          <polygon points="344,200 216,216 200,200" fill="#523b26" fillOpacity="0.42" stroke="#3f2d1c" strokeWidth="0.6" />
+          <polygon points="344,200 216,184 200,200" fill="#f5ecd6" fillOpacity="0.45" stroke="#3f2d1c" strokeWidth="0.6" />
+          {/* South */}
+          <polygon points="200,344 184,216 200,200" fill="#523b26" fillOpacity="0.42" stroke="#3f2d1c" strokeWidth="0.6" />
+          <polygon points="200,344 216,216 200,200" fill="#f5ecd6" fillOpacity="0.45" stroke="#3f2d1c" strokeWidth="0.6" />
+          {/* West */}
+          <polygon points="56,200 184,184 200,200" fill="#523b26" fillOpacity="0.42" stroke="#3f2d1c" strokeWidth="0.6" />
+          <polygon points="56,200 184,216 200,200" fill="#f5ecd6" fillOpacity="0.45" stroke="#3f2d1c" strokeWidth="0.6" />
+        </g>
+
+        {/* Inner fleur-de-lis north pointer diamond */}
+        <path d="M200 36 L205 49 L200 54 L195 49 Z" fill="#9e3d30" fillOpacity="0.72" />
+
+        {/* Center jewel eye */}
+        <circle cx="200" cy="200" r="10" fill="#f5ecd6" fillOpacity="0.72" stroke="#523b26" strokeWidth="0.75" />
+        <circle cx="200" cy="200" r="3.4" fill="#9e3d30" fillOpacity="0.78" />
+
+        {/* Subtle antique cardinal inscriptions */}
+        <text x="200" y="25" textAnchor="middle" fill="#9e3d30" fontSize="13" fontFamily="Cinzel, Cormorant Garamond, Georgia, serif" letterSpacing="2">
+          N
+        </text>
+        <text x="379" y="204" textAnchor="middle" fill="#56412d" fontSize="11" fontFamily="Cinzel, Cormorant Garamond, Georgia, serif" letterSpacing="1.5">
+          E
+        </text>
+        <text x="200" y="384" textAnchor="middle" fill="#56412d" fontSize="11" fontFamily="Cinzel, Cormorant Garamond, Georgia, serif" letterSpacing="1.5">
+          S
+        </text>
+        <text x="21" y="204" textAnchor="middle" fill="#56412d" fontSize="11" fontFamily="Cinzel, Cormorant Garamond, Georgia, serif" letterSpacing="1.5">
+          W
+        </text>
+      </svg>
+    </div>
+  );
+};
+
 export const PortalView: React.FC<PortalViewProps> = ({ dataset, onEnter }) => {
   const plateRef = useRef<HTMLCanvasElement>(null);
 
@@ -29,7 +158,13 @@ export const PortalView: React.FC<PortalViewProps> = ({ dataset, onEnter }) => {
       const c = plateRef.current;
       if (!c) return;
       const rect = c.parentElement?.getBoundingClientRect();
-      drawCopperplatePlate(c, rect?.width || window.innerWidth * 0.36, rect?.height || window.innerHeight, 1368, 'warm');
+      drawCopperplatePlate(
+        c,
+        rect?.width || window.innerWidth * 0.36,
+        rect?.height || window.innerHeight,
+        1368,
+        'warm'
+      );
     };
     draw();
     window.addEventListener('resize', draw);
@@ -50,10 +185,11 @@ export const PortalView: React.FC<PortalViewProps> = ({ dataset, onEnter }) => {
   };
 
   return (
-    <section className="portal-shell fine-press">
-      {/* Left 36% engraved parchment plate with vertical Chinese archival seal strip */}
+    <section className="portal-shell fine-press portal-serene">
+      {/* Left 36% engraved parchment plate with ultra-slow rotating antique compass rose */}
       <div className="portal-etching-plate" aria-hidden="true">
         <canvas ref={plateRef} />
+        <NauticalCompassRose />
         <div className="portal-vertical-colophon">
           <span>华夏博物总谱 · 三十四省区</span>
         </div>
@@ -65,100 +201,86 @@ export const PortalView: React.FC<PortalViewProps> = ({ dataset, onEnter }) => {
         </div>
       </div>
 
-      {/* Right 64% luminous museum cotton-rag ivory stage */}
-      <div className="portal-ivory-stage">
+      {/* Right 64% luminous museum cotton-rag ivory stage (>=50% pure breathing whitespace) */}
+      <div className="portal-ivory-stage portal-ivory-serene">
         <div className="portal-inner-frame" aria-hidden="true" />
 
-        <header className="portal-crest reveal">
-          <div className="crest-eyebrow">ATLAS DES MUSÉES DE CHINE · ÉDITION 2026</div>
-          <h1 className="crest-title">中国博物舆图志</h1>
-          <div className="crest-script-row">
-            <span className="crest-side">三十四省区</span>
-            <span className="crest-script">Terre, Mer &amp; Mémoire</span>
-            <span className="crest-side">全景典藏</span>
-          </div>
-        </header>
+        {/* Quiet top balance spacer to keep the ceremonial axis centered optically */}
+        <div className="portal-air-top" aria-hidden="true" />
 
-        <div className="portal-statement reveal" style={{ animationDelay: '0.12s' }}>
-          <p className="portal-declaration">
-            以十五世纪铜版舆图与七色矿物水彩
-            <br />
-            重绘全中国三十四省区真实博物馆
-            <br />
-            建筑地标、千年文脉与观览共创长卷
+        {/* Pure central ceremonial axis */}
+        <div className="portal-centerpiece reveal">
+          <div className="crest-eyebrow portal-eyebrow-calm">ATLAS DES MUSÉES DE CHINE</div>
+          <h1 className="crest-title portal-title-monument">中国博物舆图志</h1>
+          <div className="portal-italic-motto">Terre, Mer &amp; Mémoire</div>
+          <p className="portal-epigraph">
+            以铜版舆图与七色矿彩，展阅华夏三十四省区博物长卷。
           </p>
-
-          {dataset && (
-            <div className="portal-headline-metrics">
-              <div className="hm-item">
-                <strong>{total}</strong>
-                <span>座核验馆舍</span>
-              </div>
-              <span className="ledger-sep" />
-              <div className="hm-item">
-                <strong>{provCount}</strong>
-                <span>省区市全覆盖</span>
-              </div>
-              <span className="ledger-sep" />
-              <div className="hm-item">
-                <strong>{firstGrade}</strong>
-                <span>国家一级馆</span>
-              </div>
-              <span className="ledger-sep" />
-              <div className="hm-item">
-                <strong>{landmarks}</strong>
-                <span>座 3D 地标复刻</span>
-              </div>
-            </div>
-          )}
-
-          <div className="portal-enter-wrap">
+          <div className="portal-enter-wrap portal-enter-serene">
             <button className="portal-enter-btn" onClick={() => onEnter('atlas', 'china')}>
               展卷 · Entrer
             </button>
             <span className="hairline-vertical portal-enter-rule" />
           </div>
+        </div>
 
-          {/* Macro-region quick jump matrix */}
-          <div className="portal-macro-grid">
+        {/* Settled bottom colophon index bar — restrained, hairline-ruled, zero clutter */}
+        <footer
+          className="portal-colophon-index reveal"
+          style={{ animationDelay: '0.18s' }}
+          aria-label="卷首索引栏"
+        >
+          <div className="colophon-top-row">
+            {dataset && (
+              <div className="colophon-metrics" aria-label="馆藏规模">
+                <span>
+                  <strong>{total}</strong> 馆舍
+                </span>
+                <span className="colophon-sep">·</span>
+                <span>
+                  <strong>{provCount}</strong> 省区
+                </span>
+                <span className="colophon-sep">·</span>
+                <span>
+                  <strong>{firstGrade}</strong> 国家一级
+                </span>
+                <span className="colophon-sep">·</span>
+                <span>
+                  <strong>{landmarks}</strong> 3D复刻
+                </span>
+              </div>
+            )}
+
+            <nav className="colophon-views" aria-label="分卷直达">
+              <button onClick={() => onEnter('pavilions')}>造像图室</button>
+              <span className="dot-sep">·</span>
+              <button onClick={() => onEnter('archive')}>博物总录</button>
+              <span className="dot-sep">·</span>
+              <button onClick={() => onEnter('chapters')}>华夏卷册</button>
+              <span className="dot-sep">·</span>
+              <button onClick={() => onEnter('cocreate')}>共创画坊</button>
+              <span className="dot-sep">·</span>
+              <button onClick={() => onEnter('admin')}>观览志略</button>
+            </nav>
+          </div>
+
+          <div className="colophon-regions" aria-label="八大片区快速入口">
             {MACRO_KEYS.map((mk) => (
               <button
                 key={mk.key}
-                className="macro-jump-pill"
+                className="colophon-region-link"
                 onClick={() => onEnter('atlas', mk.key)}
               >
                 <span
-                  className="region-dot"
-                  style={{ background: MACRO_COLORS[mk.colorKey]?.hex || '#9b3328' }}
+                  className="region-dot colophon-dot"
+                  style={{ background: MACRO_COLORS[mk.colorKey]?.hex || '#9e3d30' }}
                 />
-                <span className="mj-lbl">{mk.label}</span>
-                <span className="mj-num">{getRegionCount(mk.key)}</span>
+                <span>{mk.label}</span>
+                {dataset && <span className="colophon-reg-num">{getRegionCount(mk.key)}</span>}
               </button>
             ))}
           </div>
-
-          <div className="portal-secondary-links">
-            <button className="tracked-cn portal-sub-link" onClick={() => onEnter('pavilions')}>
-              三维建筑模型室
-            </button>
-            <span className="dot-sep">·</span>
-            <button className="tracked-cn portal-sub-link" onClick={() => onEnter('archive')}>
-              全国博物馆总录
-            </button>
-            <span className="dot-sep">·</span>
-            <button className="tracked-cn portal-sub-link" onClick={() => onEnter('cocreate')}>
-              共创画坊
-            </button>
-            <span className="dot-sep">·</span>
-            <button className="tracked-cn portal-sub-link" onClick={() => onEnter('chapters')}>
-              华夏文脉卷册
-            </button>
-            <span className="dot-sep">·</span>
-            <button className="tracked-cn portal-sub-link" onClick={() => onEnter('admin')}>
-              足迹后台
-            </button>
-          </div>
-        </div>
+        </footer>
       </div>
     </section>
   );

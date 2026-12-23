@@ -24,7 +24,7 @@ const DATA_DIR = path.join(__dirname, 'data');
 fs.mkdirSync(DATA_DIR, { recursive: true });
 
 const DB_PATH = path.join(DATA_DIR, 'atlas.sqlite');
-const PORT = Number(process.env.PORT || 4174);
+const PORT = Number(process.env.PORT || 4173);
 
 const db = new DatabaseSync(DB_PATH);
 db.exec('PRAGMA journal_mode = WAL;');
@@ -119,14 +119,14 @@ if (existingSeedNotes === 0) {
     'curator-seed',
     '林修远 · 示范题跋',
     'portal',
-    'overview',
+    'china',
     null,
     null,
-    24,
-    38,
+    86,
+    18,
     '#9e3d30',
-    '初展铜版舆图：珠江口与黑潮之间，三百余座博物星火由此落笔。欢迎点击右上「随处题跋」留下您的第一条边注。',
-    5,
+    '初展全国铜版舆图：三十四省区九百余座真实馆舍由此落笔。点击右上「随处题跋」即可在任意坐标留下您的边注。',
+    6,
     now
   );
   insNote.run(
@@ -134,14 +134,14 @@ if (existingSeedNotes === 0) {
     'curator-seed',
     '陈嘉敏 · 示范题跋',
     'atlas',
-    'overview',
+    'china',
     null,
-    '香港故宫文化博物馆',
-    36,
-    62,
-    '#4b6e6a',
-    '点击下方三地按钮可「潜入」香港、澳门、台湾高精分区图，拖动旋转亦可俯瞰中央山脉脊线。',
-    3,
+    '故宫博物院',
+    86,
+    64,
+    '#8c3b32',
+    '点击顶栏八大片区可立体抬升对应矿物水彩版图；点击香港、澳门或台湾将自动潜入高精度海岸线海图。',
+    4,
     now
   );
   insNote.run(
@@ -149,14 +149,14 @@ if (existingSeedNotes === 0) {
     'curator-seed',
     '方伯伦 · 示范题跋',
     'pavilions',
-    'overview',
+    'china',
     null,
-    '澳门科学馆',
-    68,
-    34,
-    '#ae7d47',
-    '试试切换右下角「铜版蚀刻线稿 / 实景材质」，对比建筑在古舆图线稿与当代光线下的两副面孔。',
-    4,
+    '苏州博物馆（本馆）',
+    93,
+    18,
+    '#537473',
+    '右下角可随时在「铜版蚀刻线稿」与「实景材质」之间切换，32 座地标均附本地高清实景对照。',
+    5,
     now
   );
 }

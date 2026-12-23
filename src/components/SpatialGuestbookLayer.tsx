@@ -1,5 +1,6 @@
-import React, { useEffect, useState } from 'react';
-import { Feather, Eye, EyeOff, Heart, X, Check } from 'lucide-react';
+import React, { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
+import { Check, Eye, EyeOff, Feather, Heart, Music, Square, X } from 'lucide-react';
 import {
   SpatialNote,
   createNote,
@@ -8,14 +9,22 @@ import {
   likeNote,
   setLocalPenName,
 } from '../utils/api';
-import { atlasAudio } from '../utils/audio';
+import { PENTATONIC_HZ, atlasAudio } from '../utils/audio';
 
 interface SpatialGuestbookLayerProps {
   currentView: string;
   currentFocus: string;
   activeMuseumId?: string | null;
   activeMuseumName?: string | null;
+  drawerOpen?: boolean;
   onProgressUpdate?: () => void;
+}
+
+interface InkRipple {
+  id: number;
+  xPct: number;
+  yPct: number;
+  color: string;
 }
 
 const INK_OPTIONS = [
@@ -26,14 +35,73 @@ const INK_OPTIONS = [
   { label: '松墨', color: '#2b2118' },
 ];
 
+// 宫商角徵羽 frequency mapping by mineral ink color
+function getInkPentatonicFreq(color: string): number {
+  const c = (color || '').toLowerCase();
+  if (c === '#9e3d30' || c === '#9b3328' || c === '#8c3b32') return PENTATONIC_HZ[5]; // 朱砂 → 高宫 C5
+  if (c === '#ae7d47' || c === '#b58952') return PENTATONIC_HZ[6]; // 赭石 → 高商 D5
+  if (c === '#4b6e6a' || c === '#537473') return PENTATONIC_HZ[2]; // 石青 → 角 E4
+  if (c === '#566e4f') return PENTATONIC_HZ[3]; // 黛绿 → 徵 G4
+  if (c === '#2b2118') return PENTATONIC_HZ[4]; // 松墨 → 羽 A4
+  return PENTATONIC_HZ[0];
+}
+
+function getSealChar(penName: string): string {
+  const clean = (penName || '').trim().replace(/[·\s]/g, '');
+  if (!clean) return '印';
+  return clean.slice(0, 1);
+}
+
+function isAgedNote(createdAt: string): boolean {
+  const ts = Date.parse(createdAt);
+  if (Number.isNaN(ts)) return false;
+  return Date.now() - ts > 30 * 24 * 3600 * 1000;
+}
+
+function normalizeSeedNote(note: SpatialNote): SpatialNote {
+  if (note.id === 'seed-note-1') {
+    const needsPos =
+      (note.x_pct === 23 && note.y_pct === 40) || (note.x_pct === 83 && note.y_pct === 26);
+    const needsCopy = note.content.includes('点击右下「随处题跋」');
+    if (needsPos || needsCopy) {
+      return {
+        ...note,
+        ...(needsPos ? { x_pct: 86, y_pct: 18 } : {}),
+        ...(needsCopy
+          ? { content: note.content.replace('点击右下「随处题跋」', '点击右上「随处题跋」') }
+          : {}),
+      };
+    }
+  }
+  if (note.id === 'seed-note-2' && note.x_pct === 66 && note.y_pct === 44) {
+    return { ...note, x_pct: 86, y_pct: 64 };
+  }
+  if (note.id === 'seed-note-3') {
+    const needsPos = note.x_pct === 70 && note.y_pct === 32;
+    const needsCopy = note.content.includes('22 座地标均附本地高清实景对照');
+    if (needsPos || needsCopy) {
+      return {
+        ...note,
+        ...(needsPos ? { x_pct: 93, y_pct: 18 } : {}),
+        ...(needsCopy
+          ? { content: note.content.replace('22 座地标均附本地高清实景对照', '32 座地标均附本地高清实景对照') }
+          : {}),
+      };
+    }
+  }
+  return note;
+}
+
 export const SpatialGuestbookLayer: React.FC<SpatialGuestbookLayerProps> = ({
   currentView,
   currentFocus,
   activeMuseumId,
   activeMuseumName,
+  drawerOpen = false,
   onProgressUpdate,
 }) => {
   const [notes, setNotes] = useState<SpatialNote[]>([]);
+  const [headerSlot, setHeaderSlot] = useState<HTMLElement | null>(null);
   const [showPins, setShowPins] = useState(true);
   const [pinMode, setPinMode] = useState(false);
   const [openNote, setOpenNote] = useState<SpatialNote | null>(null);
@@ -43,20 +111,125 @@ export const SpatialGuestbookLayer: React.FC<SpatialGuestbookLayerProps> = ({
   const [content, setContent] = useState('');
   const [submitting, setSubmitting] = useState(false);
   const [toast, setToast] = useState<string | null>(null);
+  const [ripples, setRipples] = useState<InkRipple[]>([]);
+  const [touring, setTouring] = useState(false);
+  const [tourIdx, setTourIdx] = useState(0);
 
-  const loadNotes = async () => {
+  const rippleIdRef = useRef(1);
+  const timersRef = useRef<number[]>([]);
+  const tourTimerRef = useRef<number | null>(null);
+
+  const spawnRipple = useCallback((xPct: number, yPct: number, color: string) => {
+    const id = rippleIdRef.current++;
+    setRipples((prev) => [...prev, { id, xPct, yPct, color }]);
+    const t = window.setTimeout(() => {
+      setRipples((prev) => prev.filter((r) => r.id !== id));
+    }, 520);
+    timersRef.current.push(t);
+  }, []);
+
+  const showToast = useCallback((msg: string, ms = 2800) => {
+    setToast(msg);
+    const t = window.setTimeout(() => {
+      setToast((cur) => (cur === msg ? null : cur));
+    }, ms);
+    timersRef.current.push(t);
+  }, []);
+
+  const stopTour = useCallback(() => {
+    if (tourTimerRef.current !== null) {
+      window.clearTimeout(tourTimerRef.current);
+      tourTimerRef.current = null;
+    }
+    setTouring(false);
+  }, []);
+
+  useEffect(() => {
+    return () => {
+      timersRef.current.forEach((t) => window.clearTimeout(t));
+      timersRef.current = [];
+      if (tourTimerRef.current !== null) {
+        window.clearTimeout(tourTimerRef.current);
+      }
+    };
+  }, []);
+
+  useLayoutEffect(() => {
+    if (currentView === 'portal') {
+      setHeaderSlot(null);
+      return;
+    }
+    setHeaderSlot(document.getElementById('guestbook-header-slot'));
+  }, [currentView]);
+
+  const loadNotes = useCallback(async () => {
     const list = await fetchNotes({
       view: currentView,
       focus: currentView === 'atlas' ? currentFocus : undefined,
       museum_id: activeMuseumId || undefined,
     });
-    setNotes(list);
-  };
+    setNotes(list.map(normalizeSeedNote));
+  }, [currentView, currentFocus, activeMuseumId]);
 
   useEffect(() => {
+    stopTour();
     void loadNotes();
     setOpenNote(null);
-  }, [currentView, currentFocus, activeMuseumId]);
+  }, [loadNotes, stopTour]);
+
+  // Spatial order from left to right so 「题跋弦歌」 plays across the scroll horizontally
+  const orderedNotes = useMemo(
+    () => [...notes].sort((a, b) => a.x_pct - b.x_pct || a.y_pct - b.y_pct),
+    [notes]
+  );
+
+  // 「题跋弦歌」 auto-play sequence (2.2s per epigraph)
+  useEffect(() => {
+    if (!touring) return;
+    if (orderedNotes.length === 0) {
+      setTouring(false);
+      return;
+    }
+    const current = orderedNotes[tourIdx % orderedNotes.length];
+    if (current) {
+      setShowPins(true);
+      setOpenNote(current);
+      spawnRipple(current.x_pct, current.y_pct, current.ink_color);
+      const pan = (current.x_pct / 100) * 1.5 - 0.75;
+      atlasAudio.playGuqinHarmonic(getInkPentatonicFreq(current.ink_color), 0.11, pan);
+    }
+
+    tourTimerRef.current = window.setTimeout(() => {
+      setTourIdx((prev) => (prev + 1) % orderedNotes.length);
+    }, 2200);
+
+    return () => {
+      if (tourTimerRef.current !== null) {
+        window.clearTimeout(tourTimerRef.current);
+        tourTimerRef.current = null;
+      }
+    };
+  }, [touring, tourIdx, orderedNotes, spawnRipple]);
+
+  const toggleTour = () => {
+    if (touring) {
+      stopTour();
+      showToast('已止息「题跋弦歌」', 1800);
+      return;
+    }
+    if (orderedNotes.length === 0) {
+      showToast('当前页面暂无题跋可串听', 2000);
+      return;
+    }
+    setShowPins(true);
+    setTourIdx(0);
+    setTouring(true);
+    if (!atlasAudio.isEnabled()) {
+      showToast('已开启「题跋弦歌」巡游（开启右上声景可闻五声琴音）', 3200);
+    } else {
+      showToast(`「题跋弦歌」启奏 · 共 ${orderedNotes.length} 则题跋`, 2200);
+    }
+  };
 
   const handlePlaceClick = (e: React.MouseEvent<HTMLDivElement>) => {
     if (!pinMode) return;
@@ -64,6 +237,18 @@ export const SpatialGuestbookLayer: React.FC<SpatialGuestbookLayerProps> = ({
     const yPct = (e.clientY / window.innerHeight) * 100;
     setDraftPos({ x: Math.max(5, Math.min(92, xPct)), y: Math.max(10, Math.min(86, yPct)) });
     setPinMode(false);
+    atlasAudio.playPaperBrush('open');
+  };
+
+  const handleSealClick = (n: SpatialNote) => {
+    if (touring) stopTour();
+    const nextOpen = openNote?.id === n.id ? null : n;
+    setOpenNote(nextOpen);
+    if (nextOpen) {
+      spawnRipple(n.x_pct, n.y_pct, n.ink_color);
+      const pan = (n.x_pct / 100) * 1.5 - 0.75;
+      atlasAudio.playGuqinHarmonic(getInkPentatonicFreq(n.ink_color), 0.09, pan);
+    }
   };
 
   const handleSubmit = async (e: React.FormEvent) => {
@@ -85,17 +270,16 @@ export const SpatialGuestbookLayer: React.FC<SpatialGuestbookLayerProps> = ({
     });
     setSubmitting(false);
     if (res?.note) {
+      spawnRipple(res.note.x_pct, res.note.y_pct, res.note.ink_color);
       atlasAudio.playSealStamp();
       setNotes((prev) => [res.note, ...prev]);
       setDraftPos(null);
       setContent('');
       setOpenNote(res.note);
-      setToast('题跋已落印留存于后台！');
+      showToast('题跋已落印留存于后台！', 2800);
       onProgressUpdate?.();
-      setTimeout(() => setToast(null), 2800);
     } else {
-      setToast('后台服务暂未连接，请确认服务已启动');
-      setTimeout(() => setToast(null), 3000);
+      showToast('后台服务暂未连接，请确认服务已启动', 3000);
     }
   };
 
@@ -104,8 +288,61 @@ export const SpatialGuestbookLayer: React.FC<SpatialGuestbookLayerProps> = ({
     if (res?.note) {
       setNotes((prev) => prev.map((n) => (n.id === note.id ? res.note : n)));
       if (openNote?.id === note.id) setOpenNote(res.note);
+      atlasAudio.playChime(662.24, 0.05, 'jade');
     }
   };
+
+  const isPortal = currentView === 'portal';
+  const inHeader = !isPortal && Boolean(headerSlot);
+
+  const controlsNode = (
+    <div
+      className={[
+        'guestbook-fab-group',
+        isPortal ? 'is-portal' : inHeader ? 'in-header' : 'is-fallback',
+        drawerOpen && !inHeader ? 'is-hidden-by-drawer' : '',
+      ]
+        .filter(Boolean)
+        .join(' ')}
+    >
+      <button
+        className={`gb-fab-tour ${touring ? 'active' : ''}`}
+        onClick={toggleTour}
+        disabled={notes.length === 0}
+        title={touring ? '停止串听题跋弦歌' : '按墨色五声音阶依次串听当前页题跋'}
+        aria-label={touring ? '停止题跋弦歌' : '题跋弦歌'}
+      >
+        {touring ? <Square size={11} strokeWidth={1.6} /> : <Music size={12} strokeWidth={1.5} />}
+        <span className="gb-btn-text">
+          {touring ? `止弦 ${((tourIdx % Math.max(1, orderedNotes.length)) + 1)}/${orderedNotes.length}` : '题跋弦歌'}
+        </span>
+      </button>
+      <button
+        className="gb-fab-mini"
+        onClick={() => {
+          if (showPins && touring) stopTour();
+          setShowPins((v) => !v);
+        }}
+        title={showPins ? '隐藏当前页题跋方印' : '显示当前页题跋方印'}
+        aria-label={showPins ? `隐藏题跋方印（当前 ${notes.length} 则）` : `显示题跋方印（当前 ${notes.length} 则）`}
+      >
+        {showPins ? <Eye size={13} strokeWidth={1.4} /> : <EyeOff size={13} strokeWidth={1.4} />}
+        <span className="gb-count-text">{notes.length}</span>
+      </button>
+      <button
+        className={`gb-fab ${pinMode ? 'active' : ''}`}
+        onClick={() => {
+          if (touring) stopTour();
+          setPinMode((v) => !v);
+        }}
+        title="点击画面任意位置留下题跋方印"
+        aria-label="随处题跋"
+      >
+        <Feather size={13} strokeWidth={1.4} />
+        <span className="gb-btn-text">随处题跋</span>
+      </button>
+    </div>
+  );
 
   return (
     <>
@@ -113,7 +350,7 @@ export const SpatialGuestbookLayer: React.FC<SpatialGuestbookLayerProps> = ({
       {pinMode && (
         <div className="guestbook-place-overlay" onClick={handlePlaceClick}>
           <div className="place-banner">
-            <Feather size={14} strokeWidth={1.4} /> 点击画面任意位置落下您的题跋签
+            <Feather size={14} strokeWidth={1.4} /> 点击画面任意位置落下您的题跋方印
             <button
               onClick={(e) => {
                 e.stopPropagation();
@@ -126,41 +363,97 @@ export const SpatialGuestbookLayer: React.FC<SpatialGuestbookLayerProps> = ({
         </div>
       )}
 
-      {/* Pinned spatial wax-seal margin markers */}
+      {/* Expanding ink-wash ripples for placement, opening, and 「题跋弦歌」 */}
+      {ripples.map((r) => (
+        <span
+          key={r.id}
+          className="spatial-ink-ripple"
+          style={{
+            left: `${r.xPct}%`,
+            top: `${r.yPct}%`,
+            borderColor: r.color,
+            boxShadow: `0 0 18px ${r.color}55`,
+          }}
+          aria-hidden="true"
+        />
+      ))}
+
+      {/* Breathing Square Seal Epigraphy Markers */}
       {showPins &&
-        notes.map((n) => (
-          <button
-            key={n.id}
-            className={`spatial-pin ${openNote?.id === n.id ? 'active' : ''}`}
-            style={{ left: `${n.x_pct}%`, top: `${n.y_pct}%`, borderColor: n.ink_color }}
-            onClick={() => setOpenNote(openNote?.id === n.id ? null : n)}
-            title={`${n.pen_name}：${n.content}`}
-          >
-            <span className="spatial-pin-core" style={{ background: n.ink_color }} />
-          </button>
-        ))}
+        notes.map((n, idx) => {
+          const active = openNote?.id === n.id;
+          const aged = isAgedNote(n.created_at);
+          return (
+            <button
+              key={n.id}
+              className={`spatial-pin seal-pin ${active ? 'active' : ''} ${touring && active ? 'touring' : ''} ${aged ? 'aged' : ''}`}
+              style={
+                {
+                  left: `${n.x_pct}%`,
+                  top: `${n.y_pct}%`,
+                  borderColor: n.ink_color,
+                  color: n.ink_color,
+                  '--seal-ink': n.ink_color,
+                  animationDelay: `${(idx % 5) * 0.45}s`,
+                } as React.CSSProperties
+              }
+              onClick={() => handleSealClick(n)}
+              onMouseEnter={() => {
+                const pan = (n.x_pct / 100) * 1.4 - 0.7;
+                atlasAudio.playGuqinHarmonic(getInkPentatonicFreq(n.ink_color), 0.032, pan);
+              }}
+              title={`${n.pen_name}：${n.content}`}
+              aria-label={`题跋方印：${n.pen_name}`}
+            >
+              <span className="spatial-seal-aura" style={{ borderColor: n.ink_color }} aria-hidden="true" />
+              <span className="spatial-seal-char">{getSealChar(n.pen_name)}</span>
+            </button>
+          );
+        })}
 
       {/* Active note reader popover */}
       {openNote && (
         <div
-          className="spatial-popover"
+          className={`spatial-popover ${touring ? 'touring' : ''}`}
           style={{
-            left: `min(${openNote.x_pct}%, calc(100vw - 300px))`,
-            top: `min(${openNote.y_pct + 2}%, calc(100vh - 220px))`,
+            left: `clamp(12px, ${openNote.x_pct}%, max(12px, calc(100vw - 296px)))`,
+            top: `clamp(72px, ${openNote.y_pct + 2.5}%, calc(100vh - 220px))`,
+            borderTopColor: openNote.ink_color,
           }}
         >
           <div className="sp-head">
-            <span className="sp-author" style={{ color: openNote.ink_color }}>
-              {openNote.pen_name}
+            <span className="sp-author-wrap">
+              <span
+                className="sp-mini-seal"
+                style={{ borderColor: openNote.ink_color, color: openNote.ink_color }}
+              >
+                {getSealChar(openNote.pen_name)}
+              </span>
+              <span className="sp-author" style={{ color: openNote.ink_color }}>
+                {openNote.pen_name}
+              </span>
             </span>
-            <button onClick={() => setOpenNote(null)} aria-label="关闭">
+            <button
+              onClick={() => {
+                if (touring) stopTour();
+                setOpenNote(null);
+              }}
+              aria-label="关闭"
+            >
               <X size={13} />
             </button>
           </div>
           {openNote.museum_name && <div className="sp-target">题于 · {openNote.museum_name}</div>}
           <p className="sp-text">{openNote.content}</p>
           <div className="sp-foot">
-            <span className="sp-time">{openNote.created_at.slice(0, 16).replace('T', ' ')}</span>
+            <span className="sp-time">
+              {touring && (
+                <span className="sp-tour-badge">
+                  弦歌 {(tourIdx % Math.max(1, orderedNotes.length)) + 1}/{orderedNotes.length}
+                </span>
+              )}
+              {openNote.created_at.slice(0, 16).replace('T', ' ')}
+            </span>
             <button className="sp-like" onClick={() => handleLike(openNote)}>
               <Heart size={12} strokeWidth={1.5} /> 同赏 {openNote.likes}
             </button>
@@ -175,7 +468,7 @@ export const SpatialGuestbookLayer: React.FC<SpatialGuestbookLayerProps> = ({
             <div className="nc-head">
               <div>
                 <div className="tracked-label">MARGINALIA · 随处题跋</div>
-                <h4>落下您的边注留言</h4>
+                <h4>落下您的边注方印</h4>
               </div>
               <button type="button" onClick={() => setDraftPos(null)}>
                 <X size={16} />
@@ -208,7 +501,10 @@ export const SpatialGuestbookLayer: React.FC<SpatialGuestbookLayerProps> = ({
                   key={opt.color}
                   className={`ink-swatch ${ink === opt.color ? 'active' : ''}`}
                   style={{ background: opt.color }}
-                  onClick={() => setInk(opt.color)}
+                  onClick={() => {
+                    setInk(opt.color);
+                    atlasAudio.playGuqinHarmonic(getInkPentatonicFreq(opt.color), 0.06, 0);
+                  }}
                   title={opt.label}
                 />
               ))}
@@ -223,24 +519,8 @@ export const SpatialGuestbookLayer: React.FC<SpatialGuestbookLayerProps> = ({
         </div>
       )}
 
-      {/* Floating minimalist corner controls */}
-      <div className="guestbook-fab-group">
-        <button
-          className="gb-fab-mini"
-          onClick={() => setShowPins((v) => !v)}
-          title={showPins ? '隐藏当前页题跋图钉' : '显示当前页题跋图钉'}
-        >
-          {showPins ? <Eye size={13} strokeWidth={1.4} /> : <EyeOff size={13} strokeWidth={1.4} />}
-          <span>{notes.length}</span>
-        </button>
-        <button
-          className={`gb-fab ${pinMode ? 'active' : ''}`}
-          onClick={() => setPinMode((v) => !v)}
-        >
-          <Feather size={13} strokeWidth={1.4} />
-          <span>随处题跋</span>
-        </button>
-      </div>
+      {/* Portal: serene top-right corner. Interior views: mounted inline in top-nav header slot. */}
+      {inHeader && headerSlot ? createPortal(controlsNode, headerSlot) : controlsNode}
 
       {toast && (
         <div className="atlas-toast">

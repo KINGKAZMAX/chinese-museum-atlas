@@ -52,13 +52,21 @@ REGION_TO_PROVINCE = {
     "hong_kong": "香港特别行政区", "macau": "澳门特别行政区", "taiwan": "台湾省",
 }
 
-# 28 bespoke real-world 3D architectural replicas (14 Mainland + 5 HK + 3 MO + 6 TW)
+# 32 bespoke real-world 3D architectural replicas (18 Mainland + 5 HK + 3 MO + 6 TW)
 def detect_landmark(rec):
     name_zh = (rec.get("name_zh") or "").strip()
     name_en = (rec.get("name_en") or "").lower()
     region = rec.get("region", "")
     prov = rec.get("province", "")
 
+    if prov == "四川省" and "金沙" in name_zh:
+        return "cn-chengdu-jinsha"
+    if prov == "湖南省" and ("湖南博物院" in name_zh or "湖南省博物馆" in name_zh) and "分馆" not in name_zh and "分院" not in name_zh:
+        return "cn-hunan-museum"
+    if prov == "天津市" and "国家海洋博物馆" in name_zh:
+        return "cn-tianjin-maritime"
+    if prov == "浙江省" and "之江" in name_zh and "浙江省博物馆" in name_zh:
+        return "cn-zhejiang-zhijiang"
     if prov == "陕西省" and name_zh in ("陕西历史博物馆",):
         return "cn-shaanxi-history"
     if prov == "河南省" and "殷墟博物馆" in name_zh:
@@ -290,6 +298,21 @@ def main():
                     best = (score, it["url"], it["license"])
         return (best[1], best[2]) if best else (None, None)
 
+    # Load extra web-verified WGS84 coordinates (from Agent E) to fill missing National First-Grade / landmark gaps
+    extra_coords_map = {}
+    extra_coords_path = RESEARCH / "extra_coords_verified.json"
+    if extra_coords_path.exists():
+        ec = json.loads(extra_coords_path.read_text(encoding="utf-8"))
+        if isinstance(ec, list):
+            for item in ec:
+                if isinstance(item, dict) and item.get("id") and item.get("lat") is not None and item.get("lng") is not None:
+                    extra_coords_map[str(item["id"]).strip()] = {
+                        "lat": float(item["lat"]),
+                        "lng": float(item["lng"]),
+                        "source": item.get("source"),
+                    }
+        print(f"Loaded extra_coords_verified.json : {len(extra_coords_map):3d} verified coords")
+
     seen_ids = set()
     seen_names = set()
     museums = []
@@ -320,6 +343,12 @@ def main():
         seen_ids.add(rid)
 
         coords = validate_coords(raw.get("coordinates"), region)
+        if not coords and rid in extra_coords_map:
+            ec = extra_coords_map[rid]
+            coords = validate_coords({"lat": ec["lat"], "lng": ec["lng"]}, region)
+            if coords and ec.get("source") and isinstance(raw.get("sources"), list):
+                if ec["source"] not in raw["sources"]:
+                    raw["sources"].append(ec["source"])
 
         raw_grade = str(raw.get("grade") or "").strip()
         if "国家一级" in raw_grade:

@@ -1,12 +1,20 @@
-import React, { useState } from 'react';
-import { X, Stamp, BookOpen, Compass, CheckCircle2, Sparkles, ArrowRight } from 'lucide-react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
+import { ArrowRight, BookOpen, CheckCircle2, Compass, Sparkles, Stamp, X } from 'lucide-react';
 import {
   CURATED_TRAILS,
   QUEST_CATALOG,
   STORY_CHAPTERS,
 } from '../data/questsAndStory';
-import { QuestProgress, VisitorProfile, claimStamp, initVisitor, setLocalPenName, submitStoryChoice } from '../utils/api';
+import {
+  QuestProgress,
+  VisitorProfile,
+  claimStamp,
+  initVisitor,
+  setLocalPenName,
+  submitStoryChoice,
+} from '../utils/api';
 import { AtlasFocusMode, MuseumRecord } from '../types/museum';
+import { atlasAudio } from '../utils/audio';
 
 interface QuestStoryDrawerProps {
   open: boolean;
@@ -19,6 +27,151 @@ interface QuestStoryDrawerProps {
   onOpenMuseum: (museum: MuseumRecord) => void;
   onGoCoCreate: () => void;
 }
+
+const CHARACTER_SEALS: Record<string, { char: string; color: string; tone: number; tilt: string }> = {
+  ch1: { char: '林', color: '#8c3b32', tone: 261.63, tilt: '-2deg' },
+  ch2: { char: '陈', color: '#4b6e6a', tone: 331.12, tilt: '1.8deg' },
+  ch3: { char: '方', color: '#ae7d47', tone: 294.33, tilt: '-1.5deg' },
+  ch4: { char: '浪', color: '#566e4f', tone: 392.44, tilt: '2.2deg' },
+};
+
+const HOLD_DURATION_MS = 450;
+
+interface HoldStampButtonProps {
+  onComplete: () => void;
+}
+
+/** Tactile 0.45s press-and-hold cinnabar stamping control with animated border trace */
+const HoldStampButton: React.FC<HoldStampButtonProps> = ({ onComplete }) => {
+  const [progress, setProgress] = useState(0); // 0..1
+  const [pressing, setPressing] = useState(false);
+  const [charged, setCharged] = useState(false);
+  const [hint, setHint] = useState<string | null>(null);
+
+  const rafRef = useRef<number | null>(null);
+  const startAtRef = useRef<number>(0);
+  const chargedRef = useRef(false);
+  const hintTimerRef = useRef<number | null>(null);
+
+  const cancelFrame = useCallback(() => {
+    if (rafRef.current !== null) {
+      cancelAnimationFrame(rafRef.current);
+      rafRef.current = null;
+    }
+  }, []);
+
+  useEffect(() => {
+    return () => {
+      cancelFrame();
+      if (hintTimerRef.current !== null) window.clearTimeout(hintTimerRef.current);
+    };
+  }, [cancelFrame]);
+
+  const flashHint = useCallback((text: string) => {
+    setHint(text);
+    if (hintTimerRef.current !== null) window.clearTimeout(hintTimerRef.current);
+    hintTimerRef.current = window.setTimeout(() => setHint(null), 1900);
+  }, []);
+
+  const beginHold = (e: React.PointerEvent<HTMLButtonElement>) => {
+    if (e.button !== 0 && e.pointerType === 'mouse') return;
+    cancelFrame();
+    setHint(null);
+    setPressing(true);
+    setCharged(false);
+    chargedRef.current = false;
+    startAtRef.current = performance.now();
+
+    try {
+      e.currentTarget.setPointerCapture(e.pointerId);
+    } catch {
+      /* ignore capture errors */
+    }
+
+    const tick = (now: number) => {
+      const ratio = Math.min(1, (now - startAtRef.current) / HOLD_DURATION_MS);
+      setProgress(ratio);
+      if (ratio >= 1) {
+        chargedRef.current = true;
+        setCharged(true);
+        rafRef.current = null;
+        return;
+      }
+      rafRef.current = requestAnimationFrame(tick);
+    };
+    rafRef.current = requestAnimationFrame(tick);
+  };
+
+  const endHold = () => {
+    if (!pressing) return;
+    cancelFrame();
+    setPressing(false);
+
+    if (chargedRef.current) {
+      chargedRef.current = false;
+      setCharged(false);
+      setProgress(0);
+      atlasAudio.playSealStamp();
+      onComplete();
+    } else {
+      setProgress(0);
+      flashHint('请长按 0.45s 蓄力落印');
+    }
+  };
+
+  const cancelHold = () => {
+    cancelFrame();
+    setPressing(false);
+    setCharged(false);
+    chargedRef.current = false;
+    setProgress(0);
+  };
+
+  // SVG perimeter rect progress (normalized via pathLength="100")
+  const dashOffset = Math.max(0, 100 - progress * 100);
+
+  return (
+    <div className="hold-stamp-wrap">
+      <button
+        type="button"
+        className={`hold-stamp-btn ${pressing ? 'charging' : ''} ${charged ? 'charged' : ''}`}
+        onPointerDown={beginHold}
+        onPointerUp={endHold}
+        onPointerCancel={cancelHold}
+        onContextMenu={(e) => e.preventDefault()}
+        title="长按 0.45s 蓄力，松手落印领取"
+      >
+        <svg className="hold-stamp-svg" viewBox="0 0 120 36" preserveAspectRatio="none" aria-hidden="true">
+          <rect
+            className="hs-track"
+            x="1.5"
+            y="1.5"
+            width="117"
+            height="33"
+            rx="1"
+            pathLength={100}
+          />
+          <rect
+            className="hs-progress"
+            x="1.5"
+            y="1.5"
+            width="117"
+            height="33"
+            rx="1"
+            pathLength={100}
+            style={{ strokeDashoffset: dashOffset }}
+          />
+        </svg>
+        <span className="hs-fill" style={{ transform: `scaleX(${progress})` }} aria-hidden="true" />
+        <span className="hs-label">
+          <Stamp size={12} strokeWidth={1.6} />
+          {charged ? '松手落印' : pressing ? '蓄力压印中…' : '长按 0.45s 盖印'}
+        </span>
+      </button>
+      {hint && <span className="hold-hint">{hint}</span>}
+    </div>
+  );
+};
 
 export const QuestStoryDrawer: React.FC<QuestStoryDrawerProps> = ({
   open,
@@ -35,6 +188,14 @@ export const QuestStoryDrawer: React.FC<QuestStoryDrawerProps> = ({
   const [editingName, setEditingName] = useState(false);
   const [nameInput, setNameInput] = useState(visitor?.pen_name || '');
   const [trailCursor, setTrailCursor] = useState<Record<string, number>>({});
+  const [justStampedId, setJustStampedId] = useState<string | null>(null);
+  const stampAnimTimerRef = useRef<number | null>(null);
+
+  useEffect(() => {
+    return () => {
+      if (stampAnimTimerRef.current !== null) window.clearTimeout(stampAnimTimerRef.current);
+    };
+  }, []);
 
   if (!open) return null;
 
@@ -63,6 +224,10 @@ export const QuestStoryDrawer: React.FC<QuestStoryDrawerProps> = ({
   };
 
   const handleChoice = async (chapterId: string, choiceId: string, archetype: string) => {
+    const badge = CHARACTER_SEALS[chapterId];
+    if (badge) {
+      atlasAudio.playGuqinHarmonic(badge.tone, 0.08, 0);
+    }
     const res = await submitStoryChoice(chapterId, choiceId, archetype);
     if (res) {
       onVisitorUpdate(res.visitor, res.progress);
@@ -70,6 +235,10 @@ export const QuestStoryDrawer: React.FC<QuestStoryDrawerProps> = ({
   };
 
   const handleClaim = async (stampId: string) => {
+    setJustStampedId(stampId);
+    if (stampAnimTimerRef.current !== null) window.clearTimeout(stampAnimTimerRef.current);
+    stampAnimTimerRef.current = window.setTimeout(() => setJustStampedId(null), 650);
+
     const res = await claimStamp(stampId);
     if (res && visitor) {
       onVisitorUpdate(visitor, res.progress);
@@ -88,6 +257,7 @@ export const QuestStoryDrawer: React.FC<QuestStoryDrawerProps> = ({
       ['hong_kong', 'macau', 'taiwan'].includes(stop.region)
         ? (stop.region as AtlasFocusMode)
         : ((match?.macro_region as AtlasFocusMode) || 'china');
+    atlasAudio.playBianzhong(261.63 + stopIndex * 32, 'sui', 0.075);
     onJumpRegion(targetRegion);
     if (match) {
       onOpenMuseum(match);
@@ -158,19 +328,44 @@ export const QuestStoryDrawer: React.FC<QuestStoryDrawerProps> = ({
         </div>
 
         <div className="dossier-scroll quest-body">
-          {/* TAB 1: Interactive Branching Storyline */}
+          {/* TAB 1: Interactive Branching Storyline with Character Seal Badges */}
           {tab === 'story' && (
             <div className="story-list">
               {STORY_CHAPTERS.map((ch) => {
                 const chosenId = storyChoices[ch.id];
                 const chosenObj = ch.choices.find((c) => c.id === chosenId);
+                const seal = CHARACTER_SEALS[ch.id] || {
+                  char: ch.character.slice(0, 1),
+                  color: '#9e3d30',
+                  tone: 331.12,
+                  tilt: '-1deg',
+                };
                 return (
-                  <article key={ch.id} className="story-card">
-                    <div className="story-meta">
-                      <span className="story-no">{ch.chapterNo}</span>
-                      <span>{ch.character} · {ch.role}</span>
+                  <article key={ch.id} className="story-card xuan-folio-card">
+                    <div className="story-head-row">
+                      <button
+                        type="button"
+                        className="story-char-seal"
+                        style={{
+                          borderColor: seal.color,
+                          color: seal.color,
+                          transform: `rotate(${seal.tilt})`,
+                        }}
+                        onClick={() => atlasAudio.playGuqinHarmonic(seal.tone, 0.085, 0)}
+                        title={`轻击试听「${ch.character}」古琴音`}
+                      >
+                        <span className="story-char-seal-inner" style={{ borderColor: `${seal.color}66` }}>
+                          {seal.char}
+                        </span>
+                      </button>
+                      <div className="story-head-meta">
+                        <div className="story-meta">
+                          <span className="story-no">{ch.chapterNo}</span>
+                          <span>{ch.character} · {ch.role}</span>
+                        </div>
+                        <h4>{ch.title}</h4>
+                      </div>
                     </div>
-                    <h4>{ch.title}</h4>
                     <p className="story-text">{ch.narrative}</p>
                     <div className="story-choices">
                       {ch.choices.map((c) => (
@@ -208,16 +403,23 @@ export const QuestStoryDrawer: React.FC<QuestStoryDrawerProps> = ({
             </div>
           )}
 
-          {/* TAB 2: Quests & Wax Seal Passport */}
+          {/* TAB 2: Living Cinnabar Seal Passport */}
           {tab === 'quests' && (
             <div className="quest-grid">
               {QUEST_CATALOG.map((q) => {
                 const unlocked = stamps.includes(q.id);
                 const ready = isQuestReadyToClaim(q.checkMode);
+                const justStamped = justStampedId === q.id;
                 return (
-                  <div key={q.id} className={`quest-card ${unlocked ? 'done' : ready ? 'ready' : ''}`}>
-                    <div className={`wax-seal-box ${unlocked ? 'stamped' : ''}`}>
-                      <span>{q.sealTitle}</span>
+                  <div
+                    key={q.id}
+                    className={`quest-card ${unlocked ? 'done' : ready ? 'ready' : ''} ${justStamped ? 'stamping-now' : ''}`}
+                  >
+                    <div className="wax-seal-stage">
+                      <div className={`wax-seal-box ${unlocked ? 'stamped' : ''} ${justStamped ? 'just-stamped' : ''}`}>
+                        <span>{q.sealTitle}</span>
+                      </div>
+                      {justStamped && <span className="wax-seal-ripple" aria-hidden="true" />}
                     </div>
                     <div className="quest-info">
                       <h4>
@@ -228,9 +430,7 @@ export const QuestStoryDrawer: React.FC<QuestStoryDrawerProps> = ({
                       <div className="quest-status-row">
                         <span className="quest-reward">{q.rewardNote}</span>
                         {!unlocked && ready && (
-                          <button className="ink-button active" onClick={() => handleClaim(q.id)}>
-                            盖印领取
-                          </button>
+                          <HoldStampButton onComplete={() => void handleClaim(q.id)} />
                         )}
                       </div>
                     </div>

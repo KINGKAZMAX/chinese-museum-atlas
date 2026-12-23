@@ -8,8 +8,11 @@ export default defineConfig({
     port: 5173,
     host: true,
     proxy: {
-      '/api': 'http://127.0.0.1:4174',
+      '/api': 'http://127.0.0.1:4173',
     },
+  },
+  preview: {
+    proxy: {},
   },
   build: {
     chunkSizeWarningLimit: 1200,

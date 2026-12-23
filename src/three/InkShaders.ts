@@ -116,6 +116,130 @@ export function createShanShuiMistPlane(width = 32, depth = 18, colorHex = 0xf8f
   return { mesh, material: mat };
 }
 
+export interface SilkSeaShaderOptions {
+  /** Maximum UV ripple amplitude (strictly clamped below 0.0012 so compass roses & labels stay razor-sharp). */
+  rippleAmp?: number;
+  /** Warm satin grazing-angle sheen color hex. */
+  sheenColor?: number;
+  /** Grazing-angle silk Fresnel sheen intensity. */
+  sheenStrength?: number;
+}
+
+export interface SilkSeaChartMaterialHandle {
+  material: THREE.MeshStandardMaterial;
+  uniforms: {
+    uTime: { value: number };
+    uRippleAmp: { value: number };
+    uSheenColor: { value: THREE.Color };
+    uSheenStrength: { value: number };
+  };
+}
+
+/**
+ * Creates a silk-textured antique nautical sea chart material wrapping an existing
+ * `createSeaChartCanvasTexture` map via `MeshStandardMaterial.onBeforeCompile`.
+ * Preserves real PCFSoftShadowMap coastal shadows, FogExp2, SRGBColorSpace & ACESFilmic tone mapping
+ * while layering ultra-gentle low-frequency ripple (UV offset < 0.0012) and grazing silk sheen.
+ */
+export function createSilkSeaChartMaterial(
+  seaTex: THREE.Texture,
+  options: SilkSeaShaderOptions = {}
+): SilkSeaChartMaterialHandle {
+  const rippleAmp = Math.min(Math.max(options.rippleAmp ?? 0.00085, 0), 0.00105);
+  const sheenColor = options.sheenColor ?? 0xfff7e2;
+  const sheenStrength = options.sheenStrength ?? 0.22;
+
+  const uniforms = {
+    uTime: { value: 0 },
+    uRippleAmp: { value: rippleAmp },
+    uSheenColor: { value: new THREE.Color(sheenColor) },
+    uSheenStrength: { value: sheenStrength },
+  };
+
+  const material = new THREE.MeshStandardMaterial({
+    map: seaTex,
+    roughness: 0.78,
+    metalness: 0.04,
+  });
+
+  material.onBeforeCompile = (shader) => {
+    shader.uniforms.uTime = uniforms.uTime;
+    shader.uniforms.uRippleAmp = uniforms.uRippleAmp;
+    shader.uniforms.uSheenColor = uniforms.uSheenColor;
+    shader.uniforms.uSheenStrength = uniforms.uSheenStrength;
+
+    shader.vertexShader =
+      `varying vec2 vSeaUv;\n` +
+      shader.vertexShader.replace(
+        '#include <uv_vertex>',
+        `#include <uv_vertex>\n  vSeaUv = uv;`
+      );
+
+    shader.fragmentShader =
+      `uniform float uTime;\nuniform float uRippleAmp;\nuniform vec3 uSheenColor;\nuniform float uSheenStrength;\nvarying vec2 vSeaUv;\n` +
+      shader.fragmentShader
+        .replace(
+          '#include <map_fragment>',
+          `
+          vec2 seaP1 = vSeaUv * vec2(10.0, 7.5) + vec2(uTime * 0.085, -uTime * 0.052);
+          vec2 seaP2 = vSeaUv * vec2(17.5, 13.0) + vec2(-uTime * 0.061, uTime * 0.074);
+          vec2 seaP3 = vSeaUv * vec2(5.2, 4.1) + vec2(uTime * 0.031, uTime * 0.024);
+          float seaWX = sin(seaP1.y + cos(seaP1.x) * 0.65) * 0.50
+                      + sin(seaP2.x - seaP2.y * 0.7) * 0.30
+                      + sin(seaP3.y) * 0.20;
+          float seaWY = cos(seaP1.x - sin(seaP1.y) * 0.65) * 0.50
+                      + cos(seaP2.y + seaP2.x * 0.6) * 0.30
+                      + cos(seaP3.x) * 0.20;
+          vec2 seaRipple = clamp(vec2(seaWX, seaWY) * uRippleAmp, vec2(-0.00105), vec2(0.00105));
+          #ifdef USE_MAP
+            vec2 silkUv = clamp(vMapUv + seaRipple, vec2(0.001), vec2(0.999));
+            vec4 sampledDiffuseColor = texture2D( map, silkUv );
+            #ifdef DECODE_VIDEO_TEXTURE
+              sampledDiffuseColor = sRGBTransferEOTF( sampledDiffuseColor );
+            #endif
+            diffuseColor *= sampledDiffuseColor;
+          #endif
+          `
+        )
+        .replace(
+          '#include <normal_fragment_maps>',
+          `#include <normal_fragment_maps>
+          {
+            vec3 silkWaveWorldN = normalize(vec3(seaWX * 0.045, 1.0, seaWY * 0.045));
+            vec3 silkWaveViewN = normalize((viewMatrix * vec4(silkWaveWorldN, 0.0)).xyz);
+            normal = normalize(mix(normal, silkWaveViewN, 0.85));
+          }
+          `
+        )
+        .replace(
+          '#include <opaque_fragment>',
+          `
+          {
+            vec3 seaViewDir = normalize(vViewPosition);
+            float seaNdv = clamp(dot(normalize(normal), seaViewDir), 0.0, 1.0);
+            float seaFresnel = pow(max(1.0 - seaNdv, 0.0001), 3.2);
+            float seaSwell = 0.5 + 0.5 * sin(vSeaUv.x * 11.0 + vSeaUv.y * 6.5 - uTime * 0.42 + seaWX * 1.35);
+            float seaShimmer = smoothstep(0.54, 0.98, seaSwell) * (0.34 + 0.66 * seaFresnel);
+            float seaLuma = dot(outgoingLight, vec3(0.299, 0.587, 0.114));
+            float seaLitMask = smoothstep(0.18, 0.78, seaLuma);
+            outgoingLight += uSheenColor * (seaFresnel * uSheenStrength + seaShimmer * uSheenStrength * 0.52) * mix(0.42, 1.0, seaLitMask);
+
+            vec2 seaCenter = vSeaUv - 0.5;
+            float seaHorizon = smoothstep(0.32, 0.58, length(seaCenter));
+            outgoingLight = mix(outgoingLight, uSheenColor * 0.96, seaHorizon * 0.055);
+          }
+          #include <opaque_fragment>
+          `
+        );
+  };
+
+  material.customProgramCacheKey = () =>
+    `silk-sea-chart-v1-${rippleAmp.toFixed(5)}-${sheenColor.toString(16)}-${sheenStrength.toFixed(2)}`;
+  material.needsUpdate = true;
+
+  return { material, uniforms };
+}
+
 /**
  * Generates a soft warm radial ink contact shadow canvas texture placed once beneath model plinths.
  */
