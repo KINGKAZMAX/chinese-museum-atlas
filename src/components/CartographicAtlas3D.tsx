@@ -17,6 +17,7 @@ import {
 } from '../utils/geo';
 import { createParchmentCanvasTexture, createSeaChartCanvasTexture } from '../utils/etchingTexture';
 import { atlasAudio } from '../utils/audio';
+import { createShanShuiMistPlane, disposeSceneResources } from '../three/InkShaders';
 
 interface CartographicAtlas3DProps {
   chinaGeo: ChinaAtlasGeoJSON | null;
@@ -305,6 +306,7 @@ export const CartographicAtlas3D: React.FC<CartographicAtlas3DProps> = ({
         const tex = new THREE.CanvasTexture(
           createParchmentCanvasTexture(col.wash, 'rgba(62,48,34,0.10)', 512, true)
         );
+        tex.colorSpace = THREE.SRGBColorSpace;
         tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
         tex.repeat.set(0.18, 0.18);
         topMats.set(macro, new THREE.MeshStandardMaterial({ map: tex, roughness: 0.92 }));
@@ -412,6 +414,7 @@ export const CartographicAtlas3D: React.FC<CartographicAtlas3DProps> = ({
           true
         )
       );
+      topTex.colorSpace = THREE.SRGBColorSpace;
       const topMat = new THREE.MeshStandardMaterial({ map: topTex, roughness: 0.9 });
       const sideMat = new THREE.MeshStandardMaterial({
         color: focus === 'hong_kong' ? 0x62807c : focus === 'macau' ? 0xb68955 : 0x667c5e,
@@ -510,7 +513,15 @@ export const CartographicAtlas3D: React.FC<CartographicAtlas3DProps> = ({
       pinEntries.push({ museum: m, hitMesh: hit, markerGroup, isLandmark });
     });
 
-    // Subtle floating ink-dust atmosphere
+    // Subtle floating ink-dust atmosphere + lightweight shan-shui drifting clouds
+    const mist1 = createShanShuiMistPlane(isDetailInset ? 22 : 34, isDetailInset ? 14 : 20, 0xf8f3e6);
+    mist1.mesh.position.set(isDetailInset ? 0 : -6.5, isDetailInset ? 1.9 : 1.75, isDetailInset ? -1.2 : 1.2);
+    scene.add(mist1.mesh);
+
+    const mist2 = createShanShuiMistPlane(isDetailInset ? 18 : 28, isDetailInset ? 12 : 16, 0xf5ecd6);
+    mist2.mesh.position.set(isDetailInset ? 2.5 : 7.5, isDetailInset ? 1.65 : 1.45, isDetailInset ? 2.2 : 6.2);
+    scene.add(mist2.mesh);
+
     const dustCount = 150;
     const dustPos = new Float32Array(dustCount * 3);
     for (let i = 0; i < dustCount; i++) {
@@ -592,9 +603,18 @@ export const CartographicAtlas3D: React.FC<CartographicAtlas3DProps> = ({
     const projVec = new THREE.Vector3();
 
     let rafId = 0;
+    let paused = false;
+    const onVis = () => {
+      paused = document.hidden;
+    };
+    document.addEventListener('visibilitychange', onVis);
+
     const animate = (t: number) => {
       rafId = requestAnimationFrame(animate);
+      if (paused) return;
       const sec = t * 0.001;
+      mist1.material.uniforms.uTime.value = sec;
+      mist2.material.uniforms.uTime.value = sec * 0.72 + 12.0;
       dustPoints.rotation.y = sec * 0.006;
       for (let i = 0; i < pinEntries.length; i++) {
         const p = pinEntries[i];
@@ -626,10 +646,12 @@ export const CartographicAtlas3D: React.FC<CartographicAtlas3DProps> = ({
 
     return () => {
       cancelAnimationFrame(rafId);
+      document.removeEventListener('visibilitychange', onVis);
       ro.disconnect();
       renderer.domElement.removeEventListener('pointermove', onMove);
       renderer.domElement.removeEventListener('pointerdown', onDown);
       renderer.domElement.removeEventListener('pointerup', onUp);
+      disposeSceneResources(scene);
       controls.dispose();
       renderer.dispose();
     };

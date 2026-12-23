@@ -8,6 +8,7 @@ import {
   likeNote,
   setLocalPenName,
 } from '../utils/api';
+import { atlasAudio } from '../utils/audio';
 
 interface SpatialGuestbookLayerProps {
   currentView: string;
@@ -84,6 +85,7 @@ export const SpatialGuestbookLayer: React.FC<SpatialGuestbookLayerProps> = ({
     });
     setSubmitting(false);
     if (res?.note) {
+      atlasAudio.playSealStamp();
       setNotes((prev) => [res.note, ...prev]);
       setDraftPos(null);
       setContent('');

@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import { RegionKey } from '../types/museum';
 import { createParchmentCanvasTexture } from '../utils/etchingTexture';
+import { attachCopperplateHatchingShader } from './InkShaders';
 
 export type ModelRenderStyle = 'engraving' | 'material';
 
@@ -25,6 +26,7 @@ function getParchmentTex(key: string, base: string, hatch: string, withHatch = t
   if (!cachedParchmentTex.has(key)) {
     const canvas = createParchmentCanvasTexture(base, hatch, 512, withHatch);
     const tex = new THREE.CanvasTexture(canvas);
+    tex.colorSpace = THREE.SRGBColorSpace;
     tex.wrapS = THREE.RepeatWrapping;
     tex.wrapT = THREE.RepeatWrapping;
     tex.repeat.set(2, 2);
@@ -32,6 +34,85 @@ function getParchmentTex(key: string, base: string, hatch: string, withHatch = t
     cachedParchmentTex.set(key, tex);
   }
   return cachedParchmentTex.get(key)!;
+}
+
+function makeInscriptionTexture(text: string, bgHex = '#4a3d2e', fgHex = '#c19e5f') {
+  const c = document.createElement('canvas');
+  c.width = 256;
+  c.height = 64;
+  const ctx = c.getContext('2d')!;
+  ctx.fillStyle = bgHex;
+  ctx.fillRect(0, 0, 256, 64);
+  ctx.strokeStyle = fgHex;
+  ctx.lineWidth = 2;
+  ctx.strokeRect(4, 4, 248, 56);
+  ctx.fillStyle = fgHex;
+  ctx.font = 'bold 28px "Noto Serif SC", serif';
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.fillText(text, 128, 33);
+  const t = new THREE.CanvasTexture(c);
+  t.colorSpace = THREE.SRGBColorSpace;
+  return t;
+}
+
+function makeBambooTileTexture() {
+  const c = document.createElement('canvas');
+  c.width = 256;
+  c.height = 256;
+  const ctx = c.getContext('2d')!;
+  ctx.fillStyle = '#2f493f';
+  ctx.fillRect(0, 0, 256, 256);
+  for (let x = 0; x < 256; x += 8) {
+    ctx.fillStyle = x % 16 === 0 ? '#3a594d' : '#253b32';
+    ctx.fillRect(x, 0, 6, 256);
+  }
+  for (let y = 0; y < 256; y += 22) {
+    ctx.fillStyle = 'rgba(20, 30, 26, 0.35)';
+    ctx.fillRect(0, y, 256, 2);
+  }
+  const t = new THREE.CanvasTexture(c);
+  t.colorSpace = THREE.SRGBColorSpace;
+  t.wrapS = t.wrapT = THREE.RepeatWrapping;
+  t.repeat.set(3, 2);
+  return t;
+}
+
+function makeTravertineTexture() {
+  const c = document.createElement('canvas');
+  c.width = 256;
+  c.height = 128;
+  const ctx = c.getContext('2d')!;
+  ctx.fillStyle = '#d9c5a0';
+  ctx.fillRect(0, 0, 256, 128);
+  for (let y = 0; y < 128; y += 6) {
+    ctx.fillStyle = y % 12 === 0 ? 'rgba(166,138,94,0.22)' : 'rgba(246,238,220,0.2)';
+    ctx.fillRect(0, y, 256, 3);
+  }
+  const t = new THREE.CanvasTexture(c);
+  t.colorSpace = THREE.SRGBColorSpace;
+  t.wrapS = t.wrapT = THREE.RepeatWrapping;
+  return t;
+}
+
+function makeCliffStrataTexture() {
+  const c = document.createElement('canvas');
+  c.width = 256;
+  c.height = 256;
+  const ctx = c.getContext('2d')!;
+  ctx.fillStyle = '#b89365';
+  ctx.fillRect(0, 0, 256, 256);
+  const bands = ['#a68052', '#c8a678', '#967247', '#b38c5e', '#7d5e3c'];
+  for (let y = 0; y < 256; y += 9) {
+    ctx.fillStyle = bands[(y / 9) % bands.length | 0];
+    ctx.globalAlpha = 0.55;
+    ctx.fillRect(0, y, 256, 6);
+  }
+  ctx.globalAlpha = 1;
+  const t = new THREE.CanvasTexture(c);
+  t.colorSpace = THREE.SRGBColorSpace;
+  t.wrapS = t.wrapT = THREE.RepeatWrapping;
+  return t;
 }
 
 function createPalette(style: ModelRenderStyle, region: RegionKey): ModelPalette {
@@ -63,21 +144,42 @@ function createPalette(style: ModelRenderStyle, region: RegionKey): ModelPalette
     const tex = getParchmentTex(`eng-${region}`, '#fbf7ec', 'rgba(65,48,32,0.14)', true);
     const softTex = getParchmentTex(`eng-soft-${region}`, regionWashHex, 'rgba(65,48,32,0.11)', true);
     return {
-      parchment: new THREE.MeshStandardMaterial({
-        map: tex,
-        roughness: 0.94,
-        metalness: 0.0,
-      }),
-      accent: new THREE.MeshStandardMaterial({
-        color: regionHex,
-        roughness: 0.88,
-        metalness: 0.04,
-      }),
-      roof: new THREE.MeshStandardMaterial({
-        map: softTex,
-        color: 0xd9cdb5,
-        roughness: 0.92,
-      }),
+      parchment: attachCopperplateHatchingShader(
+        new THREE.MeshStandardMaterial({
+          map: tex,
+          roughness: 0.94,
+          metalness: 0.0,
+          polygonOffset: true,
+          polygonOffsetFactor: 1,
+          polygonOffsetUnits: 1,
+        }),
+        0x3b2c20,
+        0.22
+      ),
+      accent: attachCopperplateHatchingShader(
+        new THREE.MeshStandardMaterial({
+          color: regionHex,
+          roughness: 0.88,
+          metalness: 0.04,
+          polygonOffset: true,
+          polygonOffsetFactor: 1,
+          polygonOffsetUnits: 1,
+        }),
+        0x3b2c20,
+        0.2
+      ),
+      roof: attachCopperplateHatchingShader(
+        new THREE.MeshStandardMaterial({
+          map: softTex,
+          color: 0xd9cdb5,
+          roughness: 0.92,
+          polygonOffset: true,
+          polygonOffsetFactor: 1,
+          polygonOffsetUnits: 1,
+        }),
+        0x3b2c20,
+        0.26
+      ),
       glass: new THREE.MeshStandardMaterial({
         color: 0xd6d9cf,
         roughness: 0.72,
@@ -270,15 +372,19 @@ function buildHKMPlus(p: ModelPalette): THREE.Group {
   terrace.position.set(0, 0.7, 0);
   g.add(terrace);
 
-  // Iconic slender vertical LED-louvered tower slab
-  const tower = new THREE.Mesh(new THREE.BoxGeometry(3.3, 2.75, 0.66), p.accent);
-  tower.position.set(0, 2.12, -0.05);
+  // Iconic slender vertical LED-louvered tower slab (accurate 1.67:1 ratio + bamboo terracotta tile texture)
+  const bambooMat =
+    p.accent.roughness > 0.85
+      ? p.accent
+      : new THREE.MeshStandardMaterial({ map: makeBambooTileTexture(), roughness: 0.62, metalness: 0.08 });
+  const tower = new THREE.Mesh(new THREE.BoxGeometry(3.85, 2.28, 0.58), bambooMat);
+  tower.position.set(0, 1.88, -0.05);
   g.add(tower);
 
   // Subtle horizontal concrete ribs on the harbour-facing LED facade
-  for (let i = 0; i < 9; i++) {
-    const rib = new THREE.Mesh(new THREE.BoxGeometry(3.36, 0.04, 0.72), p.whitePanel);
-    rib.position.set(0, 0.95 + i * 0.28, -0.05);
+  for (let i = 0; i < 8; i++) {
+    const rib = new THREE.Mesh(new THREE.BoxGeometry(3.9, 0.036, 0.62), p.whitePanel);
+    rib.position.set(0, 0.9 + i * 0.27, -0.05);
     g.add(rib);
   }
 
@@ -983,34 +1089,36 @@ function buildForbiddenCity(p: ModelPalette): THREE.Group {
     g.add(ramp);
   }
 
-  // Vermilion hall body
-  const hall = new THREE.Mesh(new THREE.BoxGeometry(3.85, 1.05, 1.95), p.terracotta);
+  // Vermilion hall body (11 bays = 12 front columns!)
+  const hallMat = p.terracotta.roughness > 0.85 ? p.terracotta : new THREE.MeshStandardMaterial({ color: 0x9b2b23, roughness: 0.64 });
+  const hall = new THREE.Mesh(new THREE.BoxGeometry(4.15, 1.05, 1.95), hallMat);
   hall.position.set(0, 1.24, -0.1);
   g.add(hall);
 
-  // Colonnade pillars
-  for (let c = -4; c <= 4; c++) {
-    const col = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.055, 1.02, 8), p.gold);
-    col.position.set(c * 0.42, 1.23, 0.9);
+  // 12 front colonnade pillars (true 11-bay imperial proportion)
+  for (let c = 0; c < 12; c++) {
+    const x = -1.96 + (c / 11) * 3.92;
+    const col = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.052, 1.02, 8), p.gold);
+    col.position.set(x, 1.23, 0.9);
     g.add(col);
   }
 
-  // Golden glazed double-eave hipped roof (庑殿顶)
-  const roofMat = p.gold;
-  const eave1 = createHipRoof(4.75, 0.56, 2.75, roofMat);
+  // Golden glazed double-eave hipped roof (庑殿顶 #DFA01D)
+  const roofMat = p.gold.roughness > 0.68 ? p.gold : new THREE.MeshStandardMaterial({ color: 0xdfa01d, roughness: 0.34, metalness: 0.32 });
+  const eave1 = createHipRoof(5.05, 0.56, 2.75, roofMat);
   eave1.position.set(0, 1.66, -0.1);
   g.add(eave1);
 
-  const upper = new THREE.Mesh(new THREE.BoxGeometry(3.05, 0.38, 1.48), p.terracotta);
+  const upper = new THREE.Mesh(new THREE.BoxGeometry(3.25, 0.38, 1.48), hallMat);
   upper.position.set(0, 2.08, -0.1);
   g.add(upper);
 
-  const eave2 = createHipRoof(3.95, 0.85, 2.15, roofMat);
+  const eave2 = createHipRoof(4.15, 0.85, 2.15, roofMat);
   eave2.position.set(0, 2.26, -0.1);
   g.add(eave2);
 
-  // Main imperial ridge bar
-  const ridge = new THREE.Mesh(new THREE.BoxGeometry(1.85, 0.12, 0.12), p.bronze);
+  // Main imperial ridge bar with chiwen finials
+  const ridge = new THREE.Mesh(new THREE.BoxGeometry(1.98, 0.12, 0.12), p.bronze);
   ridge.position.set(0, 3.04, -0.1);
   g.add(ridge);
 
@@ -1088,48 +1196,80 @@ function buildShanghaiMuseum(p: ModelPalette): THREE.Group {
 }
 
 // ---------------------------------------------------------------------------
-// 18. 苏州博物馆（贝聿铭） — Jiangnan white plaster & dark grey geometric gables
+// 18. 苏州博物馆（贝聿铭） — Authentic Jiangnan white plaster & Chinese-black granite gables
 // ---------------------------------------------------------------------------
 function buildSuzhouMuseum(p: ModelPalette): THREE.Group {
   const g = new THREE.Group();
-  addPlinth(g, p, 6.4, 5.8);
+  const isEng = p.parchment.roughness > 0.85;
+  addPlinth(g, p, 6.6, 5.8);
 
-  // Courtyard reflecting pool
-  const pond = new THREE.Mesh(new THREE.BoxGeometry(2.6, 0.08, 2.2), p.water);
-  pond.position.set(0, 0.04, 0.85);
+  const graniteMat = isEng
+    ? p.accent
+    : new THREE.MeshStandardMaterial({ color: 0x474a4d, roughness: 0.72, metalness: 0.1 });
+  const woodMat = isEng
+    ? p.bronze
+    : new THREE.MeshStandardMaterial({ color: 0x9b7853, roughness: 0.65 });
+  const rockMat = isEng
+    ? p.concrete
+    : new THREE.MeshStandardMaterial({ color: 0x6d7175, roughness: 0.88 });
+
+  // Central courtyard reflecting pond
+  const pond = new THREE.Mesh(new THREE.BoxGeometry(3.1, 0.08, 2.5), p.water);
+  pond.position.set(0, 0.04, 0.65);
   pond.userData.noEdges = true;
   g.add(pond);
 
-  // Symmetrical modern Jiangnan wings
-  const blocks: [number, number, number, number, number, number][] = [
-    [0, 0.75, -1.25, 2.6, 1.5, 1.5],
-    [-1.95, 0.56, -0.45, 1.4, 1.12, 2.2],
-    [1.95, 0.56, -0.45, 1.4, 1.12, 2.2],
-    [-1.65, 0.45, 1.35, 1.25, 0.9, 1.15],
-    [1.65, 0.45, 1.35, 1.25, 0.9, 1.15],
-  ];
-  for (const [x, y, z, w, h, d] of blocks) {
+  // Pei's white plaster galleries crowned by crisp geometric triangular granite gable roofs
+  const addGableWing = (x: number, z: number, w: number, h: number, d: number, gh: number) => {
     const wall = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), p.whitePanel);
-    wall.position.set(x, y, z);
+    wall.position.set(x, h / 2, z);
     g.add(wall);
-    // Dark granite pitched Pei roof frame
-    const roof = createHipRoof(w + 0.22, 0.52, d + 0.22, p.accent);
-    roof.position.set(x, y + h / 2, z);
+    const tri = new THREE.Shape();
+    tri.moveTo(-w / 2 - 0.08, 0);
+    tri.lineTo(w / 2 + 0.08, 0);
+    tri.lineTo(0, gh);
+    tri.closePath();
+    const tGeo = new THREE.ExtrudeGeometry(tri, { depth: d + 0.12, bevelEnabled: false });
+    tGeo.center();
+    const roof = new THREE.Mesh(tGeo, graniteMat);
+    roof.position.set(x, h + gh / 2, z);
     g.add(roof);
+    // Warm timber skylight slit along ridge
+    const slit = new THREE.Mesh(new THREE.BoxGeometry(0.18, gh * 0.35, d * 0.78), woodMat);
+    slit.position.set(x, h + gh * 0.72, z);
+    g.add(slit);
+  };
+
+  addGableWing(0, -1.55, 2.4, 1.05, 1.4, 0.52);
+  addGableWing(-1.95, -0.55, 1.25, 0.86, 2.1, 0.44);
+  addGableWing(1.95, -0.55, 1.25, 0.86, 2.1, 0.44);
+  addGableWing(-1.75, 1.25, 1.15, 0.72, 1.1, 0.36);
+  addGableWing(1.75, 1.25, 1.15, 0.72, 1.1, 0.36);
+
+  // Iconic "片石假山" sliced-granite rock garden along north wall of the pond
+  for (let i = 0; i < 9; i++) {
+    const h = 0.38 + Math.sin(i * 0.7) * 0.46 + (i === 4 ? 0.35 : 0);
+    const slab = new THREE.Mesh(new THREE.BoxGeometry(0.22, h, 0.14), rockMat);
+    slab.position.set(-1.1 + i * 0.28, h / 2 + 0.05, -0.55 + (i % 2) * 0.12);
+    g.add(slab);
   }
 
-  // Iconic central glass-and-wood octagon pavilion lantern
-  const lantern = new THREE.Mesh(new THREE.CylinderGeometry(0.68, 0.68, 0.62, 8), p.glass);
-  lantern.position.set(0, 1.75, -1.25);
-  g.add(lantern);
-  const cap = new THREE.Mesh(new THREE.ConeGeometry(0.84, 0.45, 8), p.accent);
-  cap.position.set(0, 2.28, -1.25);
-  g.add(cap);
+  // Independent lakeside octagonal pavilion (correctly positioned BY the pond, NOT on top of roof!)
+  const pavBase = new THREE.Mesh(new THREE.CylinderGeometry(0.54, 0.58, 0.12, 8), p.whitePanel);
+  pavBase.position.set(0.85, 0.1, 0.85);
+  g.add(pavBase);
+  const pavCore = new THREE.Mesh(new THREE.CylinderGeometry(0.42, 0.42, 0.58, 8), p.glass);
+  pavCore.position.set(0.85, 0.45, 0.85);
+  g.add(pavCore);
+  const pavCap = new THREE.Mesh(new THREE.ConeGeometry(0.66, 0.38, 8), graniteMat);
+  pavCap.position.set(0.85, 0.92, 0.85);
+  g.add(pavCap);
 
-  // Stepped white stone zig-zag bridge over pond
-  const bridge = new THREE.Mesh(new THREE.BoxGeometry(0.45, 0.12, 1.65), p.whitePanel);
-  bridge.position.set(0, 0.12, 0.85);
-  g.add(bridge);
+  // Zig-zag white stone water bridge
+  const b1 = new THREE.Mesh(new THREE.BoxGeometry(0.32, 0.1, 1.15), p.whitePanel);
+  b1.position.set(-0.25, 0.11, 0.85);
+  b1.rotation.y = 0.22;
+  g.add(b1);
 
   return g;
 }
@@ -1277,6 +1417,298 @@ function buildSanxingduiNew(p: ModelPalette): THREE.Group {
   return g;
 }
 
+// ---------------------------------------------------------------------------
+// 23. 陕西历史博物馆 — Zhang Jinqiu's Tang dynasty "中央殿堂、四隅崇楼"
+// ---------------------------------------------------------------------------
+function buildShaanxiHistory(p: ModelPalette): THREE.Group {
+  const g = new THREE.Group();
+  const isEng = p.parchment.roughness > 0.85;
+  addPlinth(g, p, 6.6, 5.8);
+
+  const tangTile = isEng ? p.roof : new THREE.MeshStandardMaterial({ color: 0x4a5056, roughness: 0.68 });
+  const whiteWall = isEng ? p.whitePanel : new THREE.MeshStandardMaterial({ color: 0xeae6dc, roughness: 0.82 });
+  const wood = isEng ? p.terracotta : new THREE.MeshStandardMaterial({ color: 0x6d3b32, roughness: 0.68 });
+
+  const terrace = new THREE.Mesh(new THREE.BoxGeometry(5.6, 0.28, 4.6), p.plinth);
+  terrace.position.y = 0.14;
+  g.add(terrace);
+
+  // Central Tang grand hall
+  const core = new THREE.Mesh(new THREE.BoxGeometry(2.3, 1.12, 1.75), whiteWall);
+  core.position.set(0, 0.84, -0.15);
+  g.add(core);
+  for (let i = -3; i <= 3; i++) {
+    const col = new THREE.Mesh(new THREE.CylinderGeometry(0.045, 0.05, 0.96, 8), wood);
+    col.position.set(i * 0.32, 0.78, 0.76);
+    g.add(col);
+  }
+  const cRoof1 = createHipRoof(2.85, 0.42, 2.25, tangTile);
+  cRoof1.position.set(0, 1.38, -0.15);
+  g.add(cRoof1);
+  const cTop = new THREE.Mesh(new THREE.BoxGeometry(1.75, 0.28, 1.25), whiteWall);
+  cTop.position.set(0, 1.72, -0.15);
+  g.add(cTop);
+  const cRoof2 = createHipRoof(2.25, 0.56, 1.75, tangTile);
+  cRoof2.position.set(0, 1.88, -0.15);
+  g.add(cRoof2);
+
+  // Four iconic corner pavilions (四隅崇楼)
+  for (const [cx, cz] of [[-2.05, -1.55], [2.05, -1.55], [-2.05, 1.35], [2.05, 1.35]]) {
+    const tw = new THREE.Mesh(new THREE.BoxGeometry(1.05, 0.98, 1.05), whiteWall);
+    tw.position.set(cx, 0.77, cz);
+    g.add(tw);
+    const tr = createHipRoof(1.38, 0.52, 1.38, tangTile);
+    tr.position.set(cx, 1.26, cz);
+    g.add(tr);
+  }
+
+  // Connecting low cloister corridors
+  const corrW = new THREE.Mesh(new THREE.BoxGeometry(0.55, 0.56, 2.1), whiteWall);
+  corrW.position.set(-2.05, 0.56, -0.1);
+  const corrE = new THREE.Mesh(new THREE.BoxGeometry(0.55, 0.56, 2.1), whiteWall);
+  corrE.position.set(2.05, 0.56, -0.1);
+  const corrN = new THREE.Mesh(new THREE.BoxGeometry(3.2, 0.56, 0.52), whiteWall);
+  corrN.position.set(0, 0.56, -1.55);
+  g.add(corrW, corrE, corrN);
+  return g;
+}
+
+// ---------------------------------------------------------------------------
+// 24. 殷墟博物馆新馆 — "鼎立大地" bronze square vessel & oracle inscription lintel
+// ---------------------------------------------------------------------------
+function buildYinxuNew(p: ModelPalette): THREE.Group {
+  const g = new THREE.Group();
+  const isEng = p.parchment.roughness > 0.85;
+  addPlinth(g, p, 6.8, 5.8);
+
+  const bronzeWall = isEng ? p.accent : new THREE.MeshStandardMaterial({ color: 0x5a4937, roughness: 0.48, metalness: 0.45 });
+  const grass = isEng ? p.plinth : new THREE.MeshStandardMaterial({ color: 0x5f6e4c, roughness: 0.92 });
+  const poolMat = isEng ? p.water : new THREE.MeshStandardMaterial({ color: 0x3f5456, roughness: 0.16, metalness: 0.25 });
+
+  // Sunken reflecting pool
+  const pool = new THREE.Mesh(new THREE.BoxGeometry(6.1, 0.08, 4.9), poolMat);
+  pool.position.y = 0.04;
+  pool.userData.noEdges = true;
+  g.add(pool);
+
+  // Subtle green earth berm
+  const mound = new THREE.Mesh(new THREE.BoxGeometry(5.8, 0.22, 1.3), grass);
+  mound.position.set(0, 0.11, -2.0);
+  g.add(mound);
+
+  // Recessed shadow base + colossal square bronze ding body
+  const base = new THREE.Mesh(new THREE.BoxGeometry(4.6, 0.28, 3.2), p.glass);
+  base.position.set(0, 0.24, -0.15);
+  g.add(base);
+  const body = new THREE.Mesh(new THREE.BoxGeometry(5.2, 1.05, 3.7), bronzeWall);
+  body.position.set(0, 0.88, -0.15);
+  g.add(body);
+
+  // Vertical bronze louvered screen ribs
+  for (let i = -8; i <= 8; i++) {
+    const fin = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.96, 0.14), p.gold);
+    fin.position.set(i * 0.28, 0.88, 1.74);
+    fin.userData.noEdges = true;
+    g.add(fin);
+  }
+
+  // Oracle-bone inscription portal lintel ("大邑商")
+  const lintelMat = isEng
+    ? p.bronze
+    : new THREE.MeshStandardMaterial({ map: makeInscriptionTexture('大邑商'), roughness: 0.45 });
+  const lintel = new THREE.Mesh(new THREE.BoxGeometry(1.55, 0.36, 0.18), lintelMat);
+  lintel.position.set(0, 0.96, 1.76);
+  g.add(lintel);
+
+  return g;
+}
+
+// ---------------------------------------------------------------------------
+// 25. 良渚博物院 — David Chipperfield's 4 travertine parallel bars on wetland
+// ---------------------------------------------------------------------------
+function buildLiangzhuMuseum(p: ModelPalette): THREE.Group {
+  const g = new THREE.Group();
+  const isEng = p.parchment.roughness > 0.85;
+  addPlinth(g, p, 6.6, 5.4);
+
+  const travMat = isEng
+    ? p.parchment
+    : new THREE.MeshStandardMaterial({ map: makeTravertineTexture(), roughness: 0.78 });
+  const pool = new THREE.Mesh(new THREE.BoxGeometry(6.0, 0.08, 4.6), p.water);
+  pool.position.y = 0.04;
+  pool.userData.noEdges = true;
+  g.add(pool);
+
+  // 4 signature parallel travertine bars floating across water with open-air courtyards
+  const bars: [number, number, number, number, number][] = [
+    [-1.65, 3.8, 0.78, 0.72, 0.02],
+    [-0.55, 4.95, 1.08, 0.72, -0.02],
+    [0.55, 4.4, 0.88, 0.72, 0.015],
+    [1.65, 3.3, 0.68, 0.72, -0.018],
+  ];
+  for (const [zOff, len, h, d, rotY] of bars) {
+    const bar = new THREE.Mesh(new THREE.BoxGeometry(len, h, d), travMat);
+    bar.position.set(0, h / 2 + 0.08, zOff);
+    bar.rotation.y = rotY;
+    g.add(bar);
+    // Deep recessed courtyard glazing
+    const glass = new THREE.Mesh(new THREE.BoxGeometry(len * 0.25, h * 0.75, d + 0.04), p.glass);
+    glass.position.set(len * 0.14, h / 2 + 0.06, zOff);
+    glass.rotation.y = rotY;
+    g.add(glass);
+  }
+  return g;
+}
+
+// ---------------------------------------------------------------------------
+// 26. 敦煌莫高窟九层楼 — Red timber 9-story cliffside pagoda against sandstone strata
+// ---------------------------------------------------------------------------
+function buildMogao9Floor(p: ModelPalette): THREE.Group {
+  const g = new THREE.Group();
+  const isEng = p.parchment.roughness > 0.85;
+  addPlinth(g, p, 5.8, 5.2);
+
+  const cliffMat = isEng
+    ? p.plinth
+    : new THREE.MeshStandardMaterial({ map: makeCliffStrataTexture(), roughness: 0.94 });
+  const redTimber = isEng ? p.terracotta : new THREE.MeshStandardMaterial({ color: 0xa84432, roughness: 0.68 });
+  const greyTile = isEng ? p.accent : new THREE.MeshStandardMaterial({ color: 0x52565a, roughness: 0.72 });
+
+  // Stratified Jiuquan conglomerate cliff wall behind pavilion
+  const cliff = new THREE.Mesh(new THREE.BoxGeometry(5.2, 3.05, 1.85), cliffMat);
+  cliff.position.set(0, 1.52, -0.95);
+  g.add(cliff);
+
+  // Flanking small grotto cave niches
+  for (const side of [-1, 1]) {
+    for (let k = 0; k < 2; k++) {
+      const cave = new THREE.Mesh(new THREE.BoxGeometry(0.36, 0.42, 0.24), p.glass);
+      cave.position.set(side * (1.45 + k * 0.62), 0.72 + k * 0.55, 0.02);
+      g.add(cave);
+    }
+  }
+
+  // Nine tapering timber stories crowned by octagonal finial
+  let y = 0.08;
+  for (let lv = 0; lv < 8; lv++) {
+    const t = lv / 7;
+    const w = 1.68 - t * 0.72;
+    const d = 1.24 - t * 0.48;
+    const h = 0.34 - t * 0.06;
+    const body = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), lv % 2 === 0 ? redTimber : p.whitePanel);
+    body.position.set(0, y + h / 2, 0.25);
+    g.add(body);
+    const eave = createHipRoof(w + 0.38, 0.14, d + 0.32, greyTile);
+    eave.position.set(0, y + h, 0.25);
+    g.add(eave);
+    y += h + 0.05;
+  }
+  const spireRoof = new THREE.Mesh(new THREE.ConeGeometry(0.62, 0.48, 8), greyTile);
+  spireRoof.position.set(0, y + 0.24, 0.25);
+  g.add(spireRoof);
+  const finial = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.05, 0.28, 8), p.gold);
+  finial.position.set(0, y + 0.58, 0.25);
+  g.add(finial);
+
+  return g;
+}
+
+// ---------------------------------------------------------------------------
+// 27. 河南博物院 — Qi Kang's crowned loess-granite truncated pyramid
+// ---------------------------------------------------------------------------
+function buildHenanMuseum(p: ModelPalette): THREE.Group {
+  const g = new THREE.Group();
+  const isEng = p.parchment.roughness > 0.85;
+  addPlinth(g, p, 6.2, 6.2);
+
+  const loess = isEng ? p.parchment : new THREE.MeshStandardMaterial({ color: 0xa88154, roughness: 0.78 });
+  const bronzeDou = isEng ? p.accent : new THREE.MeshStandardMaterial({ color: 0x68523a, roughness: 0.46, metalness: 0.42 });
+  const riverGlass = isEng ? p.glass : new THREE.MeshStandardMaterial({ color: 0x7ba9be, roughness: 0.22, metalness: 0.35 });
+
+  // Truncated pyramid body
+  const pyrGeo = new THREE.CylinderGeometry(1.02, 2.42, 2.15, 4);
+  pyrGeo.rotateY(Math.PI / 4);
+  const pyr = new THREE.Mesh(pyrGeo, loess);
+  pyr.position.y = 1.08;
+  g.add(pyr);
+
+  // Signature pale-blue "Yellow River" slanted lightwell skylight ribbon
+  const ribbon = new THREE.Mesh(new THREE.BoxGeometry(0.56, 2.22, 0.16), riverGlass);
+  ribbon.position.set(0, 1.08, 1.18);
+  ribbon.rotation.x = -0.42;
+  g.add(ribbon);
+
+  // Bronze inverted-trapezoid "方斗" crown cap with golden trim
+  const douGeo = new THREE.CylinderGeometry(1.18, 0.86, 0.58, 4);
+  douGeo.rotateY(Math.PI / 4);
+  const dou = new THREE.Mesh(douGeo, bronzeDou);
+  dou.position.y = 2.42;
+  g.add(dou);
+  const cap = new THREE.Mesh(new THREE.BoxGeometry(1.68, 0.09, 1.68), p.gold);
+  cap.position.y = 2.74;
+  g.add(cap);
+
+  // Subtle four low corner plaza piers (≤24% height, echoing the nine-grid plaza)
+  for (const [ox, oz] of [[-2.1, -2.1], [2.1, -2.1], [-2.1, 2.1], [2.1, 2.1]]) {
+    const pier = new THREE.Mesh(new THREE.CylinderGeometry(0.18, 0.44, 0.52, 4), loess);
+    pier.rotation.y = Math.PI / 4;
+    pier.position.set(ox, 0.26, oz);
+    g.add(pier);
+  }
+  return g;
+}
+
+// ---------------------------------------------------------------------------
+// 28. 湖北省博物馆 — Chu-style 72° canted high podium & deep slate-blue overhanging roof
+// ---------------------------------------------------------------------------
+function buildHubeiMuseum(p: ModelPalette): THREE.Group {
+  const g = new THREE.Group();
+  const isEng = p.parchment.roughness > 0.85;
+  addPlinth(g, p, 6.6, 5.4);
+
+  const slateTile = isEng ? p.roof : new THREE.MeshStandardMaterial({ color: 0x354856, roughness: 0.48, metalness: 0.16 });
+  const lacquerWood = isEng ? p.terracotta : new THREE.MeshStandardMaterial({ color: 0x362925, roughness: 0.65 });
+  const vermilion = isEng ? p.accent : new THREE.MeshStandardMaterial({ color: 0x8f2f28, roughness: 0.62 });
+
+  // Two-tier sloped Chu ceremonial platform
+  const tier1 = new THREE.Mesh(new THREE.BoxGeometry(5.5, 0.3, 4.1), p.plinth);
+  tier1.position.y = 0.15;
+  g.add(tier1);
+  const tier2 = new THREE.Mesh(new THREE.BoxGeometry(4.5, 0.34, 3.1), p.concrete);
+  tier2.position.y = 0.46;
+  g.add(tier2);
+
+  // Main Chu timber hall with deep sweeping overhangs
+  const core = new THREE.Mesh(new THREE.BoxGeometry(3.45, 1.05, 1.95), p.parchment);
+  core.position.y = 1.15;
+  g.add(core);
+  const gate = new THREE.Mesh(new THREE.BoxGeometry(0.95, 0.72, 2.02), vermilion);
+  gate.position.y = 0.98;
+  g.add(gate);
+  for (let i = -4; i <= 4; i++) {
+    const col = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.055, 1.02, 8), lacquerWood);
+    col.position.set(i * 0.4, 1.14, 1.05);
+    g.add(col);
+  }
+  const eave1 = createHipRoof(4.95, 0.52, 3.35, slateTile);
+  eave1.position.y = 1.66;
+  g.add(eave1);
+  const eave2 = createHipRoof(3.85, 0.66, 2.45, slateTile);
+  eave2.position.y = 2.15;
+  g.add(eave2);
+
+  // Flanking bronze-chime wing pavilions
+  for (const sx of [-2.4, 2.4]) {
+    const w = new THREE.Mesh(new THREE.BoxGeometry(0.95, 0.72, 1.55), p.parchment);
+    w.position.set(sx, 0.68, 0.25);
+    g.add(w);
+    const wr = createHipRoof(1.32, 0.36, 1.9, slateTile);
+    wr.position.set(sx, 1.04, 0.25);
+    g.add(wr);
+  }
+  return g;
+}
+
 /**
  * Picks the exact architectural model preset from museum ID or building_style metadata.
  */
@@ -1286,6 +1718,12 @@ export function resolveMuseumModelPreset(
   category?: string | null
 ): string {
   const key = id.toLowerCase();
+  if (key.includes('shaanxi-history')) return 'cn-shaanxi-history';
+  if (key.includes('yinxu')) return 'cn-yinxu-new';
+  if (key.includes('liangzhu')) return 'cn-liangzhu-museum';
+  if (key.includes('mogao') || key.includes('dunhuang-academy')) return 'cn-mogao-9floor';
+  if (key.includes('henan-museum')) return 'cn-henan-museum';
+  if (key.includes('hubei-provincial')) return 'cn-hubei-museum';
   if (key.includes('forbidden') || key.includes('palace-museum-bj') || key === 'cn-gugong') return 'cn-forbidden-city';
   if (key.includes('national-museum-of-china')) return 'cn-national-museum';
   if (key.includes('shanghai-museum')) return 'cn-shanghai-museum';
@@ -1327,12 +1765,18 @@ export function resolveMuseumModelPreset(
 export const LANDMARK_PRESETS = [
   'cn-forbidden-city',
   'cn-national-museum',
+  'cn-shaanxi-history',
+  'cn-henan-museum',
+  'cn-yinxu-new',
+  'cn-hubei-museum',
   'cn-shanghai-museum',
   'cn-suzhou-museum',
   'cn-nanjing-museum',
+  'cn-liangzhu-museum',
   'cn-jingdezhen-kiln',
   'cn-guangdong-museum',
   'cn-sanxingdui-new',
+  'cn-mogao-9floor',
   'tw-npm-north',
   'tw-npm-south',
   'hk-palace-museum',
@@ -1358,6 +1802,24 @@ export function buildMuseumArchitecturalModel(
 
   let group: THREE.Group;
   switch (preset) {
+    case 'cn-shaanxi-history':
+      group = buildShaanxiHistory(palette);
+      break;
+    case 'cn-yinxu-new':
+      group = buildYinxuNew(palette);
+      break;
+    case 'cn-liangzhu-museum':
+      group = buildLiangzhuMuseum(palette);
+      break;
+    case 'cn-mogao-9floor':
+      group = buildMogao9Floor(palette);
+      break;
+    case 'cn-henan-museum':
+      group = buildHenanMuseum(palette);
+      break;
+    case 'cn-hubei-museum':
+      group = buildHubeiMuseum(palette);
+      break;
     case 'cn-forbidden-city':
       group = buildForbiddenCity(palette);
       break;
@@ -1444,8 +1906,8 @@ export function buildMuseumArchitecturalModel(
   applyCopperplateEdges(
     group,
     palette.edgeColor,
-    style === 'engraving' ? 0.72 : 0.24,
-    style === 'engraving' ? 18 : 28
+    style === 'engraving' ? 0.44 : 0.2,
+    style === 'engraving' ? 24 : 30
   );
   return group;
 }

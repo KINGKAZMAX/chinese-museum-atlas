@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { Volume2, VolumeX, Search, Compass, Layers, BookOpen, Menu, X, PenTool, Sparkles, Database } from 'lucide-react';
+import { Volume2, VolumeX, Search, Menu, X, Sparkles } from 'lucide-react';
 import {
   AppView,
   AtlasDataset,
@@ -19,6 +19,8 @@ import { AdminTraceView } from './components/AdminTraceView';
 import { MuseumDossierDrawer } from './components/MuseumDossierDrawer';
 import { QuestStoryDrawer } from './components/QuestStoryDrawer';
 import { SpatialGuestbookLayer } from './components/SpatialGuestbookLayer';
+import { EntranceCurtain } from './components/EntranceCurtain';
+import { InkReticleCursor } from './components/InkReticleCursor';
 import { atlasAudio } from './utils/audio';
 import { MACRO_COLORS } from './utils/geo';
 import { QuestProgress, VisitorProfile, initVisitor, logTrace } from './utils/api';
@@ -183,6 +185,10 @@ export const App: React.FC = () => {
 
   return (
     <div className="app-root">
+      {/* Opening宣纸 twin-panel exhibition curtain (once per session, click-to-skip) */}
+      <EntranceCurtain />
+      {/* Editorial magnetic compass reticle cursor (desktop fine pointer only) */}
+      <InkReticleCursor />
       {/* Global subtle paper-fiber grain overlay */}
       <div className="paper-grain" aria-hidden="true" />
 
@@ -208,7 +214,7 @@ export const App: React.FC = () => {
                 setDrawerOpen(false);
               }}
             >
-              <Compass size={13} strokeWidth={1.3} /> 三维舆图
+              舆图
             </button>
             <button
               className={view === 'pavilions' ? 'active' : ''}
@@ -217,7 +223,7 @@ export const App: React.FC = () => {
                 setDrawerOpen(false);
               }}
             >
-              <Layers size={13} strokeWidth={1.3} /> 建筑模型室
+              造像
             </button>
             <button
               className={view === 'archive' ? 'active' : ''}
@@ -226,7 +232,7 @@ export const App: React.FC = () => {
                 setDrawerOpen(false);
               }}
             >
-              博物馆总录
+              总录
               {dataset && <span className="nav-count">{dataset.stats.total}</span>}
             </button>
             <button
@@ -236,7 +242,7 @@ export const App: React.FC = () => {
                 setDrawerOpen(false);
               }}
             >
-              <BookOpen size={13} strokeWidth={1.3} /> 三地文脉
+              卷册
             </button>
             <button
               className={view === 'cocreate' ? 'active' : ''}
@@ -245,16 +251,7 @@ export const App: React.FC = () => {
                 setDrawerOpen(false);
               }}
             >
-              <PenTool size={13} strokeWidth={1.3} /> 共创画坊
-            </button>
-            <button
-              className={view === 'admin' ? 'active' : ''}
-              onClick={() => {
-                setView('admin');
-                setDrawerOpen(false);
-              }}
-            >
-              <Database size={13} strokeWidth={1.3} /> 足迹后台
+              画坊
             </button>
           </nav>
 
@@ -495,7 +492,7 @@ export const App: React.FC = () => {
             className={view === 'admin' ? 'active' : ''}
             onClick={() => handleEnter('admin')}
           >
-            足迹后台
+            观览志略
           </button>
         </div>
 
@@ -516,8 +513,10 @@ export const App: React.FC = () => {
       {/* Museum Dossier & 3D Architectural Replica Drawer */}
       <MuseumDossierDrawer
         museum={selectedMuseum}
+        allMuseums={museums}
         onClose={() => setSelectedMuseum(null)}
         onLocateOnAtlas={handleLocateOnAtlas}
+        onSelectRelated={openMuseumDossier}
         onStyleToggle={(st, m) => handleModelStyleToggle(st, m.name_zh)}
       />
 

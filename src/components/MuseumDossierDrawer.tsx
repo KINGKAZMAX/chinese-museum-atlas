@@ -1,30 +1,55 @@
-import React, { useEffect, useState } from 'react';
-import { X, ExternalLink, Compass, Clock, Ticket, Landmark, Layers, RotateCw, BookOpen } from 'lucide-react';
+import React, { useEffect, useMemo, useState } from 'react';
+import { X, ExternalLink, Compass, Clock, Ticket, Landmark, Layers, RotateCw, BookOpen, Maximize2 } from 'lucide-react';
 import { MuseumRecord } from '../types/museum';
 import { ModelViewer3D } from './ModelViewer3D';
 import { ModelRenderStyle, resolveMuseumModelPreset } from '../three/MuseumModels';
 import { formatCoords } from '../utils/geo';
 import { resolveAssetUrl } from '../utils/assetUrl';
+import { SpotlightLightbox } from './SpotlightLightbox';
+import { atlasAudio } from '../utils/audio';
 
 interface MuseumDossierDrawerProps {
   museum: MuseumRecord | null;
+  allMuseums?: MuseumRecord[];
   onClose: () => void;
   onLocateOnAtlas?: (museum: MuseumRecord) => void;
+  onSelectRelated?: (museum: MuseumRecord) => void;
   onStyleToggle?: (style: ModelRenderStyle, museum: MuseumRecord) => void;
 }
 
 export const MuseumDossierDrawer: React.FC<MuseumDossierDrawerProps> = ({
   museum,
+  allMuseums = [],
   onClose,
   onLocateOnAtlas,
+  onSelectRelated,
   onStyleToggle,
 }) => {
   const [style, setStyle] = useState<ModelRenderStyle>('engraving');
   const [autoRotate, setAutoRotate] = useState(true);
   const [imgFailed, setImgFailed] = useState(false);
+  const [lightboxOpen, setLightboxOpen] = useState(false);
+
+  const relatedMuseums = useMemo(() => {
+    if (!museum || !allMuseums.length) return [];
+    return allMuseums
+      .filter((m) => m.id !== museum.id)
+      .map((m) => {
+        let score = 0;
+        if (m.province === museum.province) score += 4;
+        if (m.category === museum.category) score += 3;
+        if (m.macro_region === museum.macro_region) score += 2;
+        if (m.is_replica_landmark) score += 1;
+        return { m, score };
+      })
+      .sort((a, b) => b.score - a.score)
+      .slice(0, 3)
+      .map((x) => x.m);
+  }, [museum, allMuseums]);
 
   useEffect(() => {
     setImgFailed(false);
+    setLightboxOpen(false);
   }, [museum?.id]);
 
   useEffect(() => {
@@ -98,6 +123,7 @@ export const MuseumDossierDrawer: React.FC<MuseumDossierDrawerProps> = ({
                 className={`stage-btn ${style === 'engraving' ? 'active' : ''}`}
                 onClick={() => {
                   setStyle('engraving');
+                  atlasAudio.playBianzhong(261.63, 'sui', 0.08);
                   onStyleToggle?.('engraving', museum);
                 }}
               >
@@ -107,6 +133,7 @@ export const MuseumDossierDrawer: React.FC<MuseumDossierDrawerProps> = ({
                 className={`stage-btn ${style === 'material' ? 'active' : ''}`}
                 onClick={() => {
                   setStyle('material');
+                  atlasAudio.playBianzhong(261.63, 'gu', 0.08);
                   onStyleToggle?.('material', museum);
                 }}
               >
@@ -141,9 +168,14 @@ export const MuseumDossierDrawer: React.FC<MuseumDossierDrawerProps> = ({
               )}
             </div>
 
-            {/* Verified Photo Plate (if available) */}
+            {/* Verified Photo Plate with gallery spotlight lightbox trigger */}
             {museum.image_url && !imgFailed && (
-              <figure className="dossier-photo-plate">
+              <figure
+                className="dossier-photo-plate is-zoomable"
+                onClick={() => setLightboxOpen(true)}
+                data-cursor="展灯"
+                title="点击进入暗松烟灯箱赏析"
+              >
                 <img
                   src={resolveAssetUrl(museum.image_url)}
                   alt={museum.name_zh}
@@ -153,7 +185,9 @@ export const MuseumDossierDrawer: React.FC<MuseumDossierDrawerProps> = ({
                 />
                 <figcaption>
                   <span>实景影像档案 · {museum.name_zh}</span>
-                  {museum.image_license && <span>{museum.image_license}</span>}
+                  <span className="cap-zoom-hint">
+                    <Maximize2 size={10} /> {museum.image_license || '灯箱赏析'}
+                  </span>
                 </figcaption>
               </figure>
             )}
@@ -240,6 +274,28 @@ export const MuseumDossierDrawer: React.FC<MuseumDossierDrawerProps> = ({
               )}
             </div>
 
+            {/* Connected Curatorial Trail (同脉关联 · 顺卷移步) */}
+            {relatedMuseums.length > 0 && onSelectRelated && (
+              <section className="dossier-section">
+                <h3 className="section-eyebrow">同脉关联 · 顺卷移步</h3>
+                <div className="related-strip">
+                  {relatedMuseums.map((rm) => (
+                    <button
+                      key={rm.id}
+                      className="related-slip"
+                      onClick={() => {
+                        atlasAudio.playChime(523.25, 0.06, 'jade');
+                        onSelectRelated(rm);
+                      }}
+                    >
+                      <span className="rs-meta">{rm.province} · {rm.category}</span>
+                      <strong>{rm.name_zh}</strong>
+                    </button>
+                  ))}
+                </div>
+              </section>
+            )}
+
             {/* Verified Citation Sources */}
             {museum.sources && museum.sources.length > 0 && (
               <section className="dossier-sources">
@@ -266,6 +322,14 @@ export const MuseumDossierDrawer: React.FC<MuseumDossierDrawerProps> = ({
           </div>
         </div>
       </aside>
+
+      <SpotlightLightbox
+        src={lightboxOpen && museum.image_url ? resolveAssetUrl(museum.image_url) : null}
+        title={museum.name_zh}
+        subtitle={`${regionName} · ${museum.district}${museum.founded_year ? ` · ${museum.founded_year}` : ''}`}
+        license={museum.image_license}
+        onClose={() => setLightboxOpen(false)}
+      />
     </div>
   );
 };

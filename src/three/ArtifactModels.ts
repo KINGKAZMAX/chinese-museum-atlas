@@ -79,6 +79,7 @@ export function buildArtifactModel(preset: ArtifactPreset, style: ModelRenderSty
   const paperTex = new THREE.CanvasTexture(
     createParchmentCanvasTexture('#faf5e8', 'rgba(65,48,32,0.14)', 512, true)
   );
+  paperTex.colorSpace = THREE.SRGBColorSpace;
 
   // Subtle museum display plinth
   const plinth = new THREE.Mesh(

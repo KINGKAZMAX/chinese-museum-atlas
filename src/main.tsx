@@ -9,6 +9,7 @@ import './styles/dossier.css';
 import './styles/views.css';
 import './styles/interactive.css';
 import './styles/luxury.css';
+import './styles/masterpiece.css';
 
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>

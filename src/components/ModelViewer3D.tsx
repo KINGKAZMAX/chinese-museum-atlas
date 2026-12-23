@@ -5,6 +5,7 @@ import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { RegionKey } from '../types/museum';
 import { buildMuseumArchitecturalModel, ModelRenderStyle } from '../three/MuseumModels';
 import { ArtifactPreset, buildArtifactModel } from '../three/ArtifactModels';
+import { createContactShadowTexture, disposeSceneResources } from '../three/InkShaders';
 
 interface ModelViewer3DProps {
   mode: 'building' | 'artifact' | 'gltf';
@@ -69,31 +70,46 @@ export const ModelViewer3D: React.FC<ModelViewer3DProps> = ({
     controls.maxDistance = 16;
     controls.target.set(0, 1.05, 0);
 
-    // Drafting-table museum lighting
+    // Museum gallery warm-cool lighting (per Shader & Ink-Wash Art Director spec)
     const hemi = new THREE.HemisphereLight(
-      0xfffbf0,
-      renderStyle === 'engraving' ? 0xd8c6a6 : 0xb3ab99,
-      renderStyle === 'engraving' ? 1.08 : 0.95
+      0xfffdf5,
+      renderStyle === 'engraving' ? 0xdcc9a6 : 0xb3ab99,
+      renderStyle === 'engraving' ? 1.12 : 0.98
     );
     scene.add(hemi);
 
-    const keyLight = new THREE.DirectionalLight(0xfff5e0, renderStyle === 'engraving' ? 1.15 : 1.55);
+    const keyLight = new THREE.DirectionalLight(0xfff3d6, renderStyle === 'engraving' ? 1.35 : 1.55);
     keyLight.position.set(7.5, 11, 6.5);
     keyLight.castShadow = true;
     keyLight.shadow.mapSize.set(1024, 1024);
+    keyLight.shadow.radius = 3.5;
+    keyLight.shadow.normalBias = 0.02;
     keyLight.shadow.camera.near = 1;
     keyLight.shadow.camera.far = 30;
-    const d = 6;
+    const d = 6.5;
     keyLight.shadow.camera.left = -d;
     keyLight.shadow.camera.right = d;
     keyLight.shadow.camera.top = d;
     keyLight.shadow.camera.bottom = -d;
-    keyLight.shadow.bias = -0.001;
+    keyLight.shadow.bias = -0.0006;
     scene.add(keyLight);
 
-    const rim = new THREE.DirectionalLight(0xc2d1cc, 0.55);
+    const rim = new THREE.DirectionalLight(0xbdd0cc, 0.48);
     rim.position.set(-7, 4, -6);
     scene.add(rim);
+
+    // Baked soft radial ink contact shadow mat (zero runtime GPU cost)
+    const contactShadow = new THREE.Mesh(
+      new THREE.PlaneGeometry(8.2, 7.6),
+      new THREE.MeshBasicMaterial({
+        map: createContactShadowTexture(256),
+        transparent: true,
+        depthWrite: false,
+      })
+    );
+    contactShadow.rotation.x = -Math.PI / 2;
+    contactShadow.position.y = -0.315;
+    scene.add(contactShadow);
 
     // Ground archival drafting circle & crosshairs
     const floor = new THREE.Mesh(
@@ -195,8 +211,15 @@ export const ModelViewer3D: React.FC<ModelViewer3DProps> = ({
     ro.observe(el);
 
     let rafId = 0;
+    let paused = false;
+    const onVis = () => {
+      paused = document.hidden;
+    };
+    document.addEventListener('visibilitychange', onVis);
+
     const animate = (t: number) => {
       rafId = requestAnimationFrame(animate);
+      if (paused) return;
       controls.autoRotate = autoRotateRef.current;
       particles.rotation.y = t * 0.00004;
       controls.update();
@@ -207,7 +230,9 @@ export const ModelViewer3D: React.FC<ModelViewer3DProps> = ({
     return () => {
       disposed = true;
       cancelAnimationFrame(rafId);
+      document.removeEventListener('visibilitychange', onVis);
       ro.disconnect();
+      disposeSceneResources(scene);
       controls.dispose();
       renderer.dispose();
     };

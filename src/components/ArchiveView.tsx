@@ -300,18 +300,13 @@ export const ArchiveView: React.FC<ArchiveViewProps> = ({ dataset, onSelectMuseu
         </div>
       )}
 
-      {/* VIEW 2: Editorial Plates Grid */}
+      {/* VIEW 2: Editorial Plates Grid (Passe-Partout photo plates + honest typographic slips) */}
       {viewMode === 'plates' && (
         <div className="plates-grid">
-          {visibleList.map((m) => (
-            <article key={m.id} className="plate-card" onClick={() => onSelectMuseum(m)}>
-              <div
-                className="plate-card-thumb"
-                style={{
-                  background: `linear-gradient(135deg, ${MACRO_COLORS[m.macro_region]?.wash || '#efe4d8'}, #f6f0e3)`,
-                }}
-              >
-                {m.image_url ? (
+          {visibleList.map((m, idx) => (
+            <article key={m.id} className={`plate-card ${m.image_url ? 'has-photo' : 'is-typographic'}`} onClick={() => onSelectMuseum(m)}>
+              {m.image_url ? (
+                <div className="plate-passe-partout">
                   <img
                     src={resolveAssetUrl(m.image_url)}
                     alt={m.name_zh}
@@ -321,12 +316,17 @@ export const ArchiveView: React.FC<ArchiveViewProps> = ({ dataset, onSelectMuseu
                       (e.currentTarget as HTMLImageElement).style.display = 'none';
                     }}
                   />
-                ) : null}
-                <div className="plate-thumb-overlay">
-                  <span>{m.province || m.founded_year || 'ARCHIVE'}</span>
-                  {m.is_replica_landmark && <span className="landmark-star">★ 3D复刻</span>}
+                  <div className="plate-thumb-overlay">
+                    <span>PL.{String(idx + 1).padStart(3, '0')} · {m.province}</span>
+                    {m.is_replica_landmark && <span className="landmark-star">★ 3D复刻</span>}
+                  </div>
                 </div>
-              </div>
+              ) : (
+                <div className="plate-typo-head">
+                  <span className="pt-no">PL.{String(idx + 1).padStart(3, '0')}</span>
+                  <span className="pt-year">{m.founded_year || '—'}</span>
+                </div>
+              )}
               <div className="plate-card-body">
                 <div className="plate-card-meta">
                   <span

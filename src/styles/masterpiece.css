@@ -1,0 +1,465 @@
+/* =========================================================================
+   MASTERPIECE LAYER — Museum Designer × Principal Creative Frontend × Artist
+   Implements all 5 specialist reports:
+     1. Cinzel + Noto Serif SC variable font pairing & W3C CLREQ typesetting
+     2. Twin-panel宣纸 Entrance Curtain (--ease-curtain)
+     3. Magnetic editorial compass reticle cursor (InkReticleCursor)
+     4. Pitch pine-soot #16120E SpotlightLightbox gallery viewer
+     5. Matte fine-press plates (zero SaaS shadows), Passe-Partout & typographic slips
+     6. Related curatorial trail slips & prefers-reduced-motion accessibility
+   ========================================================================= */
+
+:root {
+  --font-display-en: 'Cinzel', 'Cormorant Garamond', Georgia, serif;
+  --ease-curtain: cubic-bezier(0.76, 0, 0.24, 1);
+  --ease-ink-bloom: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Fluid WCAG-safe typography ramp (375px -> 1440px) */
+  --text-hero-cn: clamp(2rem, 1.4rem + 2.3vw, 3.25rem);
+  --text-body-prose: clamp(0.9375rem, 0.9rem + 0.16vw, 1.04rem);
+}
+
+/* CLREQ Chinese typography polish */
+p,
+.dossier-summary,
+.chapter-copy p,
+.story-text {
+  line-break: strict;
+  overflow-wrap: break-word;
+  text-wrap: pretty;
+}
+
+@supports (hanging-punctuation: allow-end) {
+  p,
+  .dossier-summary {
+    hanging-punctuation: allow-end last;
+  }
+}
+
+@supports (text-spacing-trim: space-first) {
+  p,
+  .tracked-cn {
+    text-spacing-trim: space-first;
+  }
+}
+
+.crest-eyebrow,
+.tracked-label {
+  font-family: var(--font-display-en);
+  letter-spacing: 0.28em;
+}
+
+.crest-title {
+  font-size: var(--text-hero-cn);
+  letter-spacing: 0.3em;
+  padding-left: 0.3em;
+}
+
+.crest-script {
+  font-weight: 400;
+  font-synthesis: none;
+}
+
+.hm-item strong,
+.mono-cell,
+.ledger-num,
+.kpi-card strong {
+  font-variant-numeric: tabular-nums lining-nums;
+}
+
+/* --- Twin-Panel宣纸 Opening Curtain --- */
+.ink-curtain {
+  position: fixed;
+  inset: 0;
+  z-index: 980;
+  display: flex;
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+.curtain-panel {
+  position: relative;
+  flex: 1;
+  height: 100%;
+  background: var(--paper-plate);
+  transition: transform 0.95s var(--ease-curtain);
+}
+
+.curtain-panel.left {
+  border-right: 1px solid rgba(65, 48, 33, 0.2);
+}
+
+.curtain-panel.right {
+  border-left: 1px solid rgba(65, 48, 33, 0.2);
+}
+
+.curtain-seal {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  text-align: center;
+  transition: opacity 0.45s ease, transform 0.65s var(--ease-curtain);
+}
+
+.curtain-eyebrow {
+  font-family: var(--font-display-en);
+  font-size: 11px;
+  letter-spacing: 0.36em;
+  color: var(--ink-muted);
+}
+
+.curtain-title {
+  font-family: var(--font-serif-cn);
+  font-size: clamp(26px, 3vw, 40px);
+  font-weight: 500;
+  letter-spacing: 0.34em;
+  padding-left: 0.34em;
+  color: var(--ink-espresso);
+}
+
+.curtain-chop {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border: 1.5px solid var(--cinnabar);
+  color: var(--cinnabar);
+  font-family: var(--font-serif-cn);
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  background: rgba(155, 51, 40, 0.08);
+  transform: rotate(-4deg);
+}
+
+.ink-curtain.is-opening {
+  pointer-events: none;
+}
+
+.ink-curtain.is-opening .curtain-panel.left {
+  transform: translateX(-100%);
+}
+
+.ink-curtain.is-opening .curtain-panel.right {
+  transform: translateX(100%);
+}
+
+.ink-curtain.is-opening .curtain-seal {
+  opacity: 0;
+  transform: translate(-50%, -54%) scale(0.96);
+}
+
+/* --- Editorial Magnetic Compass Reticle Cursor --- */
+.has-ink-cursor,
+.has-ink-cursor a,
+.has-ink-cursor button {
+  cursor: none !important;
+}
+
+.has-ink-cursor input,
+.has-ink-cursor textarea,
+.has-ink-cursor select {
+  cursor: text !important;
+}
+
+.ink-cursor-root {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 990;
+}
+
+.ink-cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid rgba(43, 33, 24, 0.42);
+  display: grid;
+  place-items: center;
+  transition: width 0.25s var(--ease-ink-bloom),
+    height 0.25s var(--ease-ink-bloom),
+    border-color 0.2s ease,
+    background-color 0.2s ease,
+    scale 0.16s ease;
+  will-change: transform;
+}
+
+.ink-cursor-ring.is-hover {
+  width: 44px;
+  height: 44px;
+  border-color: var(--cinnabar);
+  background: rgba(155, 51, 40, 0.06);
+}
+
+.ink-cursor-ring.has-label {
+  width: 56px;
+  height: 56px;
+  border-color: var(--cinnabar);
+  background: rgba(252, 251, 247, 0.88);
+}
+
+.ink-cursor-ring.is-down {
+  scale: 0.84;
+}
+
+.ink-cursor-label {
+  font-family: var(--font-serif-cn);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  color: var(--cinnabar);
+}
+
+.ink-cursor-dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--cinnabar);
+  will-change: transform;
+}
+
+/* --- Pitch Pine-Soot Gallery Spotlight Lightbox (#16120E) --- */
+.spotlight-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 950;
+  background: #16120e;
+  color: #f3ede0;
+  display: flex;
+  flex-direction: column;
+  animation: fadeIn 0.28s ease;
+}
+
+.spotlight-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 28px;
+  border-bottom: 1px solid rgba(243, 237, 224, 0.12);
+}
+
+.spotlight-tombstone {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+}
+
+.spotlight-tombstone strong {
+  font-family: var(--font-serif-cn);
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+}
+
+.spotlight-tombstone span {
+  font-size: 12px;
+  color: rgba(243, 237, 224, 0.65);
+}
+
+.spotlight-tools {
+  display: flex;
+  gap: 10px;
+}
+
+.spotlight-tools button {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(243, 237, 224, 0.25);
+  color: #f3ede0;
+}
+
+.spotlight-tools button:hover {
+  border-color: var(--cinnabar);
+  color: #fff;
+}
+
+.spotlight-stage {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  padding: 28px;
+  overflow: auto;
+}
+
+.spotlight-stage img {
+  max-width: 92vw;
+  max-height: 76vh;
+  object-fit: contain;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+  transition: transform 0.35s var(--ease-ink-bloom);
+  cursor: zoom-in;
+}
+
+.spotlight-stage.is-zoomed img {
+  transform: scale(1.65);
+  cursor: zoom-out;
+}
+
+.spotlight-foot {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 28px;
+  border-top: 1px solid rgba(243, 237, 224, 0.12);
+  font-size: 11px;
+  color: rgba(243, 237, 224, 0.58);
+  letter-spacing: 0.08em;
+}
+
+/* --- Zero SaaS Shadows: Matte Fine-Press Passe-Partout & Typographic Slips --- */
+.plate-card {
+  box-shadow: none !important;
+  background: #fcfbf7;
+  border: 1px solid var(--ink-hairline);
+  transition: background-color 0.25s ease, border-color 0.25s ease;
+}
+
+.plate-card:hover {
+  transform: none !important;
+  background: #f6f0e2;
+  border-color: var(--ink-hairline-strong);
+}
+
+.plate-passe-partout {
+  position: relative;
+  padding: 10px;
+  background: #f3ede0;
+  border-bottom: 1px solid var(--ink-hairline);
+}
+
+.plate-passe-partout img {
+  display: block;
+  width: 100%;
+  height: 172px;
+  object-fit: cover;
+  filter: sepia(0.14) contrast(0.98);
+}
+
+.plate-typo-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 16px 16px 10px;
+  border-bottom: 1px dashed var(--ink-hairline);
+  background: #f8f4ea;
+}
+
+.pt-no {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.16em;
+  color: var(--cinnabar);
+}
+
+.pt-year {
+  font-family: var(--font-serif-en);
+  font-size: 16px;
+  font-style: italic;
+  color: var(--ink-muted);
+}
+
+/* Photo zoom affordance inside Dossier Drawer */
+.dossier-photo-plate.is-zoomable {
+  cursor: pointer;
+  transition: border-color 0.22s ease;
+}
+
+.dossier-photo-plate.is-zoomable:hover {
+  border-color: var(--cinnabar);
+}
+
+.cap-zoom-hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Related Museums Trail Slips ("同脉关联 · 顺卷移步") */
+.related-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.related-slip {
+  text-align: left;
+  padding: 11px 12px;
+  border: 1px solid var(--ink-hairline);
+  background: var(--paper-light);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.related-slip:hover {
+  border-color: var(--cinnabar);
+  background: var(--paper-plate);
+}
+
+.rs-meta {
+  font-size: 10px;
+  color: var(--ink-muted);
+  letter-spacing: 0.06em;
+}
+
+.related-slip strong {
+  font-family: var(--font-serif-cn);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink-espresso);
+}
+
+/* Streamlined calm whitespace inside top navigation */
+.nav-links {
+  gap: 32px;
+}
+
+.nav-links button {
+  font-size: 13.5px;
+  letter-spacing: 0.24em;
+  padding-left: 0.24em;
+}
+
+/* Subtle horizontal ink hairline rule across long prose blocks */
+.dossier-summary,
+.chapter-copy p {
+  max-width: 38em;
+}
+
+/* Accessibility: respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .ink-cursor-root,
+  .ink-curtain {
+    display: none !important;
+  }
+  .has-ink-cursor,
+  .has-ink-cursor a,
+  .has-ink-cursor button {
+    cursor: auto !important;
+  }
+}
+
+@media (max-width: 720px) {
+  .related-strip {
+    grid-template-columns: 1fr;
+  }
+}

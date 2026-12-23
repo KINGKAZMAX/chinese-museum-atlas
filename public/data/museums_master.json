@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T19:25:29",
+  "generated_at": "2026-12-24T01:54:11",
   "stats": {
     "total": 906,
     "provinces_covered": 34,
@@ -15,9 +15,9 @@
       "shanghai": 26,
       "jiangsu": 22,
       "jiangxi": 12,
+      "zhejiang": 22,
       "anhui": 12,
       "shandong": 20,
-      "zhejiang": 22,
       "fujian": 13,
       "henan": 25,
       "hubei": 20,
@@ -30,10 +30,10 @@
       "tibet": 12,
       "guizhou": 15,
       "chongqing": 20,
-      "ningxia": 10,
-      "xinjiang": 18,
       "gansu": 19,
       "shaanxi": 27,
+      "ningxia": 10,
+      "xinjiang": 18,
       "qinghai": 10,
       "taiwan": 213,
       "macau": 60,
@@ -115,8 +115,8 @@
       "东部": 15
     },
     "national_first_grade": 281,
-    "landmark_models": 22,
-    "verified_images": 73,
+    "landmark_models": 28,
+    "verified_images": 74,
     "open_data_3d": 23,
     "missing_coordinates": 445,
     "official_notes": {
@@ -6308,6 +6308,50 @@
       "featured": true
     },
     {
+      "id": "zj-liangzhu-museum",
+      "name_zh": "良渚博物院",
+      "name_original": null,
+      "name_en": "Liangzhu Museum",
+      "region": "zhejiang",
+      "province": "浙江省",
+      "macro_region": "华东",
+      "district": "杭州市余杭区",
+      "sub_region": null,
+      "grade": "国家一级",
+      "category": "历史考古",
+      "operator": "杭州良渚遗址管理区管理委员会",
+      "founded_year": 2008,
+      "status": "开放中",
+      "address": "浙江省杭州市余杭区良渚街道美丽洲路1号（美丽洲公园内）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:00（16:30停止入场）；周一闭馆（法定节假日除外）",
+      "admission": "免费",
+      "official_url": "https://www.lzmuseum.cn",
+      "architect": "戴卫·奇普菲尔德（David Chipperfield）",
+      "building_style": "四座不完全平行长条黄洞石体量，意象为“一把玉锥散落地面”",
+      "summary": "良渚博物院坐落于美丽洲公园内，是实证中华五千年文明史的世界遗产良渚古城遗址核心展示机构，2008年新馆启用，2018年完成基本陈列全面升级。",
+      "highlights": [
+        {
+          "name": "刻符黑陶罐与良渚玉礼器系统",
+          "description": "展出玉琮、玉璧、玉钺及刻有12个神秘刻符的黑陶罐"
+        },
+        {
+          "name": "戴卫·奇普菲尔德黄洞石建筑",
+          "description": "以厚重朴素的现代几何体量与内庭水池呼应史前圣城"
+        }
+      ],
+      "wikimedia_query": "Liangzhu Museum",
+      "image_url": "/assets/images/cn_10.jpg",
+      "image_license": "CC BY-SA 4.0",
+      "sources": [
+        "https://www.lzmuseum.cn",
+        "https://zh.wikipedia.org/wiki/良渚博物院"
+      ],
+      "model_preset": "cn-liangzhu-museum",
+      "is_replica_landmark": true,
+      "featured": true
+    },
+    {
       "id": "sh-qian-xuesen-library",
       "name_zh": "上海交通大学钱学森图书馆",
       "name_original": null,
@@ -9506,49 +9550,6 @@
       "is_replica_landmark": false
     },
     {
-      "id": "zj-liangzhu-museum",
-      "name_zh": "良渚博物院",
-      "name_original": null,
-      "name_en": "Liangzhu Museum",
-      "region": "zhejiang",
-      "province": "浙江省",
-      "macro_region": "华东",
-      "district": "杭州市余杭区",
-      "sub_region": null,
-      "grade": "国家一级",
-      "category": "历史考古",
-      "operator": "杭州良渚遗址管理区管理委员会",
-      "founded_year": 2008,
-      "status": "开放中",
-      "address": "浙江省杭州市余杭区良渚街道美丽洲路1号（美丽洲公园内）",
-      "coordinates": null,
-      "opening_hours": "周二至周日 9:00-17:00（16:30停止入场）；周一闭馆（法定节假日除外）",
-      "admission": "免费",
-      "official_url": "https://www.lzmuseum.cn",
-      "architect": "戴卫·奇普菲尔德（David Chipperfield）",
-      "building_style": "四座不完全平行长条黄洞石体量，意象为“一把玉锥散落地面”",
-      "summary": "良渚博物院坐落于美丽洲公园内，是实证中华五千年文明史的世界遗产良渚古城遗址核心展示机构，2008年新馆启用，2018年完成基本陈列全面升级。",
-      "highlights": [
-        {
-          "name": "刻符黑陶罐与良渚玉礼器系统",
-          "description": "展出玉琮、玉璧、玉钺及刻有12个神秘刻符的黑陶罐"
-        },
-        {
-          "name": "戴卫·奇普菲尔德黄洞石建筑",
-          "description": "以厚重朴素的现代几何体量与内庭水池呼应史前圣城"
-        }
-      ],
-      "wikimedia_query": "Liangzhu Museum",
-      "image_url": "/assets/images/cn_10.jpg",
-      "image_license": "CC BY-SA 4.0",
-      "sources": [
-        "https://www.lzmuseum.cn",
-        "https://zh.wikipedia.org/wiki/良渚博物院"
-      ],
-      "model_preset": "typology-modern-pavilion",
-      "is_replica_landmark": false
-    },
-    {
       "id": "fj-china-museum-for-fujian-taiwan",
       "name_zh": "中国闽台缘博物馆",
       "name_original": null,
@@ -11753,6 +11754,180 @@
       "is_replica_landmark": false
     },
     {
+      "id": "henan-museum",
+      "name_zh": "河南博物院",
+      "name_original": null,
+      "name_en": "Henan Museum",
+      "region": "henan",
+      "province": "河南省",
+      "macro_region": "华中",
+      "district": "郑州市金水区",
+      "sub_region": null,
+      "grade": "国家一级",
+      "category": "历史考古",
+      "operator": "河南省文物局",
+      "founded_year": 1927,
+      "status": "开放中",
+      "address": "河南省郑州市金水区农业路8号",
+      "coordinates": {
+        "lat": 34.789,
+        "lng": 113.6661
+      },
+      "opening_hours": "周二至周日 09:00-20:30（19:30停止入馆）；周一闭馆（法定节假日除外，具体以公告为准）",
+      "admission": "免费开放，需通过官方微信小程序或官网实名预约",
+      "official_url": "https://www.chnmus.net",
+      "architect": "齐康（东南大学建筑研究所/中科院院士）",
+      "building_style": "汲取中原登封元代观星台覆斗造型意象，主馆呈四面斜倾截顶方台式现代建筑",
+      "summary": "河南博物院创立于1927年，是中国成立较早的博物馆之一，现为中央地方共建国家级博物馆与首批国家一级博物馆，馆藏文物逾17万件（套），集中呈现华夏文明在中原地区的演进脉络。",
+      "highlights": [
+        {
+          "name": "贾湖骨笛",
+          "description": "新石器时代裴李岗文化出土，距今约7500至9000年，被称为“中华第一笛”。"
+        },
+        {
+          "name": "莲鹤方壶",
+          "description": "春秋时期青铜重器，器盖莲瓣绽放、立鹤振翅，象征时代新气象。"
+        },
+        {
+          "name": "妇好鸮尊",
+          "description": "商代晚期青铜酒器，造型似鸮，内壁铸有“妇好”铭文。"
+        },
+        {
+          "name": "云纹铜禁",
+          "description": "春秋中期楚国青铜器，采用失蜡法铸造，为首批禁止出国展览文物。"
+        },
+        {
+          "name": "四神云气图壁画",
+          "description": "西汉大型墓室壁画，被誉为“敦煌前之敦煌”。"
+        },
+        {
+          "name": "武则天金简",
+          "description": "唐代现存唯一金质简牍，武则天除罪祈福实物凭证。"
+        }
+      ],
+      "wikimedia_query": "Henan Museum",
+      "image_url": "/assets/images/cn_15.jpg",
+      "image_license": "CC BY-SA 4.0",
+      "sources": [
+        "https://www.chnmus.net",
+        "https://zh.wikipedia.org/wiki/河南博物院"
+      ],
+      "model_preset": "cn-henan-museum",
+      "is_replica_landmark": true,
+      "featured": true
+    },
+    {
+      "id": "hubei-provincial-museum",
+      "name_zh": "湖北省博物馆",
+      "name_original": null,
+      "name_en": "Hubei Provincial Museum",
+      "region": "hubei",
+      "province": "湖北省",
+      "macro_region": "华中",
+      "district": "武汉市武昌区",
+      "sub_region": null,
+      "grade": "国家一级",
+      "category": "历史考古",
+      "operator": "湖北省文化和旅游厅",
+      "founded_year": 1953,
+      "status": "开放中",
+      "address": "湖北省武汉市武昌区东湖路160号",
+      "coordinates": {
+        "lat": 30.5639,
+        "lng": 114.3589
+      },
+      "opening_hours": "周二至周日 09:00-17:00（16:00停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费开放，需提前实名预约",
+      "official_url": "https://www.hbww.org.cn/",
+      "architect": "中信设计（中南建筑设计院，三期新馆扩建）",
+      "building_style": "老馆富于楚式高台大屋顶意韵；三期新馆灵感源于古代青铜礼器“簠”，倒梯形几何体遥相呼应",
+      "summary": "1953年筹建，中央地方共建国家级博物馆与首批国家一级博物馆。2024年12月31日全新基本陈列“极目楚天——湖北历史文化陈列”开幕，展出1.6万件文物，填补湖北通史常设展空白。",
+      "highlights": [
+        {
+          "name": "越王勾践剑",
+          "description": "春秋晚期越国青铜剑，历经两千余年寒光闪烁、锋利如初。"
+        },
+        {
+          "name": "曾侯乙编钟",
+          "description": "战国早期大型礼乐重器，一钟双音，改写世界音乐史。"
+        },
+        {
+          "name": "郧县人头骨化石",
+          "description": "百万年前直立人化石，长江中游人类起源关键实证。"
+        },
+        {
+          "name": "元青花四爱图梅瓶",
+          "description": "元代景德镇青花瓷极品，描绘王羲之爱兰、陶渊明爱菊等四组典故。"
+        },
+        {
+          "name": "曾侯乙尊盘与云梦睡虎地秦简",
+          "description": "分别代表失蜡法青铜巅峰与最早秦代成文法简牍宝库。"
+        }
+      ],
+      "wikimedia_query": "Hubei Provincial Museum",
+      "image_url": "/assets/images/cn_17.jpg",
+      "image_license": "CC BY-SA 3.0",
+      "sources": [
+        "https://www.hbww.org.cn/",
+        "https://www.news.cn",
+        "https://zh.wikipedia.org/wiki/湖北省博物馆"
+      ],
+      "model_preset": "cn-hubei-museum",
+      "is_replica_landmark": true,
+      "featured": true
+    },
+    {
+      "id": "henan-yinxu-museum-new",
+      "name_zh": "殷墟博物馆新馆",
+      "name_original": null,
+      "name_en": "Yinxu Museum (New Building)",
+      "region": "henan",
+      "province": "河南省",
+      "macro_region": "华中",
+      "district": "安阳市殷都区",
+      "sub_region": null,
+      "grade": null,
+      "category": "历史考古",
+      "operator": "安阳市殷墟博物馆",
+      "founded_year": 2024,
+      "status": "开放中",
+      "address": "河南省安阳市殷都区纱厂路西段（洹河北岸）",
+      "coordinates": {
+        "lat": 36.122,
+        "lng": 114.325
+      },
+      "opening_hours": "日场 08:30-17:30（16:30停止入馆）；特定季节设夜场 17:30-20:30；全年无休（特殊公告除外）",
+      "admission": "日场标准票约80元/人；学生、未成年人等半价，60周岁以上老人及1.4米以下儿童等免票（需实名预约）",
+      "official_url": "http://www.anyangyinxu.cn/",
+      "architect": "何镜堂团队（华南理工大学建筑设计研究院）",
+      "building_style": "取意《诗经·商颂》“四方之极”，呈四方鼎立造型，外墙覆以青铜质感装饰板",
+      "summary": "2024年2月正式开馆，是首个全景式展现商文明的国家重大专题博物馆。展厅面积约2.2万平方米，展出青铜器、陶器、玉器、甲骨等文物近4000件（套），逾四分之三为首次亮相。",
+      "highlights": [
+        {
+          "name": "商代车马坑遗址展陈",
+          "description": "集中展示殷墟出土成组马车遗迹及商代车马礼制。"
+        },
+        {
+          "name": "亚长牛尊与商代青铜礼器",
+          "description": "系统呈现晚商青铜铸造巅峰与贵族礼制社会。"
+        },
+        {
+          "name": "殷墟甲骨文专题展",
+          "description": "大量刻辞甲骨首度系统展出，实证商代信史。"
+        }
+      ],
+      "wikimedia_query": "Yinxu Museum",
+      "image_url": "/assets/images/cn_16.jpg",
+      "image_license": "CC BY-SA 4.0",
+      "sources": [
+        "http://www.anyangyinxu.cn/",
+        "https://www.news.cn"
+      ],
+      "model_preset": "cn-yinxu-new",
+      "is_replica_landmark": true,
+      "featured": true
+    },
+    {
       "id": "henan-chinese-writing-museum",
       "name_zh": "中国文字博物馆",
       "name_original": null,
@@ -12017,68 +12192,6 @@
       "sources": [
         "https://www.kfsbwg.com",
         "https://zh.wikipedia.org/wiki/开封市博物馆"
-      ],
-      "model_preset": "typology-modern-pavilion",
-      "is_replica_landmark": false
-    },
-    {
-      "id": "henan-museum",
-      "name_zh": "河南博物院",
-      "name_original": null,
-      "name_en": "Henan Museum",
-      "region": "henan",
-      "province": "河南省",
-      "macro_region": "华中",
-      "district": "郑州市金水区",
-      "sub_region": null,
-      "grade": "国家一级",
-      "category": "历史考古",
-      "operator": "河南省文物局",
-      "founded_year": 1927,
-      "status": "开放中",
-      "address": "河南省郑州市金水区农业路8号",
-      "coordinates": {
-        "lat": 34.789,
-        "lng": 113.6661
-      },
-      "opening_hours": "周二至周日 09:00-20:30（19:30停止入馆）；周一闭馆（法定节假日除外，具体以公告为准）",
-      "admission": "免费开放，需通过官方微信小程序或官网实名预约",
-      "official_url": "https://www.chnmus.net",
-      "architect": "齐康（东南大学建筑研究所/中科院院士）",
-      "building_style": "汲取中原登封元代观星台覆斗造型意象，主馆呈四面斜倾截顶方台式现代建筑",
-      "summary": "河南博物院创立于1927年，是中国成立较早的博物馆之一，现为中央地方共建国家级博物馆与首批国家一级博物馆，馆藏文物逾17万件（套），集中呈现华夏文明在中原地区的演进脉络。",
-      "highlights": [
-        {
-          "name": "贾湖骨笛",
-          "description": "新石器时代裴李岗文化出土，距今约7500至9000年，被称为“中华第一笛”。"
-        },
-        {
-          "name": "莲鹤方壶",
-          "description": "春秋时期青铜重器，器盖莲瓣绽放、立鹤振翅，象征时代新气象。"
-        },
-        {
-          "name": "妇好鸮尊",
-          "description": "商代晚期青铜酒器，造型似鸮，内壁铸有“妇好”铭文。"
-        },
-        {
-          "name": "云纹铜禁",
-          "description": "春秋中期楚国青铜器，采用失蜡法铸造，为首批禁止出国展览文物。"
-        },
-        {
-          "name": "四神云气图壁画",
-          "description": "西汉大型墓室壁画，被誉为“敦煌前之敦煌”。"
-        },
-        {
-          "name": "武则天金简",
-          "description": "唐代现存唯一金质简牍，武则天除罪祈福实物凭证。"
-        }
-      ],
-      "wikimedia_query": "Henan Museum",
-      "image_url": "/assets/images/cn_15.jpg",
-      "image_license": "CC BY-SA 4.0",
-      "sources": [
-        "https://www.chnmus.net",
-        "https://zh.wikipedia.org/wiki/河南博物院"
       ],
       "model_preset": "typology-modern-pavilion",
       "is_replica_landmark": false
@@ -12461,65 +12574,6 @@
       "sources": [
         "http://www.whgmbwg.com",
         "https://www.wuchang.gov.cn"
-      ],
-      "model_preset": "typology-modern-pavilion",
-      "is_replica_landmark": false
-    },
-    {
-      "id": "hubei-provincial-museum",
-      "name_zh": "湖北省博物馆",
-      "name_original": null,
-      "name_en": "Hubei Provincial Museum",
-      "region": "hubei",
-      "province": "湖北省",
-      "macro_region": "华中",
-      "district": "武汉市武昌区",
-      "sub_region": null,
-      "grade": "国家一级",
-      "category": "历史考古",
-      "operator": "湖北省文化和旅游厅",
-      "founded_year": 1953,
-      "status": "开放中",
-      "address": "湖北省武汉市武昌区东湖路160号",
-      "coordinates": {
-        "lat": 30.5639,
-        "lng": 114.3589
-      },
-      "opening_hours": "周二至周日 09:00-17:00（16:00停止入馆）；周一闭馆（法定节假日除外）",
-      "admission": "免费开放，需提前实名预约",
-      "official_url": "https://www.hbww.org.cn/",
-      "architect": "中信设计（中南建筑设计院，三期新馆扩建）",
-      "building_style": "老馆富于楚式高台大屋顶意韵；三期新馆灵感源于古代青铜礼器“簠”，倒梯形几何体遥相呼应",
-      "summary": "1953年筹建，中央地方共建国家级博物馆与首批国家一级博物馆。2024年12月31日全新基本陈列“极目楚天——湖北历史文化陈列”开幕，展出1.6万件文物，填补湖北通史常设展空白。",
-      "highlights": [
-        {
-          "name": "越王勾践剑",
-          "description": "春秋晚期越国青铜剑，历经两千余年寒光闪烁、锋利如初。"
-        },
-        {
-          "name": "曾侯乙编钟",
-          "description": "战国早期大型礼乐重器，一钟双音，改写世界音乐史。"
-        },
-        {
-          "name": "郧县人头骨化石",
-          "description": "百万年前直立人化石，长江中游人类起源关键实证。"
-        },
-        {
-          "name": "元青花四爱图梅瓶",
-          "description": "元代景德镇青花瓷极品，描绘王羲之爱兰、陶渊明爱菊等四组典故。"
-        },
-        {
-          "name": "曾侯乙尊盘与云梦睡虎地秦简",
-          "description": "分别代表失蜡法青铜巅峰与最早秦代成文法简牍宝库。"
-        }
-      ],
-      "wikimedia_query": "Hubei Provincial Museum",
-      "image_url": "/assets/images/cn_17.jpg",
-      "image_license": "CC BY-SA 3.0",
-      "sources": [
-        "https://www.hbww.org.cn/",
-        "https://www.news.cn",
-        "https://zh.wikipedia.org/wiki/湖北省博物馆"
       ],
       "model_preset": "typology-modern-pavilion",
       "is_replica_landmark": false
@@ -13230,56 +13284,6 @@
       "sources": [
         "http://www.xxsbwg.cn",
         "https://zh.wikipedia.org/wiki/新乡市博物馆"
-      ],
-      "model_preset": "typology-modern-pavilion",
-      "is_replica_landmark": false
-    },
-    {
-      "id": "henan-yinxu-museum-new",
-      "name_zh": "殷墟博物馆新馆",
-      "name_original": null,
-      "name_en": "Yinxu Museum (New Building)",
-      "region": "henan",
-      "province": "河南省",
-      "macro_region": "华中",
-      "district": "安阳市殷都区",
-      "sub_region": null,
-      "grade": null,
-      "category": "历史考古",
-      "operator": "安阳市殷墟博物馆",
-      "founded_year": 2024,
-      "status": "开放中",
-      "address": "河南省安阳市殷都区纱厂路西段（洹河北岸）",
-      "coordinates": {
-        "lat": 36.122,
-        "lng": 114.325
-      },
-      "opening_hours": "日场 08:30-17:30（16:30停止入馆）；特定季节设夜场 17:30-20:30；全年无休（特殊公告除外）",
-      "admission": "日场标准票约80元/人；学生、未成年人等半价，60周岁以上老人及1.4米以下儿童等免票（需实名预约）",
-      "official_url": "http://www.anyangyinxu.cn/",
-      "architect": "何镜堂团队（华南理工大学建筑设计研究院）",
-      "building_style": "取意《诗经·商颂》“四方之极”，呈四方鼎立造型，外墙覆以青铜质感装饰板",
-      "summary": "2024年2月正式开馆，是首个全景式展现商文明的国家重大专题博物馆。展厅面积约2.2万平方米，展出青铜器、陶器、玉器、甲骨等文物近4000件（套），逾四分之三为首次亮相。",
-      "highlights": [
-        {
-          "name": "商代车马坑遗址展陈",
-          "description": "集中展示殷墟出土成组马车遗迹及商代车马礼制。"
-        },
-        {
-          "name": "亚长牛尊与商代青铜礼器",
-          "description": "系统呈现晚商青铜铸造巅峰与贵族礼制社会。"
-        },
-        {
-          "name": "殷墟甲骨文专题展",
-          "description": "大量刻辞甲骨首度系统展出，实证商代信史。"
-        }
-      ],
-      "wikimedia_query": "Yinxu Museum",
-      "image_url": "/assets/images/cn_16.jpg",
-      "image_license": "CC BY-SA 4.0",
-      "sources": [
-        "http://www.anyangyinxu.cn/",
-        "https://www.news.cn"
       ],
       "model_preset": "typology-modern-pavilion",
       "is_replica_landmark": false
@@ -19839,6 +19843,117 @@
       "is_replica_landmark": false
     },
     {
+      "id": "gs-dunhuang-academy-mogao",
+      "name_zh": "敦煌研究院（敦煌石窟文物保护研究陈列中心 / 莫高窟数字展示中心）",
+      "name_original": null,
+      "name_en": "Dunhuang Academy (Exhibition Center & Mogao Caves Digital Center)",
+      "region": "gansu",
+      "province": "甘肃省",
+      "macro_region": "西北",
+      "district": "酒泉市敦煌市",
+      "sub_region": null,
+      "grade": "国家一级",
+      "category": "石窟艺术",
+      "operator": "敦煌研究院（甘肃省文物局）",
+      "founded_year": 1944,
+      "status": "开放中",
+      "address": "甘肃省酒泉市敦煌市阳关东路8899号（数字展示中心）/ 鸣沙山东麓莫高窟窟区",
+      "coordinates": {
+        "lat": 40.038,
+        "lng": 94.805
+      },
+      "opening_hours": "旺季（4月1日-11月30日）08:00-18:00（16:10停止检票）；淡季（12月1日-次年3月31日）09:00-17:00（15:10停止检票）；陈列中心一般09:00-17:30",
+      "admission": "旺季A类票238元、应急B类100元；淡季140元；陈列中心凭莫高窟门票免费参观，须通过“莫高窟参观预约网”实名分时预约",
+      "official_url": "https://www.dha.ac.cn",
+      "architect": null,
+      "building_style": "数字展示中心融合球幕影院与大漠现代建筑形态；陈列中心毗邻莫高窟崖体，展示原大复制洞窟与石窟保护成果",
+      "summary": "敦煌研究院前身为1944年成立的国立敦煌艺术研究所，管理世界文化遗产莫高窟。参观莫高窟须先至数字展示中心观影再乘摆渡车赴实体窟区，陈列中心呈现敦煌石窟科技保护与数字化成果。",
+      "highlights": [
+        {
+          "name": "世界文化遗产莫高窟实体洞窟与壁画彩塑",
+          "description": ""
+        },
+        {
+          "name": "数字展示中心球幕影院《梦幻佛宫》沉浸式导览",
+          "description": ""
+        },
+        {
+          "name": "敦煌石窟文物保护研究陈列中心原大复制特窟",
+          "description": ""
+        },
+        {
+          "name": "国家一级博物馆资质与“数字敦煌”研究典范",
+          "description": ""
+        }
+      ],
+      "wikimedia_query": "Mogao Caves Digital Exhibition Center Dunhuang",
+      "image_url": "/assets/images/cn_36.jpg",
+      "image_license": "CC BY 2.0",
+      "sources": [
+        "https://www.dha.ac.cn",
+        "https://www.mgk.org.cn",
+        "https://zh.wikipedia.org/wiki/%E8%8E%AB%E9%AB%98%E7%AA%9F"
+      ],
+      "model_preset": "cn-mogao-9floor",
+      "is_replica_landmark": true,
+      "featured": true
+    },
+    {
+      "id": "sn-shaanxi-history-museum",
+      "name_zh": "陕西历史博物馆",
+      "name_original": null,
+      "name_en": "Shaanxi History Museum",
+      "region": "shaanxi",
+      "province": "陕西省",
+      "macro_region": "西北",
+      "district": "西安市雁塔区",
+      "sub_region": null,
+      "grade": "国家一级",
+      "category": "历史考古",
+      "operator": "陕西省文物局",
+      "founded_year": 1991,
+      "status": "开放中",
+      "address": "陕西省西安市雁塔区小寨东路91号",
+      "coordinates": {
+        "lat": 34.22505,
+        "lng": 108.95063
+      },
+      "opening_hours": "周二至周日 09:00-17:30（16:30停止入馆）；周一闭馆（法定节假日除外，旺季或延长开放）",
+      "admission": "基本陈列免费（须实名预约）；唐代壁画珍品馆等专题展另行购票",
+      "official_url": "https://www.sxhm.com",
+      "architect": "张锦秋",
+      "building_style": "仿唐风现代馆舍建筑，采用“中央殿堂、四隅崇楼”对称布局，总建筑面积约55,600平方米",
+      "summary": "陕西历史博物馆于1991年6月20日建成开放，是中国第一座大型现代化国家级博物馆，素有“古都明珠、华夏宝库”之誉。馆藏覆盖自蓝田人至明清各个历史时期，集中展现周秦汉唐核心文明与丝绸之路交流。",
+      "highlights": [
+        {
+          "name": "周秦汉唐基本陈列系统呈现陕西古代文明脉络",
+          "description": ""
+        },
+        {
+          "name": "唐代壁画珍品馆收藏高等级唐墓壁画原件",
+          "description": ""
+        },
+        {
+          "name": "张锦秋主持设计的仿唐“中央殿堂、四隅崇楼”建筑",
+          "description": ""
+        },
+        {
+          "name": "大唐遗宝（何家村窖藏）等国宝级金银器与文物",
+          "description": ""
+        }
+      ],
+      "wikimedia_query": "Shaanxi History Museum Xi'an",
+      "image_url": "/assets/images/cn_33.jpg",
+      "image_license": "CC BY-SA 4.0",
+      "sources": [
+        "https://www.sxhm.com",
+        "https://zh.wikipedia.org/wiki/%E9%99%95%E8%A5%BF%E5%8E%86%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A6%86"
+      ],
+      "model_preset": "cn-shaanxi-history",
+      "is_replica_landmark": true,
+      "featured": true
+    },
+    {
       "id": "nx-ningxia-museum",
       "name_zh": "宁夏回族自治区博物馆",
       "name_original": null,
@@ -20429,61 +20544,6 @@
         "https://zh.wikipedia.org/wiki/%E5%B9%B3%E5%87%89%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A6%86"
       ],
       "model_preset": "hk-heritage-museum",
-      "is_replica_landmark": false
-    },
-    {
-      "id": "gs-dunhuang-academy-mogao",
-      "name_zh": "敦煌研究院（敦煌石窟文物保护研究陈列中心 / 莫高窟数字展示中心）",
-      "name_original": null,
-      "name_en": "Dunhuang Academy (Exhibition Center & Mogao Caves Digital Center)",
-      "region": "gansu",
-      "province": "甘肃省",
-      "macro_region": "西北",
-      "district": "酒泉市敦煌市",
-      "sub_region": null,
-      "grade": "国家一级",
-      "category": "石窟艺术",
-      "operator": "敦煌研究院（甘肃省文物局）",
-      "founded_year": 1944,
-      "status": "开放中",
-      "address": "甘肃省酒泉市敦煌市阳关东路8899号（数字展示中心）/ 鸣沙山东麓莫高窟窟区",
-      "coordinates": {
-        "lat": 40.038,
-        "lng": 94.805
-      },
-      "opening_hours": "旺季（4月1日-11月30日）08:00-18:00（16:10停止检票）；淡季（12月1日-次年3月31日）09:00-17:00（15:10停止检票）；陈列中心一般09:00-17:30",
-      "admission": "旺季A类票238元、应急B类100元；淡季140元；陈列中心凭莫高窟门票免费参观，须通过“莫高窟参观预约网”实名分时预约",
-      "official_url": "https://www.dha.ac.cn",
-      "architect": null,
-      "building_style": "数字展示中心融合球幕影院与大漠现代建筑形态；陈列中心毗邻莫高窟崖体，展示原大复制洞窟与石窟保护成果",
-      "summary": "敦煌研究院前身为1944年成立的国立敦煌艺术研究所，管理世界文化遗产莫高窟。参观莫高窟须先至数字展示中心观影再乘摆渡车赴实体窟区，陈列中心呈现敦煌石窟科技保护与数字化成果。",
-      "highlights": [
-        {
-          "name": "世界文化遗产莫高窟实体洞窟与壁画彩塑",
-          "description": ""
-        },
-        {
-          "name": "数字展示中心球幕影院《梦幻佛宫》沉浸式导览",
-          "description": ""
-        },
-        {
-          "name": "敦煌石窟文物保护研究陈列中心原大复制特窟",
-          "description": ""
-        },
-        {
-          "name": "国家一级博物馆资质与“数字敦煌”研究典范",
-          "description": ""
-        }
-      ],
-      "wikimedia_query": "Mogao Caves Digital Exhibition Center Dunhuang",
-      "image_url": null,
-      "image_license": null,
-      "sources": [
-        "https://www.dha.ac.cn",
-        "https://www.mgk.org.cn",
-        "https://zh.wikipedia.org/wiki/%E8%8E%AB%E9%AB%98%E7%AA%9F"
-      ],
-      "model_preset": "typology-modern-pavilion",
       "is_replica_landmark": false
     },
     {
@@ -21299,60 +21359,6 @@
       "sources": [
         "https://www.chinamuseum.org.cn",
         "https://www.cnr.cn"
-      ],
-      "model_preset": "typology-modern-pavilion",
-      "is_replica_landmark": false
-    },
-    {
-      "id": "sn-shaanxi-history-museum",
-      "name_zh": "陕西历史博物馆",
-      "name_original": null,
-      "name_en": "Shaanxi History Museum",
-      "region": "shaanxi",
-      "province": "陕西省",
-      "macro_region": "西北",
-      "district": "西安市雁塔区",
-      "sub_region": null,
-      "grade": "国家一级",
-      "category": "历史考古",
-      "operator": "陕西省文物局",
-      "founded_year": 1991,
-      "status": "开放中",
-      "address": "陕西省西安市雁塔区小寨东路91号",
-      "coordinates": {
-        "lat": 34.22505,
-        "lng": 108.95063
-      },
-      "opening_hours": "周二至周日 09:00-17:30（16:30停止入馆）；周一闭馆（法定节假日除外，旺季或延长开放）",
-      "admission": "基本陈列免费（须实名预约）；唐代壁画珍品馆等专题展另行购票",
-      "official_url": "https://www.sxhm.com",
-      "architect": "张锦秋",
-      "building_style": "仿唐风现代馆舍建筑，采用“中央殿堂、四隅崇楼”对称布局，总建筑面积约55,600平方米",
-      "summary": "陕西历史博物馆于1991年6月20日建成开放，是中国第一座大型现代化国家级博物馆，素有“古都明珠、华夏宝库”之誉。馆藏覆盖自蓝田人至明清各个历史时期，集中展现周秦汉唐核心文明与丝绸之路交流。",
-      "highlights": [
-        {
-          "name": "周秦汉唐基本陈列系统呈现陕西古代文明脉络",
-          "description": ""
-        },
-        {
-          "name": "唐代壁画珍品馆收藏高等级唐墓壁画原件",
-          "description": ""
-        },
-        {
-          "name": "张锦秋主持设计的仿唐“中央殿堂、四隅崇楼”建筑",
-          "description": ""
-        },
-        {
-          "name": "大唐遗宝（何家村窖藏）等国宝级金银器与文物",
-          "description": ""
-        }
-      ],
-      "wikimedia_query": "Shaanxi History Museum Xi'an",
-      "image_url": "/assets/images/cn_33.jpg",
-      "image_license": "CC BY-SA 4.0",
-      "sources": [
-        "https://www.sxhm.com",
-        "https://zh.wikipedia.org/wiki/%E9%99%95%E8%A5%BF%E5%8E%86%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A6%86"
       ],
       "model_preset": "typology-modern-pavilion",
       "is_replica_landmark": false

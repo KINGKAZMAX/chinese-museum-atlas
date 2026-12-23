@@ -229,7 +229,7 @@ export const STORY_CHAPTERS: StoryChapter[] = [
         id: 'ch1-a',
         label: '先核验古图上的建馆年代、藏品目录与文献出处',
         archetype: '考据派',
-        response: '林修远颔首：「好眼力。考据是一切复刻的骨血，三百五十七座真实馆舍的年表与来源已为您展开。」',
+        response: '林修远颔首：「好眼力。考据是一切复刻的骨血，全中国九百零六座真实馆舍的年表与来源已为您展开。」',
       },
       {
         id: 'ch1-b',

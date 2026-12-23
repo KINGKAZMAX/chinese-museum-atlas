@@ -52,13 +52,25 @@ REGION_TO_PROVINCE = {
     "hong_kong": "香港特别行政区", "macau": "澳门特别行政区", "taiwan": "台湾省",
 }
 
-# 22 bespoke real-world 3D architectural replicas (8 Mainland + 5 HK + 3 MO + 6 TW)
+# 28 bespoke real-world 3D architectural replicas (14 Mainland + 5 HK + 3 MO + 6 TW)
 def detect_landmark(rec):
     name_zh = (rec.get("name_zh") or "").strip()
     name_en = (rec.get("name_en") or "").lower()
     region = rec.get("region", "")
     prov = rec.get("province", "")
 
+    if prov == "陕西省" and name_zh in ("陕西历史博物馆",):
+        return "cn-shaanxi-history"
+    if prov == "河南省" and "殷墟博物馆" in name_zh:
+        return "cn-yinxu-new"
+    if prov == "河南省" and name_zh in ("河南博物院",):
+        return "cn-henan-museum"
+    if prov == "湖北省" and name_zh in ("湖北省博物馆",):
+        return "cn-hubei-museum"
+    if prov == "浙江省" and name_zh in ("良渚博物院",):
+        return "cn-liangzhu-museum"
+    if prov == "甘肃省" and ("敦煌研究院" in name_zh or "莫高窟" in name_zh):
+        return "cn-mogao-9floor"
     if prov == "北京市" and (name_zh in ("故宫博物院", "北京故宫博物院", "故宫博物院（紫禁城）") or name_zh == "故宫"):
         return "cn-forbidden-city"
     if prov == "北京市" and name_zh in ("中国国家博物馆",):
@@ -262,6 +274,8 @@ def main():
             elif "亚洲大学" in nz and "亚洲大学" in tgt:
                 score = 105
             elif "台南市美术馆2馆" in nz and "台南市美术馆2馆" in tgt:
+                score = 105
+            elif "莫高窟" in nz and "莫高窟" in tgt:
                 score = 105
             elif "国立台湾博物馆" == nz[:7] and "铜牛" not in tgt and "国立台湾博物馆" in tgt:
                 score = 95

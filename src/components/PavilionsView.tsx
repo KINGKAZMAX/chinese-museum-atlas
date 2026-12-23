@@ -5,6 +5,7 @@ import { ModelViewer3D } from './ModelViewer3D';
 import { ModelRenderStyle } from '../three/MuseumModels';
 import { ARTIFACT_CATALOG, ArtifactPreset } from '../three/ArtifactModels';
 import { resolveAssetUrl } from '../utils/assetUrl';
+import { atlasAudio } from '../utils/audio';
 
 interface PavilionsViewProps {
   museums: MuseumRecord[];
@@ -41,6 +42,60 @@ const LANDMARK_ITEMS: LandmarkCard[] = [
     architect: '张开济等 / 2011 改扩建',
     note: '雄踞天安门广场东侧，宏大对称方柱廊柱与深挑檐口藏尽后母戊鼎与中华文明通史。',
     matchKeywords: ['国家博物馆'],
+  },
+  {
+    preset: 'cn-shaanxi-history',
+    title: '陕西历史博物馆',
+    subtitle: 'Shaanxi History Museum',
+    region: 'shaanxi',
+    architect: '张锦秋（1991）',
+    note: '「中央殿堂、四隅崇楼」唐风组群，灰瓦白墙与四座角楼凝结周秦汉唐气象。',
+    matchKeywords: ['陕西历史博物馆'],
+  },
+  {
+    preset: 'cn-henan-museum',
+    title: '河南博物院',
+    subtitle: 'Henan Museum',
+    region: 'henan',
+    architect: '齐康（1998）',
+    note: '以黄土花岗岩覆斗金字塔加冠青铜方斗与「黄河之水」采光带，象征中原天地之中。',
+    matchKeywords: ['河南博物院'],
+  },
+  {
+    preset: 'cn-yinxu-new',
+    title: '殷墟博物馆新馆',
+    subtitle: 'Yinxu Museum (New Hall)',
+    region: 'henan',
+    architect: '崔愷团队（2024）',
+    note: '取形青铜重器「鼎立大地」，下沉镜像水池与「大邑商」甲骨文铭文横额静穆磅礴。',
+    matchKeywords: ['殷墟博物馆'],
+  },
+  {
+    preset: 'cn-hubei-museum',
+    title: '湖北省博物馆',
+    subtitle: 'Hubei Provincial Museum',
+    region: 'hubei',
+    architect: '楚文化高台重檐 / 南主馆（2021）',
+    note: '双级倾斜楚式高台托起深蓝灰琉璃瓦大挑檐，呼应曾侯乙编钟与越王勾践剑。',
+    matchKeywords: ['湖北省博物馆'],
+  },
+  {
+    preset: 'cn-liangzhu-museum',
+    title: '良渚博物院',
+    subtitle: 'Liangzhu Museum',
+    region: 'zhejiang',
+    architect: '戴卫·奇普菲尔德（2008）',
+    note: '四条伊朗黄洞石长条浮于湿地水景，将五千年良渚玉器安放于静谧自然光影之中。',
+    matchKeywords: ['良渚博物院'],
+  },
+  {
+    preset: 'cn-mogao-9floor',
+    title: '敦煌莫高窟九层楼',
+    subtitle: 'Mogao Caves Nine-Story Pavilion',
+    region: 'gansu',
+    architect: '唐代开凿 / 近代木构重修',
+    note: '依酒泉系砂砾岩断崖而建的九层红柱飞檐木阁，护佑内殿三十五米弥勒大佛。',
+    matchKeywords: ['敦煌研究院', '莫高窟'],
   },
   {
     preset: 'cn-shanghai-museum',
@@ -386,6 +441,7 @@ export const PavilionsView: React.FC<PavilionsViewProps> = ({
                 className={`stage-btn ${style === 'engraving' ? 'active' : ''}`}
                 onClick={() => {
                   setStyle('engraving');
+                  atlasAudio.playBianzhong(261.63, 'sui', 0.08);
                   onStyleToggle?.('engraving', tab === 'buildings' ? activeLandmark.title : activeArtifactMeta.name);
                 }}
               >
@@ -395,6 +451,7 @@ export const PavilionsView: React.FC<PavilionsViewProps> = ({
                 className={`stage-btn ${style === 'material' ? 'active' : ''}`}
                 onClick={() => {
                   setStyle('material');
+                  atlasAudio.playBianzhong(261.63, 'gu', 0.08);
                   onStyleToggle?.('material', tab === 'buildings' ? activeLandmark.title : activeArtifactMeta.name);
                 }}
               >

@@ -13,6 +13,7 @@ import {
   setLocalPenName,
 } from '../utils/api';
 import { resolveAssetUrl } from '../utils/assetUrl';
+import { atlasAudio } from '../utils/audio';
 
 interface CoCreateViewProps {
   museums: MuseumRecord[];
@@ -105,6 +106,7 @@ export const CoCreateView: React.FC<CoCreateViewProps> = ({ museums, onProgressU
     const ctx = canvasRef.current.getContext('2d');
     if (!ctx) return;
     const pt = getPos(e);
+    const speed = Math.hypot(pt.x - lastPtRef.current.x, pt.y - lastPtRef.current.y) * 0.08;
     ctx.strokeStyle = brushColor;
     ctx.lineWidth = brushSize;
     ctx.lineCap = 'round';
@@ -113,6 +115,7 @@ export const CoCreateView: React.FC<CoCreateViewProps> = ({ museums, onProgressU
     ctx.moveTo(lastPtRef.current.x, lastPtRef.current.y);
     ctx.lineTo(pt.x, pt.y);
     ctx.stroke();
+    atlasAudio.playBrushStroke(pt.y / canvasRef.current.height, speed);
     lastPtRef.current = pt;
   };
 
@@ -141,6 +144,7 @@ export const CoCreateView: React.FC<CoCreateViewProps> = ({ museums, onProgressU
     ctx.fillText(text.slice(0, 2), x + 24, y + 16);
     ctx.fillText(text.slice(2, 4) || '之印', x + 24, y + 34);
     ctx.restore();
+    atlasAudio.playSealStamp();
   };
 
   const stampMuseumPhoto = (museum: MuseumRecord) => {
@@ -201,6 +205,7 @@ export const CoCreateView: React.FC<CoCreateViewProps> = ({ museums, onProgressU
         image_data: dataUrl,
       });
       if (res?.tile) {
+        atlasAudio.playSealStamp();
         setScrollTiles((prev) => [...prev, res.tile]);
         setTitle('');
         setCaption('');
@@ -220,6 +225,7 @@ export const CoCreateView: React.FC<CoCreateViewProps> = ({ museums, onProgressU
         image_data: dataUrl,
       });
       if (res?.creation) {
+        atlasAudio.playSealStamp();
         setCreations((prev) => [res.creation, ...prev]);
         setTitle('');
         setCaption('');
