@@ -1,0 +1,3428 @@
+{
+  "region": "china_southwest",
+  "title": "中国西南地区博物馆及文博展馆名录（2026年12月核实版）",
+  "updated_at": "2026-12-23",
+  "total_count": 97,
+  "notes": "本名录系统涵盖重庆、四川、贵州、云南、西藏五省（市、自治区）的全部国家一级博物馆核心馆（重庆7家、四川16家、贵州5家、云南4家、西藏1家）、重要国家二级/三级博物馆、古蜀文明/石刻/少数民族/抗战纪念/三线建设/自然科技/美术设计专题馆，以及2024–2026年新晋一级馆与新开重磅场馆（如眉山江口沉银博物馆、重庆旁观者设计博物馆）。未通过检索直接核实的字段（如部分经纬度、独立官网或建筑师）统一填 null，不作任何编造。",
+  "key_updates_2024_2026": [
+    "2024年5月第五批国家一级博物馆名单公布：重庆新增聂荣臻元帅陈列馆、杨闇公杨尚昆旧居陈列馆；四川新增四川大学博物馆、眉山三苏祠博物馆、泸州市博物馆、宜宾市博物院；贵州新增贵州省地质博物馆。",
+    "2024年重庆中国三峡博物馆完成《壮丽三峡》等核心展厅整体改陈焕新。",
+    "2025年底前重庆两江新区新开民办跨学科设计馆“旁观者设计博物馆”，汇聚平田晃久、青山周平等建筑师参与设计。",
+    "四川省眉山市彭山区“江口沉银博物馆”（法国雅克·费尔叶建筑事务所设计）于2025年12月31日竣工落成，2026年3月8日开启线上限额免费预约参观，2026年4月14日起转为正式收费模式（标准成人票60元）。",
+    "重庆巴渝民俗博物馆在第五批全国博物馆定级评估中获评国家二级博物馆；西藏博物馆新馆（2022年开放）、三星堆博物馆新馆（2023年开放）、四川大学博物馆新馆（2023年开放）持续稳定运营。"
+  ],
+  "summary_stats": {
+    "by_province": {
+      "重庆市": 20,
+      "四川省": 32,
+      "贵州省": 15,
+      "云南省": 18,
+      "西藏自治区": 12
+    },
+    "by_region": {
+      "chongqing": 20,
+      "sichuan": 32,
+      "guizhou": 15,
+      "yunnan": 18,
+      "tibet": 12
+    },
+    "by_grade": {
+      "国家一级博物馆": 33,
+      "全国重点文物保护单位": 5,
+      "未定级/未标注": 48,
+      "国家工业遗产保护利用示范馆": 1,
+      "省级美术馆": 2,
+      "国家二级博物馆": 5,
+      "国家三级博物馆": 1,
+      "世界文化遗产": 2
+    },
+    "by_category": {
+      "历史考古": 33,
+      "自然科技": 11,
+      "革命纪念": 13,
+      "文化民俗": 22,
+      "特色专题": 8,
+      "海事交通": 2,
+      "艺术美术": 5,
+      "大学馆藏": 3
+    },
+    "by_status": {
+      "开放中": 97
+    },
+    "with_coordinates": 17,
+    "with_official_url": 45
+  },
+  "museums": [
+    {
+      "id": "cq-three-gorges-museum",
+      "name_zh": "重庆中国三峡博物馆",
+      "name_en": "Chongqing China Three Gorges Museum",
+      "region": "chongqing",
+      "province": "重庆市",
+      "macro_region": "西南",
+      "district": "渝中区",
+      "grade": "国家一级博物馆",
+      "category": "历史考古",
+      "operator": "重庆市文化和旅游发展委员会",
+      "founded_year": 1951,
+      "status": "开放中",
+      "address": "重庆市渝中区人民路236号",
+      "coordinates": {
+        "lat": 29.5622,
+        "lng": 106.5499
+      },
+      "opening_hours": "周二至周日 09:00-17:00（16:30停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费开放（需提前在官方平台实名预约）",
+      "official_url": "https://www.3gmuseum.cn",
+      "architect": "清华大学建筑设计研究院",
+      "building_style": "弧线形蓝色玻璃幕墙象征“水”、砂岩外墙象征“山”，与重庆市人民大礼堂及人民广场形成“三位一体”格局",
+      "summary": "重庆中国三峡博物馆（重庆博物馆）前身为1951年成立的西南博物院，现馆于人民路236号建成开放，是国家一级博物馆。2024年完成《壮丽三峡》等核心展厅改陈焕新，是展示巴渝文化、三峡文明与抗战大后方历史的龙头综合馆。",
+      "highlights": [
+        {
+          "name": "《壮丽三峡》基本陈列",
+          "description": "2024年完成改陈焕新，系统展现三峡自然地质、历史人文与淹没区文物抢救保护成果。"
+        },
+        {
+          "name": "巴渝文化与抗战大后方展陈",
+          "description": "呈现先秦巴国至近现代重庆城市变迁与陪都历史记忆。"
+        },
+        {
+          "name": "城市中轴“三位一体”建筑空间",
+          "description": "与人民大礼堂、人民广场隔轴相对，立面融合三峡大坝弧线与山城砂岩肌理。"
+        }
+      ],
+      "wikimedia_query": "Three Gorges Museum Chongqing",
+      "sources": [
+        "https://www.3gmuseum.cn",
+        "https://www.chinamuseum.org.cn",
+        "https://www.mct.gov.cn"
+      ]
+    },
+    {
+      "id": "cq-natural-history-museum",
+      "name_zh": "重庆自然博物馆",
+      "name_en": "Chongqing Museum of Natural History",
+      "region": "chongqing",
+      "province": "重庆市",
+      "macro_region": "西南",
+      "district": "北碚区",
+      "grade": "国家一级博物馆",
+      "category": "自然科技",
+      "operator": "重庆市文化和旅游发展委员会",
+      "founded_year": 1930,
+      "status": "开放中",
+      "address": "重庆市北碚区金华路398号",
+      "coordinates": {
+        "lat": 29.8078,
+        "lng": 106.4042
+      },
+      "opening_hours": "周二至周日 09:00-17:00（16:30停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费开放（需提前在网上预约）",
+      "official_url": "https://www.cmnh.org.cn",
+      "architect": "王兴田（日兴设计 NIKKO）",
+      "building_style": "以重庆市树黄桷树“根包石”地貌意象为灵感，建筑体块交错融入缙云山麓自然景观",
+      "summary": "重庆自然博物馆前身为1930年创办的中国西部科学院，位于北碚缙云山麓的新馆于2015年正式建成开馆，系国家一级博物馆，以西南地区古生物化石、恐龙骨骼与自然生态标本收藏见长。",
+      "highlights": [
+        {
+          "name": "“根包石”黄桷树意象新馆",
+          "description": "由王兴田团队主持设计，体现“馆园结合、融入自然”的山水建筑理念。"
+        },
+        {
+          "name": "西南古生物与恐龙化石展厅",
+          "description": "展示巴蜀盆地古脊椎动物演化、矿产与生物多样性标本体系。"
+        }
+      ],
+      "wikimedia_query": "Chongqing Natural History Museum",
+      "sources": [
+        "https://www.cmnh.org.cn",
+        "https://www.chinamuseum.org.cn",
+        "https://www.i-nko.com"
+      ]
+    },
+    {
+      "id": "cq-hongyan-museum",
+      "name_zh": "重庆红岩革命历史博物馆",
+      "name_en": "Chongqing Hongyan Revolutionary History Museum",
+      "region": "chongqing",
+      "province": "重庆市",
+      "macro_region": "西南",
+      "district": "渝中区",
+      "grade": "国家一级博物馆",
+      "category": "革命纪念",
+      "operator": "重庆红岩革命历史文化中心",
+      "founded_year": 1958,
+      "status": "开放中",
+      "address": "重庆市渝中区红岩村52号",
+      "coordinates": null,
+      "opening_hours": "每日 09:00-17:00（具体分馆闭馆日以官方公告为准）",
+      "admission": "免费开放（需凭有效身份证件预约）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "主馆采用大面积红色花岗石干挂立面，呈下大上小倾斜状，寓意如磐石般的“红岩精神”",
+      "summary": "重庆红岩革命历史博物馆核心前身红岩革命纪念馆于1958年建成开放，2007年整合挂牌成立现馆，系国家一级博物馆。统管红岩村、歌乐山革命纪念馆、周公馆、桂园等多处近现代革命遗址。",
+      "highlights": [
+        {
+          "name": "红岩村与抗战时期统一战线遗址群",
+          "description": "涵盖八路军驻重庆办事处旧址、周公馆、桂园等珍贵革命文物建筑。"
+        },
+        {
+          "name": "歌乐山革命纪念馆板块",
+          "description": "保存并展示渣滓洞、白公馆等相关历史遗存与专题陈列。"
+        }
+      ],
+      "wikimedia_query": "Hongyan Revolutionary Memorial Hall Chongqing",
+      "sources": [
+        "https://www.chinamuseum.org.cn",
+        "https://www.cqkz.gov.cn",
+        "https://www.people.com.cn"
+      ]
+    },
+    {
+      "id": "cq-dazu-rock-carvings-museum",
+      "name_zh": "大足石刻博物馆",
+      "name_en": "Dazu Rock Carvings Museum",
+      "region": "chongqing",
+      "province": "重庆市",
+      "macro_region": "西南",
+      "district": "大足区",
+      "grade": "国家一级博物馆",
+      "category": "历史考古",
+      "operator": "大足石刻研究院",
+      "founded_year": 2015,
+      "status": "开放中",
+      "address": "重庆市大足区宝顶镇香山街2号",
+      "coordinates": {
+        "lat": 29.7039,
+        "lng": 105.7128
+      },
+      "opening_hours": "周二至周日 09:00-17:00；周一闭馆（节假日以景区公告为准）",
+      "admission": "博物馆本体免费开放；大足石刻宝顶山等景区实行收费门票制",
+      "official_url": "https://www.dzskyjy.cn",
+      "architect": null,
+      "building_style": "建筑结合石窟艺术的厚重感与现代展陈空间，与宝顶山世界文化遗产环境协调",
+      "summary": "大足石刻博物馆于2015年6月开馆、同年10月全面对外开放，系国家一级博物馆及石窟寺遗址类专题博物馆，收藏展示大足“五山”等石窟寺遗存及历代可移动造像文物。",
+      "highlights": [
+        {
+          "name": "世界文化遗产石窟艺术专题展",
+          "description": "系统阐释唐宋以来大足“五山”摩崖造像的题材、技艺与保护修复成果。"
+        },
+        {
+          "name": "宝顶山毗邻展陈动线",
+          "description": "与野外不可移动石窟群互为补充，深化儒释道融合艺术解读。"
+        }
+      ],
+      "wikimedia_query": "Dazu Rock Carvings Museum",
+      "sources": [
+        "https://www.dzskyjy.cn",
+        "https://www.ncha.gov.cn",
+        "https://www.chinamuseum.org.cn"
+      ]
+    },
+    {
+      "id": "cq-three-gorges-migration-museum",
+      "name_zh": "重庆三峡移民纪念馆（重庆市万州区博物馆）",
+      "name_en": "Chongqing Three Gorges Migration Memorial Hall",
+      "region": "chongqing",
+      "province": "重庆市",
+      "macro_region": "西南",
+      "district": "万州区",
+      "grade": "国家一级博物馆",
+      "category": "文化民俗",
+      "operator": "重庆市万州区文化和旅游发展委员会",
+      "founded_year": 1984,
+      "status": "开放中",
+      "address": "重庆市万州区滨江大道中段",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:00-17:00（16:30停止入馆）；周一闭馆",
+      "admission": "免费开放",
+      "official_url": null,
+      "architect": "崔愷（中国建筑设计研究院）",
+      "building_style": "以“岩石”与“崖壁”为建筑意象，依长江滨江地带而建，厚重雕塑感融入三峡地域景观",
+      "summary": "前身为1984年成立的万县地区博物馆，新馆于2016年建成、2018年正式开馆，系国家一级博物馆，是全国唯一为纪念三峡百万大移民而兴建的专题性纪念馆。",
+      "highlights": [
+        {
+          "name": "崔愷设计的崖壁岩石建筑",
+          "description": "以峡江岩石折面呼应长江沿岸地貌，成为万州滨江文化地标。"
+        },
+        {
+          "name": "三峡移民历程与万州历史陈列",
+          "description": "全面记录百万移民搬迁历史及淹没区出土珍贵文物。"
+        }
+      ],
+      "wikimedia_query": "Chongqing Three Gorges Migration Memorial Hall Wanzhou",
+      "sources": [
+        "https://www.chinamuseum.org.cn"
+      ]
+    },
+    {
+      "id": "cq-nie-rongzhen-memorial",
+      "name_zh": "聂荣臻元帅陈列馆",
+      "name_en": "Marshal Nie Rongzhen Memorial Hall",
+      "region": "chongqing",
+      "province": "重庆市",
+      "macro_region": "西南",
+      "district": "江津区",
+      "grade": "国家一级博物馆",
+      "category": "革命纪念",
+      "operator": "重庆市江津区文化和旅游发展委员会",
+      "founded_year": 1999,
+      "status": "开放中",
+      "address": "重庆市江津区鼎山大道（几江街道）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:00-16:30；周一闭馆（法定节假日除外）",
+      "admission": "免费开放（2008年起实行免费参观）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "依山而建，采取“碑馆合一”构思，正中36米高碑体形似待发射火箭，碑基为半掩覆土空间",
+      "summary": "聂荣臻元帅陈列馆于1999年竣工，2024年5月入选第五批国家一级博物馆，为全国爱国主义教育示范基地，系统展现聂荣臻元帅革命生涯与中国国防科技事业历程。",
+      "highlights": [
+        {
+          "name": "“碑馆合一”火箭意向主建筑",
+          "description": "高36米的纪念碑体隐喻新中国航天与国防科技功勋。"
+        },
+        {
+          "name": "第五批新晋国家一级博物馆",
+          "description": "2024年定级评估新晋一级，馆藏文献、实物与历史影像丰富。"
+        }
+      ],
+      "wikimedia_query": "Marshal Nie Rongzhen Memorial Hall Jiangjin",
+      "sources": [
+        "https://www.chinamuseum.org.cn"
+      ]
+    },
+    {
+      "id": "cq-yang-brothers-memorial",
+      "name_zh": "杨闇公杨尚昆旧居陈列馆",
+      "name_en": "Former Residence Memorial of Yang Angong and Yang Shangkun",
+      "region": "chongqing",
+      "province": "重庆市",
+      "macro_region": "西南",
+      "district": "潼南区",
+      "grade": "国家一级博物馆",
+      "category": "革命纪念",
+      "operator": "重庆市潼南区文化和旅游发展委员会",
+      "founded_year": 1992,
+      "status": "开放中",
+      "address": "重庆市潼南区双江镇（杨闇公烈士陵园内）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:00-17:00；周一例行闭馆维护",
+      "admission": "免费开放",
+      "official_url": null,
+      "architect": null,
+      "building_style": "依托建于清同治六年（1868年）的川东民居穿斗式悬山顶小青瓦建筑群改扩建",
+      "summary": "杨闇公杨尚昆旧居陈列馆成立于1992年，2024年5月入选第五批国家一级博物馆，依托全国重点文物保护单位旧居建筑，纪念早期无产阶级革命家杨闇公与国家前主席杨尚昆。",
+      "highlights": [
+        {
+          "name": "清代川东民居旧居建筑群",
+          "description": "始建于1868年，保留穿斗式木构与小青瓦院落形制。"
+        },
+        {
+          "name": "第五批新晋国家一级博物馆",
+          "description": "2024年晋升一级，与杨闇公烈士陵园构成红色纪念集群。"
+        }
+      ],
+      "wikimedia_query": "Yang Angong Yang Shangkun Former Residence Tongnan",
+      "sources": [
+        "https://www.chinamuseum.org.cn",
+        "https://www.people.com.cn"
+      ]
+    },
+    {
+      "id": "cq-baiheliang-underwater-museum",
+      "name_zh": "重庆白鹤梁水下博物馆",
+      "name_en": "Chongqing Baiheliang Underwater Museum",
+      "region": "chongqing",
+      "province": "重庆市",
+      "macro_region": "西南",
+      "district": "涪陵区",
+      "grade": "全国重点文物保护单位",
+      "category": "历史考古",
+      "operator": "重庆中国三峡博物馆",
+      "founded_year": 2009,
+      "status": "开放中",
+      "address": "重庆市涪陵区白鹤梁大道二段185号",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:00-17:00（16:30停止售票及入馆）；周一闭馆（汛期水下参观区视水位开放）",
+      "admission": "成人票50元；学生与60-65周岁老人半价25元；65周岁以上等免票（需官方公众号实名预约）",
+      "official_url": "https://www.3gmuseum.cn",
+      "architect": "葛修润（中国科学院院士，保护工程“无压容器”总设计师）",
+      "building_style": "水下“无压容器”透明观察廊道与岸上现代陈列大厅相结合，深入长江水下原址保护石刻",
+      "summary": "重庆白鹤梁水下博物馆于2009年5月18日正式开馆，是世界首座水下遗址类博物馆。采用葛修润院士提出的“无压容器”原址保护方案，完整保存唐代以来记录长江枯水水位的古代水文题刻。",
+      "highlights": [
+        {
+          "name": "世界首座水下遗址博物馆",
+          "description": "通过水下观察廊道近距离观赏三峡蓄水后的水下题刻原貌。"
+        },
+        {
+          "name": "“无压容器”原址保护工程",
+          "description": "由葛修润院士主持设计，开创大型水下文物原位保护先例。"
+        }
+      ],
+      "wikimedia_query": "Baiheliang Underwater Museum Fuling",
+      "sources": [
+        "https://www.3gmuseum.cn"
+      ]
+    },
+    {
+      "id": "cq-huguang-guild-hall",
+      "name_zh": "重庆湖广会馆",
+      "name_en": "Chongqing Huguang Guild Hall",
+      "region": "chongqing",
+      "province": "重庆市",
+      "macro_region": "西南",
+      "district": "渝中区",
+      "grade": "全国重点文物保护单位",
+      "category": "文化民俗",
+      "operator": null,
+      "founded_year": 2005,
+      "status": "开放中",
+      "address": "重庆市渝中区长滨路芭蕉园1号",
+      "coordinates": null,
+      "opening_hours": "每日 09:00-18:00（17:00停止售票入馆）；馆内移民博物馆可能周一例行闭馆",
+      "admission": "成人票32元；6-18岁未成年人、全日制学生及60-64周岁老人16元；65周岁以上等免票",
+      "official_url": null,
+      "architect": null,
+      "building_style": "清代古会馆建筑群，依山就势以黄色高墙、重檐戏台与雕刻梁枋围合多进庭院",
+      "summary": "重庆湖广会馆始建于清代乾隆年间，2003至2005年底实施整体保护性修复后重新开放，现为中国现存规模最大、保存最完好的古会馆建筑群，并设有“湖广填四川”移民博物馆。",
+      "highlights": [
+        {
+          "name": "“湖广填四川”移民博物馆",
+          "description": "详实呈现明末清初大规模移民入川渝的历史脉络与民俗融合。"
+        },
+        {
+          "name": "清代古会馆建筑群落",
+          "description": "含禹王宫、齐安公所、广东公所等黄墙飞檐戏台院落，紧邻东水门老城。"
+        }
+      ],
+      "wikimedia_query": "Huguang Guild Hall Chongqing",
+      "sources": [
+        "https://www.cqu.edu.cn"
+      ]
+    },
+    {
+      "id": "cq-jianchuan-museum",
+      "name_zh": "重庆建川博物馆",
+      "name_en": "Chongqing Jianchuan Museum",
+      "region": "chongqing",
+      "province": "重庆市",
+      "macro_region": "西南",
+      "district": "九龙坡区",
+      "grade": null,
+      "category": "特色专题",
+      "operator": "建川博物馆（非国有）",
+      "founded_year": 2018,
+      "status": "开放中",
+      "address": "重庆市九龙坡区谢家湾街道付家沟1号",
+      "coordinates": null,
+      "opening_hours": "每日 09:00-17:30（16:00停止售票，17:00停止入馆）",
+      "admission": "聚落门票50元；优待票30元；与重庆建川海疆博物馆（166舰）联票约70元；65周岁以上与未成年人等免票",
+      "official_url": "https://www.jc-museum.cn",
+      "architect": null,
+      "building_style": "利用原抗战兵器工业旧址防空洞群活化改造而成的地下洞穴式博物馆聚落",
+      "summary": "重庆建川博物馆于2018年正式开馆，依托鹅公岩大桥下原抗战兵器工业旧址防空洞群建设而成，是集抗战兵工、民间历史与城市记忆于一体的特色非国有博物馆聚落。",
+      "highlights": [
+        {
+          "name": "抗战兵工防空洞群展厅",
+          "description": "利用既有山体防空洞打造沉浸式兵工与陪都历史展示空间。"
+        },
+        {
+          "name": "多主题专题分馆集群",
+          "description": "涵盖兵工署第一工厂旧址等历史主题展陈，与海疆博物馆联动。"
+        }
+      ],
+      "wikimedia_query": "Chongqing Jianchuan Museum",
+      "sources": [
+        "https://www.jc-museum.cn"
+      ]
+    },
+    {
+      "id": "cq-jianchuan-maritime-museum",
+      "name_zh": "重庆建川海疆博物馆（166舰陈列馆）",
+      "name_en": "Chongqing Jianchuan Maritime Museum (Destroyer 166)",
+      "region": "chongqing",
+      "province": "重庆市",
+      "macro_region": "西南",
+      "district": "九龙坡区",
+      "grade": null,
+      "category": "海事交通",
+      "operator": "建川博物馆（非国有）",
+      "founded_year": 2021,
+      "status": "开放中",
+      "address": "重庆市九龙坡区建设码头（近重庆建川博物馆）",
+      "coordinates": null,
+      "opening_hours": "每日 09:00-17:30（参考建川聚落运营时段，以现场公示为准）",
+      "admission": "单独购票或与重庆建川博物馆购联票（两馆联票约70元）",
+      "official_url": "https://www.jc-museum.cn",
+      "architect": null,
+      "building_style": "以退役051型驱逐舰“珠海舰”（舷号166）实舰为核心水上浮动陈列载体",
+      "summary": "2020年8月退役的166舰（珠海舰）移交重庆建川博物馆后，于2021年6月27日作为重庆建川海疆博物馆暨166舰陈列馆正式对公众开放，系西南内陆罕见的大型实舰海防国防教育展馆。",
+      "highlights": [
+        {
+          "name": "退役166舰（珠海舰）实舰登舰参观",
+          "description": "保留舰艇外观、舱室与武器平台，直观了解人民海军装备发展史。"
+        }
+      ],
+      "wikimedia_query": "Chinese destroyer Zhuhai 166 Chongqing",
+      "sources": [
+        "https://www.jc-museum.cn"
+      ]
+    },
+    {
+      "id": "cq-war-resistance-sites-museum",
+      "name_zh": "重庆抗战遗址博物馆",
+      "name_en": "Chongqing War of Resistance Sites Museum",
+      "region": "chongqing",
+      "province": "重庆市",
+      "macro_region": "西南",
+      "district": "南岸区",
+      "grade": null,
+      "category": "革命纪念",
+      "operator": null,
+      "founded_year": 2005,
+      "status": "开放中",
+      "address": "重庆市南岸区南山植物园路1号",
+      "coordinates": null,
+      "opening_hours": "常规约 09:00-17:00（具体以景区实时公告为准）",
+      "admission": "需购票参观（以现场及官方平台公示为准）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "完整保留云岫楼、松厅等15处抗战时期及近现代中西合璧历史风貌建筑群",
+      "summary": "重庆抗战遗址博物馆位于南山风景区黄山核心区，于2005年建成开放，依托保存完好的15处抗战文物建筑群，展示重庆作为战时陪都与世界反法西斯战争远东指挥中心的历史。",
+      "highlights": [
+        {
+          "name": "黄山抗战旧址群15处文物建筑",
+          "description": "含云岫楼、松厅等代表性建筑，呈现近现代中西合璧山林别墅格局。"
+        }
+      ],
+      "wikimedia_query": "Chongqing War of Resistance Sites Museum",
+      "sources": [
+        "https://www.cqtzb.gov.cn"
+      ]
+    },
+    {
+      "id": "cq-industrial-museum",
+      "name_zh": "重庆工业博物馆",
+      "name_en": "Chongqing Industrial Museum",
+      "region": "chongqing",
+      "province": "重庆市",
+      "macro_region": "西南",
+      "district": "大渡口区",
+      "grade": "国家工业遗产保护利用示范馆",
+      "category": "特色专题",
+      "operator": null,
+      "founded_year": 2019,
+      "status": "开放中",
+      "address": "重庆市大渡口区义渡路999号",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:00-17:00（16:30停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费开放（现行免预约直接安检入园）",
+      "official_url": "http://www.2019cqim.com/",
+      "architect": "WallaceLiu 建筑设计事务所（刘宇扬等）",
+      "building_style": "保留原重钢型钢厂老厂房混凝土排架与钢铁骨架，嵌入轻钢框架与悬浮金属展厅箱体",
+      "summary": "重庆工业博物馆依托原重钢型钢厂部分工业遗址改造建设，于2019年9月28日建成开馆，系展示重庆近代开埠工业、抗战西迁工业与三线建设工业遗产的核心主题馆。",
+      "highlights": [
+        {
+          "name": "重钢老厂房适应性改造",
+          "description": "WallaceLiu 建筑事务所设计，在历史钢结构框架内植入现代悬浮箱体。"
+        },
+        {
+          "name": "重庆近现代工业遗产与大型设备陈列",
+          "description": "系统呈现从开埠、抗战搬迁到当代重工业演进的百年历程。"
+        }
+      ],
+      "wikimedia_query": "Chongqing Industrial Museum Dadukou",
+      "sources": [
+        "http://www.2019cqim.com/",
+        "https://www.archdaily.com",
+        "https://www.people.com.cn"
+      ]
+    },
+    {
+      "id": "cq-science-technology-museum",
+      "name_zh": "重庆科技馆",
+      "name_en": "Chongqing Science and Technology Museum",
+      "region": "chongqing",
+      "province": "重庆市",
+      "macro_region": "西南",
+      "district": "两江新区",
+      "grade": null,
+      "category": "自然科技",
+      "operator": "重庆市科学技术协会",
+      "founded_year": 2009,
+      "status": "开放中",
+      "address": "重庆市两江新区江北城文星门街7号",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:30-17:00（16:30停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费不免票（需通过官方微信公众号实名预约）",
+      "official_url": "http://www.cqkjg.cn/",
+      "architect": null,
+      "building_style": "采用石材（隐喻“山”）与大面积玻璃幕墙（隐喻“水”）交织的弓形结构，彰显山水之城特征",
+      "summary": "重庆科技馆位于江北嘴中央商务区紧邻重庆大剧院，于2009年9月正式开馆，是面向西南地区公众与青少年的大型综合性现代科普场馆。",
+      "highlights": [
+        {
+          "name": "江北嘴山水弓形建筑",
+          "description": "石材与玻璃幕墙交织矗立两江交汇畔，与大剧院共同构成城市天际线。"
+        },
+        {
+          "name": "常设科普互动展厅",
+          "description": "涵盖生活科技、防灾科技、交通科技与国防科技等多元互动板块。"
+        }
+      ],
+      "wikimedia_query": "Chongqing Science and Technology Museum",
+      "sources": [
+        "http://www.cqkjg.cn/",
+        "https://www.cqast.cn"
+      ]
+    },
+    {
+      "id": "cq-art-museum",
+      "name_zh": "重庆美术馆",
+      "name_en": "Chongqing Art Museum",
+      "region": "chongqing",
+      "province": "重庆市",
+      "macro_region": "西南",
+      "district": "渝中区",
+      "grade": "省级美术馆",
+      "category": "艺术美术",
+      "operator": null,
+      "founded_year": 2013,
+      "status": "开放中",
+      "address": "重庆市渝中区解放碑街道临江路1号（国泰艺术中心5-7层）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 10:00-18:00（17:30停止入场）；周一闭馆（法定节假日除外）",
+      "admission": "免费开放（常设展通常无需预约，特展依公告而定）",
+      "official_url": "https://www.cqartmuseum.cn/",
+      "architect": "崔愷（中国建筑设计研究院）",
+      "building_style": "标志性红黑交错钢构件外立面，灵感源自巴渝传统斗拱及汉代“题凑”工法，远望如“城市篝火”",
+      "summary": "重庆美术馆于2013年10月正式开馆，坐落于解放碑商圈由中国工程院院士崔愷主持设计的国泰艺术中心5至7层，是展示川渝及国内外现当代美术创作的核心艺术机构。",
+      "highlights": [
+        {
+          "name": "国泰艺术中心“城市篝火”建筑",
+          "description": "红黑题凑式悬挑结构已成为重庆解放碑最具辨识度的文化地标。"
+        },
+        {
+          "name": "常设免费现当代艺术展览",
+          "description": "持续呈现西南画派、版画及当代雕塑与影像艺术特展。"
+        }
+      ],
+      "wikimedia_query": "Guotai Arts Center Chongqing Art Museum",
+      "sources": [
+        "https://www.cqartmuseum.cn/"
+      ]
+    },
+    {
+      "id": "cq-bayu-folk-museum",
+      "name_zh": "巴渝民俗博物馆",
+      "name_en": "Bayu Folk Museum",
+      "region": "chongqing",
+      "province": "重庆市",
+      "macro_region": "西南",
+      "district": "渝北区",
+      "grade": "国家二级博物馆",
+      "category": "文化民俗",
+      "operator": "重庆市渝北区文化和旅游发展委员会",
+      "founded_year": 1997,
+      "status": "开放中",
+      "address": "重庆市渝北区碧津公园内",
+      "coordinates": null,
+      "opening_hours": "常规为周二至周日白天开放，周一闭馆（以馆方公告为准）",
+      "admission": "免费开放",
+      "official_url": null,
+      "architect": null,
+      "building_style": "依托碧津公园园林格局修建，融合川东巴渝传统民居风貌",
+      "summary": "巴渝民俗博物馆于1997年建成对外开放，在第五批全国博物馆定级评估中晋升为国家二级博物馆。下设民俗馆与古床馆，以巴渝传统人生礼仪与清代满金雕花木作闻名。",
+      "highlights": [
+        {
+          "name": "清代六柱五檐满金雕花大床",
+          "description": "被誉为“天下第一床”，工艺繁复精湛，系馆藏镇馆之宝。"
+        },
+        {
+          "name": "满金雕花家神龛",
+          "description": "有“中国第一龛”之称，集中体现巴渝民间木雕与贴金绝艺。"
+        }
+      ],
+      "wikimedia_query": "Bayu Folk Museum Chongqing",
+      "sources": [
+        "https://www.people.com.cn",
+        "https://www.chinanews.com.cn"
+      ]
+    },
+    {
+      "id": "cq-diaoyucheng-museum",
+      "name_zh": "钓鱼城古战场遗址博物馆",
+      "name_en": "Diaoyucheng Ancient Battlefield Museum",
+      "region": "chongqing",
+      "province": "重庆市",
+      "macro_region": "西南",
+      "district": "合川区",
+      "grade": "国家三级博物馆",
+      "category": "历史考古",
+      "operator": null,
+      "founded_year": null,
+      "status": "开放中",
+      "address": "重庆市合川区钓鱼城景区内",
+      "coordinates": null,
+      "opening_hours": "参照钓鱼城景区日常开放时段（具体以现场公示为准）",
+      "admission": "依托钓鱼城景区管理（具体门票政策以景区公示为准）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "依托护国寺、忠义祠等宋元山城遗址既有历史建筑改建与布局",
+      "summary": "钓鱼城古战场遗址博物馆系国家三级博物馆，坐落于中国保存最完好的古战场遗址——合川钓鱼城内，展示南宋抗蒙“钓鱼城之战”及近年来考古发掘出土的宋元时期青铜、铁、瓷器文物。",
+      "highlights": [
+        {
+          "name": "宋元古战场大遗址与出土文物",
+          "description": "展现“上帝折鞭”历史转折点与重庆市文物考古研究院修复的宋元标本。"
+        }
+      ],
+      "wikimedia_query": "Diaoyucheng Fortress Hechuan Chongqing",
+      "sources": [
+        "https://www.cqkaogu.cn"
+      ]
+    },
+    {
+      "id": "cq-luo-zhongli-art-museum",
+      "name_zh": "四川美术学院美术馆（罗中立美术馆）",
+      "name_en": "Sichuan Fine Arts Institute Art Museum (Luo Zhongli Art Museum)",
+      "region": "chongqing",
+      "province": "重庆市",
+      "macro_region": "西南",
+      "district": "沙坪坝区",
+      "grade": null,
+      "category": "大学馆藏",
+      "operator": "四川美术学院",
+      "founded_year": null,
+      "status": "开放中",
+      "address": "重庆市沙坪坝区虎溪大学城南路56号",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:30-17:00（16:30停止入馆）；周一闭馆",
+      "admission": "免费开放（需提前在“四川美术学院美术馆”微信小程序实名预约）",
+      "official_url": null,
+      "architect": "罗中立、郝大鹏等",
+      "building_style": "彩色碎瓷砖拼贴巨幅壁画外立面，色彩浓烈斑斓，被称为极具视觉冲击力的高校艺术堡垒",
+      "summary": "罗中立美术馆坐落于四川美术学院虎溪校区，由罗中立、郝大鹏等主持设计，以废旧彩色瓷砖拼贴的巨幅立面成为重庆极具标志性的网红高校美术馆与当代艺术展演平台。",
+      "highlights": [
+        {
+          "name": "碎瓷砖拼贴彩色巨幅立面",
+          "description": "将四川美院创作美学延伸至建筑外墙，体现鲜明西南乡土与当代艺术特征。"
+        }
+      ],
+      "wikimedia_query": "Luo Zhongli Art Museum Chongqing",
+      "sources": [
+        "https://www.bendibao.com"
+      ]
+    },
+    {
+      "id": "cq-planning-exhibition-gallery",
+      "name_zh": "重庆规划展览馆",
+      "name_en": "Chongqing Planning Exhibition Gallery",
+      "region": "chongqing",
+      "province": "重庆市",
+      "macro_region": "西南",
+      "district": "南岸区",
+      "grade": null,
+      "category": "特色专题",
+      "operator": null,
+      "founded_year": null,
+      "status": "开放中",
+      "address": "重庆市南岸区南滨路131号",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:00-17:00（16:30停止入馆）；周一闭馆",
+      "admission": "免费开放（一般可凭有效身份证件直接验证入馆）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "由既有工业与车库空间更新改造而成，整体呈现奋发向上的“起”字意向",
+      "summary": "重庆规划展览馆新馆位于南滨路朝天门大桥下方、紧邻弹子石老街，通过城市更新手法改造工业及车库空间，全景呈现重庆山水城市格局与国土空间规划愿景。",
+      "highlights": [
+        {
+          "name": "南滨路城市更新改造空间",
+          "description": "以“起”字立面造型面向两江交汇处，与渝中半岛隔江对望。"
+        }
+      ],
+      "wikimedia_query": "Chongqing Planning Exhibition Gallery",
+      "sources": [
+        "https://www.bendibao.com"
+      ]
+    },
+    {
+      "id": "cq-watch-design-museum",
+      "name_zh": "旁观者设计博物馆",
+      "name_en": "Watch Design Museum Chongqing",
+      "region": "chongqing",
+      "province": "重庆市",
+      "macro_region": "西南",
+      "district": "两江新区",
+      "grade": null,
+      "category": "艺术美术",
+      "operator": "民办设计博物馆",
+      "founded_year": 2025,
+      "status": "开放中",
+      "address": "重庆市两江新区平和路中瑞产业园",
+      "coordinates": null,
+      "opening_hours": "参考常规博物馆时间（周二至周日 09:00-17:00，周一闭馆，以馆方最新公告为准）",
+      "admission": "具体常设展与特展票务政策以官方公布为准",
+      "official_url": null,
+      "architect": "冯焕辉主持，徐敏聪战略教练，平田晃久、青山周平等中外建筑师共同参与",
+      "building_style": "约3500平方米跨学科当代设计展陈空间，汇聚多位国内外先锋建筑师联合共创",
+      "summary": "旁观者设计博物馆位于两江新区中瑞产业园，于2025年底前开馆，是重庆近年涌现的新型跨学科民办综合性设计博物馆，汇聚平田晃久、青山周平等海内外建筑师共同打造。",
+      "highlights": [
+        {
+          "name": "2025年重庆新晋设计博物馆",
+          "description": "聚焦跨学科工业设计、建筑美学与当代生活器物展陈。"
+        }
+      ],
+      "wikimedia_query": "Watch Design Museum Chongqing",
+      "sources": [
+        "https://www.news.cn",
+        "https://www.chinanews.com.cn"
+      ]
+    },
+    {
+      "id": "sc-sichuan-museum",
+      "name_zh": "四川博物院",
+      "name_en": "Sichuan Museum",
+      "region": "sichuan",
+      "province": "四川省",
+      "macro_region": "西南",
+      "district": "成都市青羊区",
+      "grade": "国家一级博物馆",
+      "category": "历史考古",
+      "operator": "四川省文物局",
+      "founded_year": 1941,
+      "status": "开放中",
+      "address": "四川省成都市青羊区浣花南路251号",
+      "coordinates": {
+        "lat": 30.663,
+        "lng": 104.0291
+      },
+      "opening_hours": "周二至周日 09:00-18:30（18:00停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费开放（实行实名制预约参观）",
+      "official_url": "https://www.scmuseum.cn",
+      "architect": "郑国英",
+      "building_style": "现代典雅汉风院落体量，融合巴蜀文化元素与浣花溪畔园林生态",
+      "summary": "四川博物院始建于1941年（原名川西博物馆），2009年浣花溪新馆落成并更名为四川博物院，系西南地区极具影响力的国家一级综合省级博物馆。",
+      "highlights": [
+        {
+          "name": "巴蜀青铜器与汉代画像砖",
+          "description": "系统收藏并展示古蜀与秦汉时期四川盆地核心历史遗珍。"
+        },
+        {
+          "name": "张大千书画馆与藏传佛教文物",
+          "description": "汇集近现代书画精品及特色西南民族艺术珍藏。"
+        }
+      ],
+      "wikimedia_query": "Sichuan Museum Chengdu",
+      "sources": [
+        "https://www.scmuseum.cn",
+        "https://www.chinamuseum.org.cn"
+      ]
+    },
+    {
+      "id": "sc-sanxingdui-museum",
+      "name_zh": "广汉三星堆博物馆",
+      "name_en": "Sanxingdui Museum",
+      "region": "sichuan",
+      "province": "四川省",
+      "macro_region": "西南",
+      "district": "德阳市广汉市",
+      "grade": "国家一级博物馆",
+      "category": "历史考古",
+      "operator": "三星堆遗址管理委员会",
+      "founded_year": 1997,
+      "status": "开放中",
+      "address": "四川省德阳市广汉市瞻圣村三组（鸭子河南岸）",
+      "coordinates": {
+        "lat": 31.003,
+        "lng": 104.218
+      },
+      "opening_hours": "陈列馆 08:30-18:00（17:00停止检票）；修复馆 09:00-18:00；除夕闭馆，节假日与寒暑假常延时至20:00",
+      "admission": "普通票72元；本科及以下学生优惠票36元；需官方渠道提前实名预约",
+      "official_url": "https://www.sxd.cn/",
+      "architect": "刘艺（中国建筑西南设计研究院有限公司）",
+      "building_style": "新馆以“堆列三星、古蜀之眼”为意象，斜向覆土青铜色调建筑群呼应三星堆遗址土堆地貌与一、二号老馆",
+      "summary": "广汉三星堆博物馆为首批国家一级博物馆，2023年全新落成的新馆（陈列馆）由中国建筑西南设计研究院刘艺团队设计，集中展示三星堆遗址最新祭祀坑考古出土的古蜀青铜、黄金与玉石重器。",
+      "highlights": [
+        {
+          "name": "“古蜀之眼”三星堆博物馆新馆",
+          "description": "与鸭子河及遗址土堆呼应，设有巨型青铜主题展厅与开放式文物保护修复馆。"
+        },
+        {
+          "name": "古蜀祭祀坑青铜神树与面具群",
+          "description": "呈现高度发达且独树一帜的古蜀青铜文明与中华文明多元一体格局。"
+        }
+      ],
+      "wikimedia_query": "Sanxingdui Museum New Building Guanghan",
+      "sources": [
+        "https://www.sxd.cn/",
+        "https://www.chinamuseum.org.cn",
+        "https://www.gooood.cn"
+      ]
+    },
+    {
+      "id": "sc-jinsha-site-museum",
+      "name_zh": "成都金沙遗址博物馆",
+      "name_en": "Jinsha Site Museum",
+      "region": "sichuan",
+      "province": "四川省",
+      "macro_region": "西南",
+      "district": "成都市青羊区",
+      "grade": "国家一级博物馆",
+      "category": "历史考古",
+      "operator": "成都市文物局",
+      "founded_year": 2007,
+      "status": "开放中",
+      "address": "四川省成都市青羊区金沙遗址路2号",
+      "coordinates": {
+        "lat": 30.6836,
+        "lng": 104.0112
+      },
+      "opening_hours": "周二至周日 09:00-18:00（17:00停止入馆）；周一闭馆（法定节假日及1、2、7、8月除外）",
+      "admission": "全价票70元；6-18岁未成年人及本科以下学生半价35元；60周岁以上老人及现役军人等免票",
+      "official_url": "https://www.jinshasitemuseum.com",
+      "architect": null,
+      "building_style": "覆土斜坡与大跨度钢结构相结合的遗迹馆与现代陈列馆，营造生态考古遗址公园景观",
+      "summary": "金沙遗址于2001年被发现，博物馆于2007年4月16日正式对外开放，系国家一级博物馆，原址保护并系统展示距今约3000年的古蜀都邑祭祀区遗迹及太阳神鸟金饰等珍宝。",
+      "highlights": [
+        {
+          "name": "太阳神鸟金饰",
+          "description": "金沙遗址镇馆之宝，被确定为中国文化遗产标志核心图案。"
+        },
+        {
+          "name": "原址保护遗迹馆",
+          "description": "大跨度钢构空间罩护古蜀祭祀活动现场与层叠象牙遗存。"
+        }
+      ],
+      "wikimedia_query": "Jinsha Site Museum Chengdu",
+      "sources": [
+        "https://www.jinshasitemuseum.com",
+        "https://www.chengdu.gov.cn"
+      ]
+    },
+    {
+      "id": "sc-chengdu-museum",
+      "name_zh": "成都博物馆",
+      "name_en": "Chengdu Museum",
+      "region": "sichuan",
+      "province": "四川省",
+      "macro_region": "西南",
+      "district": "成都市青羊区",
+      "grade": "国家一级博物馆",
+      "category": "历史考古",
+      "operator": "成都市文化广电旅游局",
+      "founded_year": 1958,
+      "status": "开放中",
+      "address": "四川省成都市青羊区小河街1号（天府广场西侧）",
+      "coordinates": {
+        "lat": 30.658,
+        "lng": 104.061
+      },
+      "opening_hours": "周二至周四、周日 09:00-17:00（16:30停入）；周五、周六 09:00-20:30（20:00停入）；周一闭馆（法定节假日除外）",
+      "admission": "免费开放（需通过官方小程序或官网提前实名预约）",
+      "official_url": "https://www.cdmuseum.com/",
+      "architect": "萨瑟兰-赫西建筑事务所（Sutherland Hussey Harris）联合北京市建筑设计研究院",
+      "building_style": "由南北两栋铜网格与玻璃幕墙体块组成，形似向天府广场展开的“城市灯笼”与雕塑盒子",
+      "summary": "成都博物馆前身为1958年成立的成都市博物馆，2016年位于天府广场西侧的新馆建成开放，系国家一级博物馆（加挂成都中国皮影博物馆牌子），全面展示成都四千余年城址不变的城市文明。",
+      "highlights": [
+        {
+          "name": "《花重锦官城》成都历史文化陈列",
+          "description": "纵贯先秦古蜀至近现代，展现天府之国都城演变史。"
+        },
+        {
+          "name": "中国皮影与木偶艺术专馆",
+          "description": "收藏丰富皮影木偶精品，展现非遗光影魅力。"
+        }
+      ],
+      "wikimedia_query": "Chengdu Museum Tianfu Square",
+      "sources": [
+        "https://www.cdmuseum.com/",
+        "https://www.chinamuseum.org.cn"
+      ]
+    },
+    {
+      "id": "sc-wuhou-shrine-museum",
+      "name_zh": "成都武侯祠博物馆",
+      "name_en": "Wuhou Shrine Museum",
+      "region": "sichuan",
+      "province": "四川省",
+      "macro_region": "西南",
+      "district": "成都市武侯区",
+      "grade": "国家一级博物馆",
+      "category": "历史考古",
+      "operator": "成都市文化广电旅游局",
+      "founded_year": 1984,
+      "status": "开放中",
+      "address": "四川省成都市武侯区武侯祠大街231号",
+      "coordinates": {
+        "lat": 30.6483,
+        "lng": 104.047
+      },
+      "opening_hours": "文物区 09:00-18:00（17:00停入）；西区园林区 09:00-21:00/22:00",
+      "admission": "全价票50元；6-18岁未成年人及本科以下学生半价25元；需官方渠道提前实名预约",
+      "official_url": "https://www.wuhouci.net.cn",
+      "architect": null,
+      "building_style": "传统川西祠庙与红墙夹道古典园林建筑群，现存格局主要奠定于清康熙年间重修",
+      "summary": "武侯祠肇始于公元223年修建刘备惠陵之时，1984年正式成立成都武侯祠博物馆，系首批国家一级博物馆，是中国唯一君臣合祀祠庙及最具影响力的三国遗迹博物馆。",
+      "highlights": [
+        {
+          "name": "全国唯一君臣合祀祠庙",
+          "description": "涵盖汉昭烈庙、武侯祠、惠陵与三国文臣武将廊塑像。"
+        },
+        {
+          "name": "红墙竹影古典园林",
+          "description": "毗邻锦里古街，是成都极具代表性的历史文化地标。"
+        }
+      ],
+      "wikimedia_query": "Wuhou Shrine Chengdu",
+      "sources": [
+        "https://www.wuhouci.net.cn",
+        "https://www.cdwuhouci.cn",
+        "https://www.chinamuseum.org.cn"
+      ]
+    },
+    {
+      "id": "sc-du-fu-thatched-cottage",
+      "name_zh": "成都杜甫草堂博物馆",
+      "name_en": "Du Fu Thatched Cottage Museum",
+      "region": "sichuan",
+      "province": "四川省",
+      "macro_region": "西南",
+      "district": "成都市青羊区",
+      "grade": "国家一级博物馆",
+      "category": "文化民俗",
+      "operator": "成都市文化广电旅游局",
+      "founded_year": 1955,
+      "status": "开放中",
+      "address": "四川省成都市青羊区青华路37号",
+      "coordinates": {
+        "lat": 30.6619,
+        "lng": 104.0261
+      },
+      "opening_hours": "常规 09:00-18:00（17:00停止售票/入馆）；法定节假日与暑期常延时至18:30",
+      "admission": "全价票50元；学生与未成年人半价25元；60周岁以上老人及6岁以下儿童等免票",
+      "official_url": null,
+      "architect": null,
+      "building_style": "传统穿斗式木结构川西民居与祠庙园林风格，格局承袭明清，含1997年重建的茅屋景区",
+      "summary": "杜甫草堂始建于唐代公元759年，1955年设立杜甫纪念馆、1985年更名为成都杜甫草堂博物馆，系首批国家一级博物馆，为唐代伟大诗人杜甫流寓成都故居遗址。",
+      "highlights": [
+        {
+          "name": "杜甫故居茅屋与诗史堂",
+          "description": "完整保留明清祠宇中轴及富有川西乡野诗意的茅屋园林景区。"
+        },
+        {
+          "name": "历代杜诗版本与文献收藏",
+          "description": "系统展示杜甫生平创作及中国诗歌文化传播影响。"
+        }
+      ],
+      "wikimedia_query": "Du Fu Thatched Cottage Chengdu",
+      "sources": [
+        "https://www.chinamuseum.org.cn"
+      ]
+    },
+    {
+      "id": "sc-sichuan-university-museum",
+      "name_zh": "四川大学博物馆（新馆）",
+      "name_en": "Sichuan University Museum",
+      "region": "sichuan",
+      "province": "四川省",
+      "macro_region": "西南",
+      "district": "成都市武侯区",
+      "grade": "国家一级博物馆",
+      "category": "大学馆藏",
+      "operator": "四川大学",
+      "founded_year": 1914,
+      "status": "开放中",
+      "address": "四川省成都市武侯区望江路19号（四川大学望江校区东门旁）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:00-17:00（16:30停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "全价票30元；半价票15元；60周岁以上、川大师生校友等免票（需官方小程序预约）",
+      "official_url": "https://sum.scu.edu.cn",
+      "architect": "中国建筑西南设计研究院有限公司（CSWADI）",
+      "building_style": "顺应校园斜向网格与历史轴线，融合玻璃幕墙与现代坡屋顶/歇山顶，无缝衔接原人文馆与自然馆老建筑",
+      "summary": "四川大学博物馆是中国西南地区历史最悠久的博物馆（前身溯至1914年华西协合大学古物博物馆）。2023年全面落成开放新馆群，并于2024年5月入选第五批国家一级博物馆。",
+      "highlights": [
+        {
+          "name": "新旧融合的锦江畔大学博物馆群",
+          "description": "由中建西南院设计，串联原人文馆、自然馆并向城市锦江沿岸开放。"
+        },
+        {
+          "name": "西南考古、民族与自然综合馆藏",
+          "description": "2024年晋升国家一级博物馆，堪称中国高校博物馆标杆。"
+        }
+      ],
+      "wikimedia_query": "Sichuan University Museum Chengdu",
+      "sources": [
+        "https://sum.scu.edu.cn",
+        "https://www.chinamuseum.org.cn",
+        "https://www.people.com.cn"
+      ]
+    },
+    {
+      "id": "sc-zigong-dinosaur-museum",
+      "name_zh": "自贡恐龙博物馆",
+      "name_en": "Zigong Dinosaur Museum",
+      "region": "sichuan",
+      "province": "四川省",
+      "macro_region": "西南",
+      "district": "自贡市大安区",
+      "grade": "国家一级博物馆",
+      "category": "自然科技",
+      "operator": "自贡市文化广播电视和旅游局",
+      "founded_year": 1987,
+      "status": "开放中",
+      "address": "四川省自贡市大安区大山铺镇恐龙大道268号",
+      "coordinates": null,
+      "opening_hours": "每日 08:30-17:30（16:45停止售票，17:00停止入园）",
+      "admission": "成人票约42元（儿童、老人、军人等享半票或免票）",
+      "official_url": "http://www.zdm.cn",
+      "architect": "成都市建筑设计院等相关团队",
+      "building_style": "独特穹顶覆覆于大山铺恐龙化石群遗址大厅之上，被评为“20世纪中国精品建筑”之一",
+      "summary": "自贡恐龙博物馆建于世界闻名的大山铺恐龙化石群遗址上，于1987年开馆，系首批国家一级博物馆及世界三大恐龙遗址博物馆之一。",
+      "highlights": [
+        {
+          "name": "大山铺恐龙化石原地埋藏遗址厅",
+          "description": "直接在大规模中侏罗世恐龙骨骼化石发掘面之上设馆保护与展示。"
+        },
+        {
+          "name": "侏罗纪恐龙骨骼化石群",
+          "description": "馆藏丰富且保存完整，奠定自贡“恐龙之乡”世界声誉。"
+        }
+      ],
+      "wikimedia_query": "Zigong Dinosaur Museum",
+      "sources": [
+        "http://www.zdm.cn",
+        "https://www.chinamuseum.org.cn"
+      ]
+    },
+    {
+      "id": "sc-zigong-salt-museum",
+      "name_zh": "自贡市盐业历史博物馆",
+      "name_en": "Zigong Salt History Museum",
+      "region": "sichuan",
+      "province": "四川省",
+      "macro_region": "西南",
+      "district": "自贡市自流井区",
+      "grade": "国家一级博物馆",
+      "category": "特色专题",
+      "operator": "自贡市文化广播电视和旅游局",
+      "founded_year": 1959,
+      "status": "开放中",
+      "address": "四川省自贡市自流井区解放路173号",
+      "coordinates": null,
+      "opening_hours": "每日 08:30-17:30（17:00停止入园）",
+      "admission": "参考成人票约30-45元（具体以现场及官方公示为准）",
+      "official_url": "http://www.zgshm.cn",
+      "architect": null,
+      "building_style": "馆址设于清乾隆元年（1736年）陕西盐商兴建的全国重点文物保护单位“西秦会馆”古建筑群内",
+      "summary": "自贡市盐业历史博物馆成立于1959年，系国家一级博物馆，依托精美的清代西秦会馆建筑群，系统保存并展示中国古代井盐钻凿技艺与盐业发展史。",
+      "highlights": [
+        {
+          "name": "西秦会馆清代古建筑群",
+          "description": "融合明清宫廷与民间营造技艺，木雕、石雕、彩绘极其繁复精美。"
+        },
+        {
+          "name": "中国古代井盐科技史陈列",
+          "description": "展现自流井深钻凿井技术与盐都千年商业文化。"
+        }
+      ],
+      "wikimedia_query": "Zigong Salt History Museum Xiqin Guild Hall",
+      "sources": [
+        "http://www.zgshm.cn",
+        "https://www.chinamuseum.org.cn"
+      ]
+    },
+    {
+      "id": "sc-jianchuan-museum-cluster",
+      "name_zh": "四川省建川博物馆（建川博物馆聚落）",
+      "name_en": "Jianchuan Museum Cluster",
+      "region": "sichuan",
+      "province": "四川省",
+      "macro_region": "西南",
+      "district": "成都市大邑县",
+      "grade": "国家一级博物馆",
+      "category": "特色专题",
+      "operator": "建川博物馆（非国有）",
+      "founded_year": 2005,
+      "status": "开放中",
+      "address": "四川省成都市大邑县安仁镇迎宾路",
+      "coordinates": null,
+      "opening_hours": "每日 09:00-17:30（16:30停止售票，17:00停止入馆）",
+      "admission": "通票约100元（淡季或活动期约60元）；单馆票约20-30元",
+      "official_url": "https://www.jc-museum.cn",
+      "architect": "彭一刚等多位建筑师与设计机构联袂设计",
+      "building_style": "园区由数十座风格各异的现当代独立建筑单体构成，涵盖红砖、清水混凝土与雕塑几何造型",
+      "summary": "建川博物馆聚落坐落于“中国博物馆小镇”安仁古镇，2005年开放，系中国极具规模的非国有国家一级博物馆集群，下设抗战、民俗、红色年代与地震记忆等数十座主题馆。",
+      "highlights": [
+        {
+          "name": "大师联袂设计的博物馆建筑群",
+          "description": "如彭一刚设计的正面战场馆等数十座造型鲜明的单体展馆。"
+        },
+        {
+          "name": "四大系列数十座专题展馆",
+          "description": "系统收藏抗战文物、5·12汶川地震实物记忆及百年民俗文献。"
+        }
+      ],
+      "wikimedia_query": "Jianchuan Museum Cluster Anren",
+      "sources": [
+        "https://www.jc-museum.cn",
+        "https://www.chinamuseum.org.cn",
+        "https://www.cctv.com"
+      ]
+    },
+    {
+      "id": "sc-deng-xiaoping-memorial",
+      "name_zh": "邓小平故居陈列馆",
+      "name_en": "Deng Xiaoping's Former Residence Exhibition Hall",
+      "region": "sichuan",
+      "province": "四川省",
+      "macro_region": "西南",
+      "district": "广安市广安区",
+      "grade": "国家一级博物馆",
+      "category": "革命纪念",
+      "operator": "邓小平故里管理局",
+      "founded_year": 2004,
+      "status": "开放中",
+      "address": "四川省广安市广安区协兴镇牌坊村（邓小平故里景区内）",
+      "coordinates": null,
+      "opening_hours": "每日 08:30-17:30（17:00停止入园，以景区当日公示为准）",
+      "admission": "免费开放（需在“邓小平故里”官方公众号提前实名预约）",
+      "official_url": "http://www.dxpgl.cn",
+      "architect": null,
+      "building_style": "融合川东北民居坡顶轮廓与现代简洁纪念性体量，隐于苍翠竹林之间",
+      "summary": "邓小平故居陈列馆位于广安邓小平故里景区内，系首批国家一级博物馆，紧邻邓小平同志青少年时期生活过的老宅，全面记录其革命生涯与改革开放历史进程。",
+      "highlights": [
+        {
+          "name": "川东北园林掩映的纪念展馆",
+          "description": "建筑形体谦逊质朴，与周边翠竹水塘生态景观浑然一体。"
+        },
+        {
+          "name": "邓小平生平与改革开放主题陈列",
+          "description": "系统展出大量手稿、图片与实物文献。"
+        }
+      ],
+      "wikimedia_query": "Deng Xiaoping Former Residence Guangan",
+      "sources": [
+        "http://www.dxpgl.cn",
+        "https://www.chinamuseum.org.cn"
+      ]
+    },
+    {
+      "id": "sc-wenchuan-earthquake-memorial",
+      "name_zh": "5·12汶川特大地震纪念馆",
+      "name_en": "5.12 Wenchuan Earthquake Memorial Museum",
+      "region": "sichuan",
+      "province": "四川省",
+      "macro_region": "西南",
+      "district": "绵阳市北川羌族自治县",
+      "grade": "国家一级博物馆",
+      "category": "革命纪念",
+      "operator": null,
+      "founded_year": 2013,
+      "status": "开放中",
+      "address": "四川省绵阳市北川羌族自治县曲山镇（任家坪）纪念馆南街",
+      "coordinates": null,
+      "opening_hours": "旺季(5-10月) 09:00-17:30；淡季(11-4月) 09:00-16:30（16:00停止入场）",
+      "admission": "免费开放（需实名预约或凭有效身份证件安检入馆）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "覆土下沉式纪念建筑与裂缝意象廊道，与北川老县城地震遗址区遥相呼应",
+      "summary": "5·12汶川特大地震纪念馆位于北川县曲山镇任家坪，于2020年入选第四批国家一级博物馆，是完整记录2008年汶川特大地震灾害、抢险救援与灾后重建历程的国家级纪念馆。",
+      "highlights": [
+        {
+          "name": "北川遗址与纪念馆联动空间",
+          "description": "庄重沉思的建筑氛围完整保存自然灾害历史记忆与防灾科普教育功能。"
+        }
+      ],
+      "wikimedia_query": "Wenchuan Earthquake Memorial Museum Beichuan",
+      "sources": [
+        "https://www.chinamuseum.org.cn"
+      ]
+    },
+    {
+      "id": "sc-zhu-de-memorial",
+      "name_zh": "朱德同志故居纪念馆",
+      "name_en": "Zhu De Former Residence Memorial Hall",
+      "region": "sichuan",
+      "province": "四川省",
+      "macro_region": "西南",
+      "district": "南充市仪陇县",
+      "grade": "国家一级博物馆",
+      "category": "革命纪念",
+      "operator": "朱德故居管理局",
+      "founded_year": 1982,
+      "status": "开放中",
+      "address": "四川省南充市仪陇县马鞍镇琳琅村（朱德故里景区）",
+      "coordinates": null,
+      "opening_hours": "5-9月 08:30-17:30（17:00停入）；10-4月 09:00-17:00（16:30停入）；周一闭馆（节假日除外）",
+      "admission": "免费开放（国家5A级景区内，建议提前预约或凭有效证件换票）",
+      "official_url": "https://www.zhudeguli.com/",
+      "architect": null,
+      "building_style": "依托川北丘陵山水及传统木构民居氛围布局的纪念馆群",
+      "summary": "朱德同志故居纪念馆位于南充仪陇朱德故里国家5A级景区内，于2020年入选第四批国家一级博物馆，系统展示朱德同志生平业绩与川北革命历史。",
+      "highlights": [
+        {
+          "name": "朱德故居与琳琅山景区",
+          "description": "自然生态与红色遗迹结合，详实呈现开国元勋革命历程。"
+        }
+      ],
+      "wikimedia_query": "Zhu De Former Residence Yilong",
+      "sources": [
+        "https://www.zhudeguli.com/",
+        "https://www.chinamuseum.org.cn"
+      ]
+    },
+    {
+      "id": "sc-sansu-shrine-museum",
+      "name_zh": "眉山三苏祠博物馆",
+      "name_en": "Sansu Shrine Museum",
+      "region": "sichuan",
+      "province": "四川省",
+      "macro_region": "西南",
+      "district": "眉山市东坡区",
+      "grade": "国家一级博物馆",
+      "category": "文化民俗",
+      "operator": null,
+      "founded_year": 1984,
+      "status": "开放中",
+      "address": "四川省眉山市东坡区纱縠行南段72号",
+      "coordinates": null,
+      "opening_hours": "每日 09:00-18:00（17:30停止售票及入园）",
+      "admission": "全价票40元（老人、军人、未成年人等按政策享免票或半价优惠）",
+      "official_url": "https://www.sscbwg.cn",
+      "architect": null,
+      "building_style": "现存主体重建于清康熙四年（1665年），呈现“三分水，两分竹，祠在水中央”的传统西蜀古典园林格局",
+      "summary": "三苏祠为北宋大文豪苏洵、苏轼、苏辙父子故居改建的祠庙园林，2024年5月入选第五批国家一级博物馆，近年来完成展陈与古建环境大幅提升，是东坡文化核心展示与研究地。",
+      "highlights": [
+        {
+          "name": "“祠在水中央”西蜀古典园林",
+          "description": "古木清池掩映清代厅堂，营造浓郁宋代文人书香意境。"
+        },
+        {
+          "name": "第五批新晋国家一级博物馆",
+          "description": "全面阐释三苏家风家教及苏轼文学书画与治政成就。"
+        }
+      ],
+      "wikimedia_query": "Sansu Temple Meishan",
+      "sources": [
+        "https://www.sscbwg.cn",
+        "https://www.chinamuseum.org.cn",
+        "https://www.scio.gov.cn"
+      ]
+    },
+    {
+      "id": "sc-luzhou-museum",
+      "name_zh": "泸州市博物馆",
+      "name_en": "Luzhou Museum",
+      "region": "sichuan",
+      "province": "四川省",
+      "macro_region": "西南",
+      "district": "泸州市江阳区",
+      "grade": "国家一级博物馆",
+      "category": "历史考古",
+      "operator": null,
+      "founded_year": 1984,
+      "status": "开放中",
+      "address": "四川省泸州市江阳区龙透关路151号",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:00-17:00（16:30停止入馆）；周一闭馆",
+      "admission": "免费开放（凭有效身份证件入馆）",
+      "official_url": "http://www.luzhoumuseum.com/",
+      "architect": null,
+      "building_style": "现代地方综合馆建筑，融合川南酒城与长江上游地域文化特质",
+      "summary": "泸州市博物馆正式成立于1984年10月（前身为1950年筹建的川南区博物馆），2024年5月入选第五批国家一级博物馆，是展现川南历史文物、宋元石刻与长江上游商贸文化的地方代表馆。",
+      "highlights": [
+        {
+          "name": "第五批新晋国家一级博物馆",
+          "description": "馆藏汉代画像石棺、宋代石刻及地方历代陶瓷书画精品丰富。"
+        }
+      ],
+      "wikimedia_query": "Luzhou Museum Sichuan",
+      "sources": [
+        "http://www.luzhoumuseum.com/",
+        "https://www.chinamuseum.org.cn"
+      ]
+    },
+    {
+      "id": "sc-yibin-museum",
+      "name_zh": "宜宾市博物院",
+      "name_en": "Yibin Museum",
+      "region": "sichuan",
+      "province": "四川省",
+      "macro_region": "西南",
+      "district": "宜宾市翠屏区",
+      "grade": "国家一级博物馆",
+      "category": "历史考古",
+      "operator": null,
+      "founded_year": 2021,
+      "status": "开放中",
+      "address": "四川省宜宾市翠屏区沙坪街道长翠路与新楼路交叉口附近（三江新区竹文化公园旁）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:00-17:00（16:30停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费开放（现已实行免预约刷身份证直接入馆）",
+      "official_url": "https://www.ybbwy.com/",
+      "architect": null,
+      "building_style": "坐落于三江新区竹文化公园旁的现代化综合展馆，硬件与展陈体系全新升级",
+      "summary": "宜宾市博物院新馆于2021年试运营、2022年全面开馆，2024年5月入选第五批国家一级博物馆，聚焦“万里长江第一城”的古僰文化、汉代崖墓、茶酒文化与近现代抗战文化。",
+      "highlights": [
+        {
+          "name": "三江新区现代化新馆",
+          "description": "展陈面积与数字化体验显著提升，实行免预约便利入馆政策。"
+        },
+        {
+          "name": "第五批新晋国家一级博物馆",
+          "description": "以酒都宜宾与长江上游多民族交融史为核心叙事。"
+        }
+      ],
+      "wikimedia_query": "Yibin Museum Sichuan",
+      "sources": [
+        "https://www.ybbwy.com/",
+        "https://www.chinamuseum.org.cn"
+      ]
+    },
+    {
+      "id": "sc-yongling-museum",
+      "name_zh": "成都永陵博物馆",
+      "name_en": "Chengdu Yongling Museum",
+      "region": "sichuan",
+      "province": "四川省",
+      "macro_region": "西南",
+      "district": "成都市金牛区",
+      "grade": null,
+      "category": "历史考古",
+      "operator": "成都市文化广电旅游局",
+      "founded_year": 1978,
+      "status": "开放中",
+      "address": "四川省成都市金牛区永陵路10号",
+      "coordinates": null,
+      "opening_hours": "文物保护区与综合馆 08:30-18:00（17:30停入）；园林保护区 06:30-22:00",
+      "admission": "文物保护区（王建墓地宫）20元；综合馆免费开放（凭有效身份证件安检进入）",
+      "official_url": null,
+      "architect": "周庠（前蜀文士，原陵寝主持营建者）",
+      "building_style": "建于公元918年的地上皇陵封土与石券墓室地宫，配合现代综合陈列馆与古典园林",
+      "summary": "成都永陵是唐末五代前蜀开国皇帝王建陵墓，1942年科学发掘，1978年设文管所、1990年成立王建墓博物馆、1998年更名为成都永陵博物馆，是中国罕见的地上皇陵遗址博物馆。",
+      "highlights": [
+        {
+          "name": "罕见五代地上皇陵与棺床石刻",
+          "description": "地宫结构独特，石刻二十四伎乐等浮雕极具唐末五代音乐史价值。"
+        }
+      ],
+      "wikimedia_query": "Yongling Mausoleum Chengdu",
+      "sources": [
+        "https://www.jinniu.gov.cn"
+      ]
+    },
+    {
+      "id": "sc-chengdu-natural-history-museum",
+      "name_zh": "成都自然博物馆（成都理工大学博物馆）",
+      "name_en": "Chengdu Natural History Museum",
+      "region": "sichuan",
+      "province": "四川省",
+      "macro_region": "西南",
+      "district": "成都市成华区",
+      "grade": null,
+      "category": "自然科技",
+      "operator": "成都市人民政府与成都理工大学共建",
+      "founded_year": 2022,
+      "status": "开放中",
+      "address": "四川省成都市成华区成华大道十里店路88号",
+      "coordinates": {
+        "lat": 30.6785,
+        "lng": 104.1445
+      },
+      "opening_hours": "周二至周日 09:00-17:00（16:00停止售票，16:30停入）；周一闭馆（法定节假日除外）",
+      "admission": "全价票20元；学生与未成年人半价10元；符合政策群体免票",
+      "official_url": "https://www.cdmnh.com",
+      "architect": "贝氏建筑事务所（Pelli Clarke & Partners）与成都市建筑设计研究院联合设计",
+      "building_style": "六大岩石体块棱角错落，灵感取自四川雪山、峨眉山岩石及蜀道山川地貌",
+      "summary": "成都自然博物馆（成都理工大学博物馆）由美国 Pelli Clarke & Partners 联合国内院设计，于2022年开馆，集中收藏并展示合川马门溪龙化石及西南地质矿产自然标本。",
+      "highlights": [
+        {
+          "name": "Pelli Clarke & Partners 雪山岩石建筑",
+          "description": "以“蜀山、蜀道、蜀水”打造极具雕塑感的当代自然博物馆地标。"
+        },
+        {
+          "name": "大型恐龙与西南地质演化展厅",
+          "description": "依托成都理工大学馆藏底蕴，系统呈现地球生命与四川地貌形成史。"
+        }
+      ],
+      "wikimedia_query": "Chengdu Natural History Museum",
+      "sources": [
+        "https://www.cdmnh.com",
+        "https://www.pcparch.com"
+      ]
+    },
+    {
+      "id": "sc-sichuan-science-tech-museum",
+      "name_zh": "四川省科技馆",
+      "name_en": "Sichuan Science and Technology Museum",
+      "region": "sichuan",
+      "province": "四川省",
+      "macro_region": "西南",
+      "district": "成都市青羊区",
+      "grade": null,
+      "category": "自然科技",
+      "operator": "四川省科学技术协会",
+      "founded_year": 2006,
+      "status": "开放中",
+      "address": "四川省成都市青羊区人民中路一段16号（天府广场北侧）",
+      "coordinates": {
+        "lat": 30.6599,
+        "lng": 104.0657
+      },
+      "opening_hours": "周二至周日 09:20-17:00（16:30停止入园）；周一闭馆（法定节假日另行公告）",
+      "admission": "免费开放（需通过官方公众号或“天府科技云”APP提前实名预约）",
+      "official_url": "https://www.scstm.com",
+      "architect": null,
+      "building_style": "由原四川省展览馆改建而成，位于天府广场正北中轴线上",
+      "summary": "四川省科技馆位于成都天府广场北侧，依托原四川省展览馆改造建馆，于2006年开放，是四川全省最具人气的综合性科普教育与互动体验基地之一。",
+      "highlights": [
+        {
+          "name": "航空航天、机器人与基础科学互动区",
+          "description": "以多元沉浸展项面向青少年普及现代科技与工程原理。"
+        }
+      ],
+      "wikimedia_query": "Sichuan Science and Technology Museum Chengdu",
+      "sources": [
+        "https://www.scstm.com"
+      ]
+    },
+    {
+      "id": "sc-chengdu-art-museum",
+      "name_zh": "成都市美术馆（天府美术馆与当代艺术馆）",
+      "name_en": "Chengdu Art Museum (Tianfu & Contemporary Art Galleries)",
+      "region": "sichuan",
+      "province": "四川省",
+      "macro_region": "西南",
+      "district": "成都市金牛区",
+      "grade": null,
+      "category": "艺术美术",
+      "operator": null,
+      "founded_year": 2021,
+      "status": "开放中",
+      "address": "四川省成都市金牛区众源路天府艺术公园内",
+      "coordinates": null,
+      "opening_hours": "周二至周日 10:00-19:00（18:30停止入场）；周一闭馆",
+      "admission": "常设展及公展免费（需通过官方微信公众号提前预约）；特定商业特展另行售票",
+      "official_url": null,
+      "architect": "刘艺（中国建筑西南设计研究院有限公司）",
+      "building_style": "天府美术馆似成都市花“芙蓉花”绽放湖畔；当代艺术馆呼应“窗含西岭千秋雪”，设标志性大型草坪屋顶",
+      "summary": "成都市美术馆新馆群坐落于天府艺术公园内，由中建西南院刘艺团队设计，含天府美术馆（A区）与当代艺术馆（B区）双馆，现已成为成都双年展及西部重要当代艺术平台。",
+      "highlights": [
+        {
+          "name": "天府美术馆“芙蓉花”漂浮屋面",
+          "description": "白色舒展曲线倒映湖心，营造极具诗意的公共公园美术馆体验。"
+        },
+        {
+          "name": "当代艺术馆雪山意象大屋顶",
+          "description": "结合大跨度无柱展厅与市民可漫步的倾斜屋顶空间。"
+        }
+      ],
+      "wikimedia_query": "Chengdu Tianfu Art Museum",
+      "sources": [
+        "https://www.people.com.cn"
+      ]
+    },
+    {
+      "id": "sc-mianyang-museum",
+      "name_zh": "绵阳市博物馆",
+      "name_en": "Mianyang Museum",
+      "region": "sichuan",
+      "province": "四川省",
+      "macro_region": "西南",
+      "district": "绵阳市游仙区",
+      "grade": null,
+      "category": "历史考古",
+      "operator": null,
+      "founded_year": 1985,
+      "status": "开放中",
+      "address": "四川省绵阳市游仙区芙蓉路北段7号",
+      "coordinates": null,
+      "opening_hours": "周二至周日 10:00-18:00（17:00停止领票入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费开放（凭有效证件登记入馆）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "富乐山西麓现代综合博物馆建筑，2016年12月启用新馆",
+      "summary": "绵阳市博物馆1985年批准筹建，富乐山西麓新馆于2016年12月正式对外开放，聚焦涪江流域考古文物、汉代艺术与地方科技文化历史。",
+      "highlights": [
+        {
+          "name": "涪江流域考古与汉代文物陈列",
+          "description": "系统梳理绵阳地区自史前至明清的历史脉络与人文积淀。"
+        }
+      ],
+      "wikimedia_query": "Mianyang Museum",
+      "sources": [
+        "https://www.chinamuseum.org.cn"
+      ]
+    },
+    {
+      "id": "sc-panzhihua-third-front-museum",
+      "name_zh": "攀枝花中国三线建设博物馆",
+      "name_en": "Panzhihua China Third Front Construction Museum",
+      "region": "sichuan",
+      "province": "四川省",
+      "macro_region": "西南",
+      "district": "攀枝花市东区",
+      "grade": "国家二级博物馆",
+      "category": "特色专题",
+      "operator": null,
+      "founded_year": 2015,
+      "status": "开放中",
+      "address": "四川省攀枝花市东区三线大道77号",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:00-17:00（16:30停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费开放（凭有效身份证件登记入馆）",
+      "official_url": "http://www.sanxianbwg.com/",
+      "architect": null,
+      "building_style": "总建筑面积约2.4万平方米，外观形似一朵盛开的攀枝花（木棉花），象征建设者无私奉献精神",
+      "summary": "攀枝花中国三线建设博物馆于2015年3月3日（攀枝花建市50周年）正式开馆，系国家二级博物馆，全面还原全国13个省区三线建设宏观历程及攀枝花工业崛起史。",
+      "highlights": [
+        {
+          "name": "全国最大规模三线建设专题馆之一",
+          "description": "完整陈列建设工具、生活档案与大型工业记忆场景。"
+        }
+      ],
+      "wikimedia_query": "Panzhihua China Third Front Construction Museum",
+      "sources": [
+        "http://www.sanxianbwg.com/"
+      ]
+    },
+    {
+      "id": "sc-leshan-museum",
+      "name_zh": "乐山市博物馆（乐山大佛博物馆）",
+      "name_en": "Leshan Museum (Leshan Giant Buddha Museum)",
+      "region": "sichuan",
+      "province": "四川省",
+      "macro_region": "西南",
+      "district": "乐山市市中区",
+      "grade": null,
+      "category": "历史考古",
+      "operator": null,
+      "founded_year": 2006,
+      "status": "开放中",
+      "address": "四川省乐山市市中区凌云路2435号（乐山大佛景区北入口）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:00-17:30（淡季）或 18:00/19:30（旺季）；周一闭馆",
+      "admission": "博物馆免费参观（进入乐山大佛主景区需另购景区门票）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "坐落于岷江东岸，建筑融合乐山汉代崖墓造型与当代石材体块特色",
+      "summary": "乐山市博物馆于2006年建成开放，位于乐山大佛世界遗产景区北入口，以汉代崖墓石刻、乐山大佛营造保护史及嘉州书画文物为核心展陈。",
+      "highlights": [
+        {
+          "name": "汉代崖墓文化与嘉州历史展",
+          "description": "展示岷江、青衣江与大渡河三江汇流处独特的汉代墓葬石刻与造像艺术。"
+        }
+      ],
+      "wikimedia_query": "Leshan Museum Sichuan",
+      "sources": [
+        "https://www.chinamuseum.org.cn"
+      ]
+    },
+    {
+      "id": "sc-zigong-lantern-museum",
+      "name_zh": "自贡中国彩灯博物馆",
+      "name_en": "China Lantern Museum Zigong",
+      "region": "sichuan",
+      "province": "四川省",
+      "macro_region": "西南",
+      "district": "自贡市自流井区",
+      "grade": "国家二级博物馆",
+      "category": "文化民俗",
+      "operator": null,
+      "founded_year": 1994,
+      "status": "开放中",
+      "address": "四川省自贡市自流井区彩灯公园内",
+      "coordinates": null,
+      "opening_hours": "以馆方最新公告为准",
+      "admission": "以馆方最新票务政策为准",
+      "official_url": "https://www.lantern-museum.cn",
+      "architect": null,
+      "building_style": "由多组错落有致、形似传统宫灯的建筑群落组合而成",
+      "summary": "自贡中国彩灯博物馆于1992年批准建立、1994年正式对外开放，系国家二级博物馆，是中国唯一以彩灯文化为主题的专业博物馆。",
+      "highlights": [
+        {
+          "name": "“宫灯”造型建筑群与千年灯文化",
+          "description": "集中收藏展示自贡非遗彩灯技艺、历代灯具及现代大型灯组模型。"
+        }
+      ],
+      "wikimedia_query": "China Lantern Museum Zigong",
+      "sources": [
+        "https://www.lantern-museum.cn"
+      ]
+    },
+    {
+      "id": "sc-aba-museum",
+      "name_zh": "阿坝藏族羌族自治州博物馆",
+      "name_en": "Aba Tibetan and Qiang Autonomous Prefecture Museum",
+      "region": "sichuan",
+      "province": "四川省",
+      "macro_region": "西南",
+      "district": "阿坝州马尔康市",
+      "grade": null,
+      "category": "文化民俗",
+      "operator": null,
+      "founded_year": null,
+      "status": "开放中",
+      "address": "四川省阿坝藏族羌族自治州马尔康市马尔康镇马江街105号",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:00-17:00（16:30停止入馆）；周一闭馆",
+      "admission": "免费开放",
+      "official_url": null,
+      "architect": null,
+      "building_style": "融合川西北藏羌石砌民居与现代综合展馆语汇",
+      "summary": "阿坝藏族羌族自治州博物馆坐落于州府马尔康市，系统收藏展示川西北藏羌民族历史、碉楼营造技艺、非遗服饰及红军长征过草地雪山文物。",
+      "highlights": [
+        {
+          "name": "藏羌民族与红军长征阿坝印记",
+          "description": "聚焦多民族走廊文化交融与独特高原人文生态。"
+        }
+      ],
+      "wikimedia_query": "Aba Prefecture Museum Barkam",
+      "sources": [
+        "https://www.abatour.com"
+      ]
+    },
+    {
+      "id": "sc-liangshan-yi-museum",
+      "name_zh": "凉山彝族奴隶社会博物馆",
+      "name_en": "Liangshan Yi Slave Society Museum",
+      "region": "sichuan",
+      "province": "四川省",
+      "macro_region": "西南",
+      "district": "凉山州西昌市",
+      "grade": null,
+      "category": "文化民俗",
+      "operator": null,
+      "founded_year": null,
+      "status": "开放中",
+      "address": "四川省凉山彝族自治州西昌市泸山路6号（邛海泸山风景区内）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:00-17:00；周一闭馆（法定节假日正常开放）",
+      "admission": "免费参观（凭有效身份证件登记；进入泸山景区按景区管理规定执行）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "依邛海泸山林荫而建，体现彝族传统漆器红黄黑美学与屋檐符号",
+      "summary": "凉山彝族奴隶社会博物馆坐落于西昌邛海泸山风景区内，是全球罕见系统展示凉山彝族传统社会形态、漆器工艺、毕摩文献及民主改革历程的民族专题博物馆。",
+      "highlights": [
+        {
+          "name": "彝族社会形态与毕摩文化陈列",
+          "description": "详实保存彝族传统服饰、银饰、漆器及历史文书档案。"
+        }
+      ],
+      "wikimedia_query": "Liangshan Yi Museum Xichang",
+      "sources": [
+        "https://www.chinamuseum.org.cn"
+      ]
+    },
+    {
+      "id": "sc-sichuan-shaanxi-revolutionary-museum",
+      "name_zh": "川陕革命根据地博物馆",
+      "name_en": "Sichuan-Shaanxi Revolutionary Base Museum",
+      "region": "sichuan",
+      "province": "四川省",
+      "macro_region": "西南",
+      "district": "巴中市巴州区",
+      "grade": null,
+      "category": "革命纪念",
+      "operator": null,
+      "founded_year": null,
+      "status": "开放中",
+      "address": "四川省巴中市巴州区红碑路南龛段42号（南龛山半坡）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:00-17:30/18:00；周一闭馆",
+      "admission": "免费开放",
+      "official_url": "https://www.jsbl0827.cn/",
+      "architect": null,
+      "building_style": "依南龛山势而建，毗邻川陕苏区将帅碑林纪念馆，氛围庄严肃穆",
+      "summary": "川陕革命根据地博物馆坐落于巴中市南龛山半坡，专题收藏展示红四方面军创建川陕革命根据地的石刻标语、军民史料与革命文物。",
+      "highlights": [
+        {
+          "name": "川陕苏区革命石刻与将帅碑林",
+          "description": "与南龛山周边红色纪念景观协同形成川东北红色文化高地。"
+        }
+      ],
+      "wikimedia_query": "Sichuan Shaanxi Revolutionary Base Museum Bazhong",
+      "sources": [
+        "https://www.jsbl0827.cn/"
+      ]
+    },
+    {
+      "id": "sc-jiangkou-sunken-silver-museum",
+      "name_zh": "江口沉银博物馆",
+      "name_en": "Jiangkou Sunken Silver Museum",
+      "region": "sichuan",
+      "province": "四川省",
+      "macro_region": "西南",
+      "district": "眉山市彭山区",
+      "grade": null,
+      "category": "历史考古",
+      "operator": null,
+      "founded_year": 2026,
+      "status": "开放中",
+      "address": "四川省眉山市彭山区江口街道（紧邻江口明末战场遗址）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:00-17:00（16:30停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "全网线上实名预约制（无现场售票）；2026年3月8日免费试开放，2026年4月14日起标准成人票60元（特定人群半价或免票）",
+      "official_url": null,
+      "architect": "法国雅克·费尔叶建筑事务所（Jacques Ferrier Architecture）",
+      "building_style": "融入考古现场“地质分层”理念，GRC层理外墙模拟被揭开的河床红砂岩断面，兼合“天圆地方”意象",
+      "summary": "江口沉银博物馆于2025年12月31日竣工落成、2026年3月8日开启限额预约参观、4月14日起转为正式收费模式，是全国唯一围绕江口明末战场遗址打造的金银器出水考古专题博物馆。",
+      "highlights": [
+        {
+          "name": "2026年四川重磅新开专题博物馆",
+          "description": "集中展示围堰考古发掘出水的明末张献忠大西政权相关金银器文物。"
+        },
+        {
+          "name": "法国雅克·费尔叶事务所“地质分层”建筑",
+          "description": "外墙如揭开的红砂岩河床，隐喻“沉银出水”的考古历史瞬间。"
+        }
+      ],
+      "wikimedia_query": "Jiangkou Sunken Silver Museum Meishan",
+      "sources": [
+        "https://www.jacques-ferrier.cn",
+        "https://www.people.com.cn",
+        "https://www.scol.com.cn"
+      ]
+    },
+    {
+      "id": "sc-chengdu-sci-fi-museum",
+      "name_zh": "成都科幻馆",
+      "name_en": "Chengdu Science Fiction Museum",
+      "region": "sichuan",
+      "province": "四川省",
+      "macro_region": "西南",
+      "district": "成都市郫都区",
+      "grade": null,
+      "category": "自然科技",
+      "operator": null,
+      "founded_year": 2023,
+      "status": "开放中",
+      "address": "四川省成都市郫都区德源街科幻大道596号（菁蓉湖畔）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 10:00-18:00（17:00停止入场）；周一闭馆（节假日及活动期另行调整）",
+      "admission": "免费开放（需通过官方公众号/小程序提前实名预约）",
+      "official_url": null,
+      "architect": "扎哈·哈迪德建筑事务所（Zaha Hadid Architects）",
+      "building_style": "流线型辐射“星云”形态金属屋盖漂浮于菁蓉湖畔，采光天窗融合三星堆金箔面具“科幻之眼”意象",
+      "summary": "成都科幻馆系第81届世界科幻大会主会场，由 Zaha Hadid Architects 主持设计，坐落于郫都菁蓉湖畔，现作为科幻文化展示、科普与大型展演公共地标常态化开放。",
+      "highlights": [
+        {
+          "name": "扎哈·哈迪德事务所“星云”建筑",
+          "description": "将古蜀三星堆金面具意象与未来主义星云屋顶巧妙融合。"
+        }
+      ],
+      "wikimedia_query": "Chengdu Science Fiction Museum",
+      "sources": [
+        "https://www.archina.com"
+      ]
+    },
+    {
+      "id": "sc-luyeyuan-stone-sculpture-museum",
+      "name_zh": "鹿野苑石刻艺术博物馆",
+      "name_en": "Luyeyuan Stone Sculpture Art Museum",
+      "region": "sichuan",
+      "province": "四川省",
+      "macro_region": "西南",
+      "district": "成都市郫都区",
+      "grade": null,
+      "category": "艺术美术",
+      "operator": "民办专题博物馆",
+      "founded_year": null,
+      "status": "开放中",
+      "address": "四川省成都市郫都区新民场镇云桥村",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:00-17:00（17:00停止入场）；周一闭馆",
+      "admission": "需购票参观（具体票价以现场公示为准）",
+      "official_url": null,
+      "architect": "刘家琨（家琨建筑设计事务所）",
+      "building_style": "清水混凝土、页岩砖与竹林水院交融，以天窗自然光影营造空灵禅意石刻展陈空间",
+      "summary": "鹿野苑石刻艺术博物馆位于成都郫都竹林乡野间，由普利兹克建筑奖得主刘家琨主持设计，收藏展示川西地区汉至宋代佛教造像与古代石刻艺术，为中国当代建筑史经典之作。",
+      "highlights": [
+        {
+          "name": "普利兹克奖建筑师刘家琨代表作",
+          "description": "利用本地工匠技术与自然光廊，演绎东方园林石窟空间诗学。"
+        }
+      ],
+      "wikimedia_query": "Luyeyuan Stone Sculpture Art Museum Chengdu",
+      "sources": [
+        "https://www.jiakun.com",
+        "https://www.chinadaily.com.cn"
+      ]
+    },
+    {
+      "id": "sc-chengdu-archaeology-center",
+      "name_zh": "成都考古中心",
+      "name_en": "Chengdu Archaeology Center",
+      "region": "sichuan",
+      "province": "四川省",
+      "macro_region": "西南",
+      "district": "成都市青羊区",
+      "grade": null,
+      "category": "历史考古",
+      "operator": "成都文物考古研究院",
+      "founded_year": null,
+      "status": "开放中",
+      "address": "四川省成都市青羊区青华路15号",
+      "coordinates": null,
+      "opening_hours": "实行严格限流预约开放，具体开放天数与场次以“成都考古”官方公众号公告为准",
+      "admission": "免费开放（需提前在官方微信公众号实名预约，含定时免费讲解）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "集文物修复、考古研究与公众开放展厅于一体的现代文博科研综合体",
+      "summary": "成都考古中心位于青羊区青华路，是近年备受瞩目的成都新兴宝藏文博机构，将一线考古出土文物保护修复与公众预约参访相结合。",
+      "highlights": [
+        {
+          "name": "考古科研与公众展陈零距离",
+          "description": "每日限额预约参观并配定时讲解，展现成都平原最新考古成果。"
+        }
+      ],
+      "wikimedia_query": "Chengdu Archaeology Center",
+      "sources": [
+        "https://www.chengdu.gov.cn"
+      ]
+    },
+    {
+      "id": "sc-nanchong-museum",
+      "name_zh": "南充市博物馆",
+      "name_en": "Nanchong Museum",
+      "region": "sichuan",
+      "province": "四川省",
+      "macro_region": "西南",
+      "district": "南充市顺庆区",
+      "grade": null,
+      "category": "历史考古",
+      "operator": null,
+      "founded_year": null,
+      "status": "开放中",
+      "address": "四川省南充市顺庆区西河体育公园内",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:00-17:00（16:30停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费开放（需提前通过“南充博物院”或“南充文旅”官方渠道预约）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "坐落于西河体育公园内的现代化综合博物馆建筑",
+      "summary": "南充市博物馆是川东北地区重要地市级综合博物馆，系统展示嘉陵江中游古文化、丝绸历史及南充城市发展脉络。",
+      "highlights": [
+        {
+          "name": "嘉陵江流域历史与川北丝绸文化",
+          "description": "涵盖南充区域考古出土文物与地方民俗专题陈列。"
+        }
+      ],
+      "wikimedia_query": "Nanchong Museum Sichuan",
+      "sources": [
+        "https://www.bendibao.com"
+      ]
+    },
+    {
+      "id": "gz-guizhou-museum",
+      "name_zh": "贵州省博物馆",
+      "name_en": "Guizhou Provincial Museum",
+      "region": "guizhou",
+      "province": "贵州省",
+      "macro_region": "西南",
+      "district": "贵阳市观山湖区",
+      "grade": "国家一级博物馆",
+      "category": "历史考古",
+      "operator": "贵州省文化和旅游厅",
+      "founded_year": 1958,
+      "status": "开放中",
+      "address": "贵州省贵阳市观山湖区林城东路107号",
+      "coordinates": {
+        "lat": 26.65069,
+        "lng": 106.63917
+      },
+      "opening_hours": "周二至周日 09:00-17:00（16:00停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费开放（实行全员实名预约，须通过官方公众号或小程序预约）",
+      "official_url": "http://www.gzmuseum.com",
+      "architect": null,
+      "building_style": "棕色菱形外观外墙点缀17种色彩，对应贵州17个世居少数民族文化，寓意“菱石虽小，内蕴千山千岛”",
+      "summary": "贵州省博物馆老馆1953年筹建、1958年开放（现改建为贵州美术馆）；观山湖新馆2015年试运行、2017年9月全面正式开馆，系国家一级博物馆，为全省规模最大综合性博物馆。",
+      "highlights": [
+        {
+          "name": "东汉铜车马与古夜郎青铜文物",
+          "description": "全面呈现贵州史前至明清的多元区域文明与出土珍宝。"
+        },
+        {
+          "name": "17种色彩菱形建筑立面",
+          "description": "外墙色彩呼应贵州17个世居民族特色，与国际会展中心遥相呼应。"
+        }
+      ],
+      "wikimedia_query": "Guizhou Provincial Museum Guiyang",
+      "sources": [
+        "http://www.gzmuseum.com",
+        "https://www.chinamuseum.org.cn",
+        "https://www.people.com.cn"
+      ]
+    },
+    {
+      "id": "gz-guizhou-geological-museum",
+      "name_zh": "贵州省地质博物馆",
+      "name_en": "Guizhou Geological Museum",
+      "region": "guizhou",
+      "province": "贵州省",
+      "macro_region": "西南",
+      "district": "贵阳市观山湖区",
+      "grade": "国家一级博物馆",
+      "category": "自然科技",
+      "operator": null,
+      "founded_year": 2021,
+      "status": "开放中",
+      "address": "贵州省贵阳市观山湖区云潭南路与兴筑西路交汇处",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:00-17:00（16:00停止入馆）；周一闭馆（法定节假日顺延）",
+      "admission": "免费开放（需通过“贵州地博社会服务”等官方小程序全员实名预约）",
+      "official_url": "http://www.gzdzbwg.com",
+      "architect": "贵州省建筑设计研究院四分院",
+      "building_style": "由5栋单体组成“黔之石”造型，融合梵净山蘑菇石、沉积岩、梯田及“GZ”字母元素，获鲁班奖",
+      "summary": "贵州省地质博物馆前身为1957年地质资料处，2020年更名迁建、2021年8月14日正式开馆，于2024年5月晋升第五批国家一级博物馆，系贵州规模最大自然科学类博物馆。",
+      "highlights": [
+        {
+          "name": "鲁班奖“黔之石”建筑群",
+          "description": "由贵州省建筑设计研究院四分院设计，彰显典型喀斯特地质美学。"
+        },
+        {
+          "name": "第五批新晋国家一级博物馆",
+          "description": "系统收藏古生物化石、三叠纪海生爬行动物群与贵州矿产标本。"
+        }
+      ],
+      "wikimedia_query": "Guizhou Geological Museum Guiyang",
+      "sources": [
+        "http://www.gzdzbwg.com",
+        "https://www.guizhou.gov.cn",
+        "https://www.people.com.cn"
+      ]
+    },
+    {
+      "id": "gz-guizhou-ethnic-museum",
+      "name_zh": "贵州省民族博物馆",
+      "name_en": "Guizhou Museum of Ethnicities",
+      "region": "guizhou",
+      "province": "贵州省",
+      "macro_region": "西南",
+      "district": "贵阳市南明区",
+      "grade": "国家一级博物馆",
+      "category": "文化民俗",
+      "operator": null,
+      "founded_year": 2009,
+      "status": "开放中",
+      "address": "贵州省贵阳市南明区箭道街23号（贵州民族文化宫大楼内）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:00-17:00（16:30停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费开放（可通过官方公众号或文旅平台预约）",
+      "official_url": "http://www.gzsmzmuseum.cn",
+      "architect": null,
+      "building_style": "设于贵州民族文化宫内，建筑取意侗族鼓楼轮廓，六个立面呈“山”字形并饰少数民族节日浮雕",
+      "summary": "贵州省民族博物馆于2009年9月22日正式建成开放，系第四批国家一级博物馆，集中收藏并展示贵州世居少数民族服饰、银饰、蜡染刺绣与传统节俗文化。",
+      "highlights": [
+        {
+          "name": "贵州民族文化宫鼓楼轮廓立面",
+          "description": "浮雕展现苗族芦笙节、彝族火把节等世居少数民族盛典。"
+        },
+        {
+          "name": "少数民族服饰与工艺珍藏",
+          "description": "系统保存黔中、黔东南及乌蒙山区多彩民族非遗器物。"
+        }
+      ],
+      "wikimedia_query": "Guizhou Museum of Ethnicities Guiyang",
+      "sources": [
+        "http://www.gzsmzmuseum.cn",
+        "https://www.people.com.cn"
+      ]
+    },
+    {
+      "id": "gz-zunyi-conference-memorial",
+      "name_zh": "遵义会议纪念馆",
+      "name_en": "Memorial Museum of the Zunyi Conference",
+      "region": "guizhou",
+      "province": "贵州省",
+      "macro_region": "西南",
+      "district": "遵义市红花岗区",
+      "grade": "国家一级博物馆",
+      "category": "革命纪念",
+      "operator": null,
+      "founded_year": 1955,
+      "status": "开放中",
+      "address": "贵州省遵义市红花岗区子尹路96号",
+      "coordinates": {
+        "lat": 27.69139,
+        "lng": 106.91611
+      },
+      "opening_hours": "主会址及陈列馆常态 08:30-21:00（20:30停入）；下属分馆 08:30-17:00；周一闭馆（节假日及寒暑假除外）",
+      "admission": "免费开放（须提前通过“遵义会议纪念馆”官方公众号实名预约）",
+      "official_url": "http://www.zyhjjng.cn",
+      "architect": null,
+      "building_style": "核心会址原为20世纪30年代初建成的柏辉章私邸，系中西合璧砖木结构二层小楼（青砖灰瓦、罗马柱与歇山顶结合）",
+      "summary": "遵义会议纪念馆创建于1955年，系新中国最早建立的革命纪念馆之一及首批国家一级博物馆，以遵义会议会址为核心，完整展示红军长征转战贵州的历史转折点。",
+      "highlights": [
+        {
+          "name": "遵义会议会址历史建筑",
+          "description": "中西合璧青砖二层楼，原貌保存1935年遵义会议重要历史现场。"
+        },
+        {
+          "name": "长征转战贵州专题陈列",
+          "description": "夜间延时开放模式亦成为遵义老城红色文化夜游核心。"
+        }
+      ],
+      "wikimedia_query": "Site of the Zunyi Conference",
+      "sources": [
+        "http://www.zyhjjng.cn",
+        "https://www.chinamuseum.org.cn"
+      ]
+    },
+    {
+      "id": "gz-four-crossings-chishui-memorial",
+      "name_zh": "四渡赤水纪念馆",
+      "name_en": "Four Crossings of the Chishui River Memorial Museum",
+      "region": "guizhou",
+      "province": "贵州省",
+      "macro_region": "西南",
+      "district": "遵义市习水县",
+      "grade": "国家一级博物馆",
+      "category": "革命纪念",
+      "operator": null,
+      "founded_year": 2007,
+      "status": "开放中",
+      "address": "贵州省遵义市习水县土城镇长征街（赤水河畔）",
+      "coordinates": null,
+      "opening_hours": "每日 09:00-17:00（16:30停止入馆，以景区最新公告为准）",
+      "admission": "免费不免票（需凭有效证件或官方微信小程序预约领票）",
+      "official_url": "https://www.sdcs1935.com",
+      "architect": null,
+      "building_style": "依托原红军三军团司令部旧址改扩建，青砖黛瓦黔北民居风格融入土城古镇",
+      "summary": "四渡赤水纪念馆于2007年建成开放，系第四批国家一级博物馆，专题展现1935年红军四渡赤水战役的经典军事行动与土城古镇长征记忆。",
+      "highlights": [
+        {
+          "name": "土城古镇红军长征遗址博物馆群",
+          "description": "含女红军纪念馆、红军三军团司令部旧址等联动陈列空间。"
+        }
+      ],
+      "wikimedia_query": "Four Crossings of Chishui Memorial Museum",
+      "sources": [
+        "https://www.sdcs1935.com",
+        "https://www.people.com.cn"
+      ]
+    },
+    {
+      "id": "gz-qiandongnan-ethnic-museum",
+      "name_zh": "黔东南苗族侗族自治州民族博物馆",
+      "name_en": "Qiandongnan Miao and Dong Autonomous Prefecture Ethnic Museum",
+      "region": "guizhou",
+      "province": "贵州省",
+      "macro_region": "西南",
+      "district": "黔东南州凯里市",
+      "grade": null,
+      "category": "文化民俗",
+      "operator": null,
+      "founded_year": 1988,
+      "status": "开放中",
+      "address": "贵州省黔东南苗族侗族自治州凯里市广场路5号",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:00-17:00（16:30停止入场）；周一闭馆（法定节假日除外；阶段性维护动态请提前查官方公众号）",
+      "admission": "免费开放（需线上预约或凭有效身份证件入馆）",
+      "official_url": "https://www.qdnzmb.com",
+      "architect": null,
+      "building_style": "中央塔楼采用侗族重檐鼓楼形制，东西塔楼借鉴苗族吊脚楼特色，凸显“苗侗之乡”符号",
+      "summary": "黔东南苗族侗族自治州民族博物馆于1988年7月23日建成开放，坐落于州府凯里市中心，系统展示苗族百鸟衣、银饰盛装、侗族鼓楼与木构建筑工艺。",
+      "highlights": [
+        {
+          "name": "鼓楼与吊脚楼组合建筑造型",
+          "description": "极具辨识度的民族建筑符号，集中彰显黔东南地域特色。"
+        }
+      ],
+      "wikimedia_query": "Qiandongnan Ethnic Museum Kaili",
+      "sources": [
+        "https://www.qdnzmb.com"
+      ]
+    },
+    {
+      "id": "gz-guizhou-art-museum",
+      "name_zh": "贵州美术馆",
+      "name_en": "Guizhou Art Museum",
+      "region": "guizhou",
+      "province": "贵州省",
+      "macro_region": "西南",
+      "district": "贵阳市云岩区",
+      "grade": "省级美术馆",
+      "category": "艺术美术",
+      "operator": null,
+      "founded_year": 2016,
+      "status": "开放中",
+      "address": "贵州省贵阳市云岩区北京路168号（原省博物馆旧址）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:00-17:00（16:30停止入馆）；周一闭馆",
+      "admission": "免费开放（部分特展需关注最新公告，可关注官微预约）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "在原贵州省博物馆北京路老馆建筑基础上进行现代化改扩建",
+      "summary": "贵州美术馆于2016年筹建、2017年正式开馆，利用原省博物馆老馆改扩建而成，填补了贵州此前无独立省级美术馆的历史空白。",
+      "highlights": [
+        {
+          "name": "老省博焕新为省级美术地标",
+          "description": "地铁1号线北京路站直达，持续推出贵州地域版画与当代艺术展。"
+        }
+      ],
+      "wikimedia_query": "Guizhou Art Museum Guiyang",
+      "sources": [
+        "https://www.chinadaily.com.cn"
+      ]
+    },
+    {
+      "id": "gz-liupanshui-third-front-museum",
+      "name_zh": "贵州三线建设博物馆",
+      "name_en": "Guizhou Third Front Construction Museum",
+      "region": "guizhou",
+      "province": "贵州省",
+      "macro_region": "西南",
+      "district": "六盘水市钟山区",
+      "grade": null,
+      "category": "特色专题",
+      "operator": null,
+      "founded_year": 2015,
+      "status": "开放中",
+      "address": "贵州省六盘水市钟山区荷城街道凤池园旁唐人街内",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:00-17:00（16:30停止入场）；周一闭馆",
+      "admission": "免费开放（需通过官方公众号提前预约）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "融入工业历史风貌与三线记忆场景的现代专题展馆",
+      "summary": "贵州三线建设博物馆位于“凉都”六盘水市，于2013–2015年间建设完善并全面开放，系国内较早以“三线建设”为主题的大型工业历史专题博物馆之一。",
+      "highlights": [
+        {
+          "name": "六盘水煤炭钢铁与三线建设史",
+          "description": "再现上世纪六十年代以来西南三线建设者的奋斗印记与生产实物。"
+        }
+      ],
+      "wikimedia_query": "Guizhou Third Front Construction Museum Liupanshui",
+      "sources": [
+        "https://www.chinanews.com.cn"
+      ]
+    },
+    {
+      "id": "gz-zunyi-museum",
+      "name_zh": "遵义市博物馆",
+      "name_en": "Zunyi City Museum",
+      "region": "guizhou",
+      "province": "贵州省",
+      "macro_region": "西南",
+      "district": "遵义市汇川区",
+      "grade": null,
+      "category": "历史考古",
+      "operator": null,
+      "founded_year": null,
+      "status": "开放中",
+      "address": "贵州省遵义市汇川区珠海路2号（人民路与珠海路交叉口）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:00-17:30（17:00停止入场）；周一闭馆（法定节假日除外）",
+      "admission": "免费开放（凭有效身份证件领票或安检入内）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "现代地市级综合博物馆建筑，整合贵州酒文化特色专题",
+      "summary": "遵义市博物馆（含贵州酒文化博物馆板块）是黔北地区重要综合性博物馆，系统展示海龙屯土司文化、黔北历史遗存及酱香白酒酿造传统。",
+      "highlights": [
+        {
+          "name": "播州土司文化与贵州酒文化专题",
+          "description": "联动世界文化遗产海龙屯背景，展示遵义历史人文全貌。"
+        }
+      ],
+      "wikimedia_query": "Zunyi Museum",
+      "sources": [
+        "https://www.icity.ly"
+      ]
+    },
+    {
+      "id": "gz-anshun-museum",
+      "name_zh": "安顺市博物馆",
+      "name_en": "Anshun Museum",
+      "region": "guizhou",
+      "province": "贵州省",
+      "macro_region": "西南",
+      "district": "安顺市西秀区",
+      "grade": null,
+      "category": "文化民俗",
+      "operator": null,
+      "founded_year": null,
+      "status": "开放中",
+      "address": "贵州省安顺市西秀区开四路（安顺古城/文博片区）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 08:00-17:00；周一闭馆",
+      "admission": "免费开放",
+      "official_url": null,
+      "architect": null,
+      "building_style": "体现黔中屯堡文化与地方文博格局的综合馆舍",
+      "summary": "安顺市博物馆聚焦黔中历史变迁与明代屯堡文化、安顺地戏与蜡染非遗工艺，是了解安顺六百年屯堡人文的重要窗口。",
+      "highlights": [
+        {
+          "name": "明代屯堡文化与地域历史陈列",
+          "description": "展现江淮移民遗风与贵州中部多民族共生格局。"
+        }
+      ],
+      "wikimedia_query": "Anshun Museum Guizhou",
+      "sources": [
+        "https://www.guizhou.gov.cn"
+      ]
+    },
+    {
+      "id": "gz-bijie-museum",
+      "name_zh": "毕节市博物馆",
+      "name_en": "Bijie Museum",
+      "region": "guizhou",
+      "province": "贵州省",
+      "macro_region": "西南",
+      "district": "毕节市七星关区",
+      "grade": null,
+      "category": "历史考古",
+      "operator": null,
+      "founded_year": null,
+      "status": "开放中",
+      "address": "贵州省毕节市七星关区百里杜鹃路与碧阳大道交叉口南200米",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:00-17:00（16:30停止入场）；周一闭馆",
+      "admission": "免费开放",
+      "official_url": null,
+      "architect": null,
+      "building_style": "坐落于毕节市政中心对面，呈现现代庄重的地市级博物馆建筑风格",
+      "summary": "毕节市博物馆集中展示乌蒙山区史前考古、古彝族奢香文化、可乐遗址相关区域文明及当地自然资源概况。",
+      "highlights": [
+        {
+          "name": "乌蒙山区古文化与彝族历史",
+          "description": "呈现黔西北独特山地文明与古代交通要道遗存。"
+        }
+      ],
+      "wikimedia_query": "Bijie Museum Guizhou",
+      "sources": [
+        "https://www.guizhou.gov.cn"
+      ]
+    },
+    {
+      "id": "gz-xifeng-concentration-camp-memorial",
+      "name_zh": "息烽集中营革命历史纪念馆",
+      "name_en": "Xifeng Concentration Camp Revolutionary History Memorial Hall",
+      "region": "guizhou",
+      "province": "贵州省",
+      "macro_region": "西南",
+      "district": "贵阳市息烽县",
+      "grade": "全国重点文物保护单位",
+      "category": "革命纪念",
+      "operator": null,
+      "founded_year": 1997,
+      "status": "开放中",
+      "address": "贵州省贵阳市息烽县永阳街道猫洞村",
+      "coordinates": null,
+      "opening_hours": "参考 08:30-16:30/18:00（随季节略有调整，周一可能闭馆，请关注官微动态）",
+      "admission": "免费开放（建议提前通过官方公众号实名预约）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "完整保留抗战时期原国民党军统局秘密监狱监房、礼堂等历史旧址并配套纪念展馆",
+      "summary": "息烽集中营旧址1988年列为全国重点文物保护单位，纪念馆于1997年5月29日正式开放，纪念曾在此被关押的杨虎城、罗世文及“小萝卜头”等爱国志士与共产党人。",
+      "highlights": [
+        {
+          "name": "抗战时期历史遗址群与革命教育展",
+          "description": "现存监舍旧址与主题史料陈列，系全国爱国主义教育示范基地。"
+        }
+      ],
+      "wikimedia_query": "Xifeng Concentration Camp Memorial",
+      "sources": [
+        "https://www.news.cn"
+      ]
+    },
+    {
+      "id": "gz-qiannan-ethnic-museum",
+      "name_zh": "黔南布依族苗族自治州民族博物馆",
+      "name_en": "Qiannan Ethnic Museum",
+      "region": "guizhou",
+      "province": "贵州省",
+      "macro_region": "西南",
+      "district": "黔南州都匀市",
+      "grade": null,
+      "category": "文化民俗",
+      "operator": null,
+      "founded_year": null,
+      "status": "开放中",
+      "address": "贵州省都匀市匀东镇杉木湖畔（民族路5号民族广场附近）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:00-16:30（16:00停止入场）；周一闭馆（法定节假日除外）",
+      "admission": "免费开放（凭有效身份证件登记入馆）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "位于杉木湖畔民族广场区域，融汇黔南布依族、苗族、水族地域元素",
+      "summary": "黔南州民族博物馆坐落于都匀匀东镇杉木湖畔，集中展示布依族、苗族、水族等民族历史民俗、水书文献及黔南生态自然景观。",
+      "highlights": [
+        {
+          "name": "布依族、苗族与水族文化展厅",
+          "description": "展现多彩民族服饰与特色非物质文化遗产。"
+        }
+      ],
+      "wikimedia_query": "Qiannan Ethnic Museum Duyun",
+      "sources": [
+        "https://www.guizhou.gov.cn"
+      ]
+    },
+    {
+      "id": "gz-qianxinan-museum",
+      "name_zh": "黔西南布依族苗族自治州博物馆",
+      "name_en": "Qianxinan Museum",
+      "region": "guizhou",
+      "province": "贵州省",
+      "macro_region": "西南",
+      "district": "黔西南州兴义市",
+      "grade": null,
+      "category": "历史考古",
+      "operator": null,
+      "founded_year": null,
+      "status": "开放中",
+      "address": "贵州省兴义市桔山广场·黔西南州民族文化中心大楼",
+      "coordinates": null,
+      "opening_hours": "全年开放（除夕闭馆），每日 09:00-17:00",
+      "admission": "免费开放",
+      "official_url": "https://www.qxnzbwg.cn",
+      "architect": null,
+      "building_style": "设于黔西南州民族文化中心大楼内，融合布依与苗族现代建筑装饰语汇",
+      "summary": "黔西南州博物馆坐落于兴义桔山广场民族文化中心内，立足“贵州龙”古生物化石群与夜郎、布依民族历史，系统展现黔西南古今风貌。",
+      "highlights": [
+        {
+          "name": "黔西南历史文物与三叠纪古生物资源",
+          "description": "依托兴义地区丰富化石及民族文化遗产构建主题展陈。"
+        }
+      ],
+      "wikimedia_query": "Qianxinan Museum Xingyi",
+      "sources": [
+        "https://www.qxnzbwg.cn"
+      ]
+    },
+    {
+      "id": "gz-tongren-museum",
+      "name_zh": "铜仁市博物馆",
+      "name_en": "Tongren Museum",
+      "region": "guizhou",
+      "province": "贵州省",
+      "macro_region": "西南",
+      "district": "铜仁市碧江区",
+      "grade": null,
+      "category": "文化民俗",
+      "operator": null,
+      "founded_year": null,
+      "status": "开放中",
+      "address": "贵州省铜仁市碧江区中南门历史文化旅游区内（近拱辰门）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 10:00-21:00（20:30停止入场）；周一闭馆",
+      "admission": "免费开放（凭身份证登记入馆）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "融入中南门历史文化旅游区传统明清街巷格局，并设夜间开放时段",
+      "summary": "铜仁市博物馆位于中南门历史文化旅游区内，联动古城夜游特色延时开放至晚间21点，展示黔东梵净山周边历史文化与土家、苗族风俗。",
+      "highlights": [
+        {
+          "name": "中南门古城夜间开放模式",
+          "description": "周二至周日开放至21:00，活化历史街区公共文化体验。"
+        }
+      ],
+      "wikimedia_query": "Tongren Museum Guizhou",
+      "sources": [
+        "https://www.guizhou.gov.cn"
+      ]
+    },
+    {
+      "id": "yn-yunnan-museum",
+      "name_zh": "云南省博物馆",
+      "name_en": "Yunnan Provincial Museum",
+      "region": "yunnan",
+      "province": "云南省",
+      "macro_region": "西南",
+      "district": "昆明市官渡区",
+      "grade": "国家一级博物馆",
+      "category": "历史考古",
+      "operator": "云南省文化和旅游厅",
+      "founded_year": 1951,
+      "status": "开放中",
+      "address": "云南省昆明市官渡区广福路6393号",
+      "coordinates": {
+        "lat": 24.95221,
+        "lng": 102.7522
+      },
+      "opening_hours": "周二至周日 09:00-17:00（16:30停止入场）；周一闭馆（法定节假日除外）",
+      "admission": "免费开放（需提前通过“云南省博物馆”公众号或“数字云博”小程序实名预约）",
+      "official_url": null,
+      "architect": "严迅奇（Rocco Design Architects 严迅奇建筑师事务所）",
+      "building_style": "灵感源于云南“石林”地貌与传统民居“一颗印”，方正体块穿插垂直深槽铝板展现岩石层理",
+      "summary": "云南省博物馆成立于1951年，位于广福路的新馆于2015年5月18日正式落成开馆，由香港建筑师严迅奇设计，系国家一级博物馆及西南边疆古文明研究展示重镇。",
+      "highlights": [
+        {
+          "name": "严迅奇“石林与一颗印”建筑",
+          "description": "以红铜/深色金属百叶层理呼应石林岩貌与云南合院空间。"
+        },
+        {
+          "name": "古滇国青铜器与南诏大理文物",
+          "description": "集中呈现滇池流域独特青铜贮贝器文明与西南丝绸之路史迹。"
+        }
+      ],
+      "wikimedia_query": "Yunnan Provincial Museum Kunming",
+      "sources": [
+        "https://www.rocco.hk",
+        "https://www.archdaily.com",
+        "https://www.chinamuseum.org.cn"
+      ]
+    },
+    {
+      "id": "yn-yunnan-nationalities-museum",
+      "name_zh": "云南民族博物馆",
+      "name_en": "Yunnan Nationalities Museum",
+      "region": "yunnan",
+      "province": "云南省",
+      "macro_region": "西南",
+      "district": "昆明市西山区",
+      "grade": "国家一级博物馆",
+      "category": "文化民俗",
+      "operator": null,
+      "founded_year": 1995,
+      "status": "开放中",
+      "address": "云南省昆明市西山区滇池路1503号（与云南民族村隔路相望）",
+      "coordinates": {
+        "lat": 24.96853,
+        "lng": 102.66786
+      },
+      "opening_hours": "周二至周日 09:00-16:30（16:00停止入场）；周一闭馆",
+      "admission": "免费开放（需携带身份证现场或通过官方平台预约）",
+      "official_url": "https://www.ynnmuseum.cn",
+      "architect": null,
+      "building_style": "融合云南少数民族干栏式建筑与坡顶民居符号，依山傍滇池错落布局",
+      "summary": "云南民族博物馆于1995年开馆，系国家一级博物馆，是中国乃至东南亚规模领先的民族专题博物馆，收藏展示云南25个世居少数民族的服饰、面具、乐器与古籍文献。",
+      "highlights": [
+        {
+          "name": "云南多民族服饰、乐器与生产生活专题展",
+          "description": "全景呈现滇西、滇南与滇西北多民族共生文化图景。"
+        }
+      ],
+      "wikimedia_query": "Yunnan Nationalities Museum Kunming",
+      "sources": [
+        "https://www.ynnmuseum.cn",
+        "https://www.chinamuseum.org.cn"
+      ]
+    },
+    {
+      "id": "yn-kunming-museum",
+      "name_zh": "昆明市博物馆",
+      "name_en": "Kunming City Museum",
+      "region": "yunnan",
+      "province": "云南省",
+      "macro_region": "西南",
+      "district": "昆明市官渡区",
+      "grade": "国家一级博物馆",
+      "category": "历史考古",
+      "operator": null,
+      "founded_year": 1997,
+      "status": "开放中",
+      "address": "云南省昆明市拓东路93号",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:00-17:00（16:30停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费开放",
+      "official_url": "https://www.kmmuseum.com",
+      "architect": null,
+      "building_style": "融合盝形顶、通天柱、斗拱等中国古典建筑元素，庄重古朴",
+      "summary": "昆明市博物馆于1997年开馆，现为国家一级博物馆，核心藏品涵盖大理国地藏寺经幢、滇池地区青铜文化及飞虎队历史纪念陈列。",
+      "highlights": [
+        {
+          "name": "大理国地藏寺经幢",
+          "description": "七层八面大理石密雕造像经幢，系昆明市博物馆最具代表性的镇馆国宝。"
+        },
+        {
+          "name": "滇池青铜与飞虎队专题展",
+          "description": "展现古代滇文化及二战时期驼峰航线与飞虎队驻昆记忆。"
+        }
+      ],
+      "wikimedia_query": "Kunming City Museum",
+      "sources": [
+        "https://www.kmmuseum.com",
+        "https://www.chinamuseum.org.cn"
+      ]
+    },
+    {
+      "id": "yn-chengjiang-fossil-museum",
+      "name_zh": "澄江化石地世界自然遗产博物馆（云南省自然博物馆）",
+      "name_en": "Chengjiang Fossil Site Museum of Natural History",
+      "region": "yunnan",
+      "province": "云南省",
+      "macro_region": "西南",
+      "district": "玉溪市澄江市",
+      "grade": "国家一级博物馆",
+      "category": "自然科技",
+      "operator": null,
+      "founded_year": 2020,
+      "status": "开放中",
+      "address": "云南省玉溪市澄江市右所镇环湖北路寒武纪大道14号（抚仙湖畔）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:00-17:00（16:00停止入场）；周一闭馆（法定节假日除外）",
+      "admission": "免费开放（须通过官方微信公众号提前实名预约）",
+      "official_url": "https://www.cjhsd.com.cn/",
+      "architect": null,
+      "building_style": "紧邻抚仙湖与寒武纪化石遗址，外观形似孕育地球生命的“摇篮”",
+      "summary": "澄江化石地世界自然遗产博物馆于2014年动工、2020年8月正式对外开放，系亚洲唯一以古生物化石为主题的世界自然遗产地博物馆及国家一级博物馆。",
+      "highlights": [
+        {
+          "name": "寒武纪生命大爆发珍稀化石群",
+          "description": "原址保护展示距今约5.18亿年的澄江生物群早期软躯体动物化石。"
+        }
+      ],
+      "wikimedia_query": "Chengjiang Fossil Site Museum Yunnan",
+      "sources": [
+        "https://www.cjhsd.com.cn/",
+        "https://www.chinamuseum.org.cn"
+      ]
+    },
+    {
+      "id": "yn-yunnan-railway-museum",
+      "name_zh": "云南铁路博物馆",
+      "name_en": "Yunnan Railway Museum",
+      "region": "yunnan",
+      "province": "云南省",
+      "macro_region": "西南",
+      "district": "昆明市盘龙区",
+      "grade": null,
+      "category": "海事交通",
+      "operator": "中国铁路昆明局集团",
+      "founded_year": 2004,
+      "status": "开放中",
+      "address": "云南省昆明市盘龙区北京路913号（昆明火车北站旁）",
+      "coordinates": null,
+      "opening_hours": "周三至周日 09:00-17:00（16:00停止入场）；周一、周二闭馆",
+      "admission": "免费开放（需通过官方支付宝小程序预约）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "南馆复刻百年滇越铁路法式仿古典“云南府站”候车室，北馆融入现代高铁元素，由跨轨空中廊桥连接",
+      "summary": "云南铁路博物馆前身为1990年成立的云南窄轨铁路历史陈列馆，2004年12月迁址昆明北站建成开放，2014年扩建新馆，完整记录米轨滇越铁路与中国西南铁路百年史。",
+      "highlights": [
+        {
+          "name": "百年米轨机车与跨越铁路线的双馆廊桥",
+          "description": "南北馆时空对话，系统展出滇越铁路历史文物、寸轨及米轨真车机车。"
+        }
+      ],
+      "wikimedia_query": "Yunnan Railway Museum Kunming",
+      "sources": [
+        "https://www.china-railway.com.cn"
+      ]
+    },
+    {
+      "id": "yn-yunnan-science-tech-museum",
+      "name_zh": "云南省科技馆",
+      "name_en": "Yunnan Science and Technology Museum",
+      "region": "yunnan",
+      "province": "云南省",
+      "macro_region": "西南",
+      "district": "昆明市五华区",
+      "grade": null,
+      "category": "自然科技",
+      "operator": "云南省科学技术协会",
+      "founded_year": null,
+      "status": "开放中",
+      "address": "云南省昆明市五华区小屯路198号（五华文化艺术中心三楼）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:30-17:00（16:30停止入场）；周一闭馆（法定节假日除外）",
+      "admission": "免费开放（实行实名分时段预约制，通过官方公众号预约）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "室内空间设计灵感取自循环电路结构，运用直线与折线吊顶寓意“无止境的探索”",
+      "summary": "云南省科技馆常设展厅设于昆明五华文化艺术中心三楼，结合电路几何美学打造现代互动科普空间，向公众普及自然科学与前沿科技知识。",
+      "highlights": [
+        {
+          "name": "循环电路意象科普常设展厅",
+          "description": "以直观交互体验服务昆明市民及青少年科学教育。"
+        }
+      ],
+      "wikimedia_query": "Yunnan Science and Technology Museum Kunming",
+      "sources": [
+        "https://www.news.cn"
+      ]
+    },
+    {
+      "id": "yn-southwest-associated-univ-museum",
+      "name_zh": "西南联大博物馆",
+      "name_en": "National Southwest Associated University Museum",
+      "region": "yunnan",
+      "province": "云南省",
+      "macro_region": "西南",
+      "district": "昆明市五华区",
+      "grade": null,
+      "category": "大学馆藏",
+      "operator": "云南师范大学",
+      "founded_year": 1985,
+      "status": "开放中",
+      "address": "云南省昆明市五华区一二一大街298号（云南师范大学一二一西南联大校区内）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:00-16:30（16:00停止入场）；周一闭馆（法定节假日正常开放）",
+      "admission": "免费开放（需提前通过“西南联大博物馆”公众号实名预约）",
+      "official_url": null,
+      "architect": "原教室由梁思成等参与规划设计风格",
+      "building_style": "完整保留抗战时期原教室（铁皮屋）、西南联大纪念碑及闻一多先生衣冠冢等旧址，并配套庄重朴素新展馆",
+      "summary": "西南联大博物馆前身“一二·一”运动纪念馆始建于1985年，2018年建立西南联大博物馆，依托云南师范大学校园内珍贵旧址，纪念北大、清华、南开西迁昆明联合办学的教育传奇。",
+      "highlights": [
+        {
+          "name": "西南联大原教室与纪念碑旧址",
+          "description": "实景留存抗战时期弦歌不辍、大师辈出的大学精神遗产。"
+        }
+      ],
+      "wikimedia_query": "National Southwest Associated University Museum Kunming",
+      "sources": [
+        "https://www.kunming.cn"
+      ]
+    },
+    {
+      "id": "yn-dali-bai-museum",
+      "name_zh": "大理白族自治州博物馆",
+      "name_en": "Dali Bai Autonomous Prefecture Museum",
+      "region": "yunnan",
+      "province": "云南省",
+      "macro_region": "西南",
+      "district": "大理州大理市",
+      "grade": null,
+      "category": "文化民俗",
+      "operator": null,
+      "founded_year": 1986,
+      "status": "开放中",
+      "address": "云南省大理白族自治州大理市下关街道洱河南路8号",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:00-17:00（16:30停止入场）；周一闭馆（法定节假日除外）",
+      "admission": "免费开放（凭有效身份证件登记或电话预约）",
+      "official_url": "http://www.dlzbwg.cn/",
+      "architect": null,
+      "building_style": "融入白族传统院落坡屋顶元素的现代园林式州立博物馆",
+      "summary": "大理白族自治州博物馆建于1986年，毗邻洱海南岸，系统展示南诏、大理国佛教造像与石刻、剑川木雕及白族传统生活民俗。",
+      "highlights": [
+        {
+          "name": "南诏与大理国佛教造像文物",
+          "description": "集中呈现苍山洱海千年历史格局与独特白族文化艺术。"
+        }
+      ],
+      "wikimedia_query": "Dali Prefecture Museum Yunnan",
+      "sources": [
+        "http://www.dlzbwg.cn/"
+      ]
+    },
+    {
+      "id": "yn-lijiang-dongba-museum",
+      "name_zh": "丽江市博物院（东巴文化博物馆）",
+      "name_en": "Lijiang Museum (Dongba Culture Museum)",
+      "region": "yunnan",
+      "province": "云南省",
+      "macro_region": "西南",
+      "district": "丽江市古城区",
+      "grade": null,
+      "category": "文化民俗",
+      "operator": null,
+      "founded_year": 1984,
+      "status": "开放中",
+      "address": "云南省丽江市古城区教育路黑龙潭公园北端",
+      "coordinates": null,
+      "opening_hours": "09:00-17:00；每月第一、第三个周一闭馆（以现场公示为准）",
+      "admission": "结合黑龙潭公园景区管理及馆方最新公示政策执行",
+      "official_url": null,
+      "architect": null,
+      "building_style": "融纳西族三坊一照壁传统土木风格与黑龙潭园林山水意境",
+      "summary": "丽江市博物院前身为1984年建馆的丽江县博物馆，2004年组建现院并与丽江东巴文化博物馆合署/协同布局于黑龙潭公园内，系展示世界记忆遗产纳西东巴古籍与地方民俗的核心机构。",
+      "highlights": [
+        {
+          "name": "纳西族东巴象形文字古籍与艺术",
+          "description": "系统解读被誉为“活化石”的纳西东巴文化与丽江古城历史变迁。"
+        }
+      ],
+      "wikimedia_query": "Dongba Culture Museum Lijiang",
+      "sources": [
+        "https://www.chinamuseum.org.cn"
+      ]
+    },
+    {
+      "id": "yn-west-yunnan-anti-japanese-war-memorial",
+      "name_zh": "滇西抗战纪念馆",
+      "name_en": "West Yunnan Anti-Japanese War Memorial Museum",
+      "region": "yunnan",
+      "province": "云南省",
+      "macro_region": "西南",
+      "district": "保山市腾冲市",
+      "grade": "国家二级博物馆",
+      "category": "革命纪念",
+      "operator": null,
+      "founded_year": 2013,
+      "status": "开放中",
+      "address": "云南省保山市腾冲市腾越镇天成社区太极小区2号（紧邻国殇墓园）",
+      "coordinates": null,
+      "opening_hours": "周二至周五 09:00-17:00；周六至周日 09:00-17:30；周一闭馆",
+      "admission": "免费开放（需通过“游云南”APP或现场预约通道实名预约）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "火山石沉稳色调建筑群，与相邻的腾冲国殇墓园庄严中轴融为一体",
+      "summary": "滇西抗战纪念馆于2013年8月15日正式建成开馆，系国家二级博物馆，紧邻国殇墓园，集中展出中国远征军、滇西抗战与腾冲收复战海量实物与头盔阵墙。",
+      "highlights": [
+        {
+          "name": "腾冲抗战实物陈列与国殇墓园",
+          "description": "以千顶远征军钢盔墙及大量实物震撼呈现滇西反攻历史。"
+        }
+      ],
+      "wikimedia_query": "West Yunnan Anti-Japanese War Memorial Tengchong",
+      "sources": [
+        "https://www.tengchong.gov.cn",
+        "https://www.xinhuanet.com",
+        "https://www.people.com.cn"
+      ]
+    },
+    {
+      "id": "yn-honghe-museum",
+      "name_zh": "红河哈尼族彝族自治州博物馆",
+      "name_en": "Honghe Hani and Yi Autonomous Prefecture Museum",
+      "region": "yunnan",
+      "province": "云南省",
+      "macro_region": "西南",
+      "district": "红河州蒙自市",
+      "grade": null,
+      "category": "文化民俗",
+      "operator": null,
+      "founded_year": null,
+      "status": "开放中",
+      "address": "云南省蒙自市文澜街道天马路65号（红河广场西侧）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:00-17:00（16:00停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费开放（凭身份证登记或小程序预约）",
+      "official_url": "http://www.hhzbwg.com",
+      "architect": null,
+      "building_style": "现代民族综合博物馆建筑，紧邻蒙自红河广场",
+      "summary": "红河州博物馆位于州府蒙自市，聚焦哈尼梯田世界遗产农耕文化、彝族风情、建水紫陶技艺及滇越铁路与锡都个旧近代开放史。",
+      "highlights": [
+        {
+          "name": "哈尼梯田农耕与滇南近代开埠史",
+          "description": "呈现建水紫陶、哈尼族与彝族非遗及红河州多元民族交融。"
+        }
+      ],
+      "wikimedia_query": "Honghe Museum Mengzi",
+      "sources": [
+        "http://www.hhzbwg.com"
+      ]
+    },
+    {
+      "id": "yn-xishuangbanna-ethnic-museum",
+      "name_zh": "西双版纳傣族自治州民族博物馆",
+      "name_en": "Xishuangbanna Ethnic Museum",
+      "region": "yunnan",
+      "province": "云南省",
+      "macro_region": "西南",
+      "district": "西双版纳州景洪市",
+      "grade": null,
+      "category": "文化民俗",
+      "operator": null,
+      "founded_year": null,
+      "status": "开放中",
+      "address": "云南省西双版纳傣族自治州景洪市曼弄枫雨林大道5号",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:00-17:00（16:30停止入馆）；周一闭馆",
+      "admission": "免费开放（可现场或通过官方渠道预约）",
+      "official_url": "http://xsbnmzbwg.com",
+      "architect": null,
+      "building_style": "结合傣族干栏式重檐坡顶与热带雨林生态庭院景观",
+      "summary": "西双版纳民族博物馆位于景洪市曼弄枫雨林大道，集中展现傣族贝叶经、织锦、南传佛教艺术及基诺族、哈尼族等热带雨林多民族生态文化。",
+      "highlights": [
+        {
+          "name": "热带雨林民族生态与傣族文化",
+          "description": "系统展示西双版纳傣族及世居民族历史与特色生态智慧。"
+        }
+      ],
+      "wikimedia_query": "Xishuangbanna Ethnic Museum Jinghong",
+      "sources": [
+        "http://xsbnmzbwg.com"
+      ]
+    },
+    {
+      "id": "yn-chuxiong-museum",
+      "name_zh": "楚雄彝族自治州博物馆",
+      "name_en": "Chuxiong Yi Autonomous Prefecture Museum",
+      "region": "yunnan",
+      "province": "云南省",
+      "macro_region": "西南",
+      "district": "楚雄州楚雄市",
+      "grade": null,
+      "category": "文化民俗",
+      "operator": null,
+      "founded_year": null,
+      "status": "开放中",
+      "address": "云南省楚雄市鹿城南路471号",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:00-17:00（16:30停止入馆）；周一闭馆（法定节假日正常开放）",
+      "admission": "免费开放",
+      "official_url": null,
+      "architect": null,
+      "building_style": "融入彝族红黄黑色彩及传统建筑符号的园林式博物馆建筑群",
+      "summary": "楚雄州博物馆集古生物恐龙化石、滇中青铜器（含万家坝型铜鼓）与彝族十月太阳历服饰文化于一体，是滇中地区代表性地州级综合博物馆。",
+      "highlights": [
+        {
+          "name": "楚雄恐龙与万家坝型青铜鼓文化",
+          "description": "串联元谋古人类、禄丰恐龙与彝族民族文化三大特色名片。"
+        }
+      ],
+      "wikimedia_query": "Chuxiong Museum Yunnan",
+      "sources": [
+        "https://www.chinamuseum.org.cn"
+      ]
+    },
+    {
+      "id": "yn-qujing-museum",
+      "name_zh": "曲靖市博物馆",
+      "name_en": "Qujing Museum",
+      "region": "yunnan",
+      "province": "云南省",
+      "macro_region": "西南",
+      "district": "曲靖市麒麟区",
+      "grade": null,
+      "category": "历史考古",
+      "operator": null,
+      "founded_year": null,
+      "status": "开放中",
+      "address": "云南省曲靖市麒麟区紫云北路1710号（曲靖市文化体育公园内）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:00-17:00（16:30停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费开放（需通过“曲靖市博物馆”微信小程序实名预约）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "设于曲靖市文化体育公园内的现代化综合博物馆",
+      "summary": "曲靖市博物馆位于麒麟区文体公园内，聚焦滇东古鱼化石、古爨文化（以二爨碑为代表）及滇黔古驿道历史变迁。",
+      "highlights": [
+        {
+          "name": "古爨文化与滇东自然历史",
+          "description": "系统阐释爨龙颜碑、爨宝子碑所代表的魏晋南朝云南地方文化高峰。"
+        }
+      ],
+      "wikimedia_query": "Qujing Museum Yunnan",
+      "sources": [
+        "https://www.chinamuseum.org.cn"
+      ]
+    },
+    {
+      "id": "yn-baoshan-museum",
+      "name_zh": "保山市博物馆",
+      "name_en": "Baoshan Museum",
+      "region": "yunnan",
+      "province": "云南省",
+      "macro_region": "西南",
+      "district": "保山市隆阳区",
+      "grade": null,
+      "category": "历史考古",
+      "operator": null,
+      "founded_year": null,
+      "status": "开放中",
+      "address": "云南省保山市隆阳区永昌文化园4号（文化中心三馆广场内）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:00-17:00（16:30停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费开放",
+      "official_url": null,
+      "architect": null,
+      "building_style": "坐落于永昌文化园三馆广场内的现代地方综合馆",
+      "summary": "保山市博物馆位于隆阳区永昌文化园内，围绕古哀牢国文明、永昌府边疆史、南方丝绸之路及滇西多民族工艺构建常设展陈。",
+      "highlights": [
+        {
+          "name": "古哀牢文明与永昌丝路文化",
+          "description": "展现保山作为南方丝绸之路重镇的历史底蕴。"
+        }
+      ],
+      "wikimedia_query": "Baoshan Museum Yunnan",
+      "sources": [
+        "https://www.baoshan.gov.cn"
+      ]
+    },
+    {
+      "id": "yn-yuxi-museum",
+      "name_zh": "玉溪市博物馆",
+      "name_en": "Yuxi Museum",
+      "region": "yunnan",
+      "province": "云南省",
+      "macro_region": "西南",
+      "district": "玉溪市红塔区",
+      "grade": null,
+      "category": "历史考古",
+      "operator": null,
+      "founded_year": null,
+      "status": "开放中",
+      "address": "云南省玉溪市红塔区红塔大道30号（毗邻聂耳公园）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:00-17:00（16:30停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费开放",
+      "official_url": "https://www.yuxibwg.com",
+      "architect": null,
+      "building_style": "毗邻聂耳公园的地方综合性博物馆建筑",
+      "summary": "玉溪市博物馆位于红塔大道，立足澄江古生物、李家山古滇青铜器、元明玉溪窑青花瓷及聂耳音乐故乡特色文化。",
+      "highlights": [
+        {
+          "name": "玉溪窑青花瓷与滇中青铜文明",
+          "description": "联动江川李家山遗址与聂耳故乡文脉呈现玉溪古今风华。"
+        }
+      ],
+      "wikimedia_query": "Yuxi Museum Yunnan",
+      "sources": [
+        "https://www.yuxibwg.com"
+      ]
+    },
+    {
+      "id": "yn-wenshan-museum",
+      "name_zh": "文山壮族苗族自治州博物馆",
+      "name_en": "Wenshan Zhuang and Miao Autonomous Prefecture Museum",
+      "region": "yunnan",
+      "province": "云南省",
+      "macro_region": "西南",
+      "district": "文山州文山市",
+      "grade": null,
+      "category": "文化民俗",
+      "operator": null,
+      "founded_year": null,
+      "status": "开放中",
+      "address": "云南省文山壮族苗族自治州文山市华龙东路与华龙南路交叉口",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:00-17:00（16:30停止入馆）；周一闭馆（以现场最新公告为准）",
+      "admission": "免费开放",
+      "official_url": null,
+      "architect": null,
+      "building_style": "展现滇东南壮、苗等民族文化特征的现代地方综合馆",
+      "summary": "文山州博物馆位于州府文山市，系统收藏与展示广南句町古国青铜器、铜鼓遗存及壮族、苗族服饰与滇东南生态历史。",
+      "highlights": [
+        {
+          "name": "滇东南青铜鼓与壮苗民族风情",
+          "description": "展示边疆多民族人文交流及三七之乡自然资源。"
+        }
+      ],
+      "wikimedia_query": "Wenshan Museum Yunnan",
+      "sources": [
+        "https://www.chinamuseum.org.cn"
+      ]
+    },
+    {
+      "id": "yn-yuanmou-man-museum",
+      "name_zh": "元谋人博物馆",
+      "name_en": "Yuanmou Man Museum",
+      "region": "yunnan",
+      "province": "云南省",
+      "macro_region": "西南",
+      "district": "楚雄州元谋县",
+      "grade": "国家二级博物馆",
+      "category": "历史考古",
+      "operator": null,
+      "founded_year": 1985,
+      "status": "开放中",
+      "address": "云南省楚雄彝族自治州元谋县",
+      "coordinates": null,
+      "opening_hours": "参考常规博物馆时间（周二至周日白天开放，周一闭馆，以官方公告为准）",
+      "admission": "免费开放",
+      "official_url": null,
+      "architect": null,
+      "building_style": "新馆2006年动工、2010年布展开放，采用独特“提篮式”造型寓意“东方人类摇篮”",
+      "summary": "元谋人博物馆前身为1985年成立的元谋人陈列馆，2010年现代化新馆正式免费开放，系国家二级博物馆，专题展示距今约170万年的“元谋人”古人类化石与早期人类演化史。",
+      "highlights": [
+        {
+          "name": "“东方人类摇篮”提篮式建筑",
+          "description": "以独特几何筐篮寓意人类起源遗址地的重要科学地位。"
+        },
+        {
+          "name": "元谋人古人类与古猿演化陈列",
+          "description": "围绕元谋盆地考古发现呈现早期人类起源序列。"
+        }
+      ],
+      "wikimedia_query": "Yuanmou Man Museum Yunnan",
+      "sources": [
+        "https://www.xinhuanet.com"
+      ]
+    },
+    {
+      "id": "xz-tibet-museum",
+      "name_zh": "西藏博物馆（新馆）",
+      "name_en": "Tibet Museum",
+      "region": "tibet",
+      "province": "西藏自治区",
+      "macro_region": "西南",
+      "district": "拉萨市城关区",
+      "grade": "国家一级博物馆",
+      "category": "历史考古",
+      "operator": "西藏自治区文物局",
+      "founded_year": 1999,
+      "status": "开放中",
+      "address": "西藏自治区拉萨市城关区民族南路2号（罗布林卡路东南侧）",
+      "coordinates": {
+        "lat": 29.65115,
+        "lng": 91.09728
+      },
+      "opening_hours": "旺季(5-10月) 09:30-18:30（17:30停入）；淡季(11-4月) 10:00-17:30（16:30停入）；周一闭馆（法定节假日除外）",
+      "admission": "免费开放（必须通过官方公众号或官网提前实名预约）",
+      "official_url": "https://www.tibetmuseum.com.cn",
+      "architect": "中国建筑西南设计研究院有限公司（CSWADI）",
+      "building_style": "融合藏式传统梯形收分石墙、红白金三色元素与现代极简几何体量，堪称高原城市会客厅",
+      "summary": "西藏博物馆老馆落成于1999年，2017年闭馆改扩建后全新落成的西藏博物馆新馆于2022年正式开馆，系西藏自治区目前唯一的国家一级博物馆，系统呈现雪域高原史前至今的历史艺术与民俗。",
+      "highlights": [
+        {
+          "name": "2022年落成的中建西南院新馆",
+          "description": "将藏式传统空间韵律与当代恒温恒湿高原展厅技术高度结合。"
+        },
+        {
+          "name": "西藏历史、唐卡与雪域珍宝常设展",
+          "description": "集中展出历代中央政府颁赐金印册文、明清唐卡、佛造像与史前文物。"
+        }
+      ],
+      "wikimedia_query": "Tibet Museum Lhasa",
+      "sources": [
+        "https://www.tibetmuseum.com.cn",
+        "https://www.chinamuseum.org.cn",
+        "https://www.sasac.gov.cn"
+      ]
+    },
+    {
+      "id": "xz-potala-palace-treasure-hall",
+      "name_zh": "布达拉宫珍宝馆",
+      "name_en": "Potala Palace Treasure Hall",
+      "region": "tibet",
+      "province": "西藏自治区",
+      "macro_region": "西南",
+      "district": "拉萨市城关区",
+      "grade": "世界文化遗产",
+      "category": "历史考古",
+      "operator": "布达拉宫管理处",
+      "founded_year": 2009,
+      "status": "开放中",
+      "address": "西藏自治区拉萨市城关区北京中路35号（布达拉宫脚下“雪城”内）",
+      "coordinates": {
+        "lat": 29.6578,
+        "lng": 91.1169
+      },
+      "opening_hours": "一般为 09:00-15:00/16:00（随布达拉宫参观动线与季节微调，建议上午参观）",
+      "admission": "包含在布达拉宫参观通票及路线内（旺季200元，淡季100元；需通过“布达拉宫票务预订系统”小程序预约）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "依托世界文化遗产布达拉宫脚下“雪城”传统藏式宫堡历史建筑群设立",
+      "summary": "布达拉宫珍宝馆于2009年8月正式开馆纳客，坐落于红山脚下雪城内，集中展示布达拉宫珍藏的历代典章文物、罕见藏文经典、金银器、唐卡及中央政府颁赐圣物。",
+      "highlights": [
+        {
+          "name": "明清典章与罕见藏文经典珍宝",
+          "description": "补足宫殿主线空间保护限制，近距离呈现布达拉宫馆藏精华。"
+        }
+      ],
+      "wikimedia_query": "Potala Palace Shol Lhasa",
+      "sources": [
+        "https://www.chinanews.com.cn",
+        "https://www.cnr.cn"
+      ]
+    },
+    {
+      "id": "xz-norbulingka",
+      "name_zh": "罗布林卡",
+      "name_en": "Norbulingka",
+      "region": "tibet",
+      "province": "西藏自治区",
+      "macro_region": "西南",
+      "district": "拉萨市城关区",
+      "grade": "世界文化遗产",
+      "category": "文化民俗",
+      "operator": "罗布林卡管理处",
+      "founded_year": 1755,
+      "status": "开放中",
+      "address": "西藏自治区拉萨市城关区罗布林卡路21号（西藏博物馆斜对面）",
+      "coordinates": null,
+      "opening_hours": "每日 09:30-18:00（16:30/17:00停止入园及关闭殿堂）",
+      "admission": "旺季约60元；淡季约35元（学生凭证半价）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "始建于18世纪七世达赖喇嘛时期，系规模最大、古迹最丰富的藏式传统夏宫园林建筑群",
+      "summary": "罗布林卡（意为“宝贝园林”）始建于18世纪40年代、格桑颇章于1751–1755年建成，1988年列为第三批全国重点文物保护单位，2001年作为拉萨“布达拉宫历史建筑群”拓展项目列入世界文化遗产，完整保留历代达赖夏宫宫殿与精美壁画。",
+      "highlights": [
+        {
+          "name": "世界文化遗产夏宫园林与壁画",
+          "description": "含达旦明久颇章等宫殿群，与对面西藏博物馆构成拉萨西郊文博核心。"
+        }
+      ],
+      "wikimedia_query": "Norbulingka Lhasa",
+      "sources": [
+        "https://www.chinamuseum.org.cn"
+      ]
+    },
+    {
+      "id": "xz-yak-museum",
+      "name_zh": "西藏牦牛博物馆",
+      "name_en": "Tibet Yak Museum",
+      "region": "tibet",
+      "province": "西藏自治区",
+      "macro_region": "西南",
+      "district": "拉萨市城关区",
+      "grade": null,
+      "category": "特色专题",
+      "operator": null,
+      "founded_year": 2014,
+      "status": "开放中",
+      "address": "西藏自治区拉萨市城关区柳梧新区察古大道16号（拉萨群众文化体育中心西北角）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 09:30-18:30；周一闭馆（出发前建议二次确认）",
+      "admission": "免费开放",
+      "official_url": null,
+      "architect": null,
+      "building_style": "北京重点援藏项目，现代极简建筑融合藏地高原粗犷材质与牧区美学",
+      "summary": "西藏牦牛博物馆于2014年开馆，是全球罕见以“牦牛”这一高原核心物种及藏族游牧文明为主题的专题博物馆，从自然生态、生产生活与精神艺术三维度讲述高原故事。",
+      "highlights": [
+        {
+          "name": "世界唯一以牦牛为主题的专业博物馆",
+          "description": "系统呈现牦牛与藏族衣食住行、宗教艺术及高原生态的紧密共生。"
+        }
+      ],
+      "wikimedia_query": "Tibet Yak Museum Lhasa",
+      "sources": [
+        "https://www.xinhuanet.com"
+      ]
+    },
+    {
+      "id": "xz-million-serfs-emancipation-memorial",
+      "name_zh": "西藏百万农奴解放纪念馆",
+      "name_en": "Memorial Hall for the Emancipation of Millions of Serfs in Tibet",
+      "region": "tibet",
+      "province": "西藏自治区",
+      "macro_region": "西南",
+      "district": "拉萨市城关区",
+      "grade": null,
+      "category": "革命纪念",
+      "operator": "西藏博物馆",
+      "founded_year": 2019,
+      "status": "开放中",
+      "address": "西藏自治区拉萨市城关区民族南路（西藏博物馆老馆原址改建）",
+      "coordinates": null,
+      "opening_hours": "参照西藏博物馆开放时间同步管理（周二至周日开放，周一闭馆，分淡旺季）",
+      "admission": "免费开放（可结合西藏博物馆新馆预约一同参观）",
+      "official_url": "https://www.tibetmuseum.com.cn",
+      "architect": "中国建筑西南设计研究院有限公司（CSWADI）",
+      "building_style": "在原西藏博物馆老馆基础上实施整体功能改造与升级，与新馆构成整体文博区",
+      "summary": "西藏百万农奴解放纪念馆于2019年正式开放，依托原西藏博物馆老馆改造升级而成，系统展示1959年西藏民主改革历史背景、文献实物及当代社会发展历程。",
+      "highlights": [
+        {
+          "name": "西藏博物馆老馆活化升级",
+          "description": "与相邻新馆联动，共同构成拉萨核心历史文化与爱国主义教育基地。"
+        }
+      ],
+      "wikimedia_query": "Tibet Museum Old Building Lhasa",
+      "sources": [
+        "https://www.tibetmuseum.com.cn",
+        "https://www.sasac.gov.cn"
+      ]
+    },
+    {
+      "id": "xz-natural-science-museum",
+      "name_zh": "西藏自然科学博物馆",
+      "name_en": "Tibet Museum of Natural Science",
+      "region": "tibet",
+      "province": "西藏自治区",
+      "macro_region": "西南",
+      "district": "拉萨市城关区",
+      "grade": null,
+      "category": "自然科技",
+      "operator": null,
+      "founded_year": 2016,
+      "status": "开放中",
+      "address": "西藏自治区拉萨市城关区藏大新校区附近（塔玛安居苑旁）",
+      "coordinates": null,
+      "opening_hours": "旺季(4.15-10.31) 10:00-17:30（17:00停入）；淡季(11.1-4.14) 10:30-17:00（16:30停入）；周一、周二闭馆（法定节假日除外）",
+      "admission": "免费开放（实行全员实名预约）",
+      "official_url": "https://www.xzzrkxbwg.com",
+      "architect": null,
+      "building_style": "融汇自然博物馆、科技馆与展览馆“三馆合一”的现代高原巨型综合体",
+      "summary": "西藏自然科学博物馆2010年动工、2016年正式开馆，系西藏首家集自然、科技与规划展览“三馆合一”的大型综合博物馆，展现青藏高原隆升地质奇迹与珍稀高原物种。",
+      "highlights": [
+        {
+          "name": "“三馆合一”高原自然科普旗舰馆",
+          "description": "覆盖青藏高原地质演变、生物多样性及科技互动体验展区。"
+        }
+      ],
+      "wikimedia_query": "Tibet Museum of Natural Science Lhasa",
+      "sources": [
+        "https://www.xzzrkxbwg.com",
+        "https://www.xinhuanet.com"
+      ]
+    },
+    {
+      "id": "xz-nyingchi-nature-museum",
+      "name_zh": "林芝自然博物馆",
+      "name_en": "Nyingchi Nature Museum",
+      "region": "tibet",
+      "province": "西藏自治区",
+      "macro_region": "西南",
+      "district": "林芝市巴宜区",
+      "grade": null,
+      "category": "自然科技",
+      "operator": null,
+      "founded_year": 2004,
+      "status": "开放中",
+      "address": "西藏自治区林芝市巴宜区八一镇比日神山景区内",
+      "coordinates": null,
+      "opening_hours": "参考 08:00-20:00（季节与维护安排可能调整，出行前建议二次确认）",
+      "admission": "一般包含在比日神山景区内或免费开放（以现场政策为准）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "福建省第三批援藏项目支持兴建，坐落于比日神山森林生态景观内",
+      "summary": "林芝自然博物馆建成于2004年，由福建省第三批援藏项目支持兴建，立足藏东南雅鲁藏布大峡谷垂直自然带，集中展示林芝珍稀动植物与森林生态标本。",
+      "highlights": [
+        {
+          "name": "藏东南立体生态与森林生物标本",
+          "description": "呈现“西藏江南”林芝独特的高山峡谷生态多样性。"
+        }
+      ],
+      "wikimedia_query": "Nyingchi Nature Museum Tibet",
+      "sources": [
+        "https://www.xinhuanet.com"
+      ]
+    },
+    {
+      "id": "xz-chamdo-museum",
+      "name_zh": "昌都市博物馆",
+      "name_en": "Chamdo Museum",
+      "region": "tibet",
+      "province": "西藏自治区",
+      "macro_region": "西南",
+      "district": "昌都市卡若区",
+      "grade": null,
+      "category": "历史考古",
+      "operator": null,
+      "founded_year": 2018,
+      "status": "开放中",
+      "address": "西藏自治区昌都市卡若区G317国道旁",
+      "coordinates": null,
+      "opening_hours": "每日 10:00-17:00（16:30停止入场，具体以当地公告为准）",
+      "admission": "免费开放",
+      "official_url": null,
+      "architect": null,
+      "building_style": "藏东卡若区现代地市级综合博物馆建筑",
+      "summary": "昌都市博物馆于2018年前后逐步免费对外开放，系藏东规模领先的综合性博物馆，聚焦距今约四五千年的新石器时代卡若遗址文化与三江茶马古道历史。",
+      "highlights": [
+        {
+          "name": "卡若文化与茶马古道藏东重镇",
+          "description": "展示藏东史前文明及康巴历史人文风貌。"
+        }
+      ],
+      "wikimedia_query": "Chamdo Museum Tibet",
+      "sources": [
+        "https://www.chinamuseum.org.cn"
+      ]
+    },
+    {
+      "id": "xz-shannan-museum",
+      "name_zh": "山南博物馆",
+      "name_en": "Shannan Museum",
+      "region": "tibet",
+      "province": "西藏自治区",
+      "macro_region": "西南",
+      "district": "山南市乃东区",
+      "grade": null,
+      "category": "历史考古",
+      "operator": null,
+      "founded_year": 2018,
+      "status": "开放中",
+      "address": "西藏自治区山南市乃东区泽当镇郭莎社区",
+      "coordinates": null,
+      "opening_hours": "周二至周日 10:00-17:00（16:30停止入场）；周一闭馆",
+      "admission": "免费开放（建议通过官方公众号提前预约）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "融合藏南雅砻河谷传统建筑元素的现代化地市级博物馆",
+      "summary": "山南博物馆于2018年开馆，坐落于被誉为“藏民族之宗、藏文化之源”的雅砻河谷泽当镇，系统展现吐蕃王朝兴起、雅砻文化与山南历史遗产。",
+      "highlights": [
+        {
+          "name": "雅砻文化与吐蕃源流专题展",
+          "description": "梳理山南作为藏文化发源地的考古与历史文物脉络。"
+        }
+      ],
+      "wikimedia_query": "Shannan Museum Zedang Tibet",
+      "sources": [
+        "https://www.chinamuseum.org.cn"
+      ]
+    },
+    {
+      "id": "xz-shigatse-museum",
+      "name_zh": "日喀则博物馆",
+      "name_en": "Shigatse Museum",
+      "region": "tibet",
+      "province": "西藏自治区",
+      "macro_region": "西南",
+      "district": "日喀则市桑珠孜区",
+      "grade": null,
+      "category": "历史考古",
+      "operator": null,
+      "founded_year": 2021,
+      "status": "开放中",
+      "address": "西藏自治区日喀则市桑珠孜区同心路与如意环路交叉口东南侧",
+      "coordinates": null,
+      "opening_hours": "周二至周日 10:00-17:30（16:30停止入场）；周一闭馆",
+      "admission": "免费开放",
+      "official_url": null,
+      "architect": null,
+      "building_style": "后藏特色现代博物馆建筑，彰显高原地域文化辨识度",
+      "summary": "日喀则博物馆于2021年开馆，位于桑珠孜区，全面呈现后藏地区历史文化、萨迦与扎什伦布文明脉络、唐卡壁画及珠峰区域人文生态。",
+      "highlights": [
+        {
+          "name": "后藏历史与珠峰地域文化展陈",
+          "description": "立足日喀则枢纽地位系统展出后藏文物与非遗艺术。"
+        }
+      ],
+      "wikimedia_query": "Shigatse Museum Tibet",
+      "sources": [
+        "https://www.chinamuseum.org.cn"
+      ]
+    },
+    {
+      "id": "xz-tashilhunpo-relics",
+      "name_zh": "扎什伦布寺文物展陈（灵塔殿与寺藏珍宝）",
+      "name_en": "Tashilhunpo Monastery Cultural Relics Exhibition",
+      "region": "tibet",
+      "province": "西藏自治区",
+      "macro_region": "西南",
+      "district": "日喀则市桑珠孜区",
+      "grade": "全国重点文物保护单位",
+      "category": "文化民俗",
+      "operator": "扎什伦布寺管理委员会",
+      "founded_year": 1447,
+      "status": "开放中",
+      "address": "西藏自治区日喀则市桑珠孜区几吉朗卡路1号",
+      "coordinates": null,
+      "opening_hours": "每日 09:00-17:00（中午约12:00-14:00部分主佛殿及展馆午休暂停开放）",
+      "admission": "寺院门票参考价约55元（以现场售票窗口公告为准）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "依尼色日山南坡层叠修建的传统后藏格鲁派大型寺院建筑群",
+      "summary": "扎什伦布寺为后藏规模最大的历史寺院，其措钦大殿、强巴佛铜像、历代班禅灵塔殿及寺藏文物库房保存有大量宋元明清历史文物、历代中央政府颁赐金印圣旨、金汁藏经与精美唐卡。",
+      "highlights": [
+        {
+          "name": "巨型强巴佛铜像与历代班禅灵塔殿",
+          "description": "涵盖五至九世班禅合葬灵塔殿及十世班禅灵塔殿“释颂南捷”。"
+        },
+        {
+          "name": "历代中央政府颁赐金印圣旨与唐卡",
+          "description": "珍存海量宋元明清时期珍贵历史文献及法器文物。"
+        }
+      ],
+      "wikimedia_query": "Tashilhunpo Monastery Shigatse",
+      "sources": [
+        "https://www.chinamuseum.org.cn"
+      ]
+    },
+    {
+      "id": "xz-tibetan-kings-tombs",
+      "name_zh": "藏王墓遗址景区（吐蕃王陵）",
+      "name_en": "Tombs of the Tibetan Kings (Chongye)",
+      "region": "tibet",
+      "province": "西藏自治区",
+      "macro_region": "西南",
+      "district": "山南市琼结县",
+      "grade": "全国重点文物保护单位",
+      "category": "历史考古",
+      "operator": null,
+      "founded_year": null,
+      "status": "开放中",
+      "address": "西藏自治区山南市琼结县木日山下",
+      "coordinates": null,
+      "opening_hours": "常规白天旅游开放时间（约 09:00-18:00，以景区公示为准）",
+      "admission": "实行景区门票制（通常为几十元，具体以现场及平台公告为准）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "大型高原夯土覆斗形吐蕃王陵墓葬群及纪念碑刻遗址",
+      "summary": "藏王墓位于山南市琼结县木日山下，系吐蕃王朝赞普（含松赞干布等）的陵墓群，也是西藏现存规模最大的古代墓葬群，为研究吐蕃历史、石碑铭文与墓葬规制的核心遗址。",
+      "highlights": [
+        {
+          "name": "西藏现存规模最大古代王陵群",
+          "description": "吐蕃王朝历史实证遗址，与山南博物馆展陈互为呼应。"
+        }
+      ],
+      "wikimedia_query": "Valley of the Kings Chongye Tibet",
+      "sources": [
+        "https://www.chinamuseum.org.cn"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+:root {
+  /* Core Chartogne-Taillet inspired parchment & copperplate ink palette */
+  --paper-ivory: #fcfaf5;
+  --paper-light: #faf6ec;
+  --paper-plate: #f5ecd6;
+  --paper-warm: #ede0c4;
+  --paper-bar: #f3efe6;
+  --paper-deep: #e2d4b7;
+
+  /* Ink tones */
+  --ink-espresso: #2b2118;
+  --ink-charcoal: #3f3227;
+  --ink-muted: #706253;
+  --ink-soft: #968775;
+  --ink-hairline: rgba(65, 48, 33, 0.18);
+  --ink-hairline-strong: rgba(65, 48, 33, 0.36);
+
+  /* Signature cinnabar / brick-red accent (Chartogne-Taillet "Merfy" / "Entrer") */
+  --cinnabar: #9e3d30;
+  --cinnabar-deep: #7c2b20;
+  --cinnabar-soft: rgba(158, 61, 48, 0.12);
+
+  /* Regional "Terroir" mineral watercolor pigments */
+  --pigment-hk: #4b6e6a;
+  --pigment-hk-wash: rgba(75, 110, 106, 0.14);
+  --pigment-mo: #ae7d47;
+  --pigment-mo-wash: rgba(174, 125, 71, 0.16);
+  --pigment-tw: #566e4f;
+  --pigment-tw-wash: rgba(86, 110, 79, 0.14);
+  --pigment-sea: #d9d6c6;
+  --pigment-sea-deep: #c5c2ae;
+
+  /* Gold leaf highlight */
+  --gold-leaf: #b08d4f;
+
+  /* Typography */
+  --font-serif-cn: 'Noto Serif SC', 'Songti SC', 'STSong', 'Source Han Serif SC', serif;
+  --font-serif-en: 'Cormorant Garamond', 'EB Garamond', 'Sabon LT Std', Georgia, serif;
+  --font-serif: var(--font-serif-en), var(--font-serif-cn);
+  --font-script: 'Pinyon Script', 'Cormorant Garamond', Georgia, serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Spacing & elevation */
+  --bar-height: 44px;
+  --top-height: 68px;
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}

@@ -1,0 +1,1362 @@
+{
+  "meta": {
+    "generated_at": "2026-12-23",
+    "scope": "中国香港、中国澳门、中国台湾真实博物馆开放数据、公开 3D 模型与高清无版权/CC协议影像资产检索结果",
+    "compliance_note": "仅收录公开、合法、可追溯授权协议的资源；不包含需绕过登录/反爬/侵权抓取的数据；已主动标注并排除涉嫌未授权提取（rip）的模型。",
+    "notes_on_verification": [
+      "Sketchfab 3D 模型清单全部通过公开 API (https://api.sketchfab.com/v3/) 实时校验 uid、isDownloadable、license、faceCount、vertexCount 与 viewerUrl。",
+      "M+ GitHub 仓库清单通过公开 GitHub API 实时校验（pushed_at: 2026-08-05T10:23:17Z，license: CC0-1.0）。",
+      "Wikimedia Commons 第一批 12 个分类图片通过 Commons API imageinfo 实时校验并保存了真实 upload.wikimedia.org URL、分辨率、授权协议及作者；其余代表性文件通过站内检索确认精确 File 标题，因共享 IP 短期触发 Wikimedia 429 限流，未伪造 upload.wikimedia.org 哈希路径，而是提供官方 Special:FilePath 重定向链接与精确 Commons 文件页，并在字段 verification_status 中如实标注。",
+      "实测发现部分官方站点状态变化：opendata.culture.tw 已跳转至 /site/close；theme.npm.edu.tw/opendata/ 与 macau3d.gov.mo 在本机环境出现 SSL EOF，digitalarchive.npm.gov.tw 返回 403（可能存在 WAF/地域策略，未绕过）。"
+    ]
+  },
+  "official_open_data_and_apis": [
+    {
+      "region": "台湾",
+      "institution": "国立故宫博物院（台北故宫 / 故宫南院）",
+      "platform_name": "故宫 Open Data 资料开放平台 / 故宫典藏资料检索系统",
+      "urls": {
+        "opendata_portal": "https://theme.npm.edu.tw/opendata/",
+        "opendata_index": "https://theme.npm.edu.tw/opendata/index.aspx",
+        "digital_archive": "https://digitalarchive.npm.gov.tw/",
+        "gov_portal": "https://data.gov.tw/",
+        "iiif_pattern_note": "https://digitalarchive.npm.gov.tw/opendata/Integrate/GetJson?cid=<ARTIFACT_ID>"
+      },
+      "content_types": {
+        "has_3d_open_downloads": false,
+        "3d_detail": "Open Data 专区主力为 2D 文物图像与文字资料集，未直接开放 GLB/OBJ/STL 原始 3D 模型下载；线上 3D 多媒体/多宝阁仅限浏览器端交互浏览，如需原始 3D 档须另行专案申请。",
+        "images_2d": "约 41 万幅 100 万像素低阶图档（CC0）+ 约 41 万幅 600 万像素中阶图档（CC BY 4.0）及精选高解析图像（涵盖翠玉白菜、肉形石、毛公鼎、清院本清明上河图、谿山行旅图、早春图、富春山居图、快雪时晴帖等）。",
+        "metadata_datasets": "data.gov.tw 提供陶瓷器、玉器、漆器、书画、钱币、文具等文物 JSON/XML 元数据资料集及南北院参观人数统计。",
+        "iiif_support": true,
+        "iiif_detail": "2021 年起导入 IIIF 标准，可在典藏页点击 IIIF 图标复制 Manifest JSON 链接，在 Mirador / Universal Viewer 或自定义前端中载入 600 万像素文物图。",
+        "open_api_auth": "静态图像下载免申请；程序化 Open API 需向院方申请 API Key（验证码）。"
+      },
+      "license": {
+        "low_res_1mp": "CC0 1.0 Public Domain Dedication（无需申请、不限用途、不须署名）",
+        "mid_res_6mp_and_text": "CC BY 4.0 / 政府资料开放授权条款－第1版（无需申请、可商用、须标注出处，例：翠玉白菜 國立故宮博物院，臺北，CC BY 4.0 @ www.npm.gov.tw）",
+        "restrictions": "不含专利权与商标权；实体衍生品不得误导他人为故宫官方出品。"
+      },
+      "verification_status": "web_docs_verified_ssl_eof_or_403_on_direct_probe",
+      "direct_probe_note": "本机探测 theme.npm.edu.tw/opendata/ 返回 SSL UNEXPECTED_EOF，digitalarchive.npm.gov.tw 返回 HTTP 403（可能受防火墙/区域策略影响），建议在用户浏览器或生产代理环境实测；未尝试绕过。"
+    },
+    {
+      "region": "香港",
+      "institution": "M+ 博物馆（西九文化区）",
+      "platform_name": "M+ Collection Data (GitHub Official Repository)",
+      "urls": {
+        "repo": "https://github.com/mplusmuseum/collection-data",
+        "raw_objects_csv": "https://raw.githubusercontent.com/mplusmuseum/collection-data/master/objects.csv",
+        "raw_sigg_csv": "https://raw.githubusercontent.com/mplusmuseum/collection-data/master/objects_sigg_collection.csv",
+        "raw_constituents_csv": "https://raw.githubusercontent.com/mplusmuseum/collection-data/master/constituents.csv",
+        "json_dirs": [
+          "https://github.com/mplusmuseum/collection-data/tree/master/objects_JSON",
+          "https://github.com/mplusmuseum/collection-data/tree/master/objects_Sigg_Collection_JSON",
+          "https://github.com/mplusmuseum/collection-data/tree/master/constituents_JSON"
+        ],
+        "license_url": "https://raw.githubusercontent.com/mplusmuseum/collection-data/master/LICENSE"
+      },
+      "content_types": {
+        "has_3d_open_downloads": false,
+        "images_2d": "不包含作品图像（因当代艺术创作者版权限制，README 明确禁止未经许可使用作品图像）。",
+        "metadata_datasets": "约 9,300+ 条 M+ 馆藏与希克藏品文字元数据（objects.csv 16,481,563 bytes；objects_sigg_collection.csv 1,531,815 bytes；constituents.csv 499,894 bytes），含登记号、标题、年代、分类、媒介、尺寸；同时提供 CSV (UTF-8) 与 JSON 格式。",
+        "last_pushed_at": "2026-08-05T10:23:17Z"
+      },
+      "license": {
+        "spdx": "CC0-1.0",
+        "name": "Creative Commons Zero v1.0 Universal",
+        "attribution_suggestion": "虽属 CC0，官方建议注明：资料来源：M+，香港，并附 mplus.org.hk 链接；不得使用 M+ 商标或暗示官方背书。"
+      },
+      "verification_status": "api_verified_http_200"
+    },
+    {
+      "region": "香港",
+      "institution": "香港特别行政区政府地政总署 / 空间数据共享平台（CSDI）",
+      "platform_name": "CSDI Portal & 3D Visualisation Map（涵盖香港故宫、M+、艺术馆、历史馆、科学馆、太空馆等真实建筑 3D 模型）",
+      "urls": {
+        "csdi_portal": "https://portal.csdi.gov.hk/csdi-webpage/",
+        "map_3d_viewer": "https://3d.map.gov.hk/mapviewer/app/",
+        "terms_of_use": "https://portal.csdi.gov.hk/csdi-webpage/doc/TNC"
+      },
+      "content_types": {
+        "has_3d_open_downloads": true,
+        "3d_formats": [
+          "OBJ",
+          "FBX",
+          "glTF",
+          "Cesium 3D Tiles"
+        ],
+        "3d_detail": "全港官方单体化建筑 3D 模型（Individualised Building 3D Models）与写实摄影纹理模型，包含西九文化区 M+、香港故宫文化博物馆、香港艺术馆、香港历史博物馆、香港科学馆、香港太空馆、香港海事博物馆、香港文化博物馆、茶具文物馆等。社区作者 @patrick.young 已按 CC BY 4.0 将多个博物馆单体转存为 Sketchfab 可直接下载模型。"
+      },
+      "license": {
+        "name": "HKSAR CSDI Portal Terms and Conditions of Use",
+        "commercial_use": true,
+        "attribution_required": true,
+        "attribution_note": "须明确标明资料来源为香港特别行政区政府及 CSDI Portal，并保留政府知识产权声明；按“现状”提供。"
+      },
+      "verification_status": "api_verified_http_200"
+    },
+    {
+      "region": "香港",
+      "institution": "香港康文署公共博物馆（香港艺术馆 / 香港历史博物馆 / 香港科学馆 / 香港太空馆 / 香港文化博物馆）",
+      "platform_name": "DATA.GOV.HK 开放数据平台 & 康文署博物馆藏品搜寻平台 (MCMS)",
+      "urls": {
+        "data_gov_hk": "https://data.gov.hk/",
+        "hkscm_sketchfab": "https://sketchfab.com/hkscm",
+        "lcsd_note": "旧猜测 slug hk-lcsd-museum-museum-facilities / museum-collections-online 返回 404，需在 data.gov.hk 站内搜索 'Museums' / 'LCSD' 获取当前资源 ID。"
+      },
+      "content_types": {
+        "has_3d_open_downloads": false,
+        "3d_detail": "香港科学馆官方 Sketchfab (@hkscm) 发布 24+ 件恐龙蛋/三叶虫/海百合/矿物等高精度结构光扫描 3D 模型，但均设为不可下载 (isDownloadable: false)，仅支持 iframe 嵌入或在线观赏。香港艺术馆/历史馆建筑外观 3D 可合法取自 CSDI 开放数据。",
+        "images_2d": "康文署 MCMS 网站提供馆藏检索，但馆藏图像大多保留政府版权，未采用全面 CC0/CC-BY 开放授权，商用或复用须正式申请。",
+        "metadata_datasets": "data.gov.hk 提供博物馆位置/坐标/开放时间、年度/季度入场人次、线上开放藏品数量统计等 CSV/API 数据集。"
+      },
+      "license": {
+        "spatial_and_stats": "data.gov.hk 使用条款（免费复用，须署名）",
+        "artwork_images_and_hkscm_3d": "保留版权 / 仅限在线浏览（不可直接下载复用 3D 网格）"
+      },
+      "verification_status": "web_and_sketchfab_api_verified"
+    },
+    {
+      "region": "香港",
+      "institution": "香港中文大学文物馆 (CUHK Art Museum)",
+      "platform_name": "CUHK Art Museum Sketchfab 官方账号 (@artmuseumcuhk)",
+      "urls": {
+        "sketchfab_profile": "https://sketchfab.com/artmuseumcuhk"
+      },
+      "content_types": {
+        "has_3d_open_downloads": true,
+        "3d_detail": "共 5 件官方 3D 文物模型，其中 3 件开放 CC BY 4.0 免费下载（清乾隆编磬、封检/封泥匣、「晋归义胡王」印），另 2 件青花瓷为仅在线预览（dl=False）。"
+      },
+      "license": {
+        "downloadable_items": "CC BY 4.0（可免费下载及复用，须署名 CUHK Art Museum / 香港中文大学图书馆）"
+      },
+      "verification_status": "sketchfab_api_verified"
+    },
+    {
+      "region": "香港",
+      "institution": "香港故宫文化博物馆 (HKPM)",
+      "platform_name": "无官方开放 3D/API 平台；建筑 3D 模型可经 CSDI 合法获取",
+      "urls": {
+        "csdi_portal": "https://portal.csdi.gov.hk/csdi-webpage/"
+      },
+      "content_types": {
+        "has_3d_open_downloads": false,
+        "3d_detail": "馆方未发布藏品 CC0 API 或官方 3D 馆藏下载；建筑外观单体 3D 模型已存在于香港 CSDI 平台及 Sketchfab 社区转存（见下方 3D 清单）。",
+        "images_2d": "馆藏影像受版权保护，须正式申请；建筑外景可使用 Wikimedia Commons CC 授权摄影。"
+      },
+      "verification_status": "web_verified"
+    },
+    {
+      "region": "澳门",
+      "institution": "澳门特别行政区政府数据开放平台 (data.gov.mo) / 地图绘制暨地籍局 (DSCC)",
+      "platform_name": "data.gov.mo 文化开放数据 & 澳门三维地图",
+      "urls": {
+        "data_gov_mo": "https://data.gov.mo/",
+        "municipal_venues_api": "https://api.data.gov.mo/document/download/e410770e-caa6-4a56-872b-68b8af389cac?token=5noP7ySJuj4qVTPB0qZdg1pzJQvezRypa&isNeedFile=0&lang=TC",
+        "cultural_heritage_api": "https://api.data.gov.mo/document/download/7e1eca8e-6ffe-4f74-8c81-25c25beb45b2?token=5noP7ySJuj4qVTPB0qZdg1pzJQvezRype&isNeedFile=0&lang=TC",
+        "dscc_3d_map_note": "www.macau3d.gov.mo 与 maps.dscc.gov.mo 在本机探测出现 SSL EOF，且官方说明三维城市模型（含澳门科学馆）主要限在线浏览/GIS专有格式，不提供原始 CC0 模型下载。"
+      },
+      "content_types": {
+        "has_3d_open_downloads": false,
+        "3d_detail": "澳门博物馆、澳门艺术博物馆、澳门科学馆均无官方开放下载的 CC0/CC-BY 3D 模型；澳门博物馆曾推出古炮等文物 3D 线上特展但仅限浏览器观看。",
+        "images_2d": "澳门文化局/澳门艺术博物馆明确声明保留官网图文与多媒体版权，未提供开放图库或 IIIF；建筑外观推荐使用 Wikimedia Commons CC 照片。",
+        "metadata_datasets": "data.gov.mo 完全开放“文化遗产资料”（非遗/文物建筑/历史城区）及“市政活动场地”（含展览表演场馆）JSON 元数据。"
+      },
+      "license": {
+        "data_gov_mo": "澳门开放数据条款（完全开放，须查阅平台页面说明）",
+        "museum_media": "版权所有（未经书面许可禁止复制/提取）"
+      },
+      "verification_status": "portal_http_200_web_verified"
+    },
+    {
+      "region": "台湾",
+      "institution": "台湾文化部（国家文化记忆库 / 文化部典藏网 / 台湾数位模型库 TDAL）",
+      "platform_name": "国家文化记忆库 OpenAPI、文化部典藏网、TDAL 台湾数位模型库",
+      "urls": {
+        "collections_culture_tw": "https://collections.culture.tw/Index",
+        "tdal": "https://tdal.tw/",
+        "legacy_portal_closed": "https://opendata.culture.tw/site/close",
+        "tcmb_openapi_note": "tcmbdata.culture.tw/swagger-ui/ 本机探测返回 404，可能是路径更新；资料说明显示台湾历史博物馆等馆藏元数据均逐步收拢至国家文化记忆库与政府资料开放平台。"
+      },
+      "content_types": {
+        "has_3d_open_downloads": true,
+        "3d_formats": [
+          "OBJ",
+          "FBX",
+          "GLB/glTF",
+          "MA",
+          "MAX",
+          "C4D"
+        ],
+        "3d_detail": "TDAL 台湾数位模型库收录清领/日治/现代台湾建筑与地景 3D 模型，采取混合授权（部分政府专案/CC免费下载，部分创作者付费商用授权，须逐件确认且需注册账号）。",
+        "images_2d": "国家文化记忆库及文化部典藏网混合包含 CC0、CC BY 4.0、PDM、OGDL 及“仅限浏览”授权，须以单笔资料授权字段为准。"
+      },
+      "license": {
+        "note": "逐件标注 CC0 / CC BY / OGDL / 商业授权 / 仅限浏览"
+      },
+      "verification_status": "collections_and_tdal_http_200_legacy_closed"
+    },
+    {
+      "region": "台湾",
+      "institution": "国立台湾历史博物馆 (NMTH) / 国立台湾博物馆 (NTM) / 高雄市立美术馆 (KMFA) / 国立台湾美术馆 (NTMOA) / 奇美博物馆 / 兰阳博物馆",
+      "platform_name": "各馆官方 3D 展示专区与开放数据现状汇总",
+      "urls": {
+        "nmth_3d_zone": "https://www.nmth.gov.tw/cl.aspx?n=4093",
+        "ntm_official": "https://www.ntm.gov.tw/default.aspx"
+      },
+      "content_types": {
+        "has_3d_open_downloads": false,
+        "by_museum": [
+          {
+            "name": "国立台湾博物馆 (NTM)",
+            "open_data": "部分公开数据集同步文化部开放平台；设有 3D 扫描专区（建筑本馆、腾云号、标本等），但原始 Mesh 须正式申请授权。"
+          },
+          {
+            "name": "国立台湾历史博物馆 (NMTH)",
+            "open_data": "2D Open Data 图像依“政府资料开放授权条款 1.0 版”（与 CC BY 4.0 单向相容）免费释出；数百件器物 3D 扫描仅限官网 720° 互动浏览。"
+          },
+          {
+            "name": "高雄市立美术馆 (KMFA)",
+            "open_data": "推出“典藏 3D 手上 Run”立体雕塑浏览平台，但官方明确禁止未经同意进行 3D 打印、逆向输出或复制，不可直接复用。"
+          },
+          {
+            "name": "国立台湾美术馆 (NTMOA)",
+            "open_data": "馆内 VR 艺廊与 3D 浮空投影展示雕塑家作品，无开放 3D 模型下载库。"
+          },
+          {
+            "name": "奇美博物馆 (Chimei Museum)",
+            "open_data": "私立博物馆，未开放 CC0 API 或官方 3D 模型下载。"
+          },
+          {
+            "name": "兰阳博物馆 (Lanyang Museum)",
+            "open_data": "部分图文收于国家文化记忆库；无官方开放 3D 下载库（Sketchfab 仅有 2 件不可下载的航测模型）。"
+          }
+        ]
+      },
+      "verification_status": "web_verified_nmth_http_200"
+    }
+  ],
+  "sketchfab_3d_models": {
+    "usage_note": "所有标记 is_downloadable=true 且 license 为 CC0 / CC BY 4.0 的模型，可免费合法下载（Sketchfab 官网登录后下载 glTF/GLB 或 USDZ，或经授权 API 获取），导入 Blender 做 Draco 压缩与降面后，使用 Three.js GLTFLoader / React Three Fiber useGLTF 加载。CC BY-NC-SA 仅限非商业用途；is_downloadable=false 仅可 iframe 嵌入展示（embed_url）。",
+    "directly_downloadable_hk_mo_tw_buildings": [
+      {
+        "id": "hk-palace-museum-csdi",
+        "name": "HK Palace Museum B340181807001063A0",
+        "target": "香港故宫文化博物馆",
+        "region": "香港",
+        "category": "museum_building",
+        "source": "HKSAR CSDI Individualised FBX v2025.03 (via Sketchfab @patrick.young)",
+        "author": "patrick.young",
+        "viewer_url": "https://sketchfab.com/3d-models/hk-palace-museum-b340181807001063a0-1d436f36f13447208391ff0c41239dec",
+        "embed_url": "https://sketchfab.com/models/1d436f36f13447208391ff0c41239dec/embed",
+        "uid": "1d436f36f13447208391ff0c41239dec",
+        "is_downloadable": true,
+        "license": "CC BY 4.0",
+        "license_url": "http://creativecommons.org/licenses/by/4.0/",
+        "face_count": 10941,
+        "commercial_ok": true,
+        "attribution_required": "Credit to HKSAR Government's CSDI Portal & @patrick.young (CC BY 4.0)",
+        "r3f_readiness": "极佳（10,941 面，轻量即用）",
+        "alt_uid_adjusted": "2d11f4f497af483b9abc0c635f00f4ac"
+      },
+      {
+        "id": "hk-palace-museum-uwe",
+        "name": "UWE Project - Hong Kong Palace Museum",
+        "target": "香港故宫文化博物馆（学生高模作品）",
+        "region": "香港",
+        "category": "museum_building",
+        "author": "cttsang",
+        "viewer_url": "https://sketchfab.com/3d-models/uwe-project-hong-kong-palace-museum-9f7aef91789948319967e6aeb5cbbe8d",
+        "embed_url": "https://sketchfab.com/models/9f7aef91789948319967e6aeb5cbbe8d/embed",
+        "uid": "9f7aef91789948319967e6aeb5cbbe8d",
+        "is_downloadable": true,
+        "license": "CC BY 4.0",
+        "license_url": "http://creativecommons.org/licenses/by/4.0/",
+        "face_count": 3077214,
+        "vertex_count": 1542246,
+        "commercial_ok": true,
+        "attribution_required": "cttsang (CC BY 4.0)",
+        "r3f_readiness": "需先在 Blender Decimate 降面至 <80k 面并 Draco 压缩后再上网页"
+      },
+      {
+        "id": "hk-m-plus-csdi",
+        "name": "M+ Museum B344411799101063A0",
+        "target": "M+ 博物馆",
+        "region": "香港",
+        "category": "museum_building",
+        "source": "HKSAR CSDI Individualised FBX v2025.03.01 (via Sketchfab @patrick.young)",
+        "author": "patrick.young",
+        "viewer_url": "https://sketchfab.com/3d-models/m-museum-b344411799101063a0-d34cfddab201489ba157bd4c28bb9063",
+        "embed_url": "https://sketchfab.com/models/d34cfddab201489ba157bd4c28bb9063/embed",
+        "uid": "d34cfddab201489ba157bd4c28bb9063",
+        "is_downloadable": true,
+        "license": "CC BY 4.0",
+        "license_url": "http://creativecommons.org/licenses/by/4.0/",
+        "face_count": 2594,
+        "commercial_ok": true,
+        "attribution_required": "Credit to HKSAR Government's CSDI Portal & @patrick.young (CC BY 4.0)",
+        "r3f_readiness": "极佳（2,594 面主体；另含基座 Base 52,537 面 uid=7d15f6a0c698429a83e6bc816090b008 及贴图精简版 85bd0e60be4642c1964de23089f8fa71）",
+        "related_base_uids": [
+          "7d15f6a0c698429a83e6bc816090b008",
+          "85bd0e60be4642c1964de23089f8fa71"
+        ]
+      },
+      {
+        "id": "hk-moa-csdi",
+        "name": "HK Museum of Art B357691717702063A0",
+        "target": "香港艺术馆 (HKMoA)",
+        "region": "香港",
+        "category": "museum_building",
+        "source": "HKSAR CSDI (via Sketchfab @patrick.young)",
+        "author": "patrick.young",
+        "viewer_url": "https://sketchfab.com/3d-models/hk-museum-of-art-b357691717702063a0-e82b5ee5ee304d089205b6b2d16fbe1f",
+        "embed_url": "https://sketchfab.com/models/e82b5ee5ee304d089205b6b2d16fbe1f/embed",
+        "uid": "e82b5ee5ee304d089205b6b2d16fbe1f",
+        "is_downloadable": true,
+        "license": "CC BY 4.0",
+        "license_url": "http://creativecommons.org/licenses/by/4.0/",
+        "face_count": 5108,
+        "commercial_ok": true,
+        "attribution_required": "Credit to HKSAR Government's CSDI Portal & @patrick.young (CC BY 4.0)",
+        "r3f_readiness": "极佳（5,108 面；另有 1,374 面块体 uid=89bdcf087b5b41a48c554ac014eb4204）",
+        "related_uids": [
+          "89bdcf087b5b41a48c554ac014eb4204",
+          "b5ab95101db0415791b07e06c712d749"
+        ]
+      },
+      {
+        "id": "hk-history-museum-csdi",
+        "name": "Museum of History (Individualised) v2025.12 50%",
+        "target": "香港历史博物馆",
+        "region": "香港",
+        "category": "museum_building",
+        "source": "HKSAR CSDI Individualised FBX v2025.12.22 (via Sketchfab @patrick.young)",
+        "author": "patrick.young",
+        "viewer_url": "https://sketchfab.com/3d-models/museum-of-history-individualised-v202512-50-b36eda3a91094d8dbc118f01fa0d234e",
+        "embed_url": "https://sketchfab.com/models/b36eda3a91094d8dbc118f01fa0d234e/embed",
+        "uid": "b36eda3a91094d8dbc118f01fa0d234e",
+        "is_downloadable": true,
+        "license": "CC BY 4.0",
+        "license_url": "http://creativecommons.org/licenses/by/4.0/",
+        "face_count": 20285,
+        "commercial_ok": true,
+        "attribution_required": "Credit to HKSAR Government's CSDI Portal & @patrick.young (CC BY 4.0)",
+        "r3f_readiness": "极佳（20,285 面，50% 压缩贴图）",
+        "alt_uid_10pct_textures": "3c0e9a0a105941ecad197be268d56a58"
+      },
+      {
+        "id": "hk-science-museum-csdi",
+        "name": "Science Museum S362181794706062A0",
+        "target": "香港科学馆",
+        "region": "香港",
+        "category": "museum_building",
+        "source": "HKSAR CSDI (via Sketchfab @patrick.young)",
+        "author": "patrick.young",
+        "viewer_url": "https://sketchfab.com/3d-models/none-c508e47f215f42c2ab6fa0f5f6c71d0f",
+        "embed_url": "https://sketchfab.com/models/c508e47f215f42c2ab6fa0f5f6c71d0f/embed",
+        "uid": "c508e47f215f42c2ab6fa0f5f6c71d0f",
+        "is_downloadable": true,
+        "license": "CC BY 4.0",
+        "license_url": "http://creativecommons.org/licenses/by/4.0/",
+        "face_count": 185658,
+        "commercial_ok": true,
+        "attribution_required": "Credit to HKSAR Government's CSDI Portal & @patrick.young (CC BY 4.0)",
+        "r3f_readiness": "良好（建议 Draco 压缩与适度减面）"
+      },
+      {
+        "id": "hk-space-museum-lowpoly",
+        "name": "Hong Kong Space Museum",
+        "target": "香港太空馆",
+        "region": "香港",
+        "category": "museum_building",
+        "author": "businessyuen",
+        "viewer_url": "https://sketchfab.com/3d-models/hong-kong-space-museum-226c67b94d7e43c2b3152638a1fedd31",
+        "embed_url": "https://sketchfab.com/models/226c67b94d7e43c2b3152638a1fedd31/embed",
+        "uid": "226c67b94d7e43c2b3152638a1fedd31",
+        "is_downloadable": true,
+        "license": "CC BY 4.0",
+        "license_url": "http://creativecommons.org/licenses/by/4.0/",
+        "face_count": 1712,
+        "vertex_count": 876,
+        "commercial_ok": true,
+        "attribution_required": "businessyuen (CC BY 4.0)",
+        "r3f_readiness": "极佳（Low Poly 1,712 面；另有 CSDI 官方块体 uid=deb27adfc90c472480a5e97912bad6c4, 1,130 面）",
+        "alt_csdi_uids": [
+          "deb27adfc90c472480a5e97912bad6c4",
+          "7f9bf3c80e10458cbef71282c71347ab"
+        ]
+      },
+      {
+        "id": "hk-heritage-museum-csdi",
+        "name": "HK Heritage Museum B371252646701063A0",
+        "target": "香港文化博物馆",
+        "region": "香港",
+        "category": "museum_building",
+        "author": "patrick.young",
+        "viewer_url": "https://sketchfab.com/3d-models/none-361a0c8adb1d4e91bd375ffc3af7078e",
+        "embed_url": "https://sketchfab.com/models/361a0c8adb1d4e91bd375ffc3af7078e/embed",
+        "uid": "361a0c8adb1d4e91bd375ffc3af7078e",
+        "is_downloadable": true,
+        "license": "CC BY 4.0",
+        "license_url": "http://creativecommons.org/licenses/by/4.0/",
+        "face_count": 15140,
+        "commercial_ok": true,
+        "attribution_required": "Credit to HKSAR Government's CSDI Portal & @patrick.young (CC BY 4.0)",
+        "r3f_readiness": "极佳（15,140 面；另含高精细版 S370592636306062A0 uid=d1607dea87d24b0c8d610da84878d94b, 64,511 面）"
+      },
+      {
+        "id": "hk-maritime-museum-csdi",
+        "name": "HK Maritime Museum S347111638113062A0",
+        "target": "香港海事博物馆",
+        "region": "香港",
+        "category": "museum_building",
+        "author": "patrick.young",
+        "viewer_url": "https://sketchfab.com/3d-models/none-c20c588ef97744b6b94f232b1bdd12ef",
+        "embed_url": "https://sketchfab.com/models/c20c588ef97744b6b94f232b1bdd12ef/embed",
+        "uid": "c20c588ef97744b6b94f232b1bdd12ef",
+        "is_downloadable": true,
+        "license": "CC BY 4.0",
+        "license_url": "http://creativecommons.org/licenses/by/4.0/",
+        "face_count": 45923,
+        "commercial_ok": true,
+        "attribution_required": "Credit to HKSAR Government's CSDI Portal & @patrick.young (CC BY 4.0)",
+        "r3f_readiness": "极佳（45,923 面）"
+      },
+      {
+        "id": "hk-teaware-museum-csdi",
+        "name": "Museum of Tea Ware B347841552001063A0",
+        "target": "香港茶具文物馆（旗杆屋）",
+        "region": "香港",
+        "category": "museum_building",
+        "author": "patrick.young",
+        "viewer_url": "https://sketchfab.com/3d-models/none-b9d5bf0f694a4cf49ed04a10ac2cd709",
+        "embed_url": "https://sketchfab.com/models/b9d5bf0f694a4cf49ed04a10ac2cd709/embed",
+        "uid": "b9d5bf0f694a4cf49ed04a10ac2cd709",
+        "is_downloadable": true,
+        "license": "CC BY 4.0",
+        "license_url": "http://creativecommons.org/licenses/by/4.0/",
+        "face_count": 1672,
+        "commercial_ok": true,
+        "attribution_required": "Credit to HKSAR Government's CSDI Portal & @patrick.young (CC BY 4.0)",
+        "r3f_readiness": "极佳（1,672 面）"
+      },
+      {
+        "id": "hk-railway-museum-csdi",
+        "name": "HK Railway Museum B348883434501063A0",
+        "target": "香港铁路博物馆",
+        "region": "香港",
+        "category": "museum_building",
+        "author": "patrick.young",
+        "viewer_url": "https://sketchfab.com/3d-models/none-e8d2021e6c504d48b0130c2643cc2f88",
+        "embed_url": "https://sketchfab.com/models/e8d2021e6c504d48b0130c2643cc2f88/embed",
+        "uid": "e8d2021e6c504d48b0130c2643cc2f88",
+        "is_downloadable": true,
+        "license": "CC BY 4.0",
+        "license_url": "http://creativecommons.org/licenses/by/4.0/",
+        "face_count": 4376,
+        "commercial_ok": true,
+        "attribution_required": "Credit to HKSAR Government's CSDI Portal & @patrick.young (CC BY 4.0)",
+        "r3f_readiness": "极佳（4,376 面）"
+      },
+      {
+        "id": "mo-cultural-centre-plaza",
+        "name": "Macau Cultural Centre plaza",
+        "target": "澳门文化中心广场（紧邻澳门艺术博物馆）",
+        "region": "澳门",
+        "category": "museum_surroundings",
+        "author": "elliotwoods",
+        "viewer_url": "https://sketchfab.com/3d-models/none-f24dc62296e0421a8cffe7db08a3b300",
+        "embed_url": "https://sketchfab.com/models/f24dc62296e0421a8cffe7db08a3b300/embed",
+        "uid": "f24dc62296e0421a8cffe7db08a3b300",
+        "is_downloadable": true,
+        "license": "CC BY 4.0",
+        "license_url": "http://creativecommons.org/licenses/by/4.0/",
+        "face_count": 313968,
+        "commercial_ok": true,
+        "attribution_required": "elliotwoods (CC BY 4.0)",
+        "r3f_readiness": "需适度减面/Draco 压缩（实景摄影测量）"
+      },
+      {
+        "id": "tw-ntm-bronze-bull",
+        "name": "Bronze bull statue in front of Taiwan Museum",
+        "target": "国立台湾博物馆门前铜牛雕塑",
+        "region": "台湾",
+        "category": "museum_landmark_sculpture",
+        "author": "TaoYongCao",
+        "viewer_url": "https://sketchfab.com/3d-models/none-bce22654ff964ea2be751dd895c1e44f",
+        "embed_url": "https://sketchfab.com/models/bce22654ff964ea2be751dd895c1e44f/embed",
+        "uid": "bce22654ff964ea2be751dd895c1e44f",
+        "is_downloadable": true,
+        "license": "CC BY 4.0",
+        "license_url": "http://creativecommons.org/licenses/by/4.0/",
+        "face_count": 1142701,
+        "commercial_ok": true,
+        "attribution_required": "TaoYongCao (CC BY 4.0)",
+        "r3f_readiness": "需在 Blender 降面至 30k-60k 面并 Draco 压缩"
+      },
+      {
+        "id": "tw-taipei-101-nanoray",
+        "name": "Taipei 101",
+        "target": "台北 101（台湾章节城市地标配景）",
+        "region": "台湾",
+        "category": "city_landmark",
+        "author": "NanoRay",
+        "viewer_url": "https://sketchfab.com/3d-models/none-3ad8ae3d456f425a9602166f35bf0d6e",
+        "embed_url": "https://sketchfab.com/models/3ad8ae3d456f425a9602166f35bf0d6e/embed",
+        "uid": "3ad8ae3d456f425a9602166f35bf0d6e",
+        "is_downloadable": true,
+        "license": "CC BY 4.0",
+        "license_url": "http://creativecommons.org/licenses/by/4.0/",
+        "face_count": 2894,
+        "commercial_ok": true,
+        "attribution_required": "NanoRay (CC BY 4.0)",
+        "r3f_readiness": "极佳（2,894 面）"
+      },
+      {
+        "id": "tw-tainan-miao-shin-temple",
+        "name": "Miao-Shin Temple, Tainan City, Taiwan (台灣台南市妙心寺)",
+        "target": "台南文化古迹场景配景",
+        "region": "台湾",
+        "category": "heritage_scan",
+        "author": "yuhuangwang",
+        "viewer_url": "https://sketchfab.com/3d-models/none-734776b7929543c18e13f7f4c5be618a",
+        "embed_url": "https://sketchfab.com/models/734776b7929543c18e13f7f4c5be618a/embed",
+        "uid": "734776b7929543c18e13f7f4c5be618a",
+        "is_downloadable": true,
+        "license": "CC BY 4.0",
+        "license_url": "http://creativecommons.org/licenses/by/4.0/",
+        "face_count": 1000000,
+        "commercial_ok": true,
+        "attribution_required": "yuhuangwang (CC BY 4.0)",
+        "r3f_readiness": "需降面压缩"
+      },
+      {
+        "id": "tw-shanhua-lion",
+        "name": "Chinese Lion, Shanhua District, Taiwan",
+        "target": "台南善化石狮（博物馆门庭意象配景）",
+        "region": "台湾",
+        "category": "heritage_scan",
+        "author": "palmyra3dmodel",
+        "viewer_url": "https://sketchfab.com/3d-models/none-a1db07dfe0254fd5a2adc2713c953a95",
+        "embed_url": "https://sketchfab.com/models/a1db07dfe0254fd5a2adc2713c953a95/embed",
+        "uid": "a1db07dfe0254fd5a2adc2713c953a95",
+        "is_downloadable": true,
+        "license": "CC BY 4.0",
+        "license_url": "http://creativecommons.org/licenses/by/4.0/",
+        "face_count": 451006,
+        "commercial_ok": true,
+        "attribution_required": "palmyra3dmodel (CC BY 4.0)",
+        "r3f_readiness": "需降面压缩"
+      }
+    ],
+    "directly_downloadable_hk_mo_tw_and_npm_artifacts": [
+      {
+        "id": "tw-npm-mao-gong-ding-replica",
+        "name": "Duke Mao Tripod 毛公鼎",
+        "target": "台北故宫镇院之宝《毛公鼎》高精度原创 3D 复刻模型",
+        "region": "台湾",
+        "author": "8nfilms (8N Films Official)",
+        "viewer_url": "https://sketchfab.com/3d-models/duke-mao-tripod-54225cbe44eb4feb8fc26ecbe45b1557",
+        "embed_url": "https://sketchfab.com/models/54225cbe44eb4feb8fc26ecbe45b1557/embed",
+        "uid": "54225cbe44eb4feb8fc26ecbe45b1557",
+        "is_downloadable": true,
+        "license": "CC BY 4.0",
+        "license_url": "http://creativecommons.org/licenses/by/4.0/",
+        "face_count": 57974,
+        "vertex_count": 28983,
+        "commercial_ok": true,
+        "attribution_required": "8N Films Official (CC BY 4.0)",
+        "r3f_readiness": "极佳（57,974 面，Blender+Substance PBR 贴图，直接可用！）"
+      },
+      {
+        "id": "hk-cuhk-bianqing",
+        "name": "清乾隆編磬",
+        "target": "香港中文大学文物馆馆藏编磬（3D打印优化模型）",
+        "region": "香港",
+        "author": "artmuseumcuhk (CUHK Art Museum)",
+        "viewer_url": "https://sketchfab.com/3d-models/c7f8f79554b54a8ea44c5db2af5cab5f",
+        "embed_url": "https://sketchfab.com/models/c7f8f79554b54a8ea44c5db2af5cab5f/embed",
+        "uid": "c7f8f79554b54a8ea44c5db2af5cab5f",
+        "is_downloadable": true,
+        "license": "CC BY 4.0",
+        "license_url": "http://creativecommons.org/licenses/by/4.0/",
+        "face_count": 176,
+        "vertex_count": 92,
+        "commercial_ok": true,
+        "attribution_required": "CUHK Art Museum / 香港中文大学图书馆 (CC BY 4.0)",
+        "r3f_readiness": "极佳（超轻量）"
+      },
+      {
+        "id": "hk-cuhk-jin-seal",
+        "name": "「晉歸義胡王」印 Official seal with five characters",
+        "target": "香港中文大学文物馆馆藏晋代鎏金铜骆驼钮官印",
+        "region": "香港",
+        "author": "artmuseumcuhk (CUHK Art Museum)",
+        "viewer_url": "https://sketchfab.com/3d-models/official-seal-with-five-characters-6bc08bd7ad1040ae91acdb90ecb87338",
+        "embed_url": "https://sketchfab.com/models/6bc08bd7ad1040ae91acdb90ecb87338/embed",
+        "uid": "6bc08bd7ad1040ae91acdb90ecb87338",
+        "is_downloadable": true,
+        "license": "CC BY 4.0",
+        "license_url": "http://creativecommons.org/licenses/by/4.0/",
+        "face_count": 533654,
+        "vertex_count": 267512,
+        "commercial_ok": true,
+        "attribution_required": "CUHK Art Museum / 香港中文大学图书馆 (CC BY 4.0)",
+        "r3f_readiness": "良好（建议减面至 50k 后再加载）"
+      },
+      {
+        "id": "hk-cuhk-sealing-clay-case",
+        "name": "封檢（封泥匣） Wooden Cover (Sealing Clay Case)",
+        "target": "香港中文大学文物馆教学示范封泥匣",
+        "region": "香港",
+        "author": "artmuseumcuhk (CUHK Art Museum)",
+        "viewer_url": "https://sketchfab.com/3d-models/wooden-cover-sealing-clay-case-92c50cdd9ee64513929f04736ca0d85b",
+        "embed_url": "https://sketchfab.com/models/92c50cdd9ee64513929f04736ca0d85b/embed",
+        "uid": "92c50cdd9ee64513929f04736ca0d85b",
+        "is_downloadable": true,
+        "license": "CC BY 4.0",
+        "license_url": "http://creativecommons.org/licenses/by/4.0/",
+        "face_count": 2140,
+        "vertex_count": 1074,
+        "commercial_ok": true,
+        "attribution_required": "CUHK Art Museum / 香港中文大学图书馆 (CC BY 4.0)",
+        "r3f_readiness": "极佳（2,140 面）"
+      },
+      {
+        "id": "tw-npm-ivory-ball-nc",
+        "name": "故宮博物院-象牙雕鏤空人物套球",
+        "target": "台北故宫经典藏品参考：象牙雕镂空人物套球（注意非商业协议！）",
+        "region": "台湾",
+        "author": "phil153351",
+        "viewer_url": "https://sketchfab.com/3d-models/9ce1aa95d076421fbd13d41057348e15",
+        "embed_url": "https://sketchfab.com/models/9ce1aa95d076421fbd13d41057348e15/embed",
+        "uid": "9ce1aa95d076421fbd13d41057348e15",
+        "is_downloadable": true,
+        "license": "CC BY-NC-SA 4.0（仅限非商业，同类衍生须同样协议）",
+        "license_url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "face_count": 52585,
+        "vertex_count": 26754,
+        "commercial_ok": false,
+        "attribution_required": "sharkdodododododo (phil153351), CC BY-NC-SA 4.0",
+        "r3f_readiness": "仅非商项目可用（52,585 面）"
+      },
+      {
+        "id": "tw-npm-gilt-pagoda-nc",
+        "name": "故宮-青銅鎏金佛塔(Bronze Gilt Pagoda)",
+        "target": "故宫风格青铜鎏金佛塔（注意非商业协议）",
+        "region": "台湾/故宫题材",
+        "author": "phil153351",
+        "viewer_url": "https://sketchfab.com/3d-models/none-0bc46e83fb2c43098846e136d2ab2a8e",
+        "embed_url": "https://sketchfab.com/models/0bc46e83fb2c43098846e136d2ab2a8e/embed",
+        "uid": "0bc46e83fb2c43098846e136d2ab2a8e",
+        "is_downloadable": true,
+        "license": "CC BY-NC-SA 4.0（仅限非商业）",
+        "license_url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "face_count": 156845,
+        "commercial_ok": false,
+        "attribution_required": "phil153351, CC BY-NC-SA 4.0",
+        "r3f_readiness": "仅非商项目可用"
+      },
+      {
+        "id": "ming-yongle-vase-nc",
+        "name": "明 永樂 青花穿蓮龍文天球瓶",
+        "target": "明永乐青花天球瓶参考（注意非商业协议）",
+        "region": "中华文物题材",
+        "author": "phil153351",
+        "viewer_url": "https://sketchfab.com/3d-models/none-26f2c09899e54ac086fb5da54dd9897c",
+        "embed_url": "https://sketchfab.com/models/26f2c09899e54ac086fb5da54dd9897c/embed",
+        "uid": "26f2c09899e54ac086fb5da54dd9897c",
+        "is_downloadable": true,
+        "license": "CC BY-NC-SA 4.0（仅限非商业）",
+        "license_url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "face_count": 62523,
+        "commercial_ok": false,
+        "attribution_required": "phil153351, CC BY-NC-SA 4.0",
+        "r3f_readiness": "仅非商项目可用"
+      }
+    ],
+    "cc0_museum_chinese_artifact_proxies_for_3d_enrichment": [
+      {
+        "note": "因台北故宫/香港故宫官方未开放 CC0 文物 3D 原始档，以下为海外权威博物馆官方发布的中国青铜/玉器/清瓷 CC0 扫描件，可作为展厅 3D 陈设或交互对比展品合法商用（须如实标明实际收藏馆名，不得冒充港澳台馆藏）。",
+        "items": [
+          {
+            "name": "Jade Bi Disc, 1100-771 BCE",
+            "institution": "Minneapolis Institute of Art (@artsmia)",
+            "uid": "d763ec3d9b9c487fa1c6770ed80829cf",
+            "viewer_url": "https://sketchfab.com/3d-models/jade-bi-disc-1100-771-bce-d763ec3d9b9c487fa1c6770ed80829cf",
+            "license": "CC0 1.0 Public Domain",
+            "face_count": 3328
+          },
+          {
+            "name": "Traveling in Autumn Mountains, 17th-18th C CE（清代玉雕山子）",
+            "institution": "Minneapolis Institute of Art (@artsmia)",
+            "uid": "70400885173944bd804a7400b3180d45",
+            "viewer_url": "https://sketchfab.com/3d-models/none-70400885173944bd804a7400b3180d45",
+            "license": "CC0 1.0 Public Domain",
+            "face_count": 64000
+          },
+          {
+            "name": "Ding food vessel, 12th C BCE（商周青铜鼎）",
+            "institution": "Minneapolis Institute of Art (@artsmia)",
+            "uid": "c3fbe533144e41feb66876ede6118c1d",
+            "viewer_url": "https://sketchfab.com/3d-models/none-c3fbe533144e41feb66876ede6118c1d",
+            "license": "CC0 1.0 Public Domain",
+            "face_count": 64000
+          },
+          {
+            "name": "1960.288 Tripod Cauldron (Ding)",
+            "institution": "Cleveland Museum of Art (@clevelandart)",
+            "uid": "087210e905254535b31d1ee9edf8f7fc",
+            "viewer_url": "https://sketchfab.com/3d-models/none-087210e905254535b31d1ee9edf8f7fc",
+            "license": "CC0 1.0 Public Domain",
+            "face_count": 15000
+          },
+          {
+            "name": "Baluster vase, from a five-piece garniture（清代瓷瓶）",
+            "institution": "Smithsonian Institution (@Smithsonian)",
+            "uid": "76a3f7bf75d049458dfaa48aa342e0b8",
+            "viewer_url": "https://sketchfab.com/3d-models/none-76a3f7bf75d049458dfaa48aa342e0b8",
+            "license": "CC0 1.0 Public Domain",
+            "face_count": 149999
+          },
+          {
+            "name": "1963.514 Vase",
+            "institution": "Cleveland Museum of Art (@clevelandart)",
+            "uid": "28801fa712e746c9ad84e2e7d7cc6e06",
+            "viewer_url": "https://sketchfab.com/3d-models/none-28801fa712e746c9ad84e2e7d7cc6e06",
+            "license": "CC0 1.0 Public Domain",
+            "face_count": 9522
+          }
+        ]
+      }
+    ],
+    "view_only_or_embed_only_not_downloadable": [
+      {
+        "name": "香港科学馆官方 3D 藏品系列 (@hkscm, 24+ 件，含恐龙蛋/三叶虫/海百合/腔棘鱼化石/矿物)",
+        "sample_uids": [
+          {
+            "name": "Trilobite fossil - Flexicalymene (L9)",
+            "uid": "6885f9c394744a2791011e42289f538f",
+            "faces": 784266
+          },
+          {
+            "name": "Dinosaur egg fossil (L36)",
+            "uid": "cf44e6fc8cab458493b3adc18dbb43cb",
+            "faces": 1523468
+          }
+        ],
+        "is_downloadable": false,
+        "usage": "仅可 Sketchfab iframe 嵌入预览，不可下载原始 GLB。"
+      },
+      {
+        "name": "CUHK Art Museum 青花瓷（2 件）",
+        "sample_uids": [
+          {
+            "name": "青花蓮池紋小罐 3D模型",
+            "uid": "027aff80916d4aaca751aec803d15163",
+            "faces": 590186
+          },
+          {
+            "name": "青花蓮池紋玉壺春瓶 3D模型",
+            "uid": "7898a2ec99624151a33e1d779ea5d1f0",
+            "faces": 587618
+          }
+        ],
+        "is_downloadable": false
+      },
+      {
+        "name": "兰阳博物馆航测模型（2 件）",
+        "sample_uids": [
+          {
+            "name": "2017041701 Lanyang Museum (TAIWAN)",
+            "uid": "c3a5f4c5803142f4b779dec8ec8b695e",
+            "author": "mike210tw",
+            "faces": 1301194
+          },
+          {
+            "name": "Lanyang museum, Taiwan, Pix4Dmapper",
+            "uid": "b60761191bfe443199d7c2729e79a7bb",
+            "author": "macghung",
+            "faces": 1000000
+          }
+        ],
+        "is_downloadable": false,
+        "usage": "不可下载，仅作建筑形态与屋顶倾角视觉参考。"
+      },
+      {
+        "name": "香港太空馆 (@3dindustries)",
+        "uid": "594026dd49824f1e92593190a1f3f226",
+        "is_downloadable": false,
+        "usage": "可改用 @businessyuen 或 @patrick.young 的 CC BY 可下载版本。"
+      }
+    ],
+    "excluded_copyright_risk_do_not_use": [
+      {
+        "name": "Penghu Mandible (Denisovan/H. longi)Surface Scan",
+        "uid": "9451c14d17f04c82ae96b67c2f98626a",
+        "author": "paleoglasnost",
+        "reason": "尽管上传者标注 CC BY，但其 description 自述 'I managed to rip from the digital archives of the Taiwan National Museum of Natural Sciences'，属于未经授权提取，严禁商用或直接复用。"
+      }
+    ]
+  },
+  "other_3d_platforms_summary": [
+    {
+      "platform": "Thingiverse",
+      "findings": "存在用户自建台北故宫建筑桌游/摆件 STL（例如 numum 上传的 National Palace Museum），适合参考轮廓或 3D 打印，但缺乏 WebGL 贴图与高精度建筑立面细节。"
+    },
+    {
+      "platform": "MakerWorld",
+      "findings": "存在创作者 褲裡濕 制作的《National Palace Museum Collection 毛公鼎》可打印 STL 模型；无官方 CC0 授权声明的藏品级扫描。"
+    },
+    {
+      "platform": "Printables / Cults3D / MiniWorld3D",
+      "findings": "零星澳门地标 3D 打印 STL（基于 OpenStreetMap ODbL 衍生）；缺乏澳门科学馆/奇美博物馆高精度带贴图 GLB。"
+    }
+  ],
+  "wikimedia_commons_images": {
+    "api_query_tip": "生产构建时建议将选中图片一次性下载到本地 public/assets/（避免 Wikimedia 429 限流与热链风控），并在页面底部/图注中按 CC 协议署名作者与协议链接。批量查元数据时可使用单次请求最多 50 个标题：https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=1280&titles=File:A|File:B",
+    "items": [
+      {
+        "museum_or_artifact": "国立故宫博物院（台北主建筑正面）",
+        "region": "台湾",
+        "type": "exterior",
+        "file_title": "File:NationalPalace_MuseumFrontView.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:NationalPalace_MuseumFrontView.jpg",
+        "special_filepath_1280": "https://commons.wikimedia.org/wiki/Special:FilePath/NationalPalace_MuseumFrontView.jpg?width=1280",
+        "verification_status": "commons_file_page_verified_via_search_api_429_deferred"
+      },
+      {
+        "museum_or_artifact": "国立故宫博物院（广场）",
+        "region": "台湾",
+        "type": "exterior",
+        "file_title": "File:201912 國立故宮博物院 廣場2.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:201912_%E5%9C%8B%E7%AB%8B%E6%95%85%E5%AE%AE%E5%8D%9A%E7%89%A9%E9%99%A2_%E5%BB%A3%E5%A0%B42.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/201912_%E5%9C%8B%E7%AB%8B%E6%95%85%E5%AE%AE%E5%8D%9A%E7%89%A9%E9%99%A2_%E5%BB%A3%E5%A0%B42.jpg",
+        "thumb_1280_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/201912_%E5%9C%8B%E7%AB%8B%E6%95%85%E5%AE%AE%E5%8D%9A%E7%89%A9%E9%99%A2_%E5%BB%A3%E5%A0%B42.jpg/1280px-201912_%E5%9C%8B%E7%AB%8B%E6%95%85%E5%AE%AE%E5%8D%9A%E7%89%A9%E9%99%A2_%E5%BB%A3%E5%A0%B42.jpg",
+        "width": 4096,
+        "height": 2731,
+        "license": "CC BY-SA 4.0",
+        "artist": "Tslai",
+        "verification_status": "commons_api_verified"
+      },
+      {
+        "museum_or_artifact": "国立故宫博物院（门前铜狮）",
+        "region": "台湾",
+        "type": "exterior_detail",
+        "file_title": "File:2014-06-23 Chinese lions at National Palace Museum.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:2014-06-23_Chinese_lions_at_National_Palace_Museum.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/2014-06-23_Chinese_lions_at_National_Palace_Museum.jpg",
+        "thumb_1280_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/2014-06-23_Chinese_lions_at_National_Palace_Museum.jpg/1280px-2014-06-23_Chinese_lions_at_National_Palace_Museum.jpg",
+        "width": 4928,
+        "height": 3264,
+        "license": "CC BY 2.0",
+        "artist": "Shinji",
+        "verification_status": "commons_api_verified"
+      },
+      {
+        "museum_or_artifact": "国立故宫博物院南部院区（嘉义）",
+        "region": "台湾",
+        "type": "exterior",
+        "file_title": "File:(TWN-Chiayi County) Southern Branch of the National Palace Museum, Museum 1 2026-12-04 - 2.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:(TWN-Chiayi_County)_Southern_Branch_of_the_National_Palace_Museum,_Museum_1_2026-12-04_-_2.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/%28TWN-Chiayi_County%29_Southern_Branch_of_the_National_Palace_Museum%2C_Museum_1_2026-12-04_-_2.jpg",
+        "thumb_1280_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/%28TWN-Chiayi_County%29_Southern_Branch_of_the_National_Palace_Museum%2C_Museum_1_2026-12-04_-_2.jpg/1280px-%28TWN-Chiayi_County%29_Southern_Branch_of_the_National_Palace_Museum%2C_Museum_1_2026-12-04_-_2.jpg",
+        "width": 5712,
+        "height": 3213,
+        "license": "CC BY 4.0",
+        "artist": "S5A-0043",
+        "verification_status": "commons_api_verified"
+      },
+      {
+        "museum_or_artifact": "翠玉白菜（特写，Public Domain）",
+        "region": "台湾",
+        "type": "artifact",
+        "file_title": "File:Jade cabbage closeup.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:Jade_cabbage_closeup.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Jade_cabbage_closeup.jpg",
+        "thumb_1280_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Jade_cabbage_closeup.jpg",
+        "width": 1280,
+        "height": 960,
+        "license": "Public domain",
+        "artist": "Peellden",
+        "verification_status": "commons_api_verified"
+      },
+      {
+        "museum_or_artifact": "翠玉白菜（全景官方馆藏图）",
+        "region": "台湾",
+        "type": "artifact",
+        "file_title": "File:Jadeite Cabbage, National Palace Museum.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:Jadeite_Cabbage,_National_Palace_Museum.jpg",
+        "special_filepath_1280": "https://commons.wikimedia.org/wiki/Special:FilePath/Jadeite_Cabbage%2C_National_Palace_Museum.jpg?width=1280",
+        "verification_status": "commons_file_page_verified_via_search_api_429_deferred"
+      },
+      {
+        "museum_or_artifact": "肉形石",
+        "region": "台湾",
+        "type": "artifact",
+        "file_title": "File:Meat-Shaped Stone Gathering of Treasures 1.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:Meat-Shaped_Stone_Gathering_of_Treasures_1.jpg",
+        "special_filepath_1280": "https://commons.wikimedia.org/wiki/Special:FilePath/Meat-Shaped_Stone_Gathering_of_Treasures_1.jpg?width=1280",
+        "verification_status": "commons_file_page_verified_via_search_api_429_deferred"
+      },
+      {
+        "museum_or_artifact": "毛公鼎",
+        "region": "台湾",
+        "type": "artifact",
+        "file_title": "File:Ding cauldron of Duke Mao.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:Ding_cauldron_of_Duke_Mao.jpg",
+        "special_filepath_1280": "https://commons.wikimedia.org/wiki/Special:FilePath/Ding_cauldron_of_Duke_Mao.jpg?width=1280",
+        "verification_status": "commons_file_page_verified_via_search_api_429_deferred"
+      },
+      {
+        "museum_or_artifact": "毛公鼎（西周晚期青铜器）",
+        "region": "台湾",
+        "type": "artifact",
+        "file_title": "File:Bronze Mao Gong Ding, Late Western Zhou.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:Bronze_Mao_Gong_Ding,_Late_Western_Zhou.jpg",
+        "special_filepath_1280": "https://commons.wikimedia.org/wiki/Special:FilePath/Bronze_Mao_Gong_Ding%2C_Late_Western_Zhou.jpg?width=1280",
+        "verification_status": "commons_file_page_verified_via_search_api_429_deferred"
+      },
+      {
+        "museum_or_artifact": "清院本《清明上河图》全卷",
+        "region": "台湾",
+        "type": "artifact_painting",
+        "file_title": "File:Along the River During the Qingming Festival (Qing Court Version).jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:Along_the_River_During_the_Qingming_Festival_(Qing_Court_Version).jpg",
+        "special_filepath_1280": "https://commons.wikimedia.org/wiki/Special:FilePath/Along_the_River_During_the_Qingming_Festival_%28Qing_Court_Version%29.jpg?width=1280",
+        "verification_status": "commons_file_page_verified_via_search_api_429_deferred"
+      },
+      {
+        "museum_or_artifact": "范宽《谿山行旅图》（Google Art Project 高清）",
+        "region": "台湾",
+        "type": "artifact_painting",
+        "file_title": "File:Fan Kuan - Travelers Among Mountains and Streams - Google Art Project.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:Fan_Kuan_-_Travelers_Among_Mountains_and_Streams_-_Google_Art_Project.jpg",
+        "special_filepath_1280": "https://commons.wikimedia.org/wiki/Special:FilePath/Fan_Kuan_-_Travelers_Among_Mountains_and_Streams_-_Google_Art_Project.jpg?width=1280",
+        "verification_status": "commons_file_page_verified_via_search_api_429_deferred"
+      },
+      {
+        "museum_or_artifact": "郭熙《早春图》",
+        "region": "台湾",
+        "type": "artifact_painting",
+        "file_title": "File:Guo Xi - Early Spring (large).jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:Guo_Xi_-_Early_Spring_(large).jpg",
+        "special_filepath_1280": "https://commons.wikimedia.org/wiki/Special:FilePath/Guo_Xi_-_Early_Spring_%28large%29.jpg?width=1280",
+        "verification_status": "commons_file_page_verified_via_search_api_429_deferred"
+      },
+      {
+        "museum_or_artifact": "李唐《万壑松风图》",
+        "region": "台湾",
+        "type": "artifact_painting",
+        "file_title": "File:Li Tang - Wind in Pines Among a Myriad Valleys.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:Li_Tang_-_Wind_in_Pines_Among_a_Myriad_Valleys.jpg",
+        "special_filepath_1280": "https://commons.wikimedia.org/wiki/Special:FilePath/Li_Tang_-_Wind_in_Pines_Among_a_Myriad_Valleys.jpg?width=1280",
+        "verification_status": "commons_file_page_verified_via_search_api_429_deferred"
+      },
+      {
+        "museum_or_artifact": "黄公望《富春山居图（无用师卷）》",
+        "region": "台湾",
+        "type": "artifact_painting",
+        "file_title": "File:Dwelling in the Fuchun Mountains (second half).jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:Dwelling_in_the_Fuchun_Mountains_(second_half).jpg",
+        "special_filepath_1280": "https://commons.wikimedia.org/wiki/Special:FilePath/Dwelling_in_the_Fuchun_Mountains_%28second_half%29.jpg?width=1280",
+        "verification_status": "commons_file_page_verified_via_search_api_429_deferred"
+      },
+      {
+        "museum_or_artifact": "苏轼《黄州寒食诗帖》",
+        "region": "台湾",
+        "type": "artifact_calligraphy",
+        "file_title": "File:Su Shi-Cold Food Observance.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:Su_Shi-Cold_Food_Observance.jpg",
+        "special_filepath_1280": "https://commons.wikimedia.org/wiki/Special:FilePath/Su_Shi-Cold_Food_Observance.jpg?width=1280",
+        "verification_status": "commons_file_page_verified_via_search_api_429_deferred"
+      },
+      {
+        "museum_or_artifact": "王羲之《快雪时晴帖》",
+        "region": "台湾",
+        "type": "artifact_calligraphy",
+        "file_title": "File:The Calligraphy Model Sunny after Snow by Wang Xizhi.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:The_Calligraphy_Model_Sunny_after_Snow_by_Wang_Xizhi.jpg",
+        "special_filepath_1280": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Calligraphy_Model_Sunny_after_Snow_by_Wang_Xizhi.jpg?width=1280",
+        "verification_status": "commons_file_page_verified_via_search_api_429_deferred"
+      },
+      {
+        "museum_or_artifact": "香港故宫文化博物馆（超清外观）",
+        "region": "香港",
+        "type": "exterior",
+        "file_title": "File:Hong Kong Palace Museum 13-12-2026.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Palace_Museum_13-12-2026.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Hong_Kong_Palace_Museum_13-12-2026.jpg",
+        "thumb_1280_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Hong_Kong_Palace_Museum_13-12-2026.jpg/1280px-Hong_Kong_Palace_Museum_13-12-2026.jpg",
+        "width": 8064,
+        "height": 6048,
+        "license": "CC BY-SA 4.0",
+        "artist": "LN9267",
+        "verification_status": "commons_api_verified"
+      },
+      {
+        "museum_or_artifact": "香港故宫文化博物馆（中庭）",
+        "region": "香港",
+        "type": "interior",
+        "file_title": "File:20250702 atrium.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:20250702_atrium.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/20250702_atrium.jpg",
+        "thumb_1280_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/20250702_atrium.jpg/1280px-20250702_atrium.jpg",
+        "width": 4000,
+        "height": 1868,
+        "license": "CC BY-SA 4.0",
+        "artist": "Wombatjpw",
+        "verification_status": "commons_api_verified"
+      },
+      {
+        "museum_or_artifact": "香港故宫文化博物馆（2022 外观）",
+        "region": "香港",
+        "type": "exterior",
+        "file_title": "File:Hong Kong Palace Museum 2022.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Palace_Museum_2022.jpg",
+        "special_filepath_1280": "https://commons.wikimedia.org/wiki/Special:FilePath/Hong_Kong_Palace_Museum_2022.jpg?width=1280",
+        "verification_status": "commons_file_page_verified_via_search_api_429_deferred"
+      },
+      {
+        "museum_or_artifact": "M+ 博物馆（西九龙外观）",
+        "region": "香港",
+        "type": "exterior",
+        "file_title": "File:M+, West Kowloon, Hong Kong.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:M%2B,_West_Kowloon,_Hong_Kong.jpg",
+        "special_filepath_1280": "https://commons.wikimedia.org/wiki/Special:FilePath/M%2B%2C_West_Kowloon%2C_Hong_Kong.jpg?width=1280",
+        "verification_status": "commons_file_page_verified_via_search_api_429_deferred"
+      },
+      {
+        "museum_or_artifact": "香港艺术馆（翻新后外观）",
+        "region": "香港",
+        "type": "exterior",
+        "file_title": "File:Hong Kong Art Museum（2022）.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Art_Museum%EF%BC%882022%EF%BC%89.jpg",
+        "special_filepath_1280": "https://commons.wikimedia.org/wiki/Special:FilePath/Hong_Kong_Art_Museum%EF%BC%882022%EF%BC%89.jpg?width=1280",
+        "verification_status": "commons_file_page_verified_via_search_api_429_deferred"
+      },
+      {
+        "museum_or_artifact": "香港艺术馆（馆藏玛瑙鼻烟壶参考摄影）",
+        "region": "香港",
+        "type": "artifact_photo",
+        "file_title": "File:Agate Snuff Bottle (5820468238).jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:Agate_Snuff_Bottle_(5820468238).jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Agate_Snuff_Bottle_%285820468238%29.jpg",
+        "thumb_1280_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Agate_Snuff_Bottle_%285820468238%29.jpg/1280px-Agate_Snuff_Bottle_%285820468238%29.jpg",
+        "width": 1916,
+        "height": 2555,
+        "license": "CC BY 2.0",
+        "artist": "Christopher, Tania and Isabelle",
+        "verification_status": "commons_api_verified"
+      },
+      {
+        "museum_or_artifact": "香港历史博物馆（尖沙咀东）",
+        "region": "香港",
+        "type": "exterior",
+        "file_title": "File:HK TST East 香港歷史博物館 Hong Kong Museum of History December 2021 SS2 01.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:HK_TST_East_%E9%A6%99%E6%B8%AF%E6%AD%B7%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8_Hong_Kong_Museum_of_History_December_2021_SS2_01.jpg",
+        "special_filepath_1280": "https://commons.wikimedia.org/wiki/Special:FilePath/HK_TST_East_%E9%A6%99%E6%B8%AF%E6%AD%B7%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8_Hong_Kong_Museum_of_History_December_2021_SS2_01.jpg?width=1280",
+        "verification_status": "commons_file_page_verified_via_search_api_429_deferred"
+      },
+      {
+        "museum_or_artifact": "香港历史博物馆（展厅内景）",
+        "region": "香港",
+        "type": "interior",
+        "file_title": "File:2013-09-25 History Museum b (1) (9932714355).jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:2013-09-25_History_Museum_b_(1)_(9932714355).jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/2013-09-25_History_Museum_b_%281%29_%289932714355%29.jpg",
+        "thumb_1280_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/2013-09-25_History_Museum_b_%281%29_%289932714355%29.jpg/1280px-2013-09-25_History_Museum_b_%281%29_%289932714355%29.jpg",
+        "width": 7336,
+        "height": 4899,
+        "license": "CC BY-SA 2.0",
+        "artist": "Pacific Chillino",
+        "verification_status": "commons_api_verified"
+      },
+      {
+        "museum_or_artifact": "香港科学馆（外观）",
+        "region": "香港",
+        "type": "exterior",
+        "file_title": "File:HKScienceMuseumview.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:HKScienceMuseumview.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/HKScienceMuseumview.jpg",
+        "thumb_1280_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/HKScienceMuseumview.jpg/1280px-HKScienceMuseumview.jpg",
+        "width": 1600,
+        "height": 1200,
+        "license": "CC BY 3.0",
+        "artist": "WiNG",
+        "verification_status": "commons_api_verified"
+      },
+      {
+        "museum_or_artifact": "香港太空馆（蛋形天象厅外观）",
+        "region": "香港",
+        "type": "exterior",
+        "file_title": "File:Hong Kong Space Museum 2017.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Space_Museum_2017.jpg",
+        "special_filepath_1280": "https://commons.wikimedia.org/wiki/Special:FilePath/Hong_Kong_Space_Museum_2017.jpg?width=1280",
+        "verification_status": "commons_file_page_verified_via_search_api_429_deferred"
+      },
+      {
+        "museum_or_artifact": "香港文化博物馆（沙田外观）",
+        "region": "香港",
+        "type": "exterior",
+        "file_title": "File:HKHM 沙田 Shatin 香港文化博物館 HK Heritage Museum September 2019 IX2 01.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:HKHM_%E6%B2%99%E7%94%B0_Shatin_%E9%A6%99%E6%B8%AF%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A4%A8_HK_Heritage_Museum_September_2019_IX2_01.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/HKHM_%E6%B2%99%E7%94%B0_Shatin_%E9%A6%99%E6%B8%AF%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A4%A8_HK_Heritage_Museum_September_2019_IX2_01.jpg",
+        "thumb_1280_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/HKHM_%E6%B2%99%E7%94%B0_Shatin_%E9%A6%99%E6%B8%AF%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A4%A8_HK_Heritage_Museum_September_2019_IX2_01.jpg/1280px-HKHM_%E6%B2%99%E7%94%B0_Shatin_%E9%A6%99%E6%B8%AF%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A4%A8_HK_Heritage_Museum_September_2019_IX2_01.jpg",
+        "width": 3648,
+        "height": 2432,
+        "license": "CC BY-SA 4.0",
+        "artist": "IoaWIB HRNGVW fueaiu",
+        "verification_status": "commons_api_verified"
+      },
+      {
+        "museum_or_artifact": "香港海事博物馆（中环8号码头）",
+        "region": "香港",
+        "type": "exterior",
+        "file_title": "File:Hong Kong Maritime Museum.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Maritime_Museum.jpg",
+        "special_filepath_1280": "https://commons.wikimedia.org/wiki/Special:FilePath/Hong_Kong_Maritime_Museum.jpg?width=1280",
+        "verification_status": "commons_file_page_verified_via_search_api_429_deferred"
+      },
+      {
+        "museum_or_artifact": "大馆（Tai Kwun 检阅广场）",
+        "region": "香港",
+        "type": "exterior",
+        "file_title": "File:Tai Kwun Parade Ground 201806.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:Tai_Kwun_Parade_Ground_201806.jpg",
+        "special_filepath_1280": "https://commons.wikimedia.org/wiki/Special:FilePath/Tai_Kwun_Parade_Ground_201806.jpg?width=1280",
+        "verification_status": "commons_file_page_verified_via_search_api_429_deferred"
+      },
+      {
+        "museum_or_artifact": "澳门科学馆（银色圆锥体与倾斜塔）",
+        "region": "澳门",
+        "type": "exterior",
+        "file_title": "File:Centro de Ciência de Macau.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:Centro_de_Ci%C3%AAncia_de_Macau.jpg",
+        "special_filepath_1280": "https://commons.wikimedia.org/wiki/Special:FilePath/Centro_de_Ci%C3%AAncia_de_Macau.jpg?width=1280",
+        "verification_status": "commons_file_page_verified_via_search_api_429_deferred"
+      },
+      {
+        "museum_or_artifact": "澳门博物馆（大炮台）",
+        "region": "澳门",
+        "type": "exterior",
+        "file_title": "File:Veduta del Museo di Macao, Macao (Museu de Macau).jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:Veduta_del_Museo_di_Macao,_Macao_(Museu_de_Macau).jpg",
+        "special_filepath_1280": "https://commons.wikimedia.org/wiki/Special:FilePath/Veduta_del_Museo_di_Macao%2C_Macao_%28Museu_de_Macau%29.jpg?width=1280",
+        "verification_status": "commons_file_page_verified_via_search_api_429_deferred"
+      },
+      {
+        "museum_or_artifact": "澳门艺术博物馆（外观）",
+        "region": "澳门",
+        "type": "exterior",
+        "file_title": "File:Macao Museum of Art 01.JPG",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:Macao_Museum_of_Art_01.JPG",
+        "special_filepath_1280": "https://commons.wikimedia.org/wiki/Special:FilePath/Macao_Museum_of_Art_01.JPG?width=1280",
+        "verification_status": "commons_file_page_verified_via_search_api_429_deferred"
+      },
+      {
+        "museum_or_artifact": "澳门艺术博物馆（馆藏龙纹碗现场摄影）",
+        "region": "澳门",
+        "type": "artifact_photo",
+        "file_title": "File:Chinese bowl with dragon.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:Chinese_bowl_with_dragon.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Chinese_bowl_with_dragon.jpg",
+        "thumb_1280_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Chinese_bowl_with_dragon.jpg/1280px-Chinese_bowl_with_dragon.jpg",
+        "width": 3962,
+        "height": 2983,
+        "license": "CC BY-SA 4.0",
+        "artist": "Pauloleong2002",
+        "verification_status": "commons_api_verified"
+      },
+      {
+        "museum_or_artifact": "澳门大赛车博物馆",
+        "region": "澳门",
+        "type": "exterior",
+        "file_title": "File:Macau Grand Prix Museum 2.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:Macau_Grand_Prix_Museum_2.jpg",
+        "special_filepath_1280": "https://commons.wikimedia.org/wiki/Special:FilePath/Macau_Grand_Prix_Museum_2.jpg?width=1280",
+        "verification_status": "commons_file_page_verified_via_search_api_429_deferred"
+      },
+      {
+        "museum_or_artifact": "国立台湾博物馆（主入口）",
+        "region": "台湾",
+        "type": "exterior",
+        "file_title": "File:2024.12.31 National Taiwan Museum main entrance.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:2024.12.31_National_Taiwan_Museum_main_entrance.jpg",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/2024.12.31_National_Taiwan_Museum_main_entrance.jpg",
+        "thumb_1280_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/2024.12.31_National_Taiwan_Museum_main_entrance.jpg/1280px-2024.12.31_National_Taiwan_Museum_main_entrance.jpg",
+        "width": 2048,
+        "height": 1365,
+        "license": "CC BY 2.0",
+        "artist": "中华民国总统府",
+        "verification_status": "commons_api_verified"
+      },
+      {
+        "museum_or_artifact": "国立台湾博物馆门前铜牛",
+        "region": "台湾",
+        "type": "exterior_detail",
+        "file_title": "File:Bronze Ox in front of NTM.JPG",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:Bronze_Ox_in_front_of_NTM.JPG",
+        "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Bronze_Ox_in_front_of_NTM.JPG",
+        "thumb_1280_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Bronze_Ox_in_front_of_NTM.JPG",
+        "width": 872,
+        "height": 654,
+        "license": "CC BY 2.5",
+        "artist": "Hsuchiahao",
+        "verification_status": "commons_api_verified"
+      },
+      {
+        "museum_or_artifact": "国立台湾历史博物馆（台南）",
+        "region": "台湾",
+        "type": "exterior",
+        "file_title": "File:國立臺灣歷史博物館 01.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%AD%B7%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8_01.jpg",
+        "special_filepath_1280": "https://commons.wikimedia.org/wiki/Special:FilePath/%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%AD%B7%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8_01.jpg?width=1280",
+        "verification_status": "commons_file_page_verified_via_search_api_429_deferred"
+      },
+      {
+        "museum_or_artifact": "奇美博物馆（新古典圆顶柱廊与广场）",
+        "region": "台湾",
+        "type": "exterior",
+        "file_title": "File:Chimei Museum 20190210.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:Chimei_Museum_20190210.jpg",
+        "special_filepath_1280": "https://commons.wikimedia.org/wiki/Special:FilePath/Chimei_Museum_20190210.jpg?width=1280",
+        "verification_status": "commons_file_page_verified_via_search_api_429_deferred"
+      },
+      {
+        "museum_or_artifact": "兰阳博物馆（单面山斜屋顶与水面）",
+        "region": "台湾",
+        "type": "exterior",
+        "file_title": "File:Lanyang Museum 20121110.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:Lanyang_Museum_20121110.jpg",
+        "special_filepath_1280": "https://commons.wikimedia.org/wiki/Special:FilePath/Lanyang_Museum_20121110.jpg?width=1280",
+        "verification_status": "commons_file_page_verified_via_search_api_429_deferred"
+      },
+      {
+        "museum_or_artifact": "高雄市立美术馆",
+        "region": "台湾",
+        "type": "exterior",
+        "file_title": "File:Taiwan Kaohsiung Museum of Fine Arts.JPG",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:Taiwan_Kaohsiung_Museum_of_Fine_Arts.JPG",
+        "special_filepath_1280": "https://commons.wikimedia.org/wiki/Special:FilePath/Taiwan_Kaohsiung_Museum_of_Fine_Arts.JPG?width=1280",
+        "verification_status": "commons_file_page_verified_via_search_api_429_deferred"
+      },
+      {
+        "museum_or_artifact": "国立台湾美术馆（台中）",
+        "region": "台湾",
+        "type": "exterior",
+        "file_title": "File:NTMOFA6.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:NTMOFA6.jpg",
+        "special_filepath_1280": "https://commons.wikimedia.org/wiki/Special:FilePath/NTMOFA6.jpg?width=1280",
+        "verification_status": "commons_file_page_verified_via_search_api_429_deferred"
+      },
+      {
+        "museum_or_artifact": "台南市美术馆 2 馆（白色碎形屋顶）",
+        "region": "台湾",
+        "type": "exterior",
+        "file_title": "File:Tainan Art Museum Building 2 20190504.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:Tainan_Art_Museum_Building_2_20190504.jpg",
+        "special_filepath_1280": "https://commons.wikimedia.org/wiki/Special:FilePath/Tainan_Art_Museum_Building_2_20190504.jpg?width=1280",
+        "verification_status": "commons_file_page_verified_via_search_api_429_deferred"
+      },
+      {
+        "museum_or_artifact": "亚洲大学附属现代美术馆（安藤忠雄三角形清水模）",
+        "region": "台湾",
+        "type": "exterior",
+        "file_title": "File:亞洲大學亞洲現代美術館.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:%E4%BA%9E%E6%B4%B2%E5%A4%A7%E5%AD%B8%E4%BA%9E%E6%B4%B2%E7%8F%BE%E4%BB%A3%E7%BE%8E%E8%A1%93%E9%A4%A8.jpg",
+        "special_filepath_1280": "https://commons.wikimedia.org/wiki/Special:FilePath/%E4%BA%9E%E6%B4%B2%E5%A4%A7%E5%AD%B8%E4%BA%9E%E6%B4%B2%E7%8F%BE%E4%BB%A3%E7%BE%8E%E8%A1%93%E9%A4%A8.jpg?width=1280",
+        "verification_status": "commons_file_page_verified_via_search_api_429_deferred"
+      },
+      {
+        "museum_or_artifact": "台北市立美术馆",
+        "region": "台湾",
+        "type": "exterior",
+        "file_title": "File:Taipei Fine Arts Museum 2019.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:Taipei_Fine_Arts_Museum_2019.jpg",
+        "special_filepath_1280": "https://commons.wikimedia.org/wiki/Special:FilePath/Taipei_Fine_Arts_Museum_2019.jpg?width=1280",
+        "verification_status": "commons_file_page_verified_via_search_api_429_deferred"
+      },
+      {
+        "museum_or_artifact": "新北市立莺歌陶瓷博物馆",
+        "region": "台湾",
+        "type": "exterior",
+        "file_title": "File:新北市立鶯歌陶瓷博物館 20220826.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:%E6%96%B0%E5%8C%97%E5%B8%82%E7%AB%8B%E9%B6%AF%E6%AD%8C%E9%99%B6%E7%93%B7%E5%8D%9A%E7%89%A9%E9%A4%A8_20220826.jpg",
+        "special_filepath_1280": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%96%B0%E5%8C%97%E5%B8%82%E7%AB%8B%E9%B6%AF%E6%AD%8C%E9%99%B6%E7%93%B7%E5%8D%9A%E7%89%A9%E9%A4%A8_20220826.jpg?width=1280",
+        "verification_status": "commons_file_page_verified_via_search_api_429_deferred"
+      },
+      {
+        "museum_or_artifact": "朱铭美术馆（户外雕塑公园）",
+        "region": "台湾",
+        "type": "exterior",
+        "file_title": "File:朱銘美術館 Juming Museum - panoramio (2).jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:%E6%9C%B1%E9%8A%98%E7%BE%8E%E8%A1%93%E9%A4%A8_Juming_Museum_-_panoramio_(2).jpg",
+        "special_filepath_1280": "https://commons.wikimedia.org/wiki/Special:FilePath/%E6%9C%B1%E9%8A%98%E7%BE%8E%E8%A1%93%E9%A4%A8_Juming_Museum_-_panoramio_%282%29.jpg?width=1280",
+        "verification_status": "commons_file_page_verified_via_search_api_429_deferred"
+      },
+      {
+        "museum_or_artifact": "国立海洋生物博物馆（屏东海藻森林）",
+        "region": "台湾",
+        "type": "interior",
+        "file_title": "File:Kelp Forests, National Museum of Marine Biology and Aquarium 20130825.jpg",
+        "commons_page_url": "https://commons.wikimedia.org/wiki/File:Kelp_Forests,_National_Museum_of_Marine_Biology_and_Aquarium_20130825.jpg",
+        "special_filepath_1280": "https://commons.wikimedia.org/wiki/Special:FilePath/Kelp_Forests%2C_National_Museum_of_Marine_Biology_and_Aquarium_20130825.jpg?width=1280",
+        "verification_status": "commons_file_page_verified_via_search_api_429_deferred"
+      }
+    ]
+  },
+  "hybrid_3d_architecture_strategy": {
+    "concept": "复刻 chartogne-taillet.com/fr 的电影感、极低多边形噪点/线条风或建筑体块漫游体验时，采用“真实 CSDI/CC-BY GLB 导入 + 高精度程序化 Three.js 几何复刻 + 真实 CC 高清影像立面/画幅映射”混合管线。",
+    "use_real_glb_directly": [
+      "香港故宫文化博物馆：先用 CSDI 单体 GLB（10,941 面）校对真实比例，也可叠加金属光泽材质/金鼎轮廓增强。",
+      "M+ 博物馆：CSDI 单体 GLB（2,594 面 + Base 52,537 面）可直接用作底模并叠加 LED 巨幕动态 Shader。",
+      "香港艺术馆 / 香港历史博物馆 / 香港科学馆 / 香港太空馆 / 香港文化博物馆 / 香港海事博物馆 / 茶具文物馆：全部具备 CC BY 4.0 CSDI 可下载真实体块。",
+      "毛公鼎（@8nfilms CC BY 4.0，57,974 面）：可直接作为台北故宫章节主展品 3D 核心模型！",
+      "香港中文大学文物馆编磬/封泥匣/晋归义胡王印（CC BY 4.0）：可直接作为香港展品细节模型！",
+      "海外 CC0 中国青铜鼎/玉璧/玉山子/清代瓷瓶（@artsmia/@clevelandart/@Smithsonian）：可合法用于填补官方未开放 CC0 3D 的展厅交互陈设（须注明实际藏馆）。"
+    ],
+    "procedural_threejs_1_to_1_recommended": [
+      {
+        "building": "香港 M+ 博物馆（西九文化区）",
+        "reason": "CSDI 仅提供基础体块，标志性倒 T 形纵向立面格栅与 65.8m×110m 陶土百叶 LED 幕墙用程序化 Three.js + GLSL 像素幕墙 Shader 表现更具电影感（复刻 chartogne-taillet 丝滑光影）。",
+        "signature_geometry": "宽扁水平基座（ podium）+ 悬挑/居中高耸窄长板楼（倒 T 剪影）+ 深灰绿陶瓷百叶幕墙 + 夜晚低分辨率艺术字/影像 LED Shader。"
+      },
+      {
+        "building": "香港故宫文化博物馆",
+        "reason": "可对照 CSDI GLB 比例强化“上宽下窄、方鼎形”层叠体量与米金铝板幕墙。",
+        "signature_geometry": "三层递增外挑方鼎轮廓 + 垂直镂空米金色铝合金穿孔表皮（AlphaMap / NormalMap）+ 维港一侧斜切巨型玻璃窗中庭。"
+      },
+      {
+        "building": "澳门科学馆",
+        "reason": "无公开可下载 3D 模型；贝聿铭建筑以极致纯粹几何体组成，极其适合 1:1 参数化高精度复刻！",
+        "signature_geometry": "银色倾斜主圆锥体（内置螺旋坡道切缝）+ 旁边半球形银白穹顶天文馆 + 菱形玻璃幕墙连接体 + 海堤弧形广场。"
+      },
+      {
+        "building": "台北故宫博物院（主馆）",
+        "reason": "无高质量免费贴图 GLB；中国宫殿歇山重檐结构可用对称模块化程序化构件精准搭建并搭配石阶纵深透视。",
+        "signature_geometry": "三层白灰基座与大台阶 + 黄色琉璃瓦歇山屋顶（ExtrudeGeometry 飞檐起翘）+ 淡绿釉彩栏杆立柱与米黄墙面。"
+      },
+      {
+        "building": "兰阳博物馆（宜兰）",
+        "reason": "Sketchfab 上 2 个航测模型均不可下载；其单面山（Cuesta）20°/70° 倾斜几何体非常适合程序化精准建模 + 水面反射。",
+        "signature_geometry": "从湿地水面斜插而出的三角形/梯形单面山剖面（20°缓坡 + 70°陡面）+ 花岗石/铸铝板音律错落立面肌理 + 倒影镜面水池。"
+      },
+      {
+        "building": "奇美博物馆（台南）",
+        "reason": "无公开 3D 模型；新古典主义轴线对称列柱、三角形山墙与高耸圆顶极适合程序化阵列实例化（InstancedMesh）。",
+        "signature_geometry": "纯白新古典大理石穹顶（LatheGeometry）+ 科林斯双柱廊（InstancedMesh）+ 三角形山墙 + 阿波罗喷泉广场轴线与水池。"
+      },
+      {
+        "building": "亚洲大学附属现代美术馆（台中）",
+        "reason": "无公开 3D 模型；安藤忠雄标志性正三角形错层叠合清水混凝土体积极其简洁纯粹。",
+        "signature_geometry": "三层错位旋转叠放的正三角形棱柱体 + 细孔清水模纹理（CanvasTexture 生成模板孔与接缝）+ V 形清水模斜柱。"
+      },
+      {
+        "building": "台南市美术馆 2 馆",
+        "reason": "无公开 3D 模型；坂茂设计的纯白凤凰花五角形碎形遮阳屋顶极具视觉辨识度。",
+        "signature_geometry": "多层级纯白堆叠立方画廊体量 + 顶部五边形碎形镂空钢构遮阳棚（InstancedMesh + 实时阳光投影）打造斑驳光影。"
+      }
+    ]
+  }
+}

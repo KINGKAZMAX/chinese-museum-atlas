@@ -1,0 +1,195 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--paper-ivory);
+  color: var(--ink-espresso);
+  font-family: var(--font-serif);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  selection-color: var(--paper-ivory);
+}
+
+::selection {
+  background: var(--cinnabar-soft);
+  color: var(--ink-espresso);
+}
+
+/* Subtle organic paper grain overlay across entire viewport */
+.paper-grain {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 900;
+  opacity: 0.045;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  color: inherit;
+}
+
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Thin vertical hairline accent like Chartogne-Taillet entry page */
+.hairline-vertical {
+  display: inline-block;
+  width: 1px;
+  background: var(--cinnabar);
+  position: relative;
+}
+
+.hairline-vertical::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: -3px;
+  width: 7px;
+  height: 1px;
+  background: var(--cinnabar);
+}
+
+/* Classic tracked serif uppercase label */
+.tracked-label {
+  font-family: var(--font-serif-en), var(--font-serif-cn);
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  font-size: 11px;
+  color: var(--ink-muted);
+}
+
+.tracked-cn {
+  font-family: var(--font-serif-cn);
+  letter-spacing: 0.22em;
+  font-size: 12px;
+  color: var(--ink-muted);
+}
+
+/* Scrollbar styling - delicate parchment rule */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--paper-light);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--paper-deep);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ink-soft);
+}
+
+/* Regional badge dot */
+.region-dot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.region-dot.hong_kong {
+  background: var(--pigment-hk);
+}
+
+.region-dot.macau {
+  background: var(--pigment-mo);
+}
+
+.region-dot.taiwan {
+  background: var(--pigment-tw);
+}
+
+/* Custom hairline button */
+.ink-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 18px;
+  border: 1px solid var(--ink-hairline-strong);
+  background: rgba(252, 250, 245, 0.72);
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  color: var(--ink-espresso);
+  transition: all 0.28s var(--ease-editorial);
+}
+
+.ink-button:hover {
+  border-color: var(--cinnabar);
+  color: var(--cinnabar);
+  background: var(--paper-ivory);
+}
+
+.ink-button.active {
+  border-color: var(--cinnabar);
+  color: var(--paper-ivory);
+  background: var(--cinnabar);
+}
+
+.cinnabar-link {
+  position: relative;
+  color: var(--cinnabar);
+  letter-spacing: 0.24em;
+  font-size: 13px;
+  padding-bottom: 4px;
+  transition: opacity 0.25s ease;
+}
+
+.cinnabar-link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 1px;
+  background: var(--cinnabar);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.35s var(--ease-editorial);
+}
+
+.cinnabar-link:hover::after {
+  transform: scaleX(1);
+}
+
+/* Fade reveal animation */
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal {
+  animation: fadeSlideUp 0.75s var(--ease-editorial) both;
+}

@@ -1,0 +1,4931 @@
+{
+  "region": "china_east",
+  "macro_region": "华东",
+  "title": "中国华东地区主要及代表性博物馆名录（2026年12月核实版）",
+  "updated_at": "2026-12-23",
+  "total_count": 127,
+  "notes": "覆盖上海市、江苏省、浙江省、安徽省、福建省、江西省、山东省共7个省级行政区，重点纳入国家一级博物馆（含2024年第五批新增）、省级综合馆、重点考古/艺术/科技/海事/陶瓷/自然馆及2024–2026年新开或焕新场馆。未从公开检索结果直接核实的坐标、级别、官网或建筑师字段均统一设为 null，不作猜测或编造。",
+  "key_updates_2024_2026": [
+    "2024年5月第五批国家一级博物馆评定新增123家：山东达32家居全国第一，江苏达26家、浙江21家、江西17家、上海12家、安徽9家、福建7家。",
+    "上海博物馆东馆于2024年底全面开放；上海博物馆人民广场馆2026年5-6月曾临时闭馆近两个月整馆筹备美洲古代文明大展。",
+    "上海科技馆历时近三年大规模改造升级后，于2026年2月春节期间正式开启试开放与恢复运营。",
+    "陈云纪念馆于2025年6月（诞辰120周年之际）完成建馆25年来最大规模系统改造并焕新重开。",
+    "安徽凌家滩遗址博物馆于2025年5月16日正式建成开馆。",
+    "原“故宫鼓浪屿外国文物馆”于2025年12月正式更名为“鼓浪屿故宫文物馆”并增展中国古代文物。",
+    "中国湿地博物馆于2024年完成焕新改造重开。"
+  ],
+  "summary_stats": {
+    "by_region": {
+      "shanghai": 26,
+      "jiangsu": 22,
+      "zhejiang": 22,
+      "anhui": 12,
+      "fujian": 13,
+      "jiangxi": 12,
+      "shandong": 20
+    },
+    "by_province": {
+      "上海市": 26,
+      "江苏省": 22,
+      "浙江省": 22,
+      "安徽省": 12,
+      "福建省": 13,
+      "江西省": 12,
+      "山东省": 20
+    },
+    "by_category": {
+      "综合历史": 54,
+      "艺术美术": 9,
+      "自然科技": 9,
+      "革命纪念": 15,
+      "特色专题": 11,
+      "海事交通": 5,
+      "大学馆藏": 4,
+      "历史考古": 14,
+      "文化民俗": 5,
+      "工业遗产": 1
+    },
+    "by_grade": {
+      "国家一级博物馆": 83,
+      "未定级/未核实": 43,
+      "国家二级博物馆": 1
+    },
+    "with_coordinates": 61,
+    "with_official_url": 96,
+    "with_architect": 52
+  },
+  "museums": [
+    {
+      "id": "sh-shanghai-museum-peoples-square",
+      "name_zh": "上海博物馆（人民广场馆）",
+      "name_en": "Shanghai Museum (People's Square)",
+      "region": "shanghai",
+      "province": "上海市",
+      "macro_region": "华东",
+      "district": "黄浦区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "上海市文化和旅游局",
+      "founded_year": 1952,
+      "status": "开放中",
+      "address": "上海市黄浦区人民大道201号",
+      "coordinates": {
+        "lat": 31.23028,
+        "lng": 121.47056
+      },
+      "opening_hours": "周二至周日 9:00-17:00（16:00停止入场）；周一闭馆（法定节假日除外）",
+      "admission": "常设展免费（需官方平台实名预约）；重磅特展另行购票",
+      "official_url": "https://www.shanghaimuseum.net",
+      "architect": "邢同和",
+      "building_style": "天圆地方造型，圆顶方体，意象源自古代青铜器",
+      "summary": "上海博物馆于1952年创办，人民广场馆于1996年建成开放，以中国古代青铜器、陶瓷、书画等馆藏闻名海内外。2026年5月至6月底曾临时闭馆近两个月以整馆筹备“世界树之巅：美洲古代文明大展”，现与东馆形成双馆联动格局。",
+      "highlights": [
+        {
+          "name": "古代青铜与陶瓷精品展",
+          "description": "系统呈现商周至清代的礼器重器与历代名窑瓷器"
+        },
+        {
+          "name": "特展举办空间",
+          "description": "2026年推出全球规模领先的美洲古代文明特展及VR沉浸式体验项目"
+        }
+      ],
+      "wikimedia_query": "Shanghai Museum People's Square",
+      "sources": [
+        "https://www.shanghaimuseum.net",
+        "https://zh.wikipedia.org/wiki/上海博物馆"
+      ]
+    },
+    {
+      "id": "sh-shanghai-museum-east",
+      "name_zh": "上海博物馆东馆",
+      "name_en": "Shanghai Museum East",
+      "region": "shanghai",
+      "province": "上海市",
+      "macro_region": "华东",
+      "district": "浦东新区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "上海市文化和旅游局",
+      "founded_year": 2024,
+      "status": "开放中",
+      "address": "上海市浦东新区世纪大道1952号",
+      "coordinates": {
+        "lat": 31.23,
+        "lng": 121.52778
+      },
+      "opening_hours": "周三至周一 10:00-18:00（17:00停止入场）；周二闭馆（法定节假日除外）",
+      "admission": "常设展免费且已实行免预约入馆（数字馆、古代文明探索宫等互动空间需另行预约）",
+      "official_url": "https://www.shanghaimuseum.net",
+      "architect": "同济大学建筑设计研究院",
+      "building_style": "现代本土原创大型文博建筑，立面呈现温润玉石质感与流畅折线",
+      "summary": "上海博物馆东馆位于浦东世纪大道文化带，是上博“大博物馆计划”核心工程，2024年2月起分阶段试开放，2024年底实现全面开放。场馆重点构建中国古代艺术通史陈列体系与数字互动体验空间。",
+      "highlights": [
+        {
+          "name": "中国古代艺术通史常设展",
+          "description": "覆盖青铜、陶瓷、雕塑、玺印、玉器与书画等全门类文物"
+        },
+        {
+          "name": "江南造物馆与古代文明探索宫",
+          "description": "融合江南工艺美学与青少年互动考古体验"
+        }
+      ],
+      "wikimedia_query": "Shanghai Museum East",
+      "sources": [
+        "https://www.shanghaimuseum.net",
+        "https://zh.wikipedia.org/wiki/上海博物馆东馆"
+      ]
+    },
+    {
+      "id": "sh-china-art-museum",
+      "name_zh": "中华艺术宫（上海美术馆）",
+      "name_en": "China Art Museum, Shanghai",
+      "region": "shanghai",
+      "province": "上海市",
+      "macro_region": "华东",
+      "district": "浦东新区",
+      "grade": null,
+      "category": "艺术美术",
+      "operator": "上海市文化和旅游局",
+      "founded_year": 2012,
+      "status": "开放中",
+      "address": "上海市浦东新区上南路205号",
+      "coordinates": {
+        "lat": 31.18611,
+        "lng": 121.49
+      },
+      "opening_hours": "周二至周日 10:00-18:00（17:00停止入场）；周一闭馆（法定节假日除外）",
+      "admission": "常设展免费；部分特展需购票（参考价约20元）",
+      "official_url": "https://www.artmuseumonline.org/",
+      "architect": "何镜堂团队",
+      "building_style": "由2010年上海世博会中国馆“东方之冠”改建，经典红色斗拱体量",
+      "summary": "中华艺术宫（上海美术馆）由2010年上海世博会中国馆改建而成，2012年正式开放，是上海近现代美术收藏、展示与研究的核心国家级平台。",
+      "highlights": [
+        {
+          "name": "原世博会中国馆“东方之冠”建筑",
+          "description": "极具识别度的中国红斗拱层叠结构与高大展陈空间"
+        },
+        {
+          "name": "上海近现代美术常设展",
+          "description": "梳理海派美术与中国现当代艺术演进脉络"
+        }
+      ],
+      "wikimedia_query": "China Art Museum Shanghai",
+      "sources": [
+        "https://www.artmuseumonline.org/",
+        "https://zh.wikipedia.org/wiki/中华艺术宫"
+      ]
+    },
+    {
+      "id": "sh-power-station-of-art",
+      "name_zh": "上海当代艺术博物馆",
+      "name_en": "Power Station of Art",
+      "region": "shanghai",
+      "province": "上海市",
+      "macro_region": "华东",
+      "district": "黄浦区",
+      "grade": null,
+      "category": "艺术美术",
+      "operator": "上海市文化和旅游局",
+      "founded_year": 2012,
+      "status": "开放中",
+      "address": "上海市黄浦区苗江路678号",
+      "coordinates": {
+        "lat": 31.201,
+        "lng": 121.4979
+      },
+      "opening_hours": "周二至周日 11:00-19:00（18:00停止入场）；周一闭馆（法定节假日照常开放）",
+      "admission": "常设展及部分展览免费；重磅特展需另行购票（学生/教师凭证享半价优惠）",
+      "official_url": "https://www.powerstationofart.com/",
+      "architect": "同济大学建筑设计研究院（原作设计工作室张明、王源等）",
+      "building_style": "由原南市发电厂工业遗存改建，保留标志性巨大烟囱与混凝土厂房尺度",
+      "summary": "上海当代艺术博物馆（PSA）成立于2012年，是中国大陆第一家公立当代艺术博物馆，也是上海双年展常设主办场馆。其前身为始建于1897年的南市发电厂及2010年世博会城市未来馆。",
+      "highlights": [
+        {
+          "name": "原南市发电厂大烟囱与发电大厅",
+          "description": "极具工业美感的当代大型装置展陈空间"
+        },
+        {
+          "name": "上海双年展主办地",
+          "description": "汇聚全球前沿当代艺术、建筑与设计展览"
+        }
+      ],
+      "wikimedia_query": "Power Station of Art Shanghai",
+      "sources": [
+        "https://www.powerstationofart.com/",
+        "https://zh.wikipedia.org/wiki/上海当代艺术博物馆"
+      ]
+    },
+    {
+      "id": "sh-science-and-technology-museum",
+      "name_zh": "上海科技馆",
+      "name_en": "Shanghai Science and Technology Museum",
+      "region": "shanghai",
+      "province": "上海市",
+      "macro_region": "华东",
+      "district": "浦东新区",
+      "grade": "国家一级博物馆",
+      "category": "自然科技",
+      "operator": "上海科技馆",
+      "founded_year": 2001,
+      "status": "开放中",
+      "address": "上海市浦东新区世纪大道2000号",
+      "coordinates": {
+        "lat": 31.22417,
+        "lng": 121.54139
+      },
+      "opening_hours": "周二至周日 9:00-17:00（通常提前1小时停止检票）；周一闭馆（法定节假日除外）",
+      "admission": "收费参观（具体票价及2026年焕新试开放政策以官网最新公告为准）",
+      "official_url": null,
+      "architect": "美国RTKL国际有限公司、上海建筑设计研究院联合设计",
+      "building_style": "西低东高螺旋上升的流线型玻璃金属体量，中央嵌有标志性银色球体",
+      "summary": "上海科技馆于2001年12月18日正式开馆，与上海自然博物馆、上海天文馆共同组成“三馆合一”科普体系。2023年3月底闭馆启动建馆以来最大规模升级改造，已于2026年2月春节期间正式开启试开放与恢复运营。",
+      "highlights": [
+        {
+          "name": "2026年焕新升级展区",
+          "description": "历时近三年完成系统化大修与前沿展示内容更新"
+        },
+        {
+          "name": "标志性中庭球体与科普影院",
+          "description": "集互动科技体验、科学影院与主题科普展于一体"
+        }
+      ],
+      "wikimedia_query": "Shanghai Science and Technology Museum",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/上海科技馆"
+      ]
+    },
+    {
+      "id": "sh-natural-history-museum",
+      "name_zh": "上海自然博物馆（上海科技馆分馆）",
+      "name_en": "Shanghai Natural History Museum",
+      "region": "shanghai",
+      "province": "上海市",
+      "macro_region": "华东",
+      "district": "静安区",
+      "grade": null,
+      "category": "自然科技",
+      "operator": "上海科技馆",
+      "founded_year": 1956,
+      "status": "开放中",
+      "address": "上海市静安区北京西路510号（静安雕塑公园内）",
+      "coordinates": {
+        "lat": 31.23679,
+        "lng": 121.45813
+      },
+      "opening_hours": "周三至周一 9:00-17:00（16:00停止检票入馆）；周二闭馆（法定节假日除外）",
+      "admission": "成人票30元；1.3米（含）以下或6岁（含）以下儿童、70岁及以上老人免费（须实名预约）",
+      "official_url": "https://www.snhm.org.cn/",
+      "architect": "Perkins+Will 与同济大学建筑设计研究院联合设计",
+      "building_style": "仿鹦鹉螺螺旋形生态建筑，融合细胞肌理幕墙与自然采光中庭",
+      "summary": "上海自然博物馆始建于1956年，文脉可溯及19世纪徐家汇博物院与亚洲文会上海博物院；位于静安雕塑公园内的现新馆于2015年开馆，以“自然·人·和谐”为主题系统呈现地球生命演化。",
+      "highlights": [
+        {
+          "name": "仿生螺壳建筑与中庭生命之河",
+          "description": "将建筑结构与地质、植物及演化叙事融为一体"
+        },
+        {
+          "name": "恐龙化石与自然标本馆藏",
+          "description": "覆盖古生物化石、珍稀动物标本与生态系统复原场景"
+        }
+      ],
+      "wikimedia_query": "Shanghai Natural History Museum",
+      "sources": [
+        "https://www.snhm.org.cn/",
+        "https://zh.wikipedia.org/wiki/上海自然博物馆"
+      ]
+    },
+    {
+      "id": "sh-astronomy-museum",
+      "name_zh": "上海天文馆（上海科技馆分馆）",
+      "name_en": "Shanghai Astronomy Museum",
+      "region": "shanghai",
+      "province": "上海市",
+      "macro_region": "华东",
+      "district": "浦东新区",
+      "grade": null,
+      "category": "自然科技",
+      "operator": "上海科技馆",
+      "founded_year": 2021,
+      "status": "开放中",
+      "address": "上海市浦东新区临港大道380号",
+      "coordinates": {
+        "lat": 30.915,
+        "lng": 121.92278
+      },
+      "opening_hours": "周二至周日 9:30-16:00（15:00停止检票入馆）；周一闭馆（法定节假日除外）",
+      "admission": "成人票30元；6岁以下儿童免费，球幕影院等项目另行购票（须全员实名预约）",
+      "official_url": "http://www.sstm-sam.org.cn/",
+      "architect": "Ennead Architects（托马斯·黄 Thomas Wong 领衔）",
+      "building_style": "无直角曲线设计，由圆洞天窗、倒转穹顶与悬浮球幕构成天体运行意象",
+      "summary": "上海天文馆于2021年7月18日在滴水湖畔正式对公众开放，是全球建筑面积最大的天文馆之一。建筑以轨道运动为灵感，通过自然光影追踪太阳与昼夜运行轨迹。",
+      "highlights": [
+        {
+          "name": "圆洞天窗、倒转穹顶与球幕影院",
+          "description": "建筑本身即是一座大型天文观测与光影装置"
+        },
+        {
+          "name": "家园、宇宙、征程三大展区",
+          "description": "全面展示太阳系探索、现代天体物理与中国航天成就"
+        }
+      ],
+      "wikimedia_query": "Shanghai Astronomy Museum",
+      "sources": [
+        "http://www.sstm-sam.org.cn/",
+        "https://zh.wikipedia.org/wiki/上海天文馆"
+      ]
+    },
+    {
+      "id": "sh-history-museum",
+      "name_zh": "上海市历史博物馆（上海革命历史博物馆）",
+      "name_en": "Shanghai History Museum",
+      "region": "shanghai",
+      "province": "上海市",
+      "macro_region": "华东",
+      "district": "黄浦区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "上海市文化和旅游局",
+      "founded_year": 1953,
+      "status": "开放中",
+      "address": "上海市黄浦区南京西路325号",
+      "coordinates": {
+        "lat": 31.23258,
+        "lng": 121.46665
+      },
+      "opening_hours": "周二至周日 9:00-17:00（16:00停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "常设展免费",
+      "official_url": "http://www.shhistorymuseum.com/",
+      "architect": "原跑马总会大楼由帕金斯与奇西（Perkins & Jones）设计（1934年）",
+      "building_style": "新古典主义历史建筑，高耸钟楼与大跨度券廊彰显老上海城市风貌",
+      "summary": "上海市历史博物馆前身为1953年筹建的上海历史与建设博物馆，2018年于原上海跑马总会大楼旧址正式对外开放，系统展示上海六千年文明史与近现代城市转型、革命历史。",
+      "highlights": [
+        {
+          "name": "原上海跑马总会历史大楼",
+          "description": "1934年落成的南京西路标志性历史保护建筑与钟楼"
+        },
+        {
+          "name": "上海通史陈列",
+          "description": "全面呈现古代上海至近代开埠及革命历史的珍贵文物"
+        }
+      ],
+      "wikimedia_query": "Shanghai History Museum",
+      "sources": [
+        "http://www.shhistorymuseum.com/",
+        "https://zh.wikipedia.org/wiki/上海市历史博物馆"
+      ]
+    },
+    {
+      "id": "sh-first-congress-cpc-memorial",
+      "name_zh": "中共一大纪念馆",
+      "name_en": "Memorial of the First National Congress of the CPC",
+      "region": "shanghai",
+      "province": "上海市",
+      "macro_region": "华东",
+      "district": "黄浦区",
+      "grade": "国家一级博物馆",
+      "category": "革命纪念",
+      "operator": "上海市委宣传部",
+      "founded_year": 1952,
+      "status": "开放中",
+      "address": "上海市黄浦区兴业路76号（会址）/ 黄陂南路374号（新馆）",
+      "coordinates": {
+        "lat": 31.222,
+        "lng": 121.4707
+      },
+      "opening_hours": "周二至周日 9:00-17:00（16:30停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费（建议官方平台预约）",
+      "official_url": "https://www.yida1921.cn",
+      "architect": "会址为1920年石库门民居；新展馆于2021年落成开放",
+      "building_style": "传统上海青砖红砖石库门建筑群与现代石库门语汇新馆呼应",
+      "summary": "中共一大纪念馆依托中国共产党第一次全国代表大会会址（兴业路76号石库门）建设，新馆于2021年建成开放，全面展示中国共产党诞生的历史背景与早期革命文献。",
+      "highlights": [
+        {
+          "name": "中共一大会址石库门旧址",
+          "description": "1921年7月中国共产党第一次全国代表大会召开地"
+        },
+        {
+          "name": "新馆基本陈列",
+          "description": "展出大量建党早期文物、文献手稿及历史场景复原"
+        }
+      ],
+      "wikimedia_query": "Site of the First National Congress of the Communist Party of China",
+      "sources": [
+        "https://www.zgyd1921.com",
+        "https://zh.wikipedia.org/wiki/中国共产党第一次全国代表大会会址"
+      ]
+    },
+    {
+      "id": "sh-longhua-martyrs-memorial",
+      "name_zh": "上海市龙华烈士纪念馆",
+      "name_en": "Shanghai Longhua Martyrs Memorial",
+      "region": "shanghai",
+      "province": "上海市",
+      "macro_region": "华东",
+      "district": "徐汇区",
+      "grade": "国家一级博物馆",
+      "category": "革命纪念",
+      "operator": "上海市退役军人事务局",
+      "founded_year": 1997,
+      "status": "开放中",
+      "address": "上海市徐汇区龙华西路180号",
+      "coordinates": null,
+      "opening_hours": "纪念馆 9:00-16:30（16:00停止进馆），周一闭馆；陵园 6:00-17:30",
+      "admission": "免费",
+      "official_url": "http://www.longhua.org.cn/",
+      "architect": null,
+      "building_style": "纪念碑广场、坡屋面主馆与江南园林式陵园空间相结合",
+      "summary": "龙华烈士陵园于1995年对社会开放，园内上海市龙华烈士纪念馆于1997年5月28日正式揭幕开馆，依托原国民党淞沪警备司令部旧址与就义地兴建，是纪念上海近现代革命英烈的国家级重点纪念馆。",
+      "highlights": [
+        {
+          "name": "龙华烈士陵园革命旧址群",
+          "description": "融合历史遗址保护、纪念雕塑与园林景观"
+        },
+        {
+          "name": "英烈生平与革命文献展",
+          "description": "系统记录上海近现代革命斗争史及先烈遗物"
+        }
+      ],
+      "wikimedia_query": "Longhua Martyrs Cemetery Shanghai",
+      "sources": [
+        "http://www.longhua.org.cn/",
+        "https://zh.wikipedia.org/wiki/龙华烈士陵园"
+      ]
+    },
+    {
+      "id": "sh-museum-of-art-pudong",
+      "name_zh": "浦东美术馆",
+      "name_en": "Museum of Art Pudong",
+      "region": "shanghai",
+      "province": "上海市",
+      "macro_region": "华东",
+      "district": "浦东新区",
+      "grade": null,
+      "category": "艺术美术",
+      "operator": "陆家嘴集团",
+      "founded_year": 2021,
+      "status": "开放中",
+      "address": "上海市浦东新区滨江大道2777号",
+      "coordinates": {
+        "lat": 31.24028,
+        "lng": 121.49194
+      },
+      "opening_hours": "每日 10:00-21:00（20:00停止入场；遇布展维护以馆方公告为准）",
+      "admission": "收费参观（具体票价依特展组合而定）",
+      "official_url": "https://www.museumofartpd.org.cn",
+      "architect": "让·努维尔（Jean Nouvel）",
+      "building_style": "极简白色花岗岩几何方盒体量，面江设巨型“镜厅”框取外滩天际线",
+      "summary": "浦东美术馆（MAP）坐落于小陆家嘴滨江核心区，由普利兹克奖得主让·努维尔设计，2021年开馆，与英国泰特美术馆、奥赛博物馆等多家国际顶级美术馆建立长期合作机制。",
+      "highlights": [
+        {
+          "name": "标志性滨江镜厅",
+          "description": "两面通高玻璃镜面将黄浦江与外滩万国建筑群化作动态画卷"
+        },
+        {
+          "name": "国际大展合作平台",
+          "description": "持续引进世界级美术馆典藏展与当代艺术委托作品"
+        }
+      ],
+      "wikimedia_query": "Museum of Art Pudong",
+      "sources": [
+        "https://www.museumofartpd.org.cn",
+        "https://zh.wikipedia.org/wiki/浦东美术馆"
+      ]
+    },
+    {
+      "id": "sh-west-bund-museum",
+      "name_zh": "西岸美术馆",
+      "name_en": "West Bund Museum",
+      "region": "shanghai",
+      "province": "上海市",
+      "macro_region": "华东",
+      "district": "徐汇区",
+      "grade": null,
+      "category": "艺术美术",
+      "operator": "西岸集团",
+      "founded_year": 2019,
+      "status": "开放中",
+      "address": "上海市徐汇区龙腾大道2600号",
+      "coordinates": null,
+      "opening_hours": "周二至周日 10:00-17:00（16:00停止入场）；周一闭馆",
+      "admission": "收费参观（特展与常设展分档售票）",
+      "official_url": "https://www.wbmshanghai.com",
+      "architect": "戴卫·奇普菲尔德（David Chipperfield Architects）",
+      "building_style": "三个半透明玉石般展陈体块围绕双层中庭交错布局，简洁克制",
+      "summary": "西岸美术馆位于徐汇滨江“美术馆大道”，由普利兹克奖得主戴卫·奇普菲尔德设计，2019年开馆，与法国蓬皮杜中心开展五年及以上深度展陈合作。",
+      "highlights": [
+        {
+          "name": "西岸美术馆与蓬皮杜中心合作展",
+          "description": "集中呈现20至21世纪西方及全球现当代艺术典藏"
+        },
+        {
+          "name": "半透明玻璃幕墙滨江建筑",
+          "description": "引自然天光入室并呼应黄浦江滨水公共空间"
+        }
+      ],
+      "wikimedia_query": "West Bund Museum Shanghai",
+      "sources": [
+        "https://www.wbmshanghai.com",
+        "https://zh.wikipedia.org/wiki/西岸美术馆"
+      ]
+    },
+    {
+      "id": "sh-long-museum-west-bund",
+      "name_zh": "龙美术馆（西岸馆）",
+      "name_en": "Long Museum West Bund",
+      "region": "shanghai",
+      "province": "上海市",
+      "macro_region": "华东",
+      "district": "徐汇区",
+      "grade": null,
+      "category": "艺术美术",
+      "operator": "龙美术馆（民营）",
+      "founded_year": 2014,
+      "status": "开放中",
+      "address": "上海市徐汇区龙腾大道3398号",
+      "coordinates": null,
+      "opening_hours": "周二至周日 10:00-18:00（17:00停止入场）；周一闭馆",
+      "admission": "收费参观（具体依当期展览组合而定）",
+      "official_url": "http://www.thelongmuseum.org",
+      "architect": "柳亦春（大舍建筑设计事务所）",
+      "building_style": "标志性清水混凝土“伞拱”悬挑结构，融合原北票码头煤漏斗卸载桥工业遗存",
+      "summary": "龙美术馆西岸馆由收藏家刘益谦、王薇夫妇创办，2014年3月29日开馆，是中国最具影响力的私立美术馆之一，建筑改建自徐汇滨江原北票码头工业遗址。",
+      "highlights": [
+        {
+          "name": "清水混凝土“伞拱”与煤漏斗遗存",
+          "description": "中国当代最具辨识度的美术馆建筑空间之一"
+        },
+        {
+          "name": "中国传统艺术与当代艺术收藏",
+          "description": "横跨宋元明清书画瓷器、革命艺术与国际当代艺术"
+        }
+      ],
+      "wikimedia_query": "Long Museum West Bund",
+      "sources": [
+        "http://www.thelongmuseum.org",
+        "https://zh.wikipedia.org/wiki/龙美术馆"
+      ]
+    },
+    {
+      "id": "sh-museum-of-glass",
+      "name_zh": "上海玻璃博物馆",
+      "name_en": "Shanghai Museum of Glass",
+      "region": "shanghai",
+      "province": "上海市",
+      "macro_region": "华东",
+      "district": "宝山区",
+      "grade": null,
+      "category": "特色专题",
+      "operator": "上海玻璃博物馆（民营/文创园区）",
+      "founded_year": 2011,
+      "status": "开放中",
+      "address": "上海市宝山区长江西路685号",
+      "coordinates": {
+        "lat": 31.34556,
+        "lng": 121.46722
+      },
+      "opening_hours": "周二至周日 10:00-17:00（16:30停止入园）；周一闭馆（法定节假日除外）",
+      "admission": "收费参观（具体票种含主馆、当代玻璃艺术馆与儿童馆等）",
+      "official_url": "http://www.shmog.org",
+      "architect": "德国罗昂建筑设计事务所（外立面）、协调亚洲 Coordination Asia（室内与概念）",
+      "building_style": "由原玻璃仪器厂车间改造，黑色金属框架与发光丝网印刷玻璃幕墙结合",
+      "summary": "上海玻璃博物馆2011年5月18日开幕，依托上海轻工玻璃有限公司旧厂区打造，集玻璃历史、当代玻璃艺术装置、热玻璃演示与互动体验于一体。",
+      "highlights": [
+        {
+          "name": "退火系列当代玻璃艺术展",
+          "description": "展出国内外知名当代艺术家的跨界玻璃装置作品"
+        },
+        {
+          "name": "玻璃迷宫与热玻璃吹制演示",
+          "description": "融合视觉艺术体验与传统玻璃工艺现场展示"
+        }
+      ],
+      "wikimedia_query": "Shanghai Museum of Glass",
+      "sources": [
+        "http://www.shmog.org",
+        "https://zh.wikipedia.org/wiki/上海玻璃博物馆"
+      ]
+    },
+    {
+      "id": "sh-china-maritime-museum",
+      "name_zh": "中国航海博物馆",
+      "name_en": "China Maritime Museum",
+      "region": "shanghai",
+      "province": "上海市",
+      "macro_region": "华东",
+      "district": "浦东新区",
+      "grade": "国家一级博物馆",
+      "category": "海事交通",
+      "operator": "交通运输部、上海市人民政府共建",
+      "founded_year": 2010,
+      "status": "开放中",
+      "address": "上海市浦东新区南汇新城申港大道197号",
+      "coordinates": {
+        "lat": 30.89833,
+        "lng": 121.91583
+      },
+      "opening_hours": "周二至周日 9:30-16:00（15:30停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "收费参观（需官方公众号实名分时预约）",
+      "official_url": "http://www.shmmc.com.cn",
+      "architect": "德国gmp建筑师事务所",
+      "building_style": "双片迎风扬起的白色钢结构玻璃巨帆造型，高耸屹立于滴水湖畔",
+      "summary": "中国航海博物馆于2010年7月5日开馆，是中国第一座国家级航海博物馆。场馆围绕“航海”与“博物”两大主题，系统展现中国古代造船航海史与现代航运科技。",
+      "highlights": [
+        {
+          "name": "1:1复原明代福船",
+          "description": "巍然耸立于中庭大厅，直观展现中国古代远洋木帆船构造"
+        },
+        {
+          "name": "古代世界地图与船模珍藏",
+          "description": "涵盖《大明混一图》复制件及历代航海仪、航运文物"
+        }
+      ],
+      "wikimedia_query": "China Maritime Museum Shanghai",
+      "sources": [
+        "http://www.shmmc.com.cn",
+        "https://zh.wikipedia.org/wiki/中国航海博物馆"
+      ]
+    },
+    {
+      "id": "sh-film-museum",
+      "name_zh": "上海电影博物馆",
+      "name_en": "Shanghai Film Museum",
+      "region": "shanghai",
+      "province": "上海市",
+      "macro_region": "华东",
+      "district": "徐汇区",
+      "grade": null,
+      "category": "特色专题",
+      "operator": "上海电影集团有限公司",
+      "founded_year": 2013,
+      "status": "开放中",
+      "address": "上海市徐汇区漕溪北路595号",
+      "coordinates": {
+        "lat": 31.18821,
+        "lng": 121.43357
+      },
+      "opening_hours": "周二至周五 9:30-16:30（16:00停售）；周六至周日 9:30-17:00（16:30停售）；周一闭馆",
+      "admission": "收费参观",
+      "official_url": "http://www.shfilmmuseum.com",
+      "architect": "中外联合设计团队（改建自上影集团总部旧址）",
+      "building_style": "现代电影工业质感与历史片厂纪念空间结合，四层展陈动线清晰",
+      "summary": "上海电影博物馆位于原上海电影制片厂原址，2013年6月16日正式开馆，是中国规模最大、展示最系统的电影主题博物馆之一，完整记录上海作为中国电影发祥地的百年光影史。",
+      "highlights": [
+        {
+          "name": "中国早期电影摄影机与电影手稿",
+          "description": "藏有1930年代Newwall 35毫米摄影机、夏衍手稿及万籁鸣《大闹天宫》分镜头台本"
+        },
+        {
+          "name": "经典片场复原与动画体验区",
+          "description": "再现上影厂配音、剪辑、美术与经典银幕创作流程"
+        }
+      ],
+      "wikimedia_query": "Shanghai Film Museum",
+      "sources": [
+        "http://www.shfilmmuseum.com",
+        "https://zh.wikipedia.org/wiki/上海电影博物馆"
+      ]
+    },
+    {
+      "id": "sh-auto-museum",
+      "name_zh": "上海汽车博物馆",
+      "name_en": "Shanghai Auto Museum",
+      "region": "shanghai",
+      "province": "上海市",
+      "macro_region": "华东",
+      "district": "嘉定区",
+      "grade": null,
+      "category": "海事交通",
+      "operator": "上海国际汽车城",
+      "founded_year": 2007,
+      "status": "开放中",
+      "address": "上海市嘉定区安亭镇博园路7565号",
+      "coordinates": {
+        "lat": 31.2786,
+        "lng": 121.1722
+      },
+      "opening_hours": "周二至周日 9:30-16:30（16:00停止入场）；周一闭馆（法定节假日除外）",
+      "admission": "收费参观",
+      "official_url": "https://www.shautomuseum.com",
+      "architect": "德国IFB公司与同济大学建筑设计研究院联合设计",
+      "building_style": "流畅金属动感立面，呼应汽车空气动力学与工业机械美学",
+      "summary": "上海汽车博物馆位于嘉定安亭上海国际汽车城内，2007年1月17日正式对外开放，是中国首家专业汽车博物馆，收藏80余辆横跨百年的珍贵古董汽车。",
+      "highlights": [
+        {
+          "name": "百年经典古董车矩阵",
+          "description": "包含1886年奔驰1号复制品、1913年福特T型车及1921年劳斯莱斯“银魅”"
+        },
+        {
+          "name": "新中国国产汽车记忆",
+          "description": "展出1959年红旗CA72等具有里程碑意义的中国汽车工业藏品"
+        }
+      ],
+      "wikimedia_query": "Shanghai Auto Museum",
+      "sources": [
+        "https://www.shautomuseum.com",
+        "https://zh.wikipedia.org/wiki/上海汽车博物馆"
+      ]
+    },
+    {
+      "id": "sh-jewish-refugees-museum",
+      "name_zh": "上海犹太难民纪念馆",
+      "name_en": "Shanghai Jewish Refugees Museum",
+      "region": "shanghai",
+      "province": "上海市",
+      "macro_region": "华东",
+      "district": "虹口区",
+      "grade": null,
+      "category": "革命纪念",
+      "operator": "上海市虹口区人民政府",
+      "founded_year": 2007,
+      "status": "开放中",
+      "address": "上海市虹口区长阳路62号（摩西会堂旧址）",
+      "coordinates": {
+        "lat": 31.2564,
+        "lng": 121.5047
+      },
+      "opening_hours": "周二至周日 9:00-17:00（16:00停止售票及入场）；周一闭馆",
+      "admission": "收费参观（具体票价以官网公布为准）",
+      "official_url": "https://www.shhkjrm.com",
+      "architect": null,
+      "building_style": "核心保留1927年建成的砖木结构摩西会堂，搭配2020年扩建的现代展厅",
+      "summary": "上海犹太难民纪念馆以虹口提篮桥历史风貌区的摩西会堂旧址为核心于2007年建立，2020年底完成大规模扩建重开，珍贵记录了二战时期数万名犹太难民避难上海、与上海居民守望相助的历史。",
+      "highlights": [
+        {
+          "name": "摩西会堂旧址（1927年）",
+          "description": "上海市级文物保护单位，见证当年犹太社区宗教与日常生活"
+        },
+        {
+          "name": "上海犹太难民名单墙",
+          "description": "镌刻近两万名曾在沪避难的犹太难民姓名及大批护照、家书与生活实物"
+        }
+      ],
+      "wikimedia_query": "Shanghai Jewish Refugees Museum",
+      "sources": [
+        "https://www.shhkjrm.com",
+        "https://zh.wikipedia.org/wiki/上海犹太难民纪念馆"
+      ]
+    },
+    {
+      "id": "sh-world-expo-museum",
+      "name_zh": "世博会博物馆",
+      "name_en": "World Expo Museum",
+      "region": "shanghai",
+      "province": "上海市",
+      "macro_region": "华东",
+      "district": "黄浦区",
+      "grade": null,
+      "category": "特色专题",
+      "operator": "上海市人民政府、国际展览局（BIE）合作共建",
+      "founded_year": 2017,
+      "status": "开放中",
+      "address": "上海市黄浦区蒙自路818号",
+      "coordinates": {
+        "lat": 31.19667,
+        "lng": 121.4775
+      },
+      "opening_hours": "周二至周日 9:00-17:00（16:15停止入馆）；周一闭馆（法定节假日另行公告）",
+      "admission": "免费不免票（须官网或公众号实名预约）",
+      "official_url": "http://www.expo-museum.cn",
+      "architect": "华东建筑设计研究总院（汪孝安、杨明等）",
+      "building_style": "以“世博记忆”与“城市生活”为概念，几何切面金属幕墙构成“欢庆之云”中庭",
+      "summary": "世博会博物馆于2017年5月1日开馆，是国际展览局（BIE）唯一官方授权的永久性世博会博物馆与官方文献中心，全面呈现1851年伦敦水晶宫世博会以来的全球世博历程。",
+      "highlights": [
+        {
+          "name": "1851年至今世博档案与实物",
+          "description": "收藏数十万件历届世博会文献、官方档案与标志性展品"
+        },
+        {
+          "name": "“欢庆之云”玻璃中庭",
+          "description": "由数千块三角玻璃构成的标志性建筑立体空间"
+        }
+      ],
+      "wikimedia_query": "World Expo Museum Shanghai",
+      "sources": [
+        "http://www.expo-museum.cn",
+        "https://zh.wikipedia.org/wiki/世博会博物馆"
+      ]
+    },
+    {
+      "id": "sh-lu-xun-museum",
+      "name_zh": "上海鲁迅纪念馆",
+      "name_en": "Shanghai Lu Xun Museum",
+      "region": "shanghai",
+      "province": "上海市",
+      "macro_region": "华东",
+      "district": "虹口区",
+      "grade": "国家一级博物馆",
+      "category": "革命纪念",
+      "operator": "上海市文化和旅游局",
+      "founded_year": 1951,
+      "status": "开放中",
+      "address": "上海市虹口区甜爱路200号（上海鲁迅公园内）",
+      "coordinates": {
+        "lat": 31.2695,
+        "lng": 121.48367
+      },
+      "opening_hours": "周二至周日 9:00-17:00（16:00停止入场）；周一闭馆（法定节假日除外）",
+      "admission": "免费",
+      "official_url": "http://www.luxunmuseum.com",
+      "architect": null,
+      "building_style": "结合江南民居白墙黛瓦意韵与现代纪念馆空间格局",
+      "summary": "上海鲁迅纪念馆创办于1951年1月，是新中国成立后的第一座人物性纪念馆。现馆舍于1998年改扩建后开放，坐落于鲁迅公园内，毗邻鲁迅墓。",
+      "highlights": [
+        {
+          "name": "鲁迅手稿与藏书文献",
+          "description": "系统收藏鲁迅在沪十年生活、创作与编辑生涯的珍贵文物"
+        },
+        {
+          "name": "“人之子”等经典主题展陈",
+          "description": "生动再现鲁迅与中国现代文学、新木刻运动的深厚渊源"
+        }
+      ],
+      "wikimedia_query": "Shanghai Lu Xun Museum",
+      "sources": [
+        "http://www.luxunmuseum.com",
+        "https://zh.wikipedia.org/wiki/上海鲁迅纪念馆"
+      ]
+    },
+    {
+      "id": "sh-qian-xuesen-library",
+      "name_zh": "上海交通大学钱学森图书馆",
+      "name_en": "Qian Xuesen Library & Museum",
+      "region": "shanghai",
+      "province": "上海市",
+      "macro_region": "华东",
+      "district": "徐汇区",
+      "grade": "国家一级博物馆",
+      "category": "大学馆藏",
+      "operator": "上海交通大学",
+      "founded_year": 2011,
+      "status": "开放中",
+      "address": "上海市徐汇区华山路1800号",
+      "coordinates": {
+        "lat": 31.201,
+        "lng": 121.436
+      },
+      "opening_hours": "周二至周日 9:00-17:00（16:30停止入场）；周一闭馆（法定节假日照常开放）",
+      "admission": "免费",
+      "official_url": "http://www.qianxslib.sjtu.edu.cn",
+      "architect": null,
+      "building_style": "橙红色陶土百叶与现代方正体块结合，外立面暗嵌钱学森肖像浮雕意象",
+      "summary": "钱学森图书馆于2011年12月11日钱学森诞辰100周年之际在上海交通大学徐汇校区开馆，是中国国家级科学家纪念馆，系统呈现“两弹一星”元勋的学术思想与家国情怀。",
+      "highlights": [
+        {
+          "name": "东风二号甲中近程导弹实物",
+          "description": "屹立于中庭通高空间，是极具震撼力的镇馆实物"
+        },
+        {
+          "name": "科学家手稿与科研文献档案",
+          "description": "全面梳理钱学森空气动力学、工程控制论及系统工程成就"
+        }
+      ],
+      "wikimedia_query": "Qian Xuesen Library Shanghai",
+      "sources": [
+        "http://www.qianxslib.sjtu.edu.cn",
+        "https://zh.wikipedia.org/wiki/钱学森图书馆"
+      ]
+    },
+    {
+      "id": "sh-fengxian-museum",
+      "name_zh": "上海市奉贤区博物馆",
+      "name_en": "Fengxian Museum",
+      "region": "shanghai",
+      "province": "上海市",
+      "macro_region": "华东",
+      "district": "奉贤区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "上海市奉贤区文化和旅游局",
+      "founded_year": 1994,
+      "status": "开放中",
+      "address": "上海市奉贤区金海街道湖畔路333号",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-16:30（16:00停止入场）；周一闭馆（法定节假日除外）",
+      "admission": "免费",
+      "official_url": "https://www.fxbwg.cn",
+      "architect": null,
+      "building_style": "坐落于“上海之鱼”金海湖畔，三个椭圆金属网壳体量轻盈互连",
+      "summary": "奉贤区博物馆始建于20世纪60年代，1994年重新开放；位于金海湖畔的新馆于2019年5月16日启用，2024年晋升国家一级博物馆，近年以高频重磅特展著称上海南翼。",
+      "highlights": [
+        {
+          "name": "“上海之鱼”湖畔新馆建筑",
+          "description": "三个流线型椭圆单体通过空中连廊与湖景交融"
+        },
+        {
+          "name": "奉贤历史与海塘文化展",
+          "description": "讲述奉贤地域演变、古代海塘筑建及高水平引进展览"
+        }
+      ],
+      "wikimedia_query": "Fengxian Museum Shanghai",
+      "sources": [
+        "https://www.fxbwg.cn",
+        "https://zh.wikipedia.org/wiki/上海市奉贤区博物馆"
+      ]
+    },
+    {
+      "id": "sh-minhang-museum",
+      "name_zh": "上海市闵行区博物馆",
+      "name_en": "Minhang Museum",
+      "region": "shanghai",
+      "province": "上海市",
+      "macro_region": "华东",
+      "district": "闵行区",
+      "grade": null,
+      "category": "综合历史",
+      "operator": "上海市闵行区文化和旅游局",
+      "founded_year": 1958,
+      "status": "开放中",
+      "address": "上海市闵行区新镇路1538号（闵行文化公园内）",
+      "coordinates": {
+        "lat": 31.16196,
+        "lng": 121.35356
+      },
+      "opening_hours": "周二至周日 9:30-16:30（16:00停止入场）；周一闭馆（法定节假日除外）",
+      "admission": "免费",
+      "official_url": null,
+      "architect": null,
+      "building_style": "现代简洁石材与玻璃体量融入闵行文化公园绿地",
+      "summary": "闵行区博物馆前身为1958年建立的上海县博物馆，新镇路新馆于2019年9月26日正式开馆，常设上海县七百年展、马桥文化展与中国民族乐器文化展。",
+      "highlights": [
+        {
+          "name": "马桥文化遗址出土文物",
+          "description": "揭示上海西南地区商周先民聚落与制陶工艺"
+        },
+        {
+          "name": "中国民族乐器文化厅",
+          "description": "汇聚多民族传统乐器并融入声音互动展示"
+        }
+      ],
+      "wikimedia_query": "Minhang Museum Shanghai",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/上海市闵行区博物馆"
+      ]
+    },
+    {
+      "id": "sh-jiading-museum",
+      "name_zh": "嘉定博物馆",
+      "name_en": "Jiading Museum",
+      "region": "shanghai",
+      "province": "上海市",
+      "macro_region": "华东",
+      "district": "嘉定区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "上海市嘉定区文化和旅游局",
+      "founded_year": 1959,
+      "status": "开放中",
+      "address": "上海市嘉定区博乐路215号",
+      "coordinates": null,
+      "opening_hours": "周二至周日 8:30-17:00（16:30停止入场）；周一闭馆（法定节假日除外）",
+      "admission": "免费",
+      "official_url": null,
+      "architect": null,
+      "building_style": "江南传统民居院落肌理与现代灰色屋面、通透玻璃中庭结合",
+      "summary": "嘉定博物馆始建于1959年，博乐路新馆2013年6月免费开放，另辖嘉定孔庙（科举博物馆）、法华塔及嘉定竹刻博物馆等处，为国家一级博物馆。",
+      "highlights": [
+        {
+          "name": "嘉定历史与馆藏文物",
+          "description": "梳理“教化嘉定”八百年人文脉络与地方考古成果"
+        },
+        {
+          "name": "嘉定竹刻与科举文化联动",
+          "description": "下辖嘉定孔庙、嘉定竹刻博物馆等重要遗产地"
+        }
+      ],
+      "wikimedia_query": "Jiading Museum Shanghai",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/嘉定博物馆"
+      ]
+    },
+    {
+      "id": "sh-chen-yun-memorial",
+      "name_zh": "陈云纪念馆",
+      "name_en": "Chen Yun Memorial",
+      "region": "shanghai",
+      "province": "上海市",
+      "macro_region": "华东",
+      "district": "青浦区",
+      "grade": "国家一级博物馆",
+      "category": "革命纪念",
+      "operator": "上海市委宣传部",
+      "founded_year": 2000,
+      "status": "开放中",
+      "address": "上海市青浦区练塘镇老朱枫公路3516号",
+      "coordinates": {
+        "lat": 31.0099,
+        "lng": 121.0404
+      },
+      "opening_hours": "周二至周日 9:00-16:30（16:00停止领票/入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费",
+      "official_url": "https://www.chenyunjjg.cn/",
+      "architect": null,
+      "building_style": "结合江南水乡粉墙黛瓦建筑风貌与现代纪念馆空间",
+      "summary": "陈云纪念馆于2000年6月6日在青浦练塘开馆。2025年值陈云诞辰120周年之际完成建馆25年来最大规模系统改造，并于2025年6月焕新重开，大幅扩充展陈面积与沉浸式多媒体展项。",
+      "highlights": [
+        {
+          "name": "2025年焕新升级基本陈列",
+          "description": "重塑《伟大光辉的一生》动线并增设多媒体精品展项"
+        },
+        {
+          "name": "陈云故居与调查研究旧址",
+          "description": "依托练塘古镇历史建筑群还原早期革命与调研历程"
+        }
+      ],
+      "wikimedia_query": "Chen Yun Memorial Shanghai",
+      "sources": [
+        "https://www.cyjng.net/",
+        "https://zh.wikipedia.org/wiki/陈云纪念馆"
+      ]
+    },
+    {
+      "id": "sh-guangfulin-archaeology-hall",
+      "name_zh": "广富林考古遗址展示馆",
+      "name_en": "Guangfulin Archaeological Site Exhibition Hall",
+      "region": "shanghai",
+      "province": "上海市",
+      "macro_region": "华东",
+      "district": "松江区",
+      "grade": null,
+      "category": "历史考古",
+      "operator": "上海市松江区广富林文化遗址管理机构",
+      "founded_year": 2020,
+      "status": "开放中",
+      "address": "上海市松江区广富林路3260弄",
+      "coordinates": {
+        "lat": 31.0639,
+        "lng": 121.1938
+      },
+      "opening_hours": "周一至周日 9:00-17:00（16:30停止入场）",
+      "admission": "收费参观（广富林景区内需购票入馆）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "造型如同三个半埋地下、破土而出的巨大远古碎陶罐",
+      "summary": "广富林考古遗址展示馆于2020年9月26日正式开馆，坐落于广富林文化遗址核心保护区北侧，集中陈列广富林发掘出土的史前文物，讲述“上海之根”四千余年文明谱系。",
+      "highlights": [
+        {
+          "name": "“破土巨陶”建筑形态",
+          "description": "与考古遗址保护区景观融为一体，具强烈大地艺术质感"
+        },
+        {
+          "name": "广富林、良渚与马桥文化文物",
+          "description": "系统展示先民生产工具、陶器、玉器及早期聚落遗存"
+        }
+      ],
+      "wikimedia_query": "Guangfulin Archaeological Site Exhibition Hall",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/广富林考古遗址展示馆"
+      ]
+    },
+    {
+      "id": "js-nanjing-museum",
+      "name_zh": "南京博物院",
+      "name_en": "Nanjing Museum",
+      "region": "jiangsu",
+      "province": "江苏省",
+      "macro_region": "华东",
+      "district": "南京市玄武区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "江苏省文化和旅游厅",
+      "founded_year": 1933,
+      "status": "开放中",
+      "address": "江苏省南京市玄武区中山东路321号",
+      "coordinates": {
+        "lat": 32.0426,
+        "lng": 118.8202
+      },
+      "opening_hours": "周二至周日 9:00-17:00（16:00停止入场）；周一闭馆（法定节假日除外）",
+      "admission": "免费（须实名网络预约）",
+      "official_url": "http://www.njmuseum.com",
+      "architect": "徐敬直设计，梁思成修改指导（原国立中央博物院大殿）",
+      "building_style": "仿辽代大殿庑殿顶历史建筑，后形成历史馆、特展馆、艺术馆等一院六馆格局",
+      "summary": "南京博物院前身为1933年蔡元培等倡建的国立中央博物院筹备处，1950年定名南京博物院，是中国第一座由国家投资兴建的大型综合类博物馆，藏品数量与等级位居全国前列。",
+      "highlights": [
+        {
+          "name": "西汉金兽与广陵王玺金印",
+          "description": "中国出土最重的古代金器与唯一发现的汉代刘姓诸侯王金印"
+        },
+        {
+          "name": "竹林七贤与荣启期砖画",
+          "description": "六朝时期罕见的大型墓室拼花砖画艺术高峰"
+        },
+        {
+          "name": "明釉里红岁寒三友纹梅瓶与金蝉玉叶",
+          "description": "院藏瓷器与金玉工艺代表性国宝"
+        }
+      ],
+      "wikimedia_query": "Nanjing Museum",
+      "sources": [
+        "http://www.njmuseum.com",
+        "https://zh.wikipedia.org/wiki/南京博物院"
+      ]
+    },
+    {
+      "id": "js-grand-canal-museum",
+      "name_zh": "扬州中国大运河博物馆",
+      "name_en": "China Grand Canal Museum (Yangzhou)",
+      "region": "jiangsu",
+      "province": "江苏省",
+      "macro_region": "华东",
+      "district": "扬州市广陵区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "江苏省文化和旅游厅",
+      "founded_year": 2021,
+      "status": "开放中",
+      "address": "江苏省扬州市广陵区运博路1号（运河三湾生态文化公园内）",
+      "coordinates": {
+        "lat": 32.36361,
+        "lng": 119.4225
+      },
+      "opening_hours": "周二至周日 9:00-17:00（16:00停止入场）；周一闭馆（法定节假日除外）",
+      "admission": "免费（须提前实名预约）",
+      "official_url": "https://canalmuseum.net/",
+      "architect": "张锦秋院士团队",
+      "building_style": "巨型船体造型主馆配唐风九层大运塔，与运河三湾水系相依",
+      "summary": "扬州中国大运河博物馆于2021年6月16日正式开馆，2024年晋升国家一级博物馆，是全方位展现中国大运河全流域、全时段历史文化与水利遗产的国家级专题博物馆。",
+      "highlights": [
+        {
+          "name": "巨船形展馆与大运塔",
+          "description": "建筑本身宛如一艘扬帆起航于运河三湾的巨舰"
+        },
+        {
+          "name": "沉浸式古运河街市与水工展陈",
+          "description": "通过大型切片与多媒体技术还原汴河剖面与运河沿岸生活"
+        }
+      ],
+      "wikimedia_query": "China Grand Canal Museum Yangzhou",
+      "sources": [
+        "https://canalmuseum.net/",
+        "https://zh.wikipedia.org/wiki/扬州中国大运河博物馆"
+      ]
+    },
+    {
+      "id": "js-suzhou-museum",
+      "name_zh": "苏州博物馆（本馆）",
+      "name_en": "Suzhou Museum (Main Building)",
+      "region": "jiangsu",
+      "province": "江苏省",
+      "macro_region": "华东",
+      "district": "苏州市姑苏区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "苏州市文化广电和旅游局",
+      "founded_year": 1960,
+      "status": "开放中",
+      "address": "江苏省苏州市姑苏区东北街204号",
+      "coordinates": {
+        "lat": 31.3247,
+        "lng": 120.6206
+      },
+      "opening_hours": "周二至周日 9:00-17:00（16:00停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费（实行全预约制）",
+      "official_url": "https://www.szmuseum.com",
+      "architect": "贝聿铭（I. M. Pei）",
+      "building_style": "以“中而新、苏而新”理念融合粉墙黛瓦、几何屋顶与现代山水庭院",
+      "summary": "苏州博物馆成立于1960年，原址包含太平天国忠王府；2006年10月6日由贝聿铭设计的新馆建成开放，紧邻拙政园与狮子林，被誉为现代建筑与江南古典园林对话的典范。",
+      "highlights": [
+        {
+          "name": "五代越窑秘色瓷莲花碗",
+          "description": "虎丘塔出土，釉色青莹如玉，越窑青瓷巅峰之作"
+        },
+        {
+          "name": "北宋真珠舍利宝幢与彩绘四大天王像木函",
+          "description": "瑞光寺塔出土国宝，国家禁止出境展览文物"
+        },
+        {
+          "name": "贝聿铭山水片石假山庭院",
+          "description": "博物馆本体与水景粉墙共同构成诗意画境"
+        }
+      ],
+      "wikimedia_query": "Suzhou Museum",
+      "sources": [
+        "https://www.szmuseum.com",
+        "https://zh.wikipedia.org/wiki/苏州博物馆"
+      ]
+    },
+    {
+      "id": "js-suzhou-museum-west",
+      "name_zh": "苏州博物馆西馆",
+      "name_en": "Suzhou Museum West",
+      "region": "jiangsu",
+      "province": "江苏省",
+      "macro_region": "华东",
+      "district": "苏州市虎丘区",
+      "grade": null,
+      "category": "综合历史",
+      "operator": "苏州市文化广电和旅游局",
+      "founded_year": 2021,
+      "status": "开放中",
+      "address": "江苏省苏州市虎丘区高新区长江路399号（狮山文化广场内）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:00（16:00停止入馆）；周一闭馆",
+      "admission": "免费（部分临展或体验区视公告预约）",
+      "official_url": "https://www.szmuseum.com",
+      "architect": "德国gmp建筑师事务所",
+      "building_style": "十座独立而相互连通的浅色石材方盒群落，取意苏州传统民居巷陌肌理",
+      "summary": "苏州博物馆西馆于2021年9月25日开放，坐落于狮山文化广场，体量远超本馆，主打苏州通史、苏作工艺、国际合作展以及青少年探索体验馆。",
+      "highlights": [
+        {
+          "name": "gmp“盒子群落”建筑群",
+          "description": "以现代抽象体量转译姑苏古城院落与水巷尺度"
+        },
+        {
+          "name": "苏州通史与苏作工艺展厅",
+          "description": "系统呈现吴越至明清江南手工艺巅峰与国际文明交流展"
+        }
+      ],
+      "wikimedia_query": "Suzhou Museum West",
+      "sources": [
+        "https://www.szmuseum.com",
+        "https://zh.wikipedia.org/wiki/苏州博物馆西馆"
+      ]
+    },
+    {
+      "id": "js-suzhou-silk-museum",
+      "name_zh": "苏州丝绸博物馆",
+      "name_en": "Suzhou Silk Museum",
+      "region": "jiangsu",
+      "province": "江苏省",
+      "macro_region": "华东",
+      "district": "苏州市姑苏区",
+      "grade": "国家一级博物馆",
+      "category": "特色专题",
+      "operator": "苏州市文化广电和旅游局",
+      "founded_year": 1991,
+      "status": "开放中",
+      "address": "江苏省苏州市姑苏区人民路2001号",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:00（16:00停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费",
+      "official_url": null,
+      "architect": null,
+      "building_style": "白墙灰瓦与现代织造主题展陈空间结合，毗邻北寺塔",
+      "summary": "苏州丝绸博物馆于1991年9月21日正式对外开放，2024年晋升国家一级博物馆，是中国第一座丝绸专业博物馆，聚焦中国古代桑蚕丝织技艺及苏州宋锦、缂丝与明清织造传承。",
+      "highlights": [
+        {
+          "name": "古代织机复原与活态织造演示",
+          "description": "呈现宋锦、漳缎、缂丝等国家级非遗传统技艺"
+        },
+        {
+          "name": "古代丝绸文物与纹样典藏",
+          "description": "展示历代锦缎服饰、织造文献及现代丝绸设计未来馆"
+        }
+      ],
+      "wikimedia_query": "Suzhou Silk Museum",
+      "sources": [
+        "https://www.szsilkmuseum.com",
+        "https://zh.wikipedia.org/wiki/苏州丝绸博物馆"
+      ]
+    },
+    {
+      "id": "js-nanjing-municipal-museum",
+      "name_zh": "南京市博物总馆（南京市博物馆/朝天宫）",
+      "name_en": "Nanjing Municipal Museum (Chaotian Palace)",
+      "region": "jiangsu",
+      "province": "江苏省",
+      "macro_region": "华东",
+      "district": "南京市秦淮区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "南京市文化和旅游局",
+      "founded_year": 1978,
+      "status": "开放中",
+      "address": "江苏省南京市秦淮区朝天宫4号",
+      "coordinates": {
+        "lat": 32.03704,
+        "lng": 118.7704
+      },
+      "opening_hours": "周二至周日 9:00-18:00（17:00停止售票/入场）；周一闭馆（法定节假日除外）",
+      "admission": "成人票25元（18岁以下未成年人等享免票政策）",
+      "official_url": "https://www.njmuseumadmin.com",
+      "architect": "古建筑群主体为清代重建明清官式文庙规制",
+      "building_style": "江南地区现存规模最大、等级最高的明清古建筑群之一（朝天宫）",
+      "summary": "南京市博物馆（朝天宫）是南京市博物总馆核心馆区，成立于1978年，依托江南规模宏大的朝天宫古建筑群而设，以六朝文物与明代南京都城出土珍品著称。",
+      "highlights": [
+        {
+          "name": "朝天宫古建筑群",
+          "description": "红墙黄瓦、棂星门与大成殿构成宏伟礼制轴线"
+        },
+        {
+          "name": "元代青花萧何月下追韩信图梅瓶等珍品",
+          "description": "馆藏涵盖六朝至明清南京古都核心考古出土文物"
+        }
+      ],
+      "wikimedia_query": "Chaotian Palace Nanjing",
+      "sources": [
+        "https://www.njmuseumadmin.com",
+        "https://zh.wikipedia.org/wiki/朝天宫"
+      ]
+    },
+    {
+      "id": "js-nanjing-massacre-memorial",
+      "name_zh": "侵华日军南京大屠杀遇难同胞纪念馆",
+      "name_en": "Memorial Hall of the Victims in Nanjing Massacre",
+      "region": "jiangsu",
+      "province": "江苏省",
+      "macro_region": "华东",
+      "district": "南京市建邺区",
+      "grade": "国家一级博物馆",
+      "category": "革命纪念",
+      "operator": "南京市委宣传部/纪念馆管理部门",
+      "founded_year": 1985,
+      "status": "开放中",
+      "address": "江苏省南京市建邺区水西门大街418号",
+      "coordinates": {
+        "lat": 32.03553,
+        "lng": 118.74352
+      },
+      "opening_hours": "周二至周日 8:30-17:30（16:30停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费（须提前实名预约）",
+      "official_url": null,
+      "architect": "齐康（中国工程院院士、东南大学）",
+      "building_style": "灰白冷峻的石材、折线体量、“和平之舟”舰首形新馆与悼念水池",
+      "summary": "纪念馆建立于侵华日军南京大屠杀江东门集体屠杀遗址及“万人坑”之上，由齐康院士主持设计早期馆及扩建工程，以庄严肃穆的建筑语言保存历史铁证与传播和平理念。",
+      "highlights": [
+        {
+          "name": "“万人坑”遗址与遇难者名单墙",
+          "description": "以原始考古遗存与史料档案直观记录历史真相"
+        },
+        {
+          "name": "和平广场与“三个必胜”主题展区",
+          "description": "全面呈现历史铁证及反法西斯战争胜利史实"
+        }
+      ],
+      "wikimedia_query": "Nanjing Massacre Memorial Hall",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/侵华日军南京大屠杀遇难同胞纪念馆"
+      ]
+    },
+    {
+      "id": "js-six-dynasties-museum",
+      "name_zh": "六朝博物馆",
+      "name_en": "Six Dynasties Museum",
+      "region": "jiangsu",
+      "province": "江苏省",
+      "macro_region": "华东",
+      "district": "南京市玄武区",
+      "grade": null,
+      "category": "历史考古",
+      "operator": "南京市博物总馆",
+      "founded_year": 2014,
+      "status": "开放中",
+      "address": "江苏省南京市玄武区长江路302号",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:30（17:00停止售票/入场）；周一闭馆（法定节假日除外）",
+      "admission": "成人票30元",
+      "official_url": "http://liuchao.njmuseumadmin.com/",
+      "architect": "贝建中（贝氏建筑事务所 Pei Partnership Architects）",
+      "building_style": "以“月洞门”、“竹林”与通透中庭结合原位六朝建康城夯土城墙遗址",
+      "summary": "六朝博物馆位于六朝建康城遗址一角，2014年开馆，由贝聿铭之子贝建中领衔设计，是目前中国展示六朝文明最系统全面的专题博物馆。",
+      "highlights": [
+        {
+          "name": "六朝建康城城墙与排水沟原位遗址",
+          "description": "地下展厅直接保护并呈现千年古城夯土基址"
+        },
+        {
+          "name": "六朝风采与青瓷、陶俑珍藏",
+          "description": "细腻呈现“六朝风度”美学及标志性落地窗竹景意境"
+        }
+      ],
+      "wikimedia_query": "Six Dynasties Museum Nanjing",
+      "sources": [
+        "http://liuchao.njmuseumadmin.com/",
+        "https://zh.wikipedia.org/wiki/六朝博物馆"
+      ]
+    },
+    {
+      "id": "js-imperial-examination-museum",
+      "name_zh": "南京中国科举博物馆（江南贡院）",
+      "name_en": "Imperial Examination Museum of China",
+      "region": "jiangsu",
+      "province": "江苏省",
+      "macro_region": "华东",
+      "district": "南京市秦淮区",
+      "grade": "国家一级博物馆",
+      "category": "历史考古",
+      "operator": "南京市秦淮区文旅及馆方",
+      "founded_year": 2017,
+      "status": "开放中",
+      "address": "江苏省南京市秦淮区金陵路1号（夫子庙学宫东侧）",
+      "coordinates": null,
+      "opening_hours": "周一至周日 9:00-22:00（具体以景区公告为准）",
+      "admission": "收费参观（成人参考价约40-50元）",
+      "official_url": "https://www.njiemuseum.com/",
+      "architect": "东南大学建筑设计研究院（齐康院士团队指导）",
+      "building_style": "地下下沉式“宝匣”博物馆主体，地面保留明远楼与江南贡院水池倒影",
+      "summary": "南京中国科举博物馆依托中国古代规模最大的科举考场江南贡院遗址兴建，主体沉入地下以保护古城天际线，全面呈现中国1300年科举制度史。",
+      "highlights": [
+        {
+          "name": "江南贡院遗址与明远楼",
+          "description": "保留古代考棚号舍格局与科举考场核心遗迹"
+        },
+        {
+          "name": "下沉式“宝匣”与墨池建筑",
+          "description": "地下四层沿时间轴层层回溯科举文脉与状元文化"
+        }
+      ],
+      "wikimedia_query": "Jiangnan Examination Hall Nanjing",
+      "sources": [
+        "https://www.njiemuseum.com/",
+        "https://zh.wikipedia.org/wiki/江南贡院"
+      ]
+    },
+    {
+      "id": "js-wuxi-museum",
+      "name_zh": "无锡博物院",
+      "name_en": "Wuxi Museum",
+      "region": "jiangsu",
+      "province": "江苏省",
+      "macro_region": "华东",
+      "district": "无锡市梁溪区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "无锡市文化广电和旅游局",
+      "founded_year": 1958,
+      "status": "开放中",
+      "address": "江苏省无锡市梁溪区钟书路100号（太湖广场南侧）",
+      "coordinates": {
+        "lat": 31.5665,
+        "lng": 120.2646
+      },
+      "opening_hours": "周二至周日 9:00-17:00（16:00停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费",
+      "official_url": "https://www.wxmuseum.cn",
+      "architect": null,
+      "building_style": "“三馆合一”现代大型文化综合体，立面沉稳大气",
+      "summary": "无锡博物院前身为1958年建立的无锡市博物馆，2007年与无锡革命陈列馆、科普馆合并组建，2008年10月1日开放，以历代名家书画收藏著称全国。",
+      "highlights": [
+        {
+          "name": "五代杨凝式行书《韭花帖》",
+          "description": "中国书法史传世名作，列馆藏书画重宝之首"
+        },
+        {
+          "name": "元代倪瓒《苔痕树影图》与朱元璋《手谕卷》",
+          "description": "彰显吴地文人画脉络与明初重大历史文献价值"
+        }
+      ],
+      "wikimedia_query": "Wuxi Museum",
+      "sources": [
+        "https://www.wxmuseum.cn",
+        "https://zh.wikipedia.org/wiki/无锡博物院"
+      ]
+    },
+    {
+      "id": "js-changzhou-museum",
+      "name_zh": "常州博物馆",
+      "name_en": "Changzhou Museum",
+      "region": "jiangsu",
+      "province": "江苏省",
+      "macro_region": "华东",
+      "district": "常州市新北区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "常州市文化广电和旅游局",
+      "founded_year": 1958,
+      "status": "开放中",
+      "address": "江苏省常州市新北区龙城大道1288号",
+      "coordinates": {
+        "lat": 31.8109,
+        "lng": 119.9669
+      },
+      "opening_hours": "周二至周日 9:00-17:00（16:00停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费（须线上预约）",
+      "official_url": "https://www.czmuseum.cn",
+      "architect": null,
+      "building_style": "现代简洁公共博物馆建筑，毗邻市民广场，内设全省少儿自然博物馆",
+      "summary": "常州博物馆始建于1958年10月，新馆于2007年4月28日开放，是一座集地方历史、自然标本与艺术收藏于一体的国家一级综合博物馆。",
+      "highlights": [
+        {
+          "name": "南宋朱漆戗金莲瓣式人物花卉纹奁",
+          "description": "国家一级文物，宋代戗金漆艺代表作"
+        },
+        {
+          "name": "良渚文化玉琮与原始青瓷",
+          "description": "系统展现常州史前文明与吴越青瓷文化"
+        }
+      ],
+      "wikimedia_query": "Changzhou Museum",
+      "sources": [
+        "https://www.czmuseum.cn",
+        "https://zh.wikipedia.org/wiki/常州博物馆"
+      ]
+    },
+    {
+      "id": "js-xuzhou-museum",
+      "name_zh": "徐州博物馆",
+      "name_en": "Xuzhou Museum",
+      "region": "jiangsu",
+      "province": "江苏省",
+      "macro_region": "华东",
+      "district": "徐州市云龙区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "徐州市文化广电和旅游局",
+      "founded_year": 1959,
+      "status": "开放中",
+      "address": "江苏省徐州市云龙区和平路118号",
+      "coordinates": {
+        "lat": 34.2524,
+        "lng": 117.1809
+      },
+      "opening_hours": "周二至周日 9:00-17:00（16:00停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费（须网上实名预约）",
+      "official_url": "https://www.xzmuseum.com",
+      "architect": null,
+      "building_style": "依托云龙山与乾隆行宫旧址构建，古典台基与现代汉风展厅相映",
+      "summary": "徐州博物馆始建于1959年，1960年8月正式开馆，是中国两汉文化文物收藏最具代表性的博物馆之一，狮子山楚王陵出土文物蜚声中外。",
+      "highlights": [
+        {
+          "name": "金缕玉衣（狮子山楚王陵出土）",
+          "description": "由4248片上等和田玉片与1576克金丝编缀而成"
+        },
+        {
+          "name": "S形龙玉佩与镶玉漆棺",
+          "description": "被誉为“汉代第一龙”的玉雕巅峰及保存震撼的诸侯王葬具"
+        }
+      ],
+      "wikimedia_query": "Xuzhou Museum",
+      "sources": [
+        "https://www.xzmuseum.com",
+        "https://zh.wikipedia.org/wiki/徐州博物馆"
+      ]
+    },
+    {
+      "id": "js-nantong-museum",
+      "name_zh": "南通博物苑",
+      "name_en": "Nantong Museum",
+      "region": "jiangsu",
+      "province": "江苏省",
+      "macro_region": "华东",
+      "district": "南通市崇川区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "南通市文化广电和旅游局",
+      "founded_year": 1905,
+      "status": "开放中",
+      "address": "江苏省南通市崇川区濠南路19号",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:00（具体以最新公告为准）",
+      "admission": "免费",
+      "official_url": "https://www.ntmuseum.com",
+      "architect": "张謇创办，早期中式园林与西式砖木展楼并存（南馆、中馆、北馆）",
+      "building_style": "近代苑林式博物空间，是中国人独立创办的第一座公共博物馆建筑群",
+      "summary": "南通博物苑由近代实业家、教育家张謇于1905年创办，是中国人独立创办的第一座公共博物馆，坐落于濠河之滨，集文物藏品、自然标本与植物园林于一体。",
+      "highlights": [
+        {
+          "name": "中国博物馆发祥地旧址群",
+          "description": "完整保存南馆、中馆、北馆及张謇濠南别业等近代遗产"
+        },
+        {
+          "name": "自然标本与地方历史藏品",
+          "description": "践行张謇“设为庠序学校以教”的公共教育理念"
+        }
+      ],
+      "wikimedia_query": "Nantong Museum",
+      "sources": [
+        "https://www.ntmuseum.com",
+        "https://zh.wikipedia.org/wiki/南通博物苑"
+      ]
+    },
+    {
+      "id": "js-lianyungang-museum",
+      "name_zh": "连云港市博物馆",
+      "name_en": "Lianyungang Museum",
+      "region": "jiangsu",
+      "province": "江苏省",
+      "macro_region": "华东",
+      "district": "连云港市海州区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "连云港市文化广电和旅游局",
+      "founded_year": 1973,
+      "status": "开放中",
+      "address": "江苏省连云港市海州区朝阳东路68号",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:30（17:00停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费",
+      "official_url": "https://www.lygmuseum.cn",
+      "architect": null,
+      "building_style": "现代公共文化建筑，毗邻市行政中心",
+      "summary": "连云港市博物馆前身为1958年海州地志文物陈列室，1973年正式建馆，2006年新馆开放，2024年晋升国家一级博物馆。",
+      "highlights": [
+        {
+          "name": "东海汉墓出土珍品与湿尸遗存",
+          "description": "揭示汉代东海郡礼制、漆器与丝绸纺织成就"
+        },
+        {
+          "name": "连云港古代海洋与丝路历史",
+          "description": "串联海州古城与古代黄海沿岸交流史迹"
+        }
+      ],
+      "wikimedia_query": "Lianyungang Museum",
+      "sources": [
+        "https://www.lygmuseum.cn"
+      ]
+    },
+    {
+      "id": "js-yangzhou-museum",
+      "name_zh": "扬州博物馆（扬州中国雕版印刷博物馆）",
+      "name_en": "Yangzhou Museum",
+      "region": "jiangsu",
+      "province": "江苏省",
+      "macro_region": "华东",
+      "district": "扬州市邗江区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "扬州市文化广电和旅游局",
+      "founded_year": 1951,
+      "status": "开放中",
+      "address": "江苏省扬州市邗江区文昌西路468号（明月湖畔）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:00（16:00停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费（须提前实名预约）",
+      "official_url": "https://www.yzmuseum.com",
+      "architect": null,
+      "building_style": "明月湖畔舒展的现代弧线屋面建筑，呈“双博馆”空间格局",
+      "summary": "扬州博物馆前身为1951年建立的扬州文物馆，2005年与扬州中国雕版印刷博物馆组成“双博馆”迁入明月湖畔新馆，以元明瓷器、扬州八怪书画与古籍雕版著称。",
+      "highlights": [
+        {
+          "name": "元代霁蓝釉白龙纹梅瓶",
+          "description": "全球稀见元代景德镇窑顶级御藏重器"
+        },
+        {
+          "name": "广陵古籍雕版印刷典藏",
+          "description": "全面展示“世界非遗”中国雕版印刷技艺与古籍印版"
+        }
+      ],
+      "wikimedia_query": "Yangzhou Museum",
+      "sources": [
+        "https://www.yzmuseum.com",
+        "https://zh.wikipedia.org/wiki/扬州博物馆"
+      ]
+    },
+    {
+      "id": "js-zhenjiang-museum",
+      "name_zh": "镇江博物馆",
+      "name_en": "Zhenjiang Museum",
+      "region": "jiangsu",
+      "province": "江苏省",
+      "macro_region": "华东",
+      "district": "镇江市润州区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "镇江市文化广电和旅游局",
+      "founded_year": 1958,
+      "status": "开放中",
+      "address": "江苏省镇江市润州区伯先路85号（西津渡旁）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:00（16:00停止入场）；周一闭馆（法定节假日除外）",
+      "admission": "主馆免费（原英国领事馆旧址等部分区域另约20元）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "原英国驻镇江领事馆近代外廊式红砖建筑与现代新馆依山相接",
+      "summary": "镇江博物馆坐落于西津渡历史文化街区云台山麓，依托原英国驻镇江领事馆旧址群与现代展馆运行，为国家一级博物馆，尤以吴国青铜器与唐宋金银器闻名。",
+      "highlights": [
+        {
+          "name": "吴国青铜器与唐代金银器窖藏",
+          "description": "呈现长江下游吴文化及镇江古代漕运商业繁华"
+        },
+        {
+          "name": "原英国驻镇江领事馆旧址",
+          "description": "近代江口通商口岸建筑群代表"
+        }
+      ],
+      "wikimedia_query": "Zhenjiang Museum",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/镇江博物馆"
+      ]
+    },
+    {
+      "id": "js-huaian-museum",
+      "name_zh": "淮安市博物馆",
+      "name_en": "Huaian Museum",
+      "region": "jiangsu",
+      "province": "江苏省",
+      "macro_region": "华东",
+      "district": "淮安市清江浦区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "淮安市文化广电和旅游局",
+      "founded_year": 1959,
+      "status": "开放中",
+      "address": "江苏省淮安市清江浦区健康西路146-1号",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:00（16:30停止入馆）；周一闭馆",
+      "admission": "免费（须官方公众号实名预约）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "现代厚重石材立面公共博物馆",
+      "summary": "淮安市博物馆成立于1959年3月，2024年晋升国家一级博物馆，依托淮安深厚的运河、漕运与楚汉文化积淀，展出战国至明清大量珍贵考古与书画文物。",
+      "highlights": [
+        {
+          "name": "青莲岗文化与运河漕运文物",
+          "description": "系统梳理江淮流域史前文化与明清漕运枢纽地位"
+        },
+        {
+          "name": "高庄战国墓等考古出土精品",
+          "description": "包括青铜器、玉器及汉唐宋明陶瓷珍品"
+        }
+      ],
+      "wikimedia_query": "Huaian Museum",
+      "sources": [
+        "https://www.huaian.gov.cn"
+      ]
+    },
+    {
+      "id": "js-china-sea-salt-museum",
+      "name_zh": "盐城中国海盐博物馆",
+      "name_en": "China Sea Salt Museum",
+      "region": "jiangsu",
+      "province": "江苏省",
+      "macro_region": "华东",
+      "district": "盐城市亭湖区",
+      "grade": "国家一级博物馆",
+      "category": "特色专题",
+      "operator": "盐城市文化广电和旅游局",
+      "founded_year": 2008,
+      "status": "开放中",
+      "address": "江苏省盐城市亭湖区开放大道2号",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-18:00（17:30停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费",
+      "official_url": "https://www.chinahymuseum.com",
+      "architect": null,
+      "building_style": "银白色正六面盐结晶体几何建筑，立于串场河与范公堤之间",
+      "summary": "盐城中国海盐博物馆2024年晋升国家一级博物馆（与盐城市博物馆关联互通），是中国唯一反映海盐历史文明的国家级主题博物馆，立体还原煮海为盐与范公堤水利史。",
+      "highlights": [
+        {
+          "name": "正六面体“盐晶”建筑造型",
+          "description": "紧扣海盐主题的地标性当代公共建筑"
+        },
+        {
+          "name": "古代制盐工艺与盐政史料",
+          "description": "全景展现两淮盐场、运盐水系及盐商文化"
+        }
+      ],
+      "wikimedia_query": "China Sea Salt Museum Yancheng",
+      "sources": [
+        "https://www.chinahymuseum.com"
+      ]
+    },
+    {
+      "id": "js-wuzhong-museum",
+      "name_zh": "吴文化博物馆（苏州市吴中区博物馆）",
+      "name_en": "Wu Culture Museum",
+      "region": "jiangsu",
+      "province": "江苏省",
+      "macro_region": "华东",
+      "district": "苏州市吴中区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "苏州市吴中区文体和旅游局",
+      "founded_year": 2020,
+      "status": "开放中",
+      "address": "江苏省苏州市吴中区澹台街9号",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:00（16:30停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费（部分重磅特展另行公告）",
+      "official_url": "https://www.wuzhongmuseum.com",
+      "architect": null,
+      "building_style": "紧邻宝带桥与澹台湖，现代几何体量与江南水岸呼应",
+      "summary": "吴文化博物馆是苏州吴中区旗舰公立博物馆，2024年晋升国家一级博物馆，紧邻世界文化遗产京杭大运河宝带桥遗址，以精品学术特展和吴地文明叙事享誉文博界。",
+      "highlights": [
+        {
+          "name": "考古探吴中与风雅颂吴中",
+          "description": "集中展现太湖流域史前、吴越至宋明人文风物"
+        },
+        {
+          "name": "宝带桥大运河文化联动",
+          "description": "馆外直望唐代始建古桥宝带桥与澹台湖水岸"
+        }
+      ],
+      "wikimedia_query": "Wu Culture Museum Suzhou",
+      "sources": [
+        "https://www.wuzhongmuseum.com"
+      ]
+    },
+    {
+      "id": "js-jiangning-weaving-museum",
+      "name_zh": "江宁织造博物馆",
+      "name_en": "Jiangning Imperial Silk Manufacturing Museum",
+      "region": "jiangsu",
+      "province": "江苏省",
+      "macro_region": "华东",
+      "district": "南京市玄武区",
+      "grade": null,
+      "category": "特色专题",
+      "operator": "南京市博物总馆",
+      "founded_year": 2013,
+      "status": "开放中",
+      "address": "江苏省南京市玄武区长江路123号",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:30（17:00停止售票入场）；周一闭馆（法定节假日除外）",
+      "admission": "成人票30元",
+      "official_url": "https://www.njmuseumadmin.com",
+      "architect": "吴良镛（两院院士、清华大学）",
+      "building_style": "“核桃壳”概念现代院落式设计，内置江南园林景观与云锦展厅",
+      "summary": "江宁织造博物馆建于清代江宁织造府遗址之上，由两院院士吴良镛设计，集江宁织造历史、南京云锦非遗、曹雪芹与《红楼梦》研究及中国旗袍文化于一体。",
+      "highlights": [
+        {
+          "name": "清代江宁织造遗址与云锦珍藏",
+          "description": "还原皇家丝织机构运转体系与云锦织造工艺"
+        },
+        {
+          "name": "《红楼梦》与曹雪芹主题展",
+          "description": "呈现南京江宁织造曹氏家族与古典文学巨著的渊源"
+        }
+      ],
+      "wikimedia_query": "Jiangning Weaving Museum Nanjing",
+      "sources": [
+        "https://www.njmuseumadmin.com"
+      ]
+    },
+    {
+      "id": "js-dabaoen-temple-museum",
+      "name_zh": "南京大报恩寺遗址博物馆",
+      "name_en": "Porcelain Tower of Nanjing / Dabaoen Temple Heritage Museum",
+      "region": "jiangsu",
+      "province": "江苏省",
+      "macro_region": "华东",
+      "district": "南京市秦淮区",
+      "grade": "国家一级博物馆",
+      "category": "历史考古",
+      "operator": "南京大报恩寺遗址景区管理方",
+      "founded_year": 2015,
+      "status": "开放中",
+      "address": "江苏省南京市秦淮区中华门外雨花路1号",
+      "coordinates": null,
+      "opening_hours": "日常 8:30-17:00（具体闭园及夜场时间以公告为准）",
+      "admission": "收费参观",
+      "official_url": null,
+      "architect": null,
+      "building_style": "在古遗址上构筑现代钢木玻璃轻质“大报恩塔”及保护罩",
+      "summary": "南京大报恩寺遗址博物馆2024年晋升国家一级博物馆，建于明代皇家寺庙及“中古世界七大奇观”大报恩寺琉璃塔遗址之上，以宋代长干寺地宫圣物与现代遗址保护闻名。",
+      "highlights": [
+        {
+          "name": "七宝阿育王塔与佛顶真骨供奉地宫",
+          "description": "长干寺地宫出土迄今保存最完好、体量最大的七宝阿育王塔"
+        },
+        {
+          "name": "明代琉璃拱门与遗址保护大厅",
+          "description": "展示明代巅峰琉璃构件与千年地层叠压奇观"
+        }
+      ],
+      "wikimedia_query": "Porcelain Tower of Nanjing",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/大报恩寺遗址博物馆"
+      ]
+    },
+    {
+      "id": "js-nanjing-city-wall-museum",
+      "name_zh": "南京城墙博物馆",
+      "name_en": "Nanjing City Wall Museum",
+      "region": "jiangsu",
+      "province": "江苏省",
+      "macro_region": "华东",
+      "district": "南京市秦淮区",
+      "grade": "国家一级博物馆",
+      "category": "历史考古",
+      "operator": "南京城墙保护管理中心",
+      "founded_year": 2021,
+      "status": "开放中",
+      "address": "江苏省南京市秦淮区新民坊路边营1号（中华门瓮城东侧）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:00（16:00停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费（须提前实名预约）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "低矮谦逊的斜坡体量隐于中华门城墙旁，灰白反射玻璃幕墙映照古老砖墙",
+      "summary": "南京城墙博物馆2024年晋升国家一级博物馆，是中国规模最大的城墙主题博物馆，依托世界现存最长古代都城砖城墙南京明城墙兴建。",
+      "highlights": [
+        {
+          "name": "明城墙铭文城砖阵列",
+          "description": "展出大量印刻烧造府县与工匠姓名的明代城砖实物"
+        },
+        {
+          "name": "反射古墙的现代建筑",
+          "description": "坡道与玻璃立面将中华门瓮城化作活态最大展品"
+        }
+      ],
+      "wikimedia_query": "Nanjing City Wall Museum",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/南京城墙"
+      ]
+    },
+    {
+      "id": "zj-zhejiang-museum-zhijiang",
+      "name_zh": "浙江省博物馆（之江馆区）",
+      "name_en": "Zhejiang Provincial Museum (Zhijiang)",
+      "region": "zhejiang",
+      "province": "浙江省",
+      "macro_region": "华东",
+      "district": "杭州市西湖区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "浙江省文物局",
+      "founded_year": 2023,
+      "status": "开放中",
+      "address": "浙江省杭州市西湖区江涵路300号（之江文化中心内）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:00（16:30停止入场）；周一闭馆（法定节假日除外）",
+      "admission": "免费",
+      "official_url": "https://www.zhejiangmuseum.com",
+      "architect": "浙江省建筑设计研究院（曹跃进团队）",
+      "building_style": "“远看如群山、近看如钱塘江水”，开放式合院布局融合江南粉墙黛瓦意象",
+      "summary": "浙江省博物馆之江馆区于2023年8月29日正式开放，是之江文化中心单体最大的旗舰场馆，全面承载浙博“浙江一万年”通史陈列及青瓷、书画、海洋、漆器等专题展厅。",
+      "highlights": [
+        {
+          "name": "浙江一万年通史陈列",
+          "description": "系统串联上山、河姆渡、良渚、吴越及宋元明清浙江文明"
+        },
+        {
+          "name": "镇馆之宝新展阵地",
+          "description": "展出五代雷峰塔地宫银阿育王塔、南朝齐《吕超静墓志》等重磅文物"
+        }
+      ],
+      "wikimedia_query": "Zhejiang Provincial Museum Zhijiang",
+      "sources": [
+        "https://www.zhejiangmuseum.com",
+        "https://zh.wikipedia.org/wiki/浙江省博物馆"
+      ]
+    },
+    {
+      "id": "zj-zhejiang-museum-gushan",
+      "name_zh": "浙江省博物馆（孤山馆区）",
+      "name_en": "Zhejiang Provincial Museum (Gushan)",
+      "region": "zhejiang",
+      "province": "浙江省",
+      "macro_region": "华东",
+      "district": "杭州市西湖区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "浙江省文物局",
+      "founded_year": 1929,
+      "status": "开放中",
+      "address": "浙江省杭州市西湖区孤山路25号",
+      "coordinates": {
+        "lat": 30.25347,
+        "lng": 120.13861
+      },
+      "opening_hours": "周二至周日 9:00-17:00（16:30停止入场）；周一闭馆（法定节假日除外）",
+      "admission": "免费",
+      "official_url": "https://www.zhejiangmuseum.com",
+      "architect": "依托清代行宫、文澜阁等古建筑群，1993年扩建呈江南庭院式布局",
+      "building_style": "典型的“园中馆、馆中园”西湖山水江南庭院博物馆",
+      "summary": "浙江省博物馆前身为1929年创建的西湖博物馆，是中国最早的省级公共博物馆之一。孤山馆区依傍西湖，涵括文澜阁、西湖美术馆、浙江西湖美术及经典馆藏厅。",
+      "highlights": [
+        {
+          "name": "文澜阁与清代行宫园林遗迹",
+          "description": "珍藏清代《四库全书》七阁之一建筑本体"
+        },
+        {
+          "name": "十大镇馆之宝代表系",
+          "description": "历代传世典藏涵盖良渚玉琮王、河姆渡双鸟朝阳牙雕、《富春山居图》（剩山图）等"
+        }
+      ],
+      "wikimedia_query": "Zhejiang Provincial Museum Gushan",
+      "sources": [
+        "https://www.zhejiangmuseum.com",
+        "https://zh.wikipedia.org/wiki/浙江省博物馆"
+      ]
+    },
+    {
+      "id": "zj-china-national-silk-museum",
+      "name_zh": "中国丝绸博物馆",
+      "name_en": "China National Silk Museum",
+      "region": "zhejiang",
+      "province": "浙江省",
+      "macro_region": "华东",
+      "district": "杭州市西湖区",
+      "grade": "国家一级博物馆",
+      "category": "特色专题",
+      "operator": "浙江省文物局",
+      "founded_year": 1992,
+      "status": "开放中",
+      "address": "浙江省杭州市西湖区玉皇山路73-1号",
+      "coordinates": {
+        "lat": 30.225,
+        "lng": 120.1472
+      },
+      "opening_hours": "周二至周日 9:00-17:00；周一 12:00-17:00（节假日照常）",
+      "admission": "免费",
+      "official_url": "https://www.chinasilkmuseum.com",
+      "architect": "改扩建工程由同济大学建筑设计研究院设计",
+      "building_style": "山水园林院落与通透白墙、玻璃廊道及织物幕墙结合",
+      "summary": "中国丝绸博物馆于1992年2月26日开馆，2015—2016年完成整体改扩建，是全球规模最大的丝绸专业博物馆，聚焦丝绸之路文物保护、纺织品修复科研与当代时尚。",
+      "highlights": [
+        {
+          "name": "丝绸之路与古代织绣常设展",
+          "description": "系统展示战国至清代珍贵丝绸残片、服饰与染织工艺"
+        },
+        {
+          "name": "国家纺织品保护修复中心",
+          "description": "兼具顶尖文物科研修复功能与时装馆当代策展"
+        }
+      ],
+      "wikimedia_query": "China National Silk Museum Hangzhou",
+      "sources": [
+        "https://www.chinasilkmuseum.com",
+        "https://zh.wikipedia.org/wiki/中国丝绸博物馆"
+      ]
+    },
+    {
+      "id": "zj-china-national-tea-museum",
+      "name_zh": "中国茶叶博物馆",
+      "name_en": "China National Tea Museum",
+      "region": "zhejiang",
+      "province": "浙江省",
+      "macro_region": "华东",
+      "district": "杭州市西湖区",
+      "grade": "国家一级博物馆",
+      "category": "特色专题",
+      "operator": "杭州市西湖风景名胜区",
+      "founded_year": 1991,
+      "status": "开放中",
+      "address": "杭州市西湖区龙井路88号（双峰馆区）/ 翁家山268号（龙井馆区）",
+      "coordinates": null,
+      "opening_hours": "周三至周一 9:00-16:30；周二闭馆（法定节假日照常开放）",
+      "admission": "免费",
+      "official_url": "http://www.teamuseum.cn",
+      "architect": null,
+      "building_style": "依茶山溪涧错落布局的江南木构院落，建筑与西湖龙井茶园融为一体",
+      "summary": "中国茶叶博物馆是中国唯一以茶和茶文化为主题的国家级专题博物馆，设双峰（1991年开放）与龙井（2015年开放）两大馆区，坐落于西湖龙井茶核心产区。",
+      "highlights": [
+        {
+          "name": "茶园中的无围墙山地博物馆",
+          "description": "将茶史、茶俗、茶具展览融入真实龙井茶山景致"
+        },
+        {
+          "name": "历代茶具与世界茶文化展",
+          "description": "系统呈现唐宋煎点饮茶至明清散茶工艺演变"
+        }
+      ],
+      "wikimedia_query": "China National Tea Museum Hangzhou",
+      "sources": [
+        "http://www.teamuseum.cn",
+        "https://zh.wikipedia.org/wiki/中国茶叶博物馆"
+      ]
+    },
+    {
+      "id": "zj-china-wetland-museum",
+      "name_zh": "中国湿地博物馆",
+      "name_en": "China Wetland Museum",
+      "region": "zhejiang",
+      "province": "浙江省",
+      "macro_region": "华东",
+      "district": "杭州市西湖区",
+      "grade": null,
+      "category": "自然科技",
+      "operator": "杭州市西溪湿地公园管理部门",
+      "founded_year": 2009,
+      "status": "开放中",
+      "address": "浙江省杭州市西湖区天目山路402号",
+      "coordinates": {
+        "lat": 30.26639,
+        "lng": 120.08222
+      },
+      "opening_hours": "周二至周日 9:00-16:30（16:00停止进馆）；周一闭馆（节假日除外）",
+      "admission": "免费",
+      "official_url": "http://www.cnwm.org",
+      "architect": "矶崎新（Arata Isozaki）",
+      "building_style": "与西溪湿地山丘融为一体的覆土弧形建筑，配标志性高耸观景塔“UFO飞碟”造型",
+      "summary": "中国湿地博物馆坐落于西溪国家湿地公园东南侧，2009年11月2日开馆，2024年完成焕新改造重开，是中国唯一的国家级湿地主题博物馆。",
+      "highlights": [
+        {
+          "name": "矶崎新湿地覆土建筑与观景塔",
+          "description": "屋顶植被与西溪自然生态无缝衔接"
+        },
+        {
+          "name": "2024年焕新湿地生态展陈",
+          "description": "全景展现全球湿地分布、生物多样性及西溪保护实践"
+        }
+      ],
+      "wikimedia_query": "China Wetland Museum Hangzhou",
+      "sources": [
+        "http://www.cnwm.org",
+        "https://zh.wikipedia.org/wiki/中国湿地博物馆"
+      ]
+    },
+    {
+      "id": "zj-liangzhu-museum",
+      "name_zh": "良渚博物院",
+      "name_en": "Liangzhu Museum",
+      "region": "zhejiang",
+      "province": "浙江省",
+      "macro_region": "华东",
+      "district": "杭州市余杭区",
+      "grade": "国家一级博物馆",
+      "category": "历史考古",
+      "operator": "杭州良渚遗址管理区管理委员会",
+      "founded_year": 2008,
+      "status": "开放中",
+      "address": "浙江省杭州市余杭区良渚街道美丽洲路1号（美丽洲公园内）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:00（16:30停止入场）；周一闭馆（法定节假日除外）",
+      "admission": "免费",
+      "official_url": "https://www.lzmuseum.cn",
+      "architect": "戴卫·奇普菲尔德（David Chipperfield）",
+      "building_style": "四座不完全平行长条黄洞石体量，意象为“一把玉锥散落地面”",
+      "summary": "良渚博物院坐落于美丽洲公园内，是实证中华五千年文明史的世界遗产良渚古城遗址核心展示机构，2008年新馆启用，2018年完成基本陈列全面升级。",
+      "highlights": [
+        {
+          "name": "刻符黑陶罐与良渚玉礼器系统",
+          "description": "展出玉琮、玉璧、玉钺及刻有12个神秘刻符的黑陶罐"
+        },
+        {
+          "name": "戴卫·奇普菲尔德黄洞石建筑",
+          "description": "以厚重朴素的现代几何体量与内庭水池呼应史前圣城"
+        }
+      ],
+      "wikimedia_query": "Liangzhu Museum",
+      "sources": [
+        "https://www.lzmuseum.cn",
+        "https://zh.wikipedia.org/wiki/良渚博物院"
+      ]
+    },
+    {
+      "id": "zj-hangzhou-museum",
+      "name_zh": "杭州博物馆",
+      "name_en": "Hangzhou Museum",
+      "region": "zhejiang",
+      "province": "浙江省",
+      "macro_region": "华东",
+      "district": "杭州市上城区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "杭州市园林文物局",
+      "founded_year": 2001,
+      "status": "开放中",
+      "address": "浙江省杭州市上城区粮道山18号（吴山景区旁）",
+      "coordinates": null,
+      "opening_hours": "周三至周一 9:00-16:30（16:00停止入场）；周二闭馆（法定节假日除外）",
+      "admission": "免费",
+      "official_url": null,
+      "architect": null,
+      "building_style": "南、北双馆依吴山坡地而建，灰白立面与吴山历史街区风貌协调",
+      "summary": "杭州博物馆坐落于吴山历史街区，由南北两馆构成，是展示杭州八千年文明史、南宋临安都城遗存及明清江南市井人文的综合性国家一级博物馆。",
+      "highlights": [
+        {
+          "name": "战国水晶杯等杭州镇馆珍品",
+          "description": "馆藏涵盖吴越古玉、南宋临安瓷器与书画珍品"
+        },
+        {
+          "name": "南馆通史与北馆专题双翼",
+          "description": "立体串联吴山城隍阁、清河坊历史街区与馆藏文化"
+        }
+      ],
+      "wikimedia_query": "Hangzhou Museum",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/杭州博物馆"
+      ]
+    },
+    {
+      "id": "zj-southern-song-imperial-kiln-museum",
+      "name_zh": "南宋官窑博物馆",
+      "name_en": "Hangzhou Southern Song Dynasty Guan Kiln Museum",
+      "region": "zhejiang",
+      "province": "浙江省",
+      "macro_region": "华东",
+      "district": "杭州市上城区",
+      "grade": null,
+      "category": "历史考古",
+      "operator": "中国杭州西湖博物馆总馆",
+      "founded_year": 1992,
+      "status": "开放中",
+      "address": "浙江省杭州市上城区南复路60号",
+      "coordinates": null,
+      "opening_hours": "周三至周一 9:00-16:30（16:30停止入场）；周二闭馆（法定节假日除外）",
+      "admission": "免费",
+      "official_url": "https://www.westlakemuseum.com",
+      "architect": null,
+      "building_style": "依托郊坛下官窑遗址建造大跨度钢网架遗址保护厅与宋风园林",
+      "summary": "南宋官窑博物馆是中国第一座在古窑址基础上建立的陶瓷专题博物馆，依托全国重点文物保护单位南宋郊坛下官窑遗址兴建，现隶属杭州西湖博物馆总馆。",
+      "highlights": [
+        {
+          "name": "南宋郊坛下官窑作坊与龙窑原址",
+          "description": "完整保留古代制瓷练泥池、作坊遗迹与斜坡龙窑"
+        },
+        {
+          "name": "南宋青瓷冰裂纹釉标本与器物",
+          "description": "直观解读中国古代五大名窑之一官窑的烧造密码"
+        }
+      ],
+      "wikimedia_query": "Southern Song Dynasty Guan Kiln Museum",
+      "sources": [
+        "https://www.westlakemuseum.com"
+      ]
+    },
+    {
+      "id": "zj-zhejiang-natural-history-hangzhou",
+      "name_zh": "浙江自然博物院（杭州馆）",
+      "name_en": "Zhejiang Museum of Natural History (Hangzhou)",
+      "region": "zhejiang",
+      "province": "浙江省",
+      "macro_region": "华东",
+      "district": "杭州市拱墅区",
+      "grade": "国家一级博物馆",
+      "category": "自然科技",
+      "operator": "浙江省文物局",
+      "founded_year": 1929,
+      "status": "开放中",
+      "address": "浙江省杭州市拱墅区西湖文化广场6号",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:00（16:00停止入场）；周一休馆（法定节假日顺延）",
+      "admission": "免费",
+      "official_url": "https://www.zmnh.com",
+      "architect": null,
+      "building_style": "坐落于运河畔西湖文化广场文化综合体内",
+      "summary": "浙江自然博物院源自1929年西湖博物馆自然部，是中国最早创办的自然历史博物馆之一。杭州馆位于西湖文化广场，系统呈现地球生命、生物多样性及浙江自然生态。",
+      "highlights": [
+        {
+          "name": "地球生命故事与恐龙化石群",
+          "description": "覆盖古生物化石、海洋生物与珍稀动物标本"
+        },
+        {
+          "name": "浙江野生动植物与生态保护",
+          "description": "展现江南山地、湿地与海岸带自然奇观"
+        }
+      ],
+      "wikimedia_query": "Zhejiang Museum of Natural History Hangzhou",
+      "sources": [
+        "https://www.zmnh.com",
+        "https://zh.wikipedia.org/wiki/浙江自然博物院"
+      ]
+    },
+    {
+      "id": "zj-zhejiang-natural-history-anji",
+      "name_zh": "浙江自然博物院（安吉馆）",
+      "name_en": "Zhejiang Museum of Natural History (Anji)",
+      "region": "zhejiang",
+      "province": "浙江省",
+      "macro_region": "华东",
+      "district": "湖州市安吉县",
+      "grade": "国家一级博物馆",
+      "category": "自然科技",
+      "operator": "浙江省文物局",
+      "founded_year": 2018,
+      "status": "开放中",
+      "address": "浙江省湖州市安吉县科教文新区",
+      "coordinates": null,
+      "opening_hours": "周三至周日开放（周一、周二休馆，具体以官方预约公告为准）",
+      "admission": "免费（须预约）",
+      "official_url": "https://www.zmnh.com",
+      "architect": "戴卫·奇普菲尔德建筑师事务所（David Chipperfield Architects）",
+      "building_style": "八座红赭色长条展馆沿山坡阶梯铺陈，践行“建筑长在山坡上”的理念",
+      "summary": "浙江自然博物院安吉馆由戴卫·奇普菲尔德事务所设计，与杭州馆共同组成“一院两馆”格局，以地质、恐龙、贝林、生态、海洋与自然艺术等六大主题馆著称。",
+      "highlights": [
+        {
+          "name": "“建筑长在山坡上”山地博物馆群",
+          "description": "融合绿色植被屋面与安吉竹海山水肌理"
+        },
+        {
+          "name": "亚洲大型单体自然科普馆群",
+          "description": "设六大独立主题展馆与沉浸式生态剧场"
+        }
+      ],
+      "wikimedia_query": "Zhejiang Museum of Natural History Anji",
+      "sources": [
+        "https://www.zmnh.com",
+        "https://zh.wikipedia.org/wiki/浙江自然博物院"
+      ]
+    },
+    {
+      "id": "zj-caa-art-museum",
+      "name_zh": "中国美术学院美术馆",
+      "name_en": "Art Museum of China Academy of Art",
+      "region": "zhejiang",
+      "province": "浙江省",
+      "macro_region": "华东",
+      "district": "杭州市上城区",
+      "grade": null,
+      "category": "大学馆藏",
+      "operator": "中国美术学院",
+      "founded_year": 1935,
+      "status": "开放中",
+      "address": "浙江省杭州市上城区南山路216号",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:00（16:30停止入场）；周一闭馆",
+      "admission": "免费或部分特展收费（需关注官微预约）",
+      "official_url": "https://caam.caa.edu.cn",
+      "architect": "历史前身为1935年国立艺术院陈列馆，2022年完成整体现代化提升改造",
+      "building_style": "毗邻西湖南山路的现代通透美术馆立面，兼具学院建筑人文气质",
+      "summary": "中国美术学院美术馆文脉可溯及1935年蔡元培发起、林风眠督建的国立艺术院陈列馆，现馆于南山校区举办高规格中国书画、现当代艺术及学院教学年度展。",
+      "highlights": [
+        {
+          "name": "西湖畔现当代美术重镇",
+          "description": "与林风眠、潘天寿、黄宾虹等美术大家文脉一脉相承"
+        },
+        {
+          "name": "高水平学院派国际特展",
+          "description": "常年策划具全国影响力的艺术史与当代设计学术展"
+        }
+      ],
+      "wikimedia_query": "Art Museum of China Academy of Art",
+      "sources": [
+        "https://caam.caa.edu.cn",
+        "https://zh.wikipedia.org/wiki/中国美术学院"
+      ]
+    },
+    {
+      "id": "zj-china-design-museum",
+      "name_zh": "中国国际设计博物馆",
+      "name_en": "China Design Museum",
+      "region": "zhejiang",
+      "province": "浙江省",
+      "macro_region": "华东",
+      "district": "杭州市西湖区",
+      "grade": null,
+      "category": "大学馆藏",
+      "operator": "中国美术学院",
+      "founded_year": 2018,
+      "status": "开放中",
+      "address": "浙江省杭州市西湖区象山路352号（中国美术学院象山校区内）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:30-16:30（16:00停止入场）；周一闭馆",
+      "admission": "收费或按馆方公告预约入场",
+      "official_url": null,
+      "architect": "阿尔瓦罗·西扎（Álvaro Siza）与卡洛斯·卡斯涅哈拉合作设计",
+      "building_style": "三角形几何平面，外立面大面积采用印度红砂岩与白色大理石框边",
+      "summary": "中国国际设计博物馆坐落于中国美术学院象山校区，由普利兹克奖得主阿尔瓦罗·西扎设计，是国内首座以现代西方设计史核心藏品著称的专业设计博物馆。",
+      "highlights": [
+        {
+          "name": "西扎印度红砂岩几何建筑",
+          "description": "精准光影切割打造出极具雕塑感的设计展览空间"
+        },
+        {
+          "name": "包豪斯及现代主义设计藏品群",
+          "description": "涵盖逾7000件近现代西方工业设计、家具、平面与建筑经典"
+        }
+      ],
+      "wikimedia_query": "China Design Museum Hangzhou",
+      "sources": [
+        "https://www.caa.edu.cn"
+      ]
+    },
+    {
+      "id": "zj-ningbo-museum",
+      "name_zh": "宁波博物院（宁波博物馆）",
+      "name_en": "Ningbo Museum",
+      "region": "zhejiang",
+      "province": "浙江省",
+      "macro_region": "华东",
+      "district": "宁波市鄞州区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "宁波市文化广电旅游局",
+      "founded_year": 2008,
+      "status": "开放中",
+      "address": "浙江省宁波市鄞州区首南中路1000号",
+      "coordinates": {
+        "lat": 29.81734,
+        "lng": 121.54118
+      },
+      "opening_hours": "周二至周日 9:00-17:00（16:00停止入馆）；周末及节假日延长至21:00；周一闭馆",
+      "admission": "免费",
+      "official_url": "https://www.nbmuseum.cn",
+      "architect": "王澍（中国首位普利兹克建筑奖得主）",
+      "building_style": "江南传统“瓦爿墙”回收旧砖瓦肌理与毛竹纹理清水混凝土结合，形如山岳与方舟",
+      "summary": "宁波博物馆是宁波博物院核心馆区，由普利兹克奖得主王澍设计，2008年开放，建筑本身即成为中国当代地域建筑里程碑，常设展聚焦东方“海上丝绸之路”明州港史。",
+      "highlights": [
+        {
+          "name": "王澍“瓦爿墙”建筑本体",
+          "description": "大面积回收利用宁波老屋拆迁旧砖瓦拼筑出历史温度"
+        },
+        {
+          "name": "战国羽人竞渡纹铜钺与唐越窑荷花茶盏",
+          "description": "分别见证中国最早龙舟图像与越窑青瓷巅峰"
+        },
+        {
+          "name": "清末民初朱金木雕“万工轿”",
+          "description": "耗费近万工时雕饰300余人物的浙东工艺绝品"
+        }
+      ],
+      "wikimedia_query": "Ningbo Museum",
+      "sources": [
+        "https://www.nbmuseum.cn",
+        "https://zh.wikipedia.org/wiki/宁波博物馆"
+      ]
+    },
+    {
+      "id": "zj-tianyige-museum",
+      "name_zh": "天一阁博物院",
+      "name_en": "Tianyige Museum",
+      "region": "zhejiang",
+      "province": "浙江省",
+      "macro_region": "华东",
+      "district": "宁波市海曙区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "宁波市文化广电旅游局",
+      "founded_year": 1561,
+      "status": "开放中",
+      "address": "浙江省宁波市海曙区天一街10号",
+      "coordinates": null,
+      "opening_hours": "旺季(5-10月) 8:30-17:30；淡季(11-4月) 8:30-17:00；周一上午闭馆(13:30开馆)",
+      "admission": "收费参观（法定节假日正常开放）",
+      "official_url": "https://www.tianyige.com.cn",
+      "architect": "核心古建筑为明代范钦营建；近年新南馆由姚仁喜（Kris Yao）设计",
+      "building_style": "明代砖木藏书楼与江南私家园林典范，新馆以现代语汇对话古典院落",
+      "summary": "天一阁由明代兵部右侍郎范钦始建于1561—1566年，是中国现存历史最悠久的私家藏书楼，亦是亚洲最古老图书馆之一，与宁波市保国寺古建筑博物馆统筹构成天一阁博物院。",
+      "highlights": [
+        {
+          "name": "明代天一阁藏书楼与尊经阁",
+          "description": "独创“天一生水，地六成之”防火防潮藏书建筑智慧"
+        },
+        {
+          "name": "明代地方志与古籍善本宝库",
+          "description": "珍藏大量明清孤本、地方志及范氏家族书画碑帖"
+        }
+      ],
+      "wikimedia_query": "Tianyi Pavilion Ningbo",
+      "sources": [
+        "https://www.tianyige.com.cn",
+        "https://zh.wikipedia.org/wiki/天一阁"
+      ]
+    },
+    {
+      "id": "zj-hemudu-site-museum",
+      "name_zh": "河姆渡遗址博物馆",
+      "name_en": "Hemudu Site Museum",
+      "region": "zhejiang",
+      "province": "浙江省",
+      "macro_region": "华东",
+      "district": "宁波余姚市",
+      "grade": null,
+      "category": "历史考古",
+      "operator": "余姚市河姆渡遗址博物馆管理机构",
+      "founded_year": 1993,
+      "status": "开放中",
+      "address": "浙江省宁波余姚市河姆渡镇庐山寺村",
+      "coordinates": {
+        "lat": 29.96444,
+        "lng": 121.345
+      },
+      "opening_hours": "夏令(5.1-10.7) 8:30-17:00；冬令(10.8-4.30) 9:00-16:30；周一闭馆",
+      "admission": "免费",
+      "official_url": "https://www.hemudusite.com",
+      "architect": null,
+      "building_style": "现代演绎河姆渡干栏式建筑“长脊、短檐、高床”坡屋面形态",
+      "summary": "河姆渡遗址博物馆依托距今约7000年的新石器时代河姆渡遗址建立，毗邻姚江，生动揭示长江下游稻作农业起源、干栏式木构与原始艺术。",
+      "highlights": [
+        {
+          "name": "河姆渡干栏式木构遗址复原区",
+          "description": "还原七千年前先民榫卯木构技术与沼泽聚落生活"
+        },
+        {
+          "name": "稻作农业与骨器、黑陶珍品",
+          "description": "包括大量碳化稻谷、骨耜及陶猪、牙雕遗存"
+        }
+      ],
+      "wikimedia_query": "Hemudu Site Museum",
+      "sources": [
+        "https://www.hemudusite.com",
+        "https://zh.wikipedia.org/wiki/河姆渡遗址博物馆"
+      ]
+    },
+    {
+      "id": "zj-nanhu-revolutionary-memorial",
+      "name_zh": "南湖革命纪念馆",
+      "name_en": "Nanhu Revolutionary Memorial Hall",
+      "region": "zhejiang",
+      "province": "浙江省",
+      "macro_region": "华东",
+      "district": "嘉兴市南湖区",
+      "grade": "国家一级博物馆",
+      "category": "革命纪念",
+      "operator": "嘉兴市南湖区/中共嘉兴市委",
+      "founded_year": 1959,
+      "status": "开放中",
+      "address": "浙江省嘉兴市南湖区烟雨路186号（七一广场）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:30（17:00停止入馆）；周一闭馆（法定节假日照常开放）",
+      "admission": "免费（须预约）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "“一主两副”呈“工”字形对称排布，融合红砖灰墙与列柱廊厅",
+      "summary": "南湖革命纪念馆是纪念中国共产党第一次全国代表大会在嘉兴南湖红船胜利闭幕的国家级一级革命纪念馆，七一广场新馆于2011年建成开放。",
+      "highlights": [
+        {
+          "name": "《红船起航》主题基本陈列",
+          "description": "全面展示“红船精神”发源及中国共产党百年奋斗历程"
+        },
+        {
+          "name": "南湖红船联动参访线",
+          "description": "与湖心岛烟雨楼旁中共一大南湖会址纪念船遥相呼应"
+        }
+      ],
+      "wikimedia_query": "Nanhu Revolutionary Memorial Hall Jiaxing",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/南湖革命纪念馆"
+      ]
+    },
+    {
+      "id": "zj-wenzhou-museum",
+      "name_zh": "温州博物馆",
+      "name_en": "Wenzhou Museum",
+      "region": "zhejiang",
+      "province": "浙江省",
+      "macro_region": "华东",
+      "district": "温州市鹿城区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "温州市文化广电旅游局",
+      "founded_year": 1958,
+      "status": "开放中",
+      "address": "浙江省温州市鹿城区市府路（世纪广场西侧）",
+      "coordinates": {
+        "lat": 27.99194,
+        "lng": 120.69417
+      },
+      "opening_hours": "周二至周日 9:00-17:00（16:30停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费",
+      "official_url": "https://www.wzmuseum.cn",
+      "architect": null,
+      "building_style": "建筑轮廓取意雁荡山奇峰翠峦，层叠石材与金属采光天窗结合",
+      "summary": "温州博物馆为国家一级综合博物馆，坐落于世纪广场西侧，以东瓯历史、瓯窑青瓷、宋代彩塑、温州南戏与海丝贸易文物著称。",
+      "highlights": [
+        {
+          "name": "北宋活字佛经残页（白象塔出土）",
+          "description": "印证温州作为中国早期活字印刷术实践地的重要实物"
+        },
+        {
+          "name": "北宋瓯窑褐彩执壶与彩塑菩萨立像",
+          "description": "彰显宋代温州港海丝繁华与雕塑工艺水准"
+        },
+        {
+          "name": "北宋靖康通宝等珍贵馆藏",
+          "description": "因民间捐赠与全网关注成为近年文博热点"
+        }
+      ],
+      "wikimedia_query": "Wenzhou Museum",
+      "sources": [
+        "https://www.wzmuseum.cn",
+        "https://zh.wikipedia.org/wiki/温州博物馆"
+      ]
+    },
+    {
+      "id": "zj-shaoxing-museum",
+      "name_zh": "绍兴博物馆",
+      "name_en": "Shaoxing Museum",
+      "region": "zhejiang",
+      "province": "浙江省",
+      "macro_region": "华东",
+      "district": "绍兴市越城区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "绍兴市文化广电旅游局",
+      "founded_year": 1953,
+      "status": "开放中",
+      "address": "浙江省绍兴市越城区偏门直街75号（府山南麓）",
+      "coordinates": {
+        "lat": 30.0006,
+        "lng": 120.56809
+      },
+      "opening_hours": "周二至周日 9:00-16:30（部分周末及节假日延时至20:00）；周一闭馆",
+      "admission": "免费",
+      "official_url": "http://www.sxmuseum.cn",
+      "architect": "唐玉恩（中国工程院院士、同济大学建筑设计研究院）",
+      "building_style": "结合府山越王城遗址风貌，青瓦坡面与现代浅石材体量呼应江南古城",
+      "summary": "绍兴博物馆新馆由唐玉恩院士主持设计，为国家一级博物馆，坐落于府山南麓越王城历史文化保护区，以古越青铜器、越窑青瓷、绍兴名士文化与明清书画为特色。",
+      "highlights": [
+        {
+          "name": "战国越王不光剑与青铜鸠杖",
+          "description": "凸显古越国高超青铜兵器铸造与礼制水平"
+        },
+        {
+          "name": "明永乐青花连枝花蕾纹鸡心碗",
+          "description": "国家一级文物，融合中原工艺与西域风格"
+        }
+      ],
+      "wikimedia_query": "Shaoxing Museum",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/绍兴博物馆"
+      ]
+    },
+    {
+      "id": "zj-shaoxing-lu-xun-native-place",
+      "name_zh": "绍兴鲁迅纪念馆（鲁迅故里）",
+      "name_en": "Shaoxing Lu Xun Native Place Memorial",
+      "region": "zhejiang",
+      "province": "浙江省",
+      "macro_region": "华东",
+      "district": "绍兴市越城区",
+      "grade": null,
+      "category": "革命纪念",
+      "operator": "绍兴市文化旅游集团",
+      "founded_year": 1953,
+      "status": "开放中",
+      "address": "浙江省绍兴市越城区鲁迅中路241号",
+      "coordinates": null,
+      "opening_hours": "周二至周日 8:30-21:00（20:30停止入园）；周一 8:30-17:00（节假日延至22:30）",
+      "admission": "免费（须预约）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "保留清末民国传统台门民居肌理，新馆贯彻“老房子、新空间”理念",
+      "summary": "绍兴鲁迅故里纪念馆串联鲁迅祖居、鲁迅故居、百草园、三味书屋与现代鲁迅生平陈列馆，是全国保存最完整的鲁迅童年与故乡文化街区。",
+      "highlights": [
+        {
+          "name": "百草园、三味书屋与鲁迅故居",
+          "description": "原貌呈现经典文学作品里的江南故园空间"
+        },
+        {
+          "name": "鲁迅生平陈列新馆",
+          "description": "展出大量鲁迅家族文物、早期版本著作与绍兴民俗遗存"
+        }
+      ],
+      "wikimedia_query": "Lu Xun Native Place Shaoxing",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/鲁迅故里"
+      ]
+    },
+    {
+      "id": "zj-huzhou-museum",
+      "name_zh": "湖州博物馆",
+      "name_en": "Huzhou Museum",
+      "region": "zhejiang",
+      "province": "浙江省",
+      "macro_region": "华东",
+      "district": "湖州市吴兴区",
+      "grade": null,
+      "category": "综合历史",
+      "operator": "湖州市文化广电旅游局",
+      "founded_year": 1962,
+      "status": "开放中",
+      "address": "浙江省湖州市吴兴区吴兴路1号",
+      "coordinates": {
+        "lat": 30.89205,
+        "lng": 120.08414
+      },
+      "opening_hours": "周二至周日 9:00-16:30（16:00停止入场）；周一闭馆（法定节假日除外）",
+      "admission": "免费",
+      "official_url": "https://www.huzhoumuseum.com",
+      "architect": null,
+      "building_style": "与湖州市美术馆协同布局于仁皇山新区市民广场旁",
+      "summary": "湖州博物馆坐落于湖州仁皇山新区，系统展示钱山漾遗址“世界丝绸之源”、湖笔文化、明清湖州商帮与太湖南岸历史风物。",
+      "highlights": [
+        {
+          "name": "钱山漾文化遗址出土丝织品与文物",
+          "description": "印证太湖南岸逾四千年前早期丝绸文明"
+        },
+        {
+          "name": "湖州历代书画与湖笔文化展",
+          "description": "体现赵孟頫故里及“一部书画史，半部在湖州”的文脉"
+        }
+      ],
+      "wikimedia_query": "Huzhou Museum",
+      "sources": [
+        "https://www.huzhoumuseum.com",
+        "https://zh.wikipedia.org/wiki/湖州市博物馆"
+      ]
+    },
+    {
+      "id": "zj-zju-art-and-archaeology-museum",
+      "name_zh": "浙江大学艺术与考古博物馆",
+      "name_en": "Zhejiang University Museum of Art and Archaeology",
+      "region": "zhejiang",
+      "province": "浙江省",
+      "macro_region": "华东",
+      "district": "杭州市西湖区",
+      "grade": "国家一级博物馆",
+      "category": "大学馆藏",
+      "operator": "浙江大学",
+      "founded_year": 2019,
+      "status": "开放中",
+      "address": "浙江省杭州市西湖区余杭塘路866号（紫金港校区西南端）",
+      "coordinates": null,
+      "opening_hours": "周二至周日开放，周一闭馆（具体入校预约见馆方公告）",
+      "admission": "免费（须预约）",
+      "official_url": "https://zjumaa.zju.edu.cn",
+      "architect": "理查德·格鲁克曼（Richard Gluckman / Gluckman Tang Architects）",
+      "building_style": "低矮水平伸展的砖石极简展馆，设大面采光天窗与内庭花园",
+      "summary": "浙江大学艺术与考古博物馆于2019年9月8日正式开馆，2024年晋升国家一级博物馆，是国内最具学术影响力的大学艺术与考古博物馆之一，亦是《中国历代绘画大系》重要展示阵地。",
+      "highlights": [
+        {
+          "name": "格鲁克曼极简艺术馆空间",
+          "description": "以比例克制、光线纯净著称的高校博物馆建筑代表"
+        },
+        {
+          "name": "教学型艺术与考古典藏展",
+          "description": "围绕实证教学策划高水准国内外艺术史与考古特展"
+        }
+      ],
+      "wikimedia_query": "Zhejiang University Museum of Art and Archaeology",
+      "sources": [
+        "https://zjumaa.zju.edu.cn",
+        "https://zh.wikipedia.org/wiki/浙江大学艺术与考古博物馆"
+      ]
+    },
+    {
+      "id": "zj-ningbo-china-port-museum",
+      "name_zh": "宁波中国港口博物馆",
+      "name_en": "China Port Museum (Ningbo)",
+      "region": "zhejiang",
+      "province": "浙江省",
+      "macro_region": "华东",
+      "district": "宁波市北仑区",
+      "grade": "国家一级博物馆",
+      "category": "海事交通",
+      "operator": "宁波市北仑区/宁波港博物馆管理机构",
+      "founded_year": 2014,
+      "status": "开放中",
+      "address": "浙江省宁波市北仑区春晓街道港博路6号",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:00（16:00停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费",
+      "official_url": "https://www.portmuseum.cn",
+      "architect": "程泰宁（中国工程院院士）",
+      "building_style": "沿海螺与海洋动感意象打造的银灰流线金属巨体建筑",
+      "summary": "宁波中国港口博物馆于2014年10月16日开馆，为国家一级博物馆、国家水下文化遗产保护宁波基地，集中展现中国古代港口、近代转型与现代海洋科技。",
+      "highlights": [
+        {
+          "name": "程泰宁设计的海螺意象馆体",
+          "description": "坐落于春晓滨海，与现代深水港口景观对话"
+        },
+        {
+          "name": "中国港口历史与国家水下考古展",
+          "description": "集沉船出水文物保护、航海科技体验与科普于一体"
+        }
+      ],
+      "wikimedia_query": "China Port Museum Ningbo",
+      "sources": [
+        "https://www.portmuseum.cn",
+        "https://zh.wikipedia.org/wiki/宁波中国港口博物馆"
+      ]
+    },
+    {
+      "id": "ah-anhui-museum",
+      "name_zh": "安徽博物院",
+      "name_en": "Anhui Museum",
+      "region": "anhui",
+      "province": "安徽省",
+      "macro_region": "华东",
+      "district": "合肥市蜀山区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "安徽省文物局",
+      "founded_year": 1956,
+      "status": "开放中",
+      "address": "安徽省合肥市蜀山区怀宁路87号（蜀山新馆）/ 庐阳区安庆路268号（庐阳馆）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:00（16:30停止入馆）；蜀山馆周一闭馆，庐阳馆周二闭馆",
+      "admission": "免费",
+      "official_url": "http://www.ahm.cn",
+      "architect": "何镜堂（华南理工大学建筑设计研究院）",
+      "building_style": "以“五方相连、四水归堂”转译徽派建筑精髓，外立面融入青铜纹理肌理",
+      "summary": "安徽博物院前身为1956年创办的安徽省博物馆，2010年更名博物院，蜀山新馆2011年开放，是安徽规模最大、文物藏品最丰富的国家一级综合博物馆。",
+      "highlights": [
+        {
+          "name": "铸客大鼎（楚大鼎）",
+          "description": "战国晚期楚国重器，重达400公斤，首批禁止出国（境）展览文物"
+        },
+        {
+          "name": "鄂君启金节与春秋龙虎纹四环铜鼓座",
+          "description": "战国错金商贸通行凭证与钟离国青铜礼器巅峰"
+        },
+        {
+          "name": "吴王光青铜鉴",
+          "description": "距今约2500年的春秋青铜“冰鉴”"
+        }
+      ],
+      "wikimedia_query": "Anhui Museum Hefei",
+      "sources": [
+        "http://www.ahm.cn",
+        "https://zh.wikipedia.org/wiki/安徽博物院"
+      ]
+    },
+    {
+      "id": "ah-anhui-art-museum",
+      "name_zh": "安徽省美术馆",
+      "name_en": "Anhui Art Museum",
+      "region": "anhui",
+      "province": "安徽省",
+      "macro_region": "华东",
+      "district": "合肥市包河区",
+      "grade": null,
+      "category": "艺术美术",
+      "operator": "安徽省文化和旅游厅",
+      "founded_year": 2022,
+      "status": "开放中",
+      "address": "安徽省合肥市包河区成都路1号（巢湖北岸滨湖新区）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:00（16:30停止入馆）；周一闭馆（法定节假日另行通知）",
+      "admission": "免费",
+      "official_url": "https://www.ahsmsg.com/",
+      "architect": "北京市建筑设计研究院（BIAD）王戈工作室",
+      "building_style": "白色几何折面立面融入徽州山川云雾与宣纸肌理意象",
+      "summary": "安徽省美术馆位于巢湖北岸滨湖新区，2022年5月正式开馆，聚焦新安画派、徽派版画、当代美术创作及国际交流大展。",
+      "highlights": [
+        {
+          "name": "新安画派与徽派版画典藏",
+          "description": "集中呈现安徽深厚的山水画与木刻版画历史传统"
+        },
+        {
+          "name": "巢湖畔现代白色建筑地标",
+          "description": "兼具大尺度当代展览空间与公共美育活动平台"
+        }
+      ],
+      "wikimedia_query": "Anhui Art Museum Hefei",
+      "sources": [
+        "https://www.ahsmsg.com/"
+      ]
+    },
+    {
+      "id": "ah-huizhou-culture-museum",
+      "name_zh": "安徽中国徽州文化博物馆",
+      "name_en": "Anhui China Huizhou Culture Museum",
+      "region": "anhui",
+      "province": "安徽省",
+      "macro_region": "华东",
+      "district": "黄山市屯溪区",
+      "grade": "国家一级博物馆",
+      "category": "文化民俗",
+      "operator": "黄山市文化和旅游局",
+      "founded_year": 2008,
+      "status": "开放中",
+      "address": "安徽省黄山市屯溪区迎宾大道50号",
+      "coordinates": {
+        "lat": 29.72056,
+        "lng": 118.26917
+      },
+      "opening_hours": "周二至周日 9:00-17:00（16:30停止入场）；周一闭馆（法定节假日除外）",
+      "admission": "免费",
+      "official_url": "http://www.hzwhbwg.com",
+      "architect": null,
+      "building_style": "以“天人合一”为理念，结合徽州山水格局与粉墙黛瓦马头墙元素",
+      "summary": "安徽中国徽州文化博物馆前身为1963年徽州地区博物馆，2008年1月8日新馆开馆，是国内唯一全面系统展示徽州文化的国家级一级博物馆，徽州文书收藏极具国际学术价值。",
+      "highlights": [
+        {
+          "name": "徽州文书与契约档案",
+          "description": "世界级民间社会史档案库，完整折射明清徽商与宗族制度"
+        },
+        {
+          "name": "徽州三雕、新安理学与徽派建筑展",
+          "description": "全面解读徽州商帮、教育、书院与工艺美学"
+        }
+      ],
+      "wikimedia_query": "China Huizhou Culture Museum",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/安徽中国徽州文化博物馆"
+      ]
+    },
+    {
+      "id": "ah-hefei-science-tech-museum",
+      "name_zh": "合肥市科技馆",
+      "name_en": "Hefei Science and Technology Museum",
+      "region": "anhui",
+      "province": "安徽省",
+      "macro_region": "华东",
+      "district": "合肥市高新区/蜀山区",
+      "grade": null,
+      "category": "自然科技",
+      "operator": "合肥市科学技术协会",
+      "founded_year": 2002,
+      "status": "开放中",
+      "address": "合肥市高新区彩虹路899号（蜀西湖新馆）/ 蜀山区黄山路446号（老馆）",
+      "coordinates": null,
+      "opening_hours": "黄山路老馆周三至周日 9:00-16:30；蜀西湖新馆周四至周日 9:00-16:30",
+      "admission": "免费（须预约）",
+      "official_url": "https://www.hfstm.com/",
+      "architect": null,
+      "building_style": "蜀西湖新馆呈科技感几何流线体量，面向湖景与科创园区",
+      "summary": "合肥市科技馆老馆2002年5月开馆，蜀西湖馆区（新馆）于2023年4月建成开放，立足合肥“科创名城”定位，强化量子科技、人工智能与互动科学教育体验。",
+      "highlights": [
+        {
+          "name": "蜀西湖自然与前沿科技新展厅",
+          "description": "结合合肥重大科学装置与互动探究实验室"
+        },
+        {
+          "name": "双馆并行科普网络",
+          "description": "辐射长三角青少年与公众科技素质提升"
+        }
+      ],
+      "wikimedia_query": "Hefei Science and Technology Museum",
+      "sources": [
+        "https://www.hfstm.com/"
+      ]
+    },
+    {
+      "id": "ah-crossing-yangtze-memorial",
+      "name_zh": "渡江战役纪念馆",
+      "name_en": "Memorial Hall of the Crossing-the-Yangtze River Campaign",
+      "region": "anhui",
+      "province": "安徽省",
+      "macro_region": "华东",
+      "district": "合肥市包河区",
+      "grade": null,
+      "category": "革命纪念",
+      "operator": "合肥市渡江战役纪念馆管理处",
+      "founded_year": 2012,
+      "status": "开放中",
+      "address": "安徽省合肥市包河区云谷路299号",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:00（淡季16:00、旺季16:30停入）；周一闭馆",
+      "admission": "免费",
+      "official_url": "http://www.djzyjng.cn",
+      "architect": null,
+      "building_style": "两艘并肩向前的巨型战舰造型，呈49°倾斜象征1949年战役胜利，配高耸胜利塔",
+      "summary": "渡江战役纪念馆于2012年11月28日在巢湖北岸正式开馆，全景式再现1949年人民解放军百万雄师过大江、解放南京与全国胜利的历史壮举。",
+      "highlights": [
+        {
+          "name": "49°倾斜“战舰”造型主馆与胜利塔",
+          "description": "巢湖北岸极具震撼力的纪念性建筑地标"
+        },
+        {
+          "name": "渡江战役珍贵文物与全景画厅",
+          "description": "收藏大量历史电报、木船遗物及战地文献"
+        }
+      ],
+      "wikimedia_query": "Crossing the Yangtze Campaign Memorial Hall Hefei",
+      "sources": [
+        "http://www.djzyjng.cn",
+        "https://zh.wikipedia.org/wiki/渡江战役纪念馆"
+      ]
+    },
+    {
+      "id": "ah-wanxi-museum",
+      "name_zh": "皖西博物馆",
+      "name_en": "Wanxi Museum (Lu'an)",
+      "region": "anhui",
+      "province": "安徽省",
+      "macro_region": "华东",
+      "district": "六安市金安区",
+      "grade": null,
+      "category": "综合历史",
+      "operator": "六安市文化和旅游局",
+      "founded_year": 1987,
+      "status": "开放中",
+      "address": "安徽省六安市金安区佛子岭中路（政务新区市行政中心东侧）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:00；周一闭馆（法定节假日除外）",
+      "admission": "免费",
+      "official_url": null,
+      "architect": null,
+      "building_style": "融合汉代建筑台基意象与徽派传统民居院落空间",
+      "summary": "皖西博物馆始建于1980年、1987年正式开馆，集中展现六安大别山区六安汉墓群出土文物、皋陶文化与鄂豫皖革命根据地红色历史。",
+      "highlights": [
+        {
+          "name": "六安汉代诸侯王墓考古遗存",
+          "description": "展现汉代江淮六安国礼制与墓葬漆木器成就"
+        },
+        {
+          "name": "大别山红色革命历史陈列",
+          "description": "讲述皖西苏区与红军摇篮的革命历程"
+        }
+      ],
+      "wikimedia_query": "Wanxi Museum Lu'an",
+      "sources": [
+        "https://www.luan.gov.cn"
+      ]
+    },
+    {
+      "id": "ah-wuhu-museum",
+      "name_zh": "芜湖市博物馆",
+      "name_en": "Wuhu Museum",
+      "region": "anhui",
+      "province": "安徽省",
+      "macro_region": "华东",
+      "district": "芜湖市鸠江区",
+      "grade": null,
+      "category": "综合历史",
+      "operator": "芜湖市文化和旅游局",
+      "founded_year": 2015,
+      "status": "开放中",
+      "address": "安徽省芜湖市鸠江区仁和路60号",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:00（16:30停止入场）；周一闭馆（法定节假日除外）",
+      "admission": "免费",
+      "official_url": null,
+      "architect": null,
+      "building_style": "现代大型城市文化地标，紧邻中江大道与城市公园",
+      "summary": "芜湖市博物馆2009年筹建、2015年5月1日正式对外开放，聚焦繁昌人字洞史前考古、芜湖铁画非遗及近代长江四大米市商贸变迁。",
+      "highlights": [
+        {
+          "name": "芜湖铁画与繁昌窑青白瓷",
+          "description": "展现皖南独具辨识度的锻铁艺术与宋代瓷业"
+        },
+        {
+          "name": "长江商埠与近代米市史料",
+          "description": "记录芜湖作为近代通商口岸与工业重镇的发展"
+        }
+      ],
+      "wikimedia_query": "Wuhu Museum",
+      "sources": [
+        "https://www.wuhu.gov.cn"
+      ]
+    },
+    {
+      "id": "ah-maanshan-museum",
+      "name_zh": "马鞍山市博物馆",
+      "name_en": "Ma'anshan Museum",
+      "region": "anhui",
+      "province": "安徽省",
+      "macro_region": "华东",
+      "district": "马鞍山市雨山区",
+      "grade": null,
+      "category": "综合历史",
+      "operator": "马鞍山市文化和旅游局",
+      "founded_year": 1989,
+      "status": "开放中",
+      "address": "安徽省马鞍山市雨山区太白大道2006号1栋",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:00（16:00停止入场）；周一闭馆（法定节假日除外）",
+      "admission": "免费",
+      "official_url": "http://www.mas-museum.com/",
+      "architect": null,
+      "building_style": "现代石材与通透中庭展馆，毗邻市图书馆",
+      "summary": "马鞍山市博物馆成立于1989年，新馆于2008年10月1日开放，突出呈现三国东吴朱然墓漆器精华、李白诗城文化及皖江古代矿冶文明。",
+      "highlights": [
+        {
+          "name": "三国东吴文化与漆器艺术",
+          "description": "折射朱然墓等江东重镇高等级墓葬考古成就"
+        },
+        {
+          "name": "皖江诗文化与古代钢铁冶炼史",
+          "description": "衔接马鞍山作为李白终老地与现代钢城的文脉"
+        }
+      ],
+      "wikimedia_query": "Ma'anshan Museum",
+      "sources": [
+        "http://www.mas-museum.com/",
+        "https://zh.wikipedia.org/wiki/马鞍山市博物馆"
+      ]
+    },
+    {
+      "id": "ah-chu-culture-museum",
+      "name_zh": "安徽楚文化博物馆（寿县博物馆）",
+      "name_en": "Anhui Chu Culture Museum",
+      "region": "anhui",
+      "province": "安徽省",
+      "macro_region": "华东",
+      "district": "淮南市寿县",
+      "grade": "国家一级博物馆",
+      "category": "历史考古",
+      "operator": "寿县文化和旅游局",
+      "founded_year": 1958,
+      "status": "开放中",
+      "address": "安徽省淮南市寿县寿春城国家考古遗址公园内",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:00；周一闭馆（具体以景区公告为准）",
+      "admission": "免费（须预约）",
+      "official_url": null,
+      "architect": "高庆辉（东南大学建筑设计研究院）",
+      "building_style": "挖掘楚人“四方筑城”“荆楚高台”意念，以瓮城、方城、斗城层叠串联院落",
+      "summary": "安徽楚文化博物馆前身为1958年成立的寿县博物馆（安徽最早的博物馆之一），新馆于2022年6月正式开馆，为国家一级博物馆，是全国唯一以“楚文化”命名的国家级特色博物馆。",
+      "highlights": [
+        {
+          "name": "楚金币“郢爰”与寿春城考古重器",
+          "description": "集中保存全国数量最多、品相最精的战国楚金币与青铜礼器"
+        },
+        {
+          "name": "高台瓮城式当代楚风建筑",
+          "description": "与寿县古城墙和寿春城国家考古遗址公园融为一体"
+        }
+      ],
+      "wikimedia_query": "Anhui Chu Culture Museum Shouxian",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/安徽楚文化博物馆"
+      ]
+    },
+    {
+      "id": "ah-geological-museum",
+      "name_zh": "安徽省地质博物馆",
+      "name_en": "Anhui Geological Museum",
+      "region": "anhui",
+      "province": "安徽省",
+      "macro_region": "华东",
+      "district": "合肥市蜀山区",
+      "grade": "国家一级博物馆",
+      "category": "自然科技",
+      "operator": "安徽省自然资源厅",
+      "founded_year": 1986,
+      "status": "开放中",
+      "address": "安徽省合肥市蜀山区政务区仙龙湖路999号（省文化博物园内）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:00（16:30停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费",
+      "official_url": "http://www.ahgm.org.cn",
+      "architect": null,
+      "building_style": "现代大型地学科普综合建筑，紧邻安徽博物院蜀山新馆",
+      "summary": "安徽省地质博物馆前身为1986年成立的省地质矿产陈列馆，新馆2012年10月10日免费开放，为国家一级博物馆，是国内体量最大的省级地质自然类博物馆之一。",
+      "highlights": [
+        {
+          "name": "恐龙厅与巢湖龙化石群",
+          "description": "展出皖南皖中大量古生物化石及标志性皖南龙化石"
+        },
+        {
+          "name": "矿物晶体与大别山地质演变",
+          "description": "系统呈现华东矿产资源、黄山奇貌及地球演化史"
+        }
+      ],
+      "wikimedia_query": "Anhui Geological Museum",
+      "sources": [
+        "http://www.ahgm.org.cn",
+        "https://zh.wikipedia.org/wiki/安徽省地质博物馆"
+      ]
+    },
+    {
+      "id": "ah-bengbu-museum",
+      "name_zh": "蚌埠市博物馆",
+      "name_en": "Bengbu Museum",
+      "region": "anhui",
+      "province": "安徽省",
+      "macro_region": "华东",
+      "district": "蚌埠市蚌山区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "蚌埠市文化体育旅游局",
+      "founded_year": 1974,
+      "status": "开放中",
+      "address": "安徽省蚌埠市蚌山区东海大道市民广场西侧",
+      "coordinates": {
+        "lat": 32.91444,
+        "lng": 117.38056
+      },
+      "opening_hours": "周二至周日 9:00-17:00（16:30停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费",
+      "official_url": "http://www.ahbbmuseum.com",
+      "architect": "本原设计",
+      "building_style": "外观取意“大禹劈山导淮”，深色GRC石材层叠肌理配回字型内庭",
+      "summary": "蚌埠市博物馆始建于1974年，2015年12月新馆建成开放，为国家一级博物馆，系统呈现淮河中游双墩文化、禹会村遗址及钟离国汉墓考古重大发现。",
+      "highlights": [
+        {
+          "name": "双墩文化刻划符号陶塑",
+          "description": "距今约7300年，对中国文字起源研究具里程碑意义"
+        },
+        {
+          "name": "春秋钟离国青铜乐器与墓葬文物",
+          "description": "震撼呈现淮河流域先秦礼乐与冶铸水平"
+        }
+      ],
+      "wikimedia_query": "Bengbu Museum",
+      "sources": [
+        "http://www.ahbbmuseum.com",
+        "https://zh.wikipedia.org/wiki/蚌埠市博物馆"
+      ]
+    },
+    {
+      "id": "ah-lingjiatan-site-museum",
+      "name_zh": "凌家滩遗址博物馆",
+      "name_en": "Lingjiatan Archaeological Site Museum",
+      "region": "anhui",
+      "province": "安徽省",
+      "macro_region": "华东",
+      "district": "马鞍山市含山县",
+      "grade": null,
+      "category": "历史考古",
+      "operator": "凌家滩国家考古遗址公园管理处",
+      "founded_year": 2025,
+      "status": "开放中",
+      "address": "安徽省马鞍山市含山县铜闸镇长岗村（凌家滩国家考古遗址公园内）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:00；周一闭馆（具体以景区公示为准）",
+      "admission": "按遗址公园及博物馆官方预约政策执行",
+      "official_url": null,
+      "architect": "gad 杰地设计集团",
+      "building_style": "十字院落格局，大面积采用夯土板外墙呼应新石器时代史前聚落风貌",
+      "summary": "凌家滩遗址博物馆于2025年5月16日正式建成开馆，是安徽最新落成的国家级考古遗址博物馆，核心阐释距今约5800—5300年的长江下游史前玉文化与中华文明探源关键遗址。",
+      "highlights": [
+        {
+          "name": "2025年新开馆考古遗址地标",
+          "description": "夯土板立面与史前遗址保护景观高度融合"
+        },
+        {
+          "name": "凌家滩玉人、玉鹰、玉版等玉礼器群",
+          "description": "揭示中国早期天圆地方宇宙观与发达琢玉技艺"
+        }
+      ],
+      "wikimedia_query": "Lingjiatan Site Museum",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/凌家滩遗址"
+      ]
+    },
+    {
+      "id": "fj-fujian-museum",
+      "name_zh": "福建博物院",
+      "name_en": "Fujian Museum",
+      "region": "fujian",
+      "province": "福建省",
+      "macro_region": "华东",
+      "district": "福州市鼓楼区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "福建省文化和旅游厅",
+      "founded_year": 1953,
+      "status": "开放中",
+      "address": "福建省福州市鼓楼区湖头街96号（西湖公园旁）",
+      "coordinates": {
+        "lat": 26.09654,
+        "lng": 119.28114
+      },
+      "opening_hours": "周二至周五 9:00-18:00（17:30停入）；周末及节假日 9:00-20:00；周一闭馆",
+      "admission": "常设展免费（须官方公众号实名预约；部分特展收费）",
+      "official_url": "http://www.fjbwy.com/",
+      "architect": null,
+      "building_style": "白墙灰瓦与现代方正体块临西湖而建，展现八闽文化开放气质",
+      "summary": "福建博物院坐落于福州西湖畔，是国家一级综合性博物馆，系统收藏闽越考古、海上丝绸之路、德化白瓷、南宋服饰与福建近现代革命珍贵文物。",
+      "highlights": [
+        {
+          "name": "西周云雷纹青铜大铙与南宋黄昇墓服饰",
+          "description": "后者被誉为研究宋代纺织与服饰的“天然博物馆”"
+        },
+        {
+          "name": "明何朝宗款德化窑白瓷文昌坐像",
+          "description": "“中国白”德化窑瓷塑艺术巅峰"
+        },
+        {
+          "name": "林觉民烈士《与妻书》原件与五代波斯蓝釉瓶",
+          "description": "兼具近代革命精神与古代海丝文明交流实证"
+        }
+      ],
+      "wikimedia_query": "Fujian Museum Fuzhou",
+      "sources": [
+        "http://www.fjbwy.com/",
+        "https://zh.wikipedia.org/wiki/福建博物院"
+      ]
+    },
+    {
+      "id": "fj-quanzhou-maritime-museum",
+      "name_zh": "福建省泉州海外交通史博物馆",
+      "name_en": "Quanzhou Museum of Overseas Communications History",
+      "region": "fujian",
+      "province": "福建省",
+      "macro_region": "华东",
+      "district": "泉州市丰泽区",
+      "grade": "国家一级博物馆",
+      "category": "海事交通",
+      "operator": "泉州市文化广电和旅游局",
+      "founded_year": 1959,
+      "status": "开放中",
+      "address": "福建省泉州市丰泽区东湖街425号",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:00（16:30停止入场）；周一闭馆（法定节假日除外）",
+      "admission": "免费（须官方公众号实名预约）",
+      "official_url": "http://www.qzhjg.com/",
+      "architect": null,
+      "building_style": "主体新馆形如一艘破浪扬帆的白色帆船，与东湖公园毗邻",
+      "summary": "泉州海外交通史博物馆于1959年创办，是中国唯一专门反映古代海外交通史、海上丝绸之路及多元宗教交流的国家一级专题博物馆，与“泉州：宋元中国的世界海洋商贸中心”世界遗产紧密相关。",
+      "highlights": [
+        {
+          "name": "泉州湾后渚港宋代海船陈列",
+          "description": "国内唯一出土且保存水密隔舱结构的宋代远洋木帆船实物"
+        },
+        {
+          "name": "泉州多元宗教石刻珍藏",
+          "description": "汇聚宋元时期伊斯兰教、基督教、印度教、摩尼教碑刻遗存"
+        }
+      ],
+      "wikimedia_query": "Quanzhou Maritime Museum",
+      "sources": [
+        "http://www.qzhjg.com/",
+        "https://zh.wikipedia.org/wiki/泉州海外交通史博物馆"
+      ]
+    },
+    {
+      "id": "fj-china-museum-for-fujian-taiwan",
+      "name_zh": "中国闽台缘博物馆",
+      "name_en": "China Museum for Fujian-Taiwan Kinship",
+      "region": "fujian",
+      "province": "福建省",
+      "macro_region": "华东",
+      "district": "泉州市丰泽区",
+      "grade": "国家一级博物馆",
+      "category": "文化民俗",
+      "operator": "国家文物局/福建省共建",
+      "founded_year": 2006,
+      "status": "开放中",
+      "address": "福建省泉州市丰泽区北清东路212号",
+      "coordinates": {
+        "lat": 24.93826,
+        "lng": 118.58472
+      },
+      "opening_hours": "周二至周日 9:00-17:00（16:30停入；夏季或节假日延时）；周一闭馆",
+      "admission": "免费",
+      "official_url": "http://www.mtybwg.org.cn/",
+      "architect": null,
+      "building_style": "“天圆地方”四层方形红砖闽南石材建筑，中庭设巨幅火药爆绘壁画",
+      "summary": "中国闽台缘博物馆坐落于泉州清源山脚、西湖北侧，2006年开馆，是全国唯一反映福建与台湾历史渊源关系的大型国家级主题博物馆。",
+      "highlights": [
+        {
+          "name": "闽台五缘历史常设展",
+          "description": "从地缘、血缘、文缘、商缘、法缘系统梳理两岸同源史"
+        },
+        {
+          "name": "蔡国强创作爆绘壁画《同文、同种、同根生》",
+          "description": "屹立于迎宾大厅，极具视觉震撼力"
+        }
+      ],
+      "wikimedia_query": "China Museum for Fujian-Taiwan Kinship",
+      "sources": [
+        "http://www.mtybwg.org.cn/",
+        "https://zh.wikipedia.org/wiki/中国闽台缘博物馆"
+      ]
+    },
+    {
+      "id": "fj-xiamen-museum",
+      "name_zh": "厦门市博物馆",
+      "name_en": "Xiamen Museum",
+      "region": "fujian",
+      "province": "福建省",
+      "macro_region": "华东",
+      "district": "厦门市思明区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "厦门市文化和旅游局",
+      "founded_year": 1983,
+      "status": "开放中",
+      "address": "福建省厦门市思明区体育路95号（文化艺术中心东北部）",
+      "coordinates": {
+        "lat": 24.49417,
+        "lng": 118.10417
+      },
+      "opening_hours": "周二至周五 9:00-17:30；周末及节假日 9:00-20:00；周一闭馆",
+      "admission": "免费（常设展可直接安检入馆）",
+      "official_url": "http://www.xmmuseum.com/",
+      "architect": null,
+      "building_style": "位于厦门文化艺术中心内，融入闽南石构、廊桥与现代通透中庭",
+      "summary": "厦门市博物馆为国家一级综合博物馆，系统展示厦门港湾历史、闽南民俗传统、古今书画与海峡两岸及海外贸易文物。",
+      "highlights": [
+        {
+          "name": "厦门历史与闽南风情展",
+          "description": "详述鹭岛从海防要塞到开放商埠与经济特区的演变"
+        },
+        {
+          "name": "馆藏闽台古器物与海贸瓷器",
+          "description": "汇聚大量宋元明清外销瓷与海峡民间艺术珍品"
+        }
+      ],
+      "wikimedia_query": "Xiamen Museum",
+      "sources": [
+        "http://www.xmmuseum.com/",
+        "https://zh.wikipedia.org/wiki/厦门市博物馆"
+      ]
+    },
+    {
+      "id": "fj-gulangyu-palace-museum",
+      "name_zh": "鼓浪屿故宫文物馆（原故宫鼓浪屿外国文物馆）",
+      "name_en": "Gulangyu Palace Museum Cultural Relics Gallery",
+      "region": "fujian",
+      "province": "福建省",
+      "macro_region": "华东",
+      "district": "厦门市思明区",
+      "grade": null,
+      "category": "艺术美术",
+      "operator": "故宫博物院、厦门市政府合作",
+      "founded_year": 2017,
+      "status": "开放中",
+      "address": "福建省厦门市思明区鼓浪屿鼓新路80号（救世医院旧址）",
+      "coordinates": null,
+      "opening_hours": "每日 9:00-18:00（17:30停止入场；旺季或节假日延至20:00）",
+      "admission": "收费参观（成人参考价约25元）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "修缮利用鼓浪屿百年历史建筑救世医院旧址，红砖廊柱兼具中西特色",
+      "summary": "该馆原名“故宫鼓浪屿外国文物馆”，于2017年5月13日正式开馆，2025年12月正式更名为“鼓浪屿故宫文物馆”并增展中国古代文物，展示故宫博物院珍藏的海外文物与中外文明互鉴精品。",
+      "highlights": [
+        {
+          "name": "18世纪英国造铜镀金象驮转花钟",
+          "description": "故宫博物院珍藏代表性镇馆展品"
+        },
+        {
+          "name": "2025年12月更名增展升级",
+          "description": "在原有外国文物基础上扩充中国古代宫廷精品展陈"
+        }
+      ],
+      "wikimedia_query": "Palace Museum Gallery of Foreign Artifacts from the Forbidden City",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/故宫鼓浪屿外国文物馆",
+        "https://www.fujian.gov.cn"
+      ]
+    },
+    {
+      "id": "fj-gulangyu-piano-museum",
+      "name_zh": "鼓浪屿钢琴博物馆",
+      "name_en": "Gulangyu Piano Museum",
+      "region": "fujian",
+      "province": "福建省",
+      "macro_region": "华东",
+      "district": "厦门市思明区",
+      "grade": null,
+      "category": "特色专题",
+      "operator": "鼓浪屿风景名胜区",
+      "founded_year": 2000,
+      "status": "开放中",
+      "address": "福建省厦门市思明区港后路7号（菽庄花园听涛轩内）",
+      "coordinates": null,
+      "opening_hours": "冬季 8:00-17:30；夏季 8:00-18:00",
+      "admission": "含于菽庄花园门票内（参考价30元）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "坐落于滨海古典园林菽庄花园“听涛轩”内，面朝大海、分一馆二馆",
+      "summary": "鼓浪屿钢琴博物馆依托旅澳华侨胡友义先生捐赠的珍稀古钢琴建立，分一、二两馆展出近百架19至20世纪世界各地产的古董名琴，是“钢琴之岛”世界遗产鼓浪屿的核心文化名片。",
+      "highlights": [
+        {
+          "name": "古董自动钢琴与名厂古琴藏品",
+          "description": "包括镀金钢琴、四角钢琴及固定时段自动演奏与讲解"
+        },
+        {
+          "name": "菽庄花园听涛轩观海空间",
+          "description": "海浪声与百年琴音交织的独特滨海博物馆体验"
+        }
+      ],
+      "wikimedia_query": "Gulangyu Piano Museum",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/鼓浪屿钢琴博物馆"
+      ]
+    },
+    {
+      "id": "fj-overseas-chinese-museum",
+      "name_zh": "华侨博物院",
+      "name_en": "Overseas Chinese Museum",
+      "region": "fujian",
+      "province": "福建省",
+      "macro_region": "华东",
+      "district": "厦门市思明区",
+      "grade": "国家一级博物馆",
+      "category": "文化民俗",
+      "operator": "中国侨联",
+      "founded_year": 1959,
+      "status": "开放中",
+      "address": "福建省厦门市思明区思明南路493号",
+      "coordinates": {
+        "lat": 24.44839,
+        "lng": 118.09646
+      },
+      "opening_hours": "周二至周日 9:00-18:00（17:30停止入场）；周一及除夕闭馆",
+      "admission": "免费",
+      "official_url": "http://www.hqbwy.org.cn",
+      "architect": null,
+      "building_style": "花岗岩白墙绿琉璃瓦“嘉庚风格”中式重檐历史建筑",
+      "summary": "华侨博物院由著名华侨领袖陈嘉庚先生于1956年倡办、1959年正式开放，是中国第一座由华侨集资兴办、全面反映华侨华人历史的国家级一级博物馆。",
+      "highlights": [
+        {
+          "name": "陈嘉庚风格建筑本体",
+          "description": "厦门极具代表性的“穿西装、戴斗笠”近代建筑典范"
+        },
+        {
+          "name": "全球华侨华人历史与侨乡文物",
+          "description": "详实记录东南亚及海外华侨奋斗史与捐资兴学贡献"
+        }
+      ],
+      "wikimedia_query": "Overseas Chinese Museum Xiamen",
+      "sources": [
+        "http://www.hqbwy.org.cn",
+        "https://zh.wikipedia.org/wiki/华侨博物院"
+      ]
+    },
+    {
+      "id": "fj-fujian-folklore-museum",
+      "name_zh": "福建民俗博物馆",
+      "name_en": "Fujian Folklore Museum",
+      "region": "fujian",
+      "province": "福建省",
+      "macro_region": "华东",
+      "district": "福州市鼓楼区",
+      "grade": null,
+      "category": "文化民俗",
+      "operator": "福建省文化和旅游厅",
+      "founded_year": 2006,
+      "status": "开放中",
+      "address": "福建省福州市鼓楼区三坊七巷郎官巷25号（二梅书屋）",
+      "coordinates": null,
+      "opening_hours": "周日至周四 9:00-18:00；周五、六及节假日 9:00-21:00；周二闭馆",
+      "admission": "免费",
+      "official_url": null,
+      "architect": "依托明清古厝二梅书屋建筑群保护设立",
+      "building_style": "典型福州三坊七巷木构天井古民居，粉墙马鞍墙格局完整",
+      "summary": "福建民俗博物馆位于福州三坊七巷历史文化街区二梅书屋，是全国最早创办的省级民俗专题博物馆之一，聚焦八闽婚育、寿诞、茶俗与工艺民俗。",
+      "highlights": [
+        {
+          "name": "三坊七巷二梅书屋古厝本体",
+          "description": "保存精致的清代福州宅第木雕、石阶与庭院格局"
+        },
+        {
+          "name": "八闽岁时与闽越民俗珍藏",
+          "description": "展出寿山石雕、木雕、漆器与传统婚庆民俗器物"
+        }
+      ],
+      "wikimedia_query": "Sanfang Qixiang Fuzhou",
+      "sources": [
+        "http://minsu.fjsen.com/"
+      ]
+    },
+    {
+      "id": "fj-gutian-conference-memorial",
+      "name_zh": "古田会议纪念馆",
+      "name_en": "Gutian Conference Memorial Hall",
+      "region": "fujian",
+      "province": "福建省",
+      "macro_region": "华东",
+      "district": "龙岩市上杭县",
+      "grade": "国家一级博物馆",
+      "category": "革命纪念",
+      "operator": "龙岩市/古田会议纪念馆管理机构",
+      "founded_year": 1974,
+      "status": "开放中",
+      "address": "福建省龙岩市上杭县古田镇古田路85号",
+      "coordinates": {
+        "lat": 25.2245,
+        "lng": 116.8186
+      },
+      "opening_hours": "夏令 8:00-18:00；冬令 8:00-17:30（全年开放，中午不休）",
+      "admission": "免费",
+      "official_url": "http://www.gthyjng.com",
+      "architect": null,
+      "building_style": "依托白墙灰瓦古田会议会址旧址与现代坡顶纪念馆新馆",
+      "summary": "古田会议纪念馆1964年筹建、1974年10月正式开放，为国家一级博物馆，统筹保护古田会议会址及多处红军革命旧址群，铭刻“思想建党、政治建军”的历史坐标。",
+      "highlights": [
+        {
+          "name": "古田会议会址（廖氏宗祠）",
+          "description": "1929年12月红四军第九次党代表大会召开旧址"
+        },
+        {
+          "name": "古田会议决议历史文献与革命文物",
+          "description": "保存大量红军时期标语、电文、生活用具及历史档案"
+        }
+      ],
+      "wikimedia_query": "Gutian Conference Memorial Hall",
+      "sources": [
+        "http://www.gthyjng.com",
+        "https://zh.wikipedia.org/wiki/古田会议纪念馆"
+      ]
+    },
+    {
+      "id": "fj-fujian-tulou-museum",
+      "name_zh": "福建土楼博物馆",
+      "name_en": "Fujian Tulou Museum",
+      "region": "fujian",
+      "province": "福建省",
+      "macro_region": "华东",
+      "district": "龙岩市永定区",
+      "grade": null,
+      "category": "文化民俗",
+      "operator": "龙岩市永定区文旅部门",
+      "founded_year": 2013,
+      "status": "开放中",
+      "address": "福建省龙岩市永定区凤城镇龙兴路1号（客家博览园内）",
+      "coordinates": null,
+      "opening_hours": "周二至周五 8:30-11:30、14:30-17:00；周末及节假日 8:30-17:00；周一闭馆",
+      "admission": "免费",
+      "official_url": "http://www.fjtlbwg.com",
+      "architect": null,
+      "building_style": "汲取圆形客家土楼夯土合院意向构建的现代专题博物馆",
+      "summary": "福建土楼博物馆于2013年正式成立、2014年试开馆，位于永定客家博览园内，系统呈现世界文化遗产福建土楼的营造技艺、家族伦理与客家迁徙史。",
+      "highlights": [
+        {
+          "name": "土楼夯土营造与力学模型展",
+          "description": "直观解密防震、防火、防潮与聚族而居的建筑智慧"
+        },
+        {
+          "name": "清代“儒林第”金漆牌匾与石屏",
+          "description": "馆藏上万件（套）客家历史民俗与土楼实物"
+        }
+      ],
+      "wikimedia_query": "Fujian Tulou Museum Yongding",
+      "sources": [
+        "http://www.fjtlbwg.com"
+      ]
+    },
+    {
+      "id": "fj-sanming-museum",
+      "name_zh": "三明市博物馆",
+      "name_en": "Sanming Museum",
+      "region": "fujian",
+      "province": "福建省",
+      "macro_region": "华东",
+      "district": "三明市三元区",
+      "grade": null,
+      "category": "综合历史",
+      "operator": "三明市文化和旅游局",
+      "founded_year": 1986,
+      "status": "开放中",
+      "address": "福建省三明市三元区徐碧街道江滨路665号（城市文化广场内）",
+      "coordinates": {
+        "lat": 26.29278,
+        "lng": 117.65111
+      },
+      "opening_hours": "周二至周日 9:00-17:00（16:30停止入场）；周一闭馆",
+      "admission": "免费",
+      "official_url": "http://www.smsbwg.cn",
+      "architect": null,
+      "building_style": "位于贵溪洋新区城市文化广场内，现代庄重大气",
+      "summary": "三明市博物馆成立于1986年，围绕闽中客家文化、史前万寿岩遗址联动、古代陶瓷与中央苏区红色记忆构筑陈列体系。",
+      "highlights": [
+        {
+          "name": "万寿岩旧石器时代文化关联展",
+          "description": "衔接华东最早人类洞穴遗址群的考古脉络"
+        },
+        {
+          "name": "客家祖地与闽中历史文物",
+          "description": "系统梳理三明历代遗存与中央苏区历史"
+        }
+      ],
+      "wikimedia_query": "Sanming Museum",
+      "sources": [
+        "http://www.smsbwg.cn",
+        "https://zh.wikipedia.org/wiki/三明市博物馆"
+      ]
+    },
+    {
+      "id": "fj-putian-museum",
+      "name_zh": "莆田市博物馆",
+      "name_en": "Putian Museum",
+      "region": "fujian",
+      "province": "福建省",
+      "macro_region": "华东",
+      "district": "莆田市城厢区",
+      "grade": null,
+      "category": "综合历史",
+      "operator": "莆田市文化和旅游局",
+      "founded_year": 1986,
+      "status": "开放中",
+      "address": "福建省莆田市城厢区龙桥街道延寿175号（绶溪公园东侧）",
+      "coordinates": null,
+      "opening_hours": "周二至周五夏 9:00-17:30、冬 9:00-16:30；周末及节假日设夜间开放；周一闭馆",
+      "admission": "免费",
+      "official_url": "http://www.putianbwg.cn",
+      "architect": null,
+      "building_style": "现代新馆于2017年投用，坐落于绶溪公园东侧，立面取意“妈祖凤冠”或古建神韵",
+      "summary": "莆田市博物馆成立于1986年，2017年新馆建成开放，集中展现兴化府历史、世界非遗妈祖信俗文化及莆田木雕、书画工艺珍藏。",
+      "highlights": [
+        {
+          "name": "妈祖文化与海丝信俗专题展",
+          "description": "详实呈现湄洲妈祖信俗向全球传播的历史轨迹"
+        },
+        {
+          "name": "兴化木雕与宋明文献书画",
+          "description": "荟萃莆田“文献名邦”深厚人文与工艺底蕴"
+        }
+      ],
+      "wikimedia_query": "Putian Museum",
+      "sources": [
+        "http://www.putianbwg.cn"
+      ]
+    },
+    {
+      "id": "fj-jinjiang-museum",
+      "name_zh": "晋江市博物馆",
+      "name_en": "Jinjiang Museum",
+      "region": "fujian",
+      "province": "福建省",
+      "macro_region": "华东",
+      "district": "泉州晋江市",
+      "grade": null,
+      "category": "综合历史",
+      "operator": "晋江市文化和旅游局",
+      "founded_year": 1986,
+      "status": "开放中",
+      "address": "福建省泉州晋江市世纪大道382号",
+      "coordinates": null,
+      "opening_hours": "夏令(5-9月) 9:00-18:00；冬令(10-4月) 9:00-17:30；周一闭馆",
+      "admission": "免费",
+      "official_url": "http://www.jjbwg.com",
+      "architect": null,
+      "building_style": "闽南红砖石构与现代展馆体量结合",
+      "summary": "晋江市博物馆成立于1986年，2002年10月新馆开放，是县域博物馆中的重要典范，馆藏涵盖草庵摩尼教关联文物、古代窑址青瓷与华侨海丝档案。",
+      "highlights": [
+        {
+          "name": "“明教会”黑釉碗与宋绞胎弥勒造像",
+          "description": "国家一级文物，实证宋元泉州晋江多元宗教交融"
+        },
+        {
+          "name": "唐越窑青釉刻花盒",
+          "description": "揭示晋江古代对外港贸与南北窑业交流"
+        }
+      ],
+      "wikimedia_query": "Jinjiang Museum",
+      "sources": [
+        "http://www.jjbwg.com"
+      ]
+    },
+    {
+      "id": "jx-jiangxi-museum",
+      "name_zh": "江西省博物馆",
+      "name_en": "Jiangxi Provincial Museum",
+      "region": "jiangxi",
+      "province": "江西省",
+      "macro_region": "华东",
+      "district": "南昌市红谷滩区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "江西省文化和旅游厅",
+      "founded_year": 1953,
+      "status": "开放中",
+      "address": "江西省南昌市红谷滩区赣江北大道698号（江西省文化中心）",
+      "coordinates": {
+        "lat": 28.70926,
+        "lng": 115.87698
+      },
+      "opening_hours": "周二至周日 9:00-17:00（16:00停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费",
+      "official_url": "http://www.jxmuseum.cn",
+      "architect": null,
+      "building_style": "以方盒为原型寓意“宝盒”，屹立于赣江西岸江西省文化中心",
+      "summary": "江西省博物馆1953年筹建、1961年正式开馆，2020年9月迁入赣江北大道新馆。馆藏以商代新干大洋洲青铜器群、汉代海昏侯精品及景德镇、吉州窑瓷器惊艳学界。",
+      "highlights": [
+        {
+          "name": "伏鸟双尾青铜虎与双面神人青铜面具",
+          "description": "新干大洋洲商墓出土，中国南方青铜文明最高峰代表"
+        },
+        {
+          "name": "兽面纹鹿耳四足青铜甗（“甗王”）",
+          "description": "一次浑铸成形的商代大型青铜礼器"
+        },
+        {
+          "name": "元青花釉里红楼阁式瓷谷仓",
+          "description": "首批禁止出国（境）展览文物，景德镇瓷艺绝唱"
+        }
+      ],
+      "wikimedia_query": "Jiangxi Provincial Museum Nanchang",
+      "sources": [
+        "http://www.jxmuseum.cn",
+        "https://zh.wikipedia.org/wiki/江西省博物馆"
+      ]
+    },
+    {
+      "id": "jx-haihunhou-museum",
+      "name_zh": "南昌汉代海昏侯国遗址博物馆",
+      "name_en": "Nanchang Han Dynasty Haihunhou Site Museum",
+      "region": "jiangxi",
+      "province": "江西省",
+      "macro_region": "华东",
+      "district": "南昌市新建区",
+      "grade": "国家一级博物馆",
+      "category": "历史考古",
+      "operator": "南昌汉代海昏侯国遗址管理局",
+      "founded_year": 2016,
+      "status": "开放中",
+      "address": "江西省南昌市新建区大塘坪乡海昏大道1号",
+      "coordinates": null,
+      "opening_hours": "每日 9:00-17:00（16:00停止入馆）",
+      "admission": "收费参观（须实名预约）",
+      "official_url": "http://www.hhhhg.com.cn",
+      "architect": null,
+      "building_style": "外观凝练汉代龙纹飘逸曲线，气势舒展",
+      "summary": "南昌汉代海昏侯国遗址博物馆2020年9月23日正式开放，2024年第五批晋升国家一级博物馆，依托我国保存最完好、出土文物最多的西汉列侯墓园遗址而建。",
+      "highlights": [
+        {
+          "name": "海昏侯刘贺墓黄金、马蹄金与麟趾金",
+          "description": "刷新中国汉代考古单墓出土黄金数量纪录"
+        },
+        {
+          "name": "青铜雁鱼灯、孔子徒人图漆衣镜与刘贺玉印",
+          "description": "全面还原西汉诸侯王礼制生活与儒学传播实证"
+        }
+      ],
+      "wikimedia_query": "Haihunhou Site Museum Nanchang",
+      "sources": [
+        "http://www.hhhhg.com.cn",
+        "https://zh.wikipedia.org/wiki/南昌汉代海昏侯国遗址博物馆"
+      ]
+    },
+    {
+      "id": "jx-jingdezhen-china-ceramics-museum",
+      "name_zh": "景德镇中国陶瓷博物馆",
+      "name_en": "Jingdezhen China Ceramics Museum",
+      "region": "jiangxi",
+      "province": "江西省",
+      "macro_region": "华东",
+      "district": "景德镇市昌江区",
+      "grade": "国家一级博物馆",
+      "category": "特色专题",
+      "operator": "景德镇市文化广电旅游局",
+      "founded_year": 1954,
+      "status": "开放中",
+      "address": "江西省景德镇市昌江区紫晶北路1号（昌南湖畔）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:00（16:30停止入馆）；周一闭馆",
+      "admission": "免费（须预约）",
+      "official_url": null,
+      "architect": "同济大学建筑设计研究院",
+      "building_style": "隐于两山之间，立面呼应手工拉坯流线与陶瓷裂纹釉肌理",
+      "summary": "景德镇中国陶瓷博物馆前身为郭沫若提议创建的景德镇陶瓷馆（1954年），新馆2015年迁址昌南湖畔开放，是国内首家大型国家级陶瓷艺术专业博物馆，为国家一级博物馆。",
+      "highlights": [
+        {
+          "name": "景德镇千年窑火通史展",
+          "description": "从宋代青白瓷、元青花到明清御窑与近现代艺术瓷完整收藏"
+        },
+        {
+          "name": "“无语菩萨”等网红与学术并重精品",
+          "description": "兼具极高史学价值与当代公众文化热度"
+        }
+      ],
+      "wikimedia_query": "Jingdezhen China Ceramics Museum",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/景德镇中国陶瓷博物馆"
+      ]
+    },
+    {
+      "id": "jx-jingdezhen-imperial-kiln-museum",
+      "name_zh": "景德镇御窑博物馆",
+      "name_en": "Jingdezhen Imperial Kiln Museum",
+      "region": "jiangxi",
+      "province": "江西省",
+      "macro_region": "华东",
+      "district": "景德镇市珠山区",
+      "grade": "国家一级博物馆",
+      "category": "历史考古",
+      "operator": "景德镇御窑博物院",
+      "founded_year": 2020,
+      "status": "开放中",
+      "address": "江西省景德镇市珠山区中华路（御窑厂国家考古遗址公园内）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:00（夜间及节假日延时以景区公告为准）",
+      "admission": "需购票/预约（详见景德镇御窑博物院公告）",
+      "official_url": "http://www.jdzyybwy.com",
+      "architect": "朱锫（朱锫建筑设计事务所 + 清华大学建筑设计研究院）",
+      "building_style": "八座大小不一的双曲面拱体砖窑造型，部分用回收老窑砖砌筑并沉入地下",
+      "summary": "景德镇御窑博物馆（御窑博物院2024年晋升国家一级博物馆）建于明清御窑厂遗址公园内，由朱锫设计，凭借惊艳的砖砌拱窑建筑荣膺多项国际建筑大奖，专注出土落选御用瓷修复研究。",
+      "highlights": [
+        {
+          "name": "朱锫“柴窑拱体”建筑奇迹",
+          "description": "新老窑砖交织的八座拱体紧扣景德镇传统蛋形窑记忆"
+        },
+        {
+          "name": "明代御窑落选修复瓷珍藏",
+          "description": "出土拼接的成化、永乐、宣德珍罕官窑标本独步全球"
+        }
+      ],
+      "wikimedia_query": "Jingdezhen Imperial Kiln Museum",
+      "sources": [
+        "http://www.jdzyybwy.com",
+        "https://www.studiozhupei.com"
+      ]
+    },
+    {
+      "id": "jx-nanchang-august-1-memorial",
+      "name_zh": "南昌八一起义纪念馆",
+      "name_en": "Memorial Hall of the August 1st Uprising",
+      "region": "jiangxi",
+      "province": "江西省",
+      "macro_region": "华东",
+      "district": "南昌市西湖区",
+      "grade": "国家一级博物馆",
+      "category": "革命纪念",
+      "operator": "南昌市文化广电旅游局",
+      "founded_year": 1956,
+      "status": "开放中",
+      "address": "江西省南昌市西湖区中山路380号",
+      "coordinates": {
+        "lat": 28.67816,
+        "lng": 115.88437
+      },
+      "opening_hours": "周二至周日 9:00-21:00（提前30分钟停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费",
+      "official_url": "http://www.ncbyqyjng.com",
+      "architect": null,
+      "building_style": "保留江西大旅社旧址，扩建陈列大楼融入“汉阳造”步枪与军徽视觉元素",
+      "summary": "南昌八一起义纪念馆1956年筹建、1959年10月1日开放，依托原江西大旅社（南昌起义总指挥部旧址）建设，为国家一级博物馆，被誉为“军旗升起的地方”。",
+      "highlights": [
+        {
+          "name": "南昌起义总指挥部旧址（江西大旅社）",
+          "description": "1927年8月1日打响武装反抗国民党反动派第一枪"
+        },
+        {
+          "name": "八一主题陈列与夜间开放服务",
+          "description": "详实呈现人民军队创建初期的武器、电文与文献"
+        }
+      ],
+      "wikimedia_query": "August 1 Nanchang Uprising Memorial Hall",
+      "sources": [
+        "http://www.ncbyqyjng.com",
+        "https://zh.wikipedia.org/wiki/南昌八一起义纪念馆"
+      ]
+    },
+    {
+      "id": "jx-jinggangshan-revolution-museum",
+      "name_zh": "井冈山革命博物馆",
+      "name_en": "Jinggangshan Revolution Museum",
+      "region": "jiangxi",
+      "province": "江西省",
+      "macro_region": "华东",
+      "district": "吉安市井冈山市",
+      "grade": "国家一级博物馆",
+      "category": "革命纪念",
+      "operator": "井冈山革命博物馆管理机构",
+      "founded_year": 1959,
+      "status": "开放中",
+      "address": "江西省吉安市井冈山市茨坪红军南路5号1栋",
+      "coordinates": {
+        "lat": 26.57083,
+        "lng": 114.16083
+      },
+      "opening_hours": "周二至周日 8:00-17:00（16:30停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费",
+      "official_url": "https://www.jgsgmbwg.com",
+      "architect": null,
+      "building_style": "融合红军纪念精神与赣南山地建筑灰白石材体量",
+      "summary": "井冈山革命博物馆于1959年竣工开放，2007年新馆改扩建重开，是中国首批国家一级博物馆，也是国内全面展示井冈山革命根据地斗争史的权威殿堂。",
+      "highlights": [
+        {
+          "name": "中国第一个农村革命根据地史料",
+          "description": "完整记录秋收起义、三湾改编与井冈山会师历史"
+        },
+        {
+          "name": "大型全景画与红军珍贵实物",
+          "description": "生动还原黄洋界保卫战等经典革命场景"
+        }
+      ],
+      "wikimedia_query": "Jinggangshan Revolution Museum",
+      "sources": [
+        "https://www.jgsgmbwg.com",
+        "https://zh.wikipedia.org/wiki/井冈山革命博物馆"
+      ]
+    },
+    {
+      "id": "jx-ruijin-central-soviet-memorial",
+      "name_zh": "瑞金中央革命根据地纪念馆",
+      "name_en": "Memorial Museum of the Central Revolutionary Base Area",
+      "region": "jiangxi",
+      "province": "江西省",
+      "macro_region": "华东",
+      "district": "赣州市瑞金市",
+      "grade": "国家一级博物馆",
+      "category": "革命纪念",
+      "operator": "瑞金中央革命根据地纪念馆管理机构",
+      "founded_year": 1958,
+      "status": "开放中",
+      "address": "江西省赣州市瑞金市象湖镇龙珠路1号",
+      "coordinates": null,
+      "opening_hours": "夏 8:30-17:30；冬 8:30-17:00；周一闭馆检修（法定节假日除外）",
+      "admission": "免费",
+      "official_url": "http://www.rjjng.com.cn",
+      "architect": null,
+      "building_style": "红军帽意象与现代纪念性建筑对称布局，坐落于中华苏维埃纪念园",
+      "summary": "瑞金中央革命根据地纪念馆（中央革命根据地历史博物馆）前身为1958年瑞金革命纪念馆，2007年新馆落成，为国家一级博物馆，展现“共和国摇篮”中华苏维埃临时中央政府历史。",
+      "highlights": [
+        {
+          "name": "中华苏维埃共和国历史陈列",
+          "description": "详尽展示苏区政权建设、法治、财经与军事历程"
+        },
+        {
+          "name": "苏区旧址群联动",
+          "description": "衔接叶坪、沙洲坝红井等革命旧址"
+        }
+      ],
+      "wikimedia_query": "Central Revolutionary Base Memorial Museum Ruijin",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/中央革命根据地历史博物馆"
+      ]
+    },
+    {
+      "id": "jx-ganzhou-museum",
+      "name_zh": "赣州市博物馆",
+      "name_en": "Ganzhou Museum",
+      "region": "jiangxi",
+      "province": "江西省",
+      "macro_region": "华东",
+      "district": "赣州市章贡区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "赣州市文化广电旅游局",
+      "founded_year": 1960,
+      "status": "开放中",
+      "address": "江西省赣州市章贡区赣康路与长宁路交汇处",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:00（16:30停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费",
+      "official_url": "https://www.gzsbwg.cn",
+      "architect": null,
+      "building_style": "坐落于章江新区城市中央公园西侧，现代大气",
+      "summary": "赣州市博物馆始建于1960年，新馆2015年底试开放，为国家一级博物馆，集中展现赣南客家文化、宋代古城文化、七里镇窑与白垩纪恐龙化石遗存。",
+      "highlights": [
+        {
+          "name": "宋代赣州城与七里镇窑陶瓷",
+          "description": "揭示“江南宋城”建筑风貌及宋元青白与黑釉瓷业"
+        },
+        {
+          "name": "赣南客家与恐龙化石展",
+          "description": "特色融合客家文化与南康、赣州白垩纪古生物资源"
+        }
+      ],
+      "wikimedia_query": "Ganzhou Museum",
+      "sources": [
+        "https://www.gzsbwg.cn"
+      ]
+    },
+    {
+      "id": "jx-jiujiang-museum",
+      "name_zh": "九江市博物馆",
+      "name_en": "Jiujiang Museum",
+      "region": "jiangxi",
+      "province": "江西省",
+      "macro_region": "华东",
+      "district": "九江市八里湖新区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "九江市文化广电旅游局",
+      "founded_year": 1978,
+      "status": "开放中",
+      "address": "江西省九江市八里湖新区文博园内",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:00（16:30停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费",
+      "official_url": null,
+      "architect": null,
+      "building_style": "坐落于八里湖新区文博园，临湖而筑",
+      "summary": "九江市博物馆成立于1978年6月，新馆2012年5月免费开放，2020年获评国家一级博物馆，聚焦九江浔阳古城、庐山文化及古代长江商贸航运史。",
+      "highlights": [
+        {
+          "name": "浔阳江畔通史与庐山人文",
+          "description": "展现历代文人咏诵庐山与长江中下游水陆枢纽史"
+        },
+        {
+          "name": "九江出土青铜与明清陶瓷",
+          "description": "系统汇聚赣北古代文物精华"
+        }
+      ],
+      "wikimedia_query": "Jiujiang Museum",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/九江市博物馆"
+      ]
+    },
+    {
+      "id": "jx-jiangxi-art-museum",
+      "name_zh": "江西省美术馆",
+      "name_en": "Jiangxi Art Museum",
+      "region": "jiangxi",
+      "province": "江西省",
+      "macro_region": "华东",
+      "district": "南昌市西湖区",
+      "grade": null,
+      "category": "艺术美术",
+      "operator": "江西省文化和旅游厅",
+      "founded_year": 2012,
+      "status": "开放中",
+      "address": "江西省南昌市西湖区八一大道266号（八一广场西侧）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:00（16:30停止入馆）；周一闭馆",
+      "admission": "免费",
+      "official_url": "http://www.jxmsg.com.cn",
+      "architect": null,
+      "building_style": "利用1968年建成的历史建筑改造而成，宏伟庄重的苏式柱廊立面",
+      "summary": "江西省美术馆大楼始建于1968年（原毛泽东思想胜利万岁馆），2012年正式建馆，2020年7月迁址八一广场西侧正式揭牌开馆，是赣鄱大地核心公立美术馆。",
+      "highlights": [
+        {
+          "name": "八一广场西侧历史地标建筑",
+          "description": "庄重柱廊与现代艺术空间改造和谐统一"
+        },
+        {
+          "name": "赣鄱美术与主题艺术大展",
+          "description": "常年策划现当代油画、国画、雕塑及版画展览"
+        }
+      ],
+      "wikimedia_query": "Jiangxi Art Museum Nanchang",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/江西省美术馆"
+      ]
+    },
+    {
+      "id": "jx-shangrao-museum",
+      "name_zh": "上饶市博物馆",
+      "name_en": "Shangrao Museum",
+      "region": "jiangxi",
+      "province": "江西省",
+      "macro_region": "华东",
+      "district": "上饶市信州区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "上饶市文化广电旅游局",
+      "founded_year": 1979,
+      "status": "开放中",
+      "address": "江西省上饶市信州区广信大道19号",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:00（16:30停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费",
+      "official_url": null,
+      "architect": null,
+      "building_style": "现代新馆于2018—2019年落成开放，造型稳重",
+      "summary": "上饶市博物馆成立于1979年，2024年第五批新晋国家一级博物馆，展现信江流域文明、宋代理学文脉、万年稻作文化渊源及赣东北红色革命史。",
+      "highlights": [
+        {
+          "name": "万年仙人洞稻作文化联动",
+          "description": "回溯长江中游史前人类定居与原始陶作"
+        },
+        {
+          "name": "信江人文与宋元明清文物",
+          "description": "彰显上饶“上乘富饶、生态之都”历史底蕴"
+        }
+      ],
+      "wikimedia_query": "Shangrao Museum",
+      "sources": [
+        "https://www.news.cn"
+      ]
+    },
+    {
+      "id": "jx-pingxiang-museum",
+      "name_zh": "萍乡博物馆",
+      "name_en": "Pingxiang Museum",
+      "region": "jiangxi",
+      "province": "江西省",
+      "macro_region": "华东",
+      "district": "萍乡市安源区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "萍乡市文化广电旅游局",
+      "founded_year": 1979,
+      "status": "开放中",
+      "address": "江西省萍乡市安源区滨河东路376号",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:00（16:30停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费",
+      "official_url": null,
+      "architect": null,
+      "building_style": "现代综合性地方文博建筑，2010年10月新馆建成开放",
+      "summary": "萍乡博物馆成立于1979年1月，2020年获评国家一级博物馆，立足湘赣边界，系统展示萍乡历史考古、白垩纪恐龙蛋化石群及近代安源工矿文化。",
+      "highlights": [
+        {
+          "name": "恐龙化石与湘赣古文化",
+          "description": "馆藏丰富中生代地质遗存及商周汉唐文物"
+        },
+        {
+          "name": "傩文化与萍乡工业记忆",
+          "description": "特色呈现赣西傩面具非遗与早期工业历程"
+        }
+      ],
+      "wikimedia_query": "Pingxiang Museum",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/萍乡博物馆"
+      ]
+    },
+    {
+      "id": "sd-shandong-museum",
+      "name_zh": "山东博物馆",
+      "name_en": "Shandong Museum",
+      "region": "shandong",
+      "province": "山东省",
+      "macro_region": "华东",
+      "district": "济南市历下区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "山东省文化和旅游厅",
+      "founded_year": 1954,
+      "status": "开放中",
+      "address": "山东省济南市历下区经十路11899号",
+      "coordinates": {
+        "lat": 36.6448,
+        "lng": 117.0303
+      },
+      "opening_hours": "周二至周日 9:00-17:00（16:00停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费（须预约）",
+      "official_url": "http://www.sdmuseum.com",
+      "architect": null,
+      "building_style": "以“天圆地方”为设计理念，巨型穹顶矗立于稳重方体基座之上",
+      "summary": "山东博物馆创立于1954年，是新中国成立后建立的第一座省级综合性地志博物馆。经十路新馆于2010年建成开放，以海岱史前黑陶、商周青铜与汉画像石闻达天下。",
+      "highlights": [
+        {
+          "name": "蛋壳黑陶高柄杯（龙山文化）",
+          "description": "胎壁薄如蛋壳、仅0.2—0.3毫米，史前制陶工艺绝唱"
+        },
+        {
+          "name": "商代亚丑钺与鲁国大玉璧",
+          "description": "海岱青铜重器与东周齐鲁礼制象征"
+        },
+        {
+          "name": "东汉颂德与画像石、明鲁王九旒冕",
+          "description": "全景展现齐鲁千年礼乐与工艺高峰"
+        }
+      ],
+      "wikimedia_query": "Shandong Museum Jinan",
+      "sources": [
+        "http://www.sdmuseum.com",
+        "https://zh.wikipedia.org/wiki/山东博物馆"
+      ]
+    },
+    {
+      "id": "sd-qingdao-museum",
+      "name_zh": "青岛市博物馆",
+      "name_en": "Qingdao Museum",
+      "region": "shandong",
+      "province": "山东省",
+      "macro_region": "华东",
+      "district": "青岛市崂山区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "青岛市文化和旅游局",
+      "founded_year": 1965,
+      "status": "开放中",
+      "address": "山东省青岛市崂山区梅岭东路51号",
+      "coordinates": {
+        "lat": 36.10139,
+        "lng": 120.46806
+      },
+      "opening_hours": "旺季(5-10月) 9:00-17:00；淡季(11-4月) 9:00-16:30；周一闭馆",
+      "admission": "免费",
+      "official_url": "http://www.qingdaomuseum.com",
+      "architect": null,
+      "building_style": "灰白石材方正体量与玻璃幕墙结合，毗邻石老人与文化轴线",
+      "summary": "青岛市博物馆始建于1965年，崂山区新馆于2000—2001年投入使用，是国家一级博物馆，尤以北朝石造像、宋元明清瓷器与明清山东书画著称。",
+      "highlights": [
+        {
+          "name": "北魏石雕造像与明代古籍善本",
+          "description": "拥有两尊国家级珍贵大型北朝造像及《永乐大典》等稀缺典籍"
+        },
+        {
+          "name": "青岛七千年历史陈列",
+          "description": "衔接胶东东夷文化与近代海洋商埠变迁"
+        }
+      ],
+      "wikimedia_query": "Qingdao Museum",
+      "sources": [
+        "http://www.qingdaomuseum.com",
+        "https://zh.wikipedia.org/wiki/青岛市博物馆"
+      ]
+    },
+    {
+      "id": "sd-tsingtao-beer-museum",
+      "name_zh": "青岛啤酒博物馆",
+      "name_en": "Tsingtao Beer Museum",
+      "region": "shandong",
+      "province": "山东省",
+      "macro_region": "华东",
+      "district": "青岛市市北区",
+      "grade": "国家一级博物馆",
+      "category": "工业遗产",
+      "operator": "青岛啤酒股份有限公司",
+      "founded_year": 2003,
+      "status": "开放中",
+      "address": "山东省青岛市市北区登州路56-1号",
+      "coordinates": null,
+      "opening_hours": "每日约 8:00/9:00-17:30/18:00（具体以景区最新动态为准）",
+      "admission": "收费参观",
+      "official_url": "http://www.tsingtaomuseum.com",
+      "architect": "依托1903年青岛啤酒厂早期德式工业砖木厂房群改建",
+      "building_style": "红砖清水墙、德式坡顶与百年铜质糖化设备共同构成工业遗产标杆",
+      "summary": "青岛啤酒博物馆于2003年8月15日青岛啤酒厂百年华诞之际开业，是国家一级博物馆，将中国近代啤酒工业史、德式遗产建筑保护与沉浸式酿造体验融为一体。",
+      "highlights": [
+        {
+          "name": "1903年原厂德式红砖老建筑",
+          "description": "保留百余年前西门子电机、老式铜制糖化锅等真实设备"
+        },
+        {
+          "name": "全流程酿造工艺与鲜啤品鉴",
+          "description": "中国工业旅游与工业遗产活化标杆博物馆"
+        }
+      ],
+      "wikimedia_query": "Tsingtao Beer Museum",
+      "sources": [
+        "http://www.tsingtaomuseum.com",
+        "https://zh.wikipedia.org/wiki/青岛啤酒博物馆"
+      ]
+    },
+    {
+      "id": "sd-pla-navy-museum",
+      "name_zh": "中国人民解放军海军博物馆",
+      "name_en": "Chinese People's Liberation Army Navy Museum",
+      "region": "shandong",
+      "province": "山东省",
+      "macro_region": "华东",
+      "district": "青岛市市南区",
+      "grade": "国家一级博物馆",
+      "category": "海事交通",
+      "operator": "中国人民解放军海军",
+      "founded_year": 1989,
+      "status": "开放中",
+      "address": "山东省青岛市市南区莱阳路8号",
+      "coordinates": {
+        "lat": 36.05694,
+        "lng": 120.32667
+      },
+      "opening_hours": "周二至周日 9:00-17:00（16:00停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费（须实名预约）",
+      "official_url": "http://www.hjbwg.com",
+      "architect": null,
+      "building_style": "海浪与舰桥意象白色新主馆于2021年落成，临海衔接舰艇码头展区",
+      "summary": "中国人民解放军海军博物馆1989年10月1日正式开放，2021年建党百年之际新馆盛大重开，2024年第五批晋升国家一级博物馆，是中国唯一全面反映中国海军发展的军事博物馆。",
+      "highlights": [
+        {
+          "name": "海上舰艇实船展区",
+          "description": "停泊退役驱逐舰、核潜艇（如“长征一号”）等大国重器供公众近观"
+        },
+        {
+          "name": "新馆人民海军史陈列",
+          "description": "覆盖古代海防、近代海军与新时代深蓝舰队装备"
+        }
+      ],
+      "wikimedia_query": "PLA Navy Museum Qingdao",
+      "sources": [
+        "http://www.hjbwg.com",
+        "https://zh.wikipedia.org/wiki/中国人民解放军海军博物馆"
+      ]
+    },
+    {
+      "id": "sd-confucius-museum",
+      "name_zh": "孔子博物馆",
+      "name_en": "Confucius Museum",
+      "region": "shandong",
+      "province": "山东省",
+      "macro_region": "华东",
+      "district": "济宁市曲阜市",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "山东省/曲阜市",
+      "founded_year": 2019,
+      "status": "开放中",
+      "address": "山东省曲阜市孔子大道100号",
+      "coordinates": {
+        "lat": 35.55532,
+        "lng": 116.98362
+      },
+      "opening_hours": "周二至周日 9:00-17:00（16:00停止入园）；周一闭馆（法定节假日除外）",
+      "admission": "免费（须预约）",
+      "official_url": "http://www.kzbwg.cn",
+      "architect": "吴良镛（两院院士、清华大学）",
+      "building_style": "坐落于曲阜中轴南端，以灰石坡顶与高台序列呼应曲阜“三孔”礼制精神",
+      "summary": "孔子博物馆由吴良镛院士担纲总体建筑设计，2018年试运行、2019年9月6日正式开馆，为国家一级博物馆，系统承接原孔府旧藏近70万件文物与档案。",
+      "highlights": [
+        {
+          "name": "商周十供与孔府档案文献",
+          "description": "保存自明嘉靖至1948年的近30万件世界级连续性私家档案"
+        },
+        {
+          "name": "汉唐礼器与《圣迹图》等儒学典藏",
+          "description": "以数字化与传统文物结合诠释孔子生平与儒家文化"
+        }
+      ],
+      "wikimedia_query": "Confucius Museum Qufu",
+      "sources": [
+        "http://www.kzbwg.cn",
+        "https://zh.wikipedia.org/wiki/孔子博物馆"
+      ]
+    },
+    {
+      "id": "sd-jinan-museum",
+      "name_zh": "济南市博物馆",
+      "name_en": "Jinan Museum",
+      "region": "shandong",
+      "province": "山东省",
+      "macro_region": "华东",
+      "district": "济南市历下区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "济南市文化和旅游局",
+      "founded_year": 1958,
+      "status": "开放中",
+      "address": "山东省济南市历下区经十一路30号",
+      "coordinates": {
+        "lat": 36.64514,
+        "lng": 117.02689
+      },
+      "opening_hours": "周二至周日 9:00-17:00（16:30停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费",
+      "official_url": "http://www.jinanmuseum.cn",
+      "architect": null,
+      "building_style": "依傍千佛山麓，现代建筑与园林广场相接",
+      "summary": "济南市博物馆成立于1958年12月，为国家一级博物馆，是展现济南“泉城”四千年文明脉络及西汉乐舞杂技陶俑、古代佛像与明清书画的核心场馆。",
+      "highlights": [
+        {
+          "name": "西汉彩绘乐舞杂技陶俑",
+          "description": "无极山汉墓出土，生动定格两千年前齐鲁百戏盛宴"
+        },
+        {
+          "name": "馆藏明清书画与隋唐石造像",
+          "description": "展现古城历下深厚佛雕艺术与名士收藏传统"
+        }
+      ],
+      "wikimedia_query": "Jinan Municipal Museum",
+      "sources": [
+        "http://www.jinanmuseum.cn",
+        "https://zh.wikipedia.org/wiki/济南市博物馆"
+      ]
+    },
+    {
+      "id": "sd-qi-heritage-museum",
+      "name_zh": "齐文化博物院",
+      "name_en": "Qi Heritage Museum",
+      "region": "shandong",
+      "province": "山东省",
+      "macro_region": "华东",
+      "district": "淄博市临淄区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "淄博市临淄区/齐文化博物院",
+      "founded_year": 2015,
+      "status": "开放中",
+      "address": "山东省淄博市临淄区临淄大道308号（太公湖北岸）",
+      "coordinates": {
+        "lat": 36.82194,
+        "lng": 118.37389
+      },
+      "opening_hours": "周二至周日 9:00-17:00（16:30停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费（须预约）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "取意“海岱齐风”，体量如齐国古城台基与青铜方鼎俯瞰太公湖",
+      "summary": "齐文化博物院2015年全面建成投用，依托齐国故城遗址及原齐国故城遗址博物馆打造，是国家一级博物馆，也是全国集中展示东周至汉代齐文化最宏大的专题馆。",
+      "highlights": [
+        {
+          "name": "齐国故城与泱泱齐风通史展",
+          "description": "全景呈现姜太公建齐、管仲改革至稷下学宫的思想巅峰"
+        },
+        {
+          "name": "西周牺尊、编钟与汉代齐王墓陪葬品",
+          "description": "直观领略春秋首霸强齐的礼乐、冶铸与经济气象"
+        }
+      ],
+      "wikimedia_query": "Qi Heritage Museum Linzi",
+      "sources": [
+        "https://www.qiheritagemuseum.com"
+      ]
+    },
+    {
+      "id": "sd-yantai-museum",
+      "name_zh": "烟台市博物馆",
+      "name_en": "Yantai Museum",
+      "region": "shandong",
+      "province": "山东省",
+      "macro_region": "华东",
+      "district": "烟台市芝罘区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "烟台市文化和旅游局",
+      "founded_year": 1958,
+      "status": "开放中",
+      "address": "山东省烟台市芝罘区南大街61号（文化中心主馆）",
+      "coordinates": null,
+      "opening_hours": "5-10月 9:00-17:00；11-4月 9:00-16:30；周一闭馆（法定节假日除外）",
+      "admission": "免费",
+      "official_url": "http://www.ytmuseum.com",
+      "architect": null,
+      "building_style": "坐落于烟台文化中心，另辖烟台民俗博物馆（福建会馆）分馆",
+      "summary": "烟台市博物馆成立于1958年，为国家一级博物馆，集中呈现胶东白石文化、东周己国青铜器、古代海防文化与烟台开埠历史。",
+      "highlights": [
+        {
+          "name": "白石文化与东周胶东青铜器",
+          "description": "实证山东半岛早期海洋渔猎与青铜方国文明"
+        },
+        {
+          "name": "烟台民俗博物馆（福建会馆）联动",
+          "description": "保存精美晚清商帮彩绘与木石雕建筑艺术"
+        }
+      ],
+      "wikimedia_query": "Yantai Museum",
+      "sources": [
+        "http://www.ytmuseum.com",
+        "https://zh.wikipedia.org/wiki/烟台市博物馆"
+      ]
+    },
+    {
+      "id": "sd-sino-japanese-war-museum",
+      "name_zh": "威海中国甲午战争博物院",
+      "name_en": "China Jiawu War Museum (Weihai)",
+      "region": "shandong",
+      "province": "山东省",
+      "macro_region": "华东",
+      "district": "威海市环翠区",
+      "grade": "国家一级博物馆",
+      "category": "革命纪念",
+      "operator": "威海市刘公岛管理委员会",
+      "founded_year": 1985,
+      "status": "开放中",
+      "address": "山东省威海市环翠区刘公岛风景名胜区（北洋海军提督署内）",
+      "coordinates": {
+        "lat": 37.49933,
+        "lng": 122.18291
+      },
+      "opening_hours": "随刘公岛景区开放（通常夏 8:00-17:30，冬 8:00-17:00）",
+      "admission": "免费入馆（须购刘公岛往返船票与景区通行票）",
+      "official_url": "http://www.jiawuzhanzheng.cn",
+      "architect": null,
+      "building_style": "依托清代北洋海军提督署、水师学堂与炮台等原址历史建筑群",
+      "summary": "威海中国甲午战争博物院（2008年首批国家一级博物馆）1985年创立于刘公岛北洋海军提督署旧址，以珍贵甲午海战沉舰出水文物与历史旧址群警示后世。",
+      "highlights": [
+        {
+          "name": "北洋海军提督署与炮台遗址群",
+          "description": "中国近代海军诞生地与重要海防史实见证"
+        },
+        {
+          "name": "济远舰出水文物与甲午海战史料",
+          "description": "保存前主炮、航海罗经、舰载武器与历史档案"
+        }
+      ],
+      "wikimedia_query": "Museum of the First Sino-Japanese War Liugong Island",
+      "sources": [
+        "http://www.jiawuzhanzheng.cn",
+        "https://zh.wikipedia.org/wiki/中国甲午战争博物馆"
+      ]
+    },
+    {
+      "id": "sd-jining-museum",
+      "name_zh": "济宁市博物馆",
+      "name_en": "Jining Museum",
+      "region": "shandong",
+      "province": "山东省",
+      "macro_region": "华东",
+      "district": "济宁市太白湖新区/任城区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "济宁市文化和旅游局",
+      "founded_year": 1985,
+      "status": "开放中",
+      "address": "山东省济宁市太白湖新区运河路140号（文化中心馆）/ 任城区古槐路78号（老馆）",
+      "coordinates": null,
+      "opening_hours": "文化中心馆 5-9月 8:30-18:00、10-4月 8:30-17:30；周一闭馆",
+      "admission": "免费",
+      "official_url": "http://www.jiningmuseum.com",
+      "architect": null,
+      "building_style": "太白湖文化中心现代馆与古槐路铁塔寺旁历史老馆并存",
+      "summary": "济宁市博物馆成立于1985年，为国家一级博物馆，拥有深厚运河文化与孔孟故里历史积淀，汉碑与汉画像石藏品名列全国前茅。",
+      "highlights": [
+        {
+          "name": "汉碑与汉画像石精品群",
+          "description": "展现济宁“汉碑之乡”高超隶书石刻与汉代艺术"
+        },
+        {
+          "name": "大运河济宁段与漕运文化展",
+          "description": "记录明清运河总督署所在地的繁华商贸史"
+        }
+      ],
+      "wikimedia_query": "Jining Museum",
+      "sources": [
+        "http://www.jiningmuseum.com"
+      ]
+    },
+    {
+      "id": "sd-weifang-museum",
+      "name_zh": "潍坊市博物馆",
+      "name_en": "Weifang Museum",
+      "region": "shandong",
+      "province": "山东省",
+      "macro_region": "华东",
+      "district": "潍坊市奎文区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "潍坊市文化和旅游局",
+      "founded_year": 1962,
+      "status": "开放中",
+      "address": "山东省潍坊市奎文区东风东街6616号",
+      "coordinates": {
+        "lat": 36.71154,
+        "lng": 119.15293
+      },
+      "opening_hours": "周二至周日 9:00-17:00（冬季多为9:00-16:30）；周一闭馆",
+      "admission": "免费",
+      "official_url": "http://www.wfsbwg.cn",
+      "architect": null,
+      "building_style": "融合风筝轻盈曲线与现代大型地市馆空间格局",
+      "summary": "潍坊市博物馆始建于1962年，为国家一级博物馆，馆藏涵盖史前大汶口、龙山遗存、山东古象化石以及郑板桥书画与潍坊风筝木版年画。",
+      "highlights": [
+        {
+          "name": "“潍坊象”化石标本",
+          "description": "目前世界已知保存最完整的更新世古象化石之一"
+        },
+        {
+          "name": "郑板桥书画与杨家埠木版年画",
+          "description": "生动呈现潍坊清代名宦文风与民间非遗活力"
+        }
+      ],
+      "wikimedia_query": "Weifang Museum",
+      "sources": [
+        "http://www.wfsbwg.cn",
+        "https://zh.wikipedia.org/wiki/潍坊市博物馆"
+      ]
+    },
+    {
+      "id": "sd-linyi-museum",
+      "name_zh": "临沂市博物馆",
+      "name_en": "Linyi Museum",
+      "region": "shandong",
+      "province": "山东省",
+      "macro_region": "华东",
+      "district": "临沂市兰山区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "临沂市文化和旅游局",
+      "founded_year": 1963,
+      "status": "开放中",
+      "address": "山东省临沂市兰山区北城新区兰陵路10号",
+      "coordinates": {
+        "lat": 35.09003,
+        "lng": 118.35047
+      },
+      "opening_hours": "周二至周日 9:00-17:00（16:00停止入场）；周一闭馆（法定节假日除外）",
+      "admission": "免费",
+      "official_url": "http://museum.linyi.cn",
+      "architect": null,
+      "building_style": "以银雀山竹简与汉风重台为灵感构筑的现代大方展馆",
+      "summary": "临沂市博物馆始建于1963年，2012年北城新区新馆正式对外开放，2020年晋升国家一级博物馆，以东夷文化、银雀山汉墓竹简联动及琅琊书圣文化见长。",
+      "highlights": [
+        {
+          "name": "银雀山汉简文化与兵学典籍",
+          "description": "衔接《孙子兵法》《孙膑兵法》同墓出土世纪发现"
+        },
+        {
+          "name": "东夷玉器与琅琊王氏文化展",
+          "description": "串联大汶口至魏晋名士风流的地方通史"
+        }
+      ],
+      "wikimedia_query": "Linyi Museum",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/临沂市博物馆"
+      ]
+    },
+    {
+      "id": "sd-taierzhuang-battle-memorial",
+      "name_zh": "台儿庄大战纪念馆",
+      "name_en": "Taierzhuang Battle Memorial Hall",
+      "region": "shandong",
+      "province": "山东省",
+      "macro_region": "华东",
+      "district": "枣庄市台儿庄区",
+      "grade": null,
+      "category": "革命纪念",
+      "operator": "枣庄市台儿庄大战纪念馆",
+      "founded_year": 1993,
+      "status": "开放中",
+      "address": "山东省枣庄市台儿庄区古运路6号",
+      "coordinates": null,
+      "opening_hours": "周一至周日 8:30-17:00（16:30停止入馆）",
+      "admission": "免费（须预约）",
+      "official_url": "http://www.tezwar.com",
+      "architect": null,
+      "building_style": "青白大理石纪念性阶梯建筑与高耸纪念碑，濒临古运河",
+      "summary": "台儿庄大战纪念馆于1993年4月8日开放，为第一批国家级抗战纪念设施与遗址名录成员，全面铭记1938年台儿庄战役中全民族团结抗战、浴血御侮的历史壮举。",
+      "highlights": [
+        {
+          "name": "台儿庄战役全景画馆与史料陈列",
+          "description": "结合声光电与数百件抗战武器、家书及老照片还原战况"
+        },
+        {
+          "name": "毗邻台儿庄大战旧址与古运河",
+          "description": "构成沉浸式近现代抗战历史教育空间"
+        }
+      ],
+      "wikimedia_query": "Taierzhuang Battle Memorial Hall",
+      "sources": [
+        "http://www.tezwar.com",
+        "https://zh.wikipedia.org/wiki/台儿庄大战纪念馆"
+      ]
+    },
+    {
+      "id": "sd-zhangqiu-museum",
+      "name_zh": "济南市章丘区博物馆",
+      "name_en": "Zhangqiu Museum",
+      "region": "shandong",
+      "province": "山东省",
+      "macro_region": "华东",
+      "district": "济南市章丘区",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "济南市章丘区文化和旅游局",
+      "founded_year": 1984,
+      "status": "开放中",
+      "address": "山东省济南市章丘区民泰路49号（双山西街文博中心）",
+      "coordinates": {
+        "lat": 36.67722,
+        "lng": 117.51417
+      },
+      "opening_hours": "周二至周日 9:00-17:00（16:00停止入馆）；周一闭馆",
+      "admission": "免费",
+      "official_url": null,
+      "architect": null,
+      "building_style": "坐落于章丘双山西街文博中心，2016年1月新馆开放",
+      "summary": "济南市章丘区博物馆成立于1984年，为县区级国家一级博物馆典范，依托洛庄汉墓、危山汉墓等重大考古发掘，汉代兵马俑与乐舞青铜器馆藏极富震撼力。",
+      "highlights": [
+        {
+          "name": "洛庄汉墓与危山汉墓兵马俑",
+          "description": "展现西汉济南王室奢华陪葬、青铜乐器与车马阵"
+        },
+        {
+          "name": "章丘龙山与历代名士文化",
+          "description": "连接李清照故里、焦家遗址与章丘铁锅匠艺"
+        }
+      ],
+      "wikimedia_query": "Zhangqiu Museum Jinan",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/济南市章丘区博物馆"
+      ]
+    },
+    {
+      "id": "sd-longshan-culture-museum",
+      "name_zh": "城子崖遗址博物馆（龙山文化博物馆）",
+      "name_en": "Longshan Culture Museum (Chengziya Site)",
+      "region": "shandong",
+      "province": "山东省",
+      "macro_region": "华东",
+      "district": "济南市章丘区",
+      "grade": null,
+      "category": "历史考古",
+      "operator": "章丘区城子崖国家考古遗址公园",
+      "founded_year": 1994,
+      "status": "开放中",
+      "address": "山东省济南市章丘区龙山街道城子崖国家考古遗址公园内",
+      "coordinates": {
+        "lat": 36.7358,
+        "lng": 117.35415
+      },
+      "opening_hours": "周二至周日 9:00-17:00（提前1小时停止入馆）；周一闭馆",
+      "admission": "免费（须预约）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "整体造型汲取龙山黑陶与史前城垣夯土台基意象",
+      "summary": "城子崖遗址博物馆（龙山文化博物馆）于1994年9月正式开放，2012—2013年提升改造，坐落于中国考古史上首次由中国人自主发掘的新石器城址城子崖遗址旁。",
+      "highlights": [
+        {
+          "name": "城子崖龙山至汉代叠压城垣遗址",
+          "description": "“黑陶文化”命名地，中国现代考古学重要摇篮"
+        },
+        {
+          "name": "龙山文化蛋壳黑陶及岳石文化遗存",
+          "description": "系统再现四千多年前海岱史前筑城与制陶成就"
+        }
+      ],
+      "wikimedia_query": "Chengziya Archaeological Site",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/城子崖遗址"
+      ]
+    },
+    {
+      "id": "sd-shandong-art-museum",
+      "name_zh": "山东美术馆",
+      "name_en": "Shandong Art Museum",
+      "region": "shandong",
+      "province": "山东省",
+      "macro_region": "华东",
+      "district": "济南市历下区",
+      "grade": null,
+      "category": "艺术美术",
+      "operator": "山东省文化和旅游厅",
+      "founded_year": 1977,
+      "status": "开放中",
+      "address": "山东省济南市历下区经十路11777号",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:00（16:30停止入场）；周一闭馆（法定节假日除外）",
+      "admission": "免费",
+      "official_url": "http://www.sdam.org.cn",
+      "architect": null,
+      "building_style": "体量取意“城与山”，白色现代方体与巨型挑空玻璃中庭毗邻山东博物馆",
+      "summary": "山东美术馆始建于1977年，2013年10月12日经十路新馆正式建成开放，为山东省级核心公共美术馆与济南双年展主办场馆。",
+      "highlights": [
+        {
+          "name": "济南国际双年展主力场馆",
+          "description": "汇聚国内外前沿当代艺术、数字装置与实验艺术"
+        },
+        {
+          "name": "齐鲁名家画作与传统年画典藏",
+          "description": "覆盖现当代鲁派国画、油画与民间艺术研究"
+        }
+      ],
+      "wikimedia_query": "Shandong Art Museum Jinan",
+      "sources": [
+        "http://www.sdam.org.cn",
+        "https://zh.wikipedia.org/wiki/山东美术馆"
+      ]
+    },
+    {
+      "id": "sd-taian-museum",
+      "name_zh": "泰安市博物馆（岱庙）",
+      "name_en": "Taian Municipal Museum (Dai Temple)",
+      "region": "shandong",
+      "province": "山东省",
+      "macro_region": "华东",
+      "district": "泰安市泰山区",
+      "grade": "国家二级博物馆",
+      "category": "历史考古",
+      "operator": "泰山风景名胜区/泰安市博物馆",
+      "founded_year": 1985,
+      "status": "开放中",
+      "address": "山东省泰安市泰山区东湖路（岱庙内）",
+      "coordinates": {
+        "lat": 36.195,
+        "lng": 117.125
+      },
+      "opening_hours": "每日约 8:00-17:30/18:00（依岱庙景区季节公示为准）",
+      "admission": "随岱庙景区购票参观",
+      "official_url": "http://www.tsbwg.cn",
+      "architect": "依托全国重点文物保护单位宋代以来古建筑群岱庙",
+      "building_style": "与北京故宫、曲阜孔庙并称中国三大宫殿式古建筑群（天贶殿为主体）",
+      "summary": "泰安市博物馆成立于1985年，为国家二级博物馆，直接依托全国重点文物保护单位岱庙设立，集中保存历代帝王封禅泰山的碑刻、祭器及宋代壁画艺术。",
+      "highlights": [
+        {
+          "name": "岱庙天贶殿与《泰山神启跸回銮图》壁画",
+          "description": "中国古代三大宫殿式建筑之一及巨幅宋代道教壁画"
+        },
+        {
+          "name": "秦泰山刻石与历代封禅碑林",
+          "description": "罕见保存篆书石刻遗存及泰山历史金石宝库"
+        }
+      ],
+      "wikimedia_query": "Dai Temple Taian",
+      "sources": [
+        "http://www.tsbwg.cn",
+        "https://zh.wikipedia.org/wiki/岱庙"
+      ]
+    },
+    {
+      "id": "sd-qingzhou-museum",
+      "name_zh": "青州博物馆",
+      "name_en": "Qingzhou Museum",
+      "region": "shandong",
+      "province": "山东省",
+      "macro_region": "华东",
+      "district": "潍坊市青州市",
+      "grade": "国家一级博物馆",
+      "category": "综合历史",
+      "operator": "青州市文化和旅游局",
+      "founded_year": 1959,
+      "status": "开放中",
+      "address": "山东省潍坊市青州市仰天山路7688号",
+      "coordinates": {
+        "lat": 36.67722,
+        "lng": 118.44583
+      },
+      "opening_hours": "周二至周日 9:00-17:00（16:00停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费（须预约）",
+      "official_url": null,
+      "architect": "张锦秋（中国工程院院士）",
+      "building_style": "新馆于2023年5月启用，采用“高台、阙楼、坡屋顶”汉唐风格美学",
+      "summary": "青州博物馆创立于1959年，第三代新馆由张锦秋院士主持设计，2023年5月15日正式启用，是中国最早也是藏品等级最高的县级国家一级博物馆之一。",
+      "highlights": [
+        {
+          "name": "龙兴寺遗址窖藏佛教造像群",
+          "description": "被誉为“改写东方艺术史”的北朝至隋唐石雕，以“青州微笑”著称"
+        },
+        {
+          "name": "明代赵秉忠殿试状元卷",
+          "description": "现存唯一的明代殿试状元卷真迹，海内外孤本"
+        },
+        {
+          "name": "东汉“宜子孙”玉璧",
+          "description": "国内目前发现形制最完整、体量最大的同类铭文大玉璧"
+        }
+      ],
+      "wikimedia_query": "Qingzhou Museum",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/青州博物馆"
+      ]
+    },
+    {
+      "id": "sd-zibo-ceramic-glass-museum",
+      "name_zh": "淄博陶瓷琉璃博物馆",
+      "name_en": "Zibo Ceramic and Glaze Museum",
+      "region": "shandong",
+      "province": "山东省",
+      "macro_region": "华东",
+      "district": "淄博市张店区",
+      "grade": "国家一级博物馆",
+      "category": "特色专题",
+      "operator": "淄博市文化和旅游局",
+      "founded_year": 2002,
+      "status": "开放中",
+      "address": "山东省淄博市张店区华光路320号（淄博市文化中心）",
+      "coordinates": null,
+      "opening_hours": "周二至周日 9:00-17:00（16:30停止入馆）；周一闭馆（法定节假日除外）",
+      "admission": "免费（须预约）",
+      "official_url": null,
+      "architect": null,
+      "building_style": "与淄博市文化中心建筑群协同构建，空间开阔现代",
+      "summary": "淄博陶瓷琉璃博物馆前身为2002年创建的淄博市陶瓷博物馆，后迁入文化中心新馆更名扩容，为国家一级博物馆，是国内体量最大、品类最全的陶瓷与琉璃专题馆。",
+      "highlights": [
+        {
+          "name": "万年陶窑与淄博琉璃工艺馆",
+          "description": "完整展现新石器至当代鲁青瓷、雨点釉与琉璃内画绝技"
+        },
+        {
+          "name": "历代名瓷与国礼陶瓷展",
+          "description": "涵盖北朝青瓷、宋元黑釉与当代国宴用瓷"
+        }
+      ],
+      "wikimedia_query": "Zibo Ceramic and Glaze Museum",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/淄博市陶瓷博物馆"
+      ]
+    },
+    {
+      "id": "sd-yellow-river-delta-wetland-museum",
+      "name_zh": "东营市黄河口湿地博物馆",
+      "name_en": "Yellow River Delta Wetland Museum (Dongying)",
+      "region": "shandong",
+      "province": "山东省",
+      "macro_region": "华东",
+      "district": "东营市东营区",
+      "grade": null,
+      "category": "自然科技",
+      "operator": "东营市湿地公园及生态文化管理方",
+      "founded_year": 2004,
+      "status": "开放中",
+      "address": "山东省东营市东营区东城沂河路95号",
+      "coordinates": null,
+      "opening_hours": "周二至周日开放（以馆方当季公告为准）",
+      "admission": "免费或按景区/馆方公告执行",
+      "official_url": null,
+      "architect": null,
+      "building_style": "毗邻东营市湿地公园，建筑轮廓呼应河海交汇自然地貌",
+      "summary": "东营市黄河口湿地博物馆于2004年2月落成开放，依托黄河三角洲“共和国最年轻土地”独特生态系统而建，系统普及黄河入海口湿地演变、候鸟迁徙与生物多样性保护。",
+      "highlights": [
+        {
+          "name": "黄河三角洲湿地生态模拟展区",
+          "description": "立体呈现河海交汇盐碱湿地演替与红地毯景观"
+        },
+        {
+          "name": "东方白鹳与黑嘴鸥等珍稀鸟类标本群",
+          "description": "揭示东亚—澳大利西亚候鸟迁飞通道生态价值"
+        }
+      ],
+      "wikimedia_query": "Yellow River Delta Wetland Museum",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/黄河口湿地博物馆"
+      ]
+    }
+  ]
+}

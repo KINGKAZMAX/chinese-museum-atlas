@@ -1,0 +1,234 @@
+{
+  "国立故宫博物院（广场）": {
+    "url": "/assets/images/wiki_00.jpg",
+    "license": "CC BY-SA 4.0 · Tslai",
+    "region": "台湾",
+    "type": "exterior",
+    "commons_page_url": "https://commons.wikimedia.org/wiki/File:201912_%E5%9C%8B%E7%AB%8B%E6%95%85%E5%AE%AE%E5%8D%9A%E7%89%A9%E9%99%A2_%E5%BB%A3%E5%A0%B42.jpg"
+  },
+  "国立故宫博物院（门前铜狮）": {
+    "url": "/assets/images/wiki_01.jpg",
+    "license": "CC BY 2.0 · Shinji",
+    "region": "台湾",
+    "type": "exterior_detail",
+    "commons_page_url": "https://commons.wikimedia.org/wiki/File:2014-06-23_Chinese_lions_at_National_Palace_Museum.jpg"
+  },
+  "国立故宫博物院南部院区（嘉义）": {
+    "url": "/assets/images/wiki_02.jpg",
+    "license": "CC BY 4.0 · S5A-0043",
+    "region": "台湾",
+    "type": "exterior",
+    "commons_page_url": "https://commons.wikimedia.org/wiki/File:(TWN-Chiayi_County)_Southern_Branch_of_the_National_Palace_Museum,_Museum_1_2026-12-04_-_2.jpg"
+  },
+  "翠玉白菜（特写，Public Domain）": {
+    "url": "/assets/images/wiki_03.jpg",
+    "license": "Public domain · Peellden",
+    "region": "台湾",
+    "type": "artifact",
+    "commons_page_url": "https://commons.wikimedia.org/wiki/File:Jade_cabbage_closeup.jpg"
+  },
+  "香港故宫文化博物馆（超清外观）": {
+    "url": "/assets/images/wiki_04.jpg",
+    "license": "CC BY-SA 4.0 · LN9267",
+    "region": "香港",
+    "type": "exterior",
+    "commons_page_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Palace_Museum_13-12-2026.jpg"
+  },
+  "香港故宫文化博物馆（中庭）": {
+    "url": "/assets/images/wiki_05.jpg",
+    "license": "CC BY-SA 4.0 · Wombatjpw",
+    "region": "香港",
+    "type": "interior",
+    "commons_page_url": "https://commons.wikimedia.org/wiki/File:20250702_atrium.jpg"
+  },
+  "香港艺术馆（馆藏玛瑙鼻烟壶参考摄影）": {
+    "url": "/assets/images/wiki_06.jpg",
+    "license": "CC BY 2.0 · Christopher, Tania and Isabelle",
+    "region": "香港",
+    "type": "artifact_photo",
+    "commons_page_url": "https://commons.wikimedia.org/wiki/File:Agate_Snuff_Bottle_(5820468238).jpg"
+  },
+  "香港历史博物馆（展厅内景）": {
+    "url": "/assets/images/wiki_07.jpg",
+    "license": "CC BY-SA 2.0 · Pacific Chillino",
+    "region": "香港",
+    "type": "interior",
+    "commons_page_url": "https://commons.wikimedia.org/wiki/File:2013-09-25_History_Museum_b_(1)_(9932714355).jpg"
+  },
+  "香港科学馆（外观）": {
+    "url": "/assets/images/wiki_08.jpg",
+    "license": "CC BY 3.0 · WiNG",
+    "region": "香港",
+    "type": "exterior",
+    "commons_page_url": "https://commons.wikimedia.org/wiki/File:HKScienceMuseumview.jpg"
+  },
+  "香港文化博物馆（沙田外观）": {
+    "url": "/assets/images/wiki_09.jpg",
+    "license": "CC BY-SA 4.0 · IoaWIB HRNGVW fueaiu",
+    "region": "香港",
+    "type": "exterior",
+    "commons_page_url": "https://commons.wikimedia.org/wiki/File:HKHM_%E6%B2%99%E7%94%B0_Shatin_%E9%A6%99%E6%B8%AF%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A4%A8_HK_Heritage_Museum_September_2019_IX2_01.jpg"
+  },
+  "澳门艺术博物馆（馆藏龙纹碗现场摄影）": {
+    "url": "/assets/images/wiki_10.jpg",
+    "license": "CC BY-SA 4.0 · Pauloleong2002",
+    "region": "澳门",
+    "type": "artifact_photo",
+    "commons_page_url": "https://commons.wikimedia.org/wiki/File:Chinese_bowl_with_dragon.jpg"
+  },
+  "国立台湾博物馆（主入口）": {
+    "url": "/assets/images/wiki_11.jpg",
+    "license": "CC BY 2.0 · 中华民国总统府",
+    "region": "台湾",
+    "type": "exterior",
+    "commons_page_url": "https://commons.wikimedia.org/wiki/File:2024.12.31_National_Taiwan_Museum_main_entrance.jpg"
+  },
+  "国立台湾博物馆门前铜牛": {
+    "url": "/assets/images/wiki_12.jpg",
+    "license": "CC BY 2.5 · Hsuchiahao",
+    "region": "台湾",
+    "type": "exterior_detail",
+    "commons_page_url": "https://commons.wikimedia.org/wiki/File:Bronze_Ox_in_front_of_NTM.JPG"
+  },
+  "M+ 博物馆（西九龙外观）": {
+    "url": "/assets/images/flagship_00.jpg",
+    "license": "Wikimedia Commons (CC)",
+    "region": "香港",
+    "type": "exterior",
+    "commons_page_url": "https://commons.wikimedia.org/wiki/File:M%2B,_West_Kowloon,_Hong_Kong.jpg"
+  },
+  "香港太空馆（蛋形天象厅外观）": {
+    "url": "/assets/images/flagship_01.jpg",
+    "license": "Wikimedia Commons (CC)",
+    "region": "香港",
+    "type": "exterior",
+    "commons_page_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Space_Museum_2017.jpg"
+  },
+  "大馆（Tai Kwun 检阅广场）": {
+    "url": "/assets/images/flagship_03.jpg",
+    "license": "Wikimedia Commons (CC)",
+    "region": "香港",
+    "type": "exterior",
+    "commons_page_url": "https://commons.wikimedia.org/wiki/File:Tai_Kwun_Parade_Ground_201806.jpg"
+  },
+  "澳门科学馆（银色圆锥体与倾斜塔）": {
+    "url": "/assets/images/flagship_04.jpg",
+    "license": "Wikimedia Commons (CC)",
+    "region": "澳门",
+    "type": "exterior",
+    "commons_page_url": "https://commons.wikimedia.org/wiki/File:Centro_de_Ci%C3%AAncia_de_Macau.jpg"
+  },
+  "澳门艺术博物馆（外观）": {
+    "url": "/assets/images/flagship_06.jpg",
+    "license": "Wikimedia Commons (CC)",
+    "region": "澳门",
+    "type": "exterior",
+    "commons_page_url": "https://commons.wikimedia.org/wiki/File:Macao_Museum_of_Art_01.JPG"
+  },
+  "国立台湾历史博物馆（台南）": {
+    "url": "/assets/images/flagship_07.jpg",
+    "license": "Wikimedia Commons (CC)",
+    "region": "台湾",
+    "type": "exterior",
+    "commons_page_url": "https://commons.wikimedia.org/wiki/File:%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E6%AD%B7%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8_01.jpg"
+  },
+  "奇美博物馆（新古典圆顶柱廊与广场）": {
+    "url": "/assets/images/flagship_08.jpg",
+    "license": "Wikimedia Commons (CC)",
+    "region": "台湾",
+    "type": "exterior",
+    "commons_page_url": "https://commons.wikimedia.org/wiki/File:Chimei_Museum_20190210.jpg"
+  },
+  "兰阳博物馆（单面山斜屋顶与水面）": {
+    "url": "/assets/images/flagship_09.jpg",
+    "license": "Wikimedia Commons (CC)",
+    "region": "台湾",
+    "type": "exterior",
+    "commons_page_url": "https://commons.wikimedia.org/wiki/File:Lanyang_Museum_20121110.jpg"
+  },
+  "高雄市立美术馆": {
+    "url": "/assets/images/flagship_10.jpg",
+    "license": "Wikimedia Commons (CC)",
+    "region": "台湾",
+    "type": "exterior",
+    "commons_page_url": "https://commons.wikimedia.org/wiki/File:Taiwan_Kaohsiung_Museum_of_Fine_Arts.JPG"
+  },
+  "国立台湾美术馆（台中）": {
+    "url": "/assets/images/flagship_11.jpg",
+    "license": "Wikimedia Commons (CC)",
+    "region": "台湾",
+    "type": "exterior",
+    "commons_page_url": "https://commons.wikimedia.org/wiki/File:NTMOFA6.jpg"
+  },
+  "台南市美术馆 2 馆（白色碎形屋顶）": {
+    "url": "/assets/images/flagship_12.jpg",
+    "license": "Wikimedia Commons (CC)",
+    "region": "台湾",
+    "type": "exterior",
+    "commons_page_url": "https://commons.wikimedia.org/wiki/File:Tainan_Art_Museum_Building_2_20190504.jpg"
+  },
+  "亚洲大学附属现代美术馆（安藤忠雄三角形清水模）": {
+    "url": "/assets/images/flagship_13.jpg",
+    "license": "Wikimedia Commons (CC)",
+    "region": "台湾",
+    "type": "exterior",
+    "commons_page_url": "https://commons.wikimedia.org/wiki/File:%E4%BA%9E%E6%B4%B2%E5%A4%A7%E5%AD%B8%E4%BA%9E%E6%B4%B2%E7%8F%BE%E4%BB%A3%E7%BE%8E%E8%A1%93%E9%A4%A8.jpg"
+  },
+  "香港海事博物馆（中环8号码头）": {
+    "url": "/assets/images/retry_maritime.jpg",
+    "license": "Wikimedia Commons (CC)",
+    "region": "香港",
+    "type": "exterior",
+    "commons_page_url": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Maritime_Museum.jpg"
+  },
+  "澳门博物馆（大炮台）": {
+    "url": "/assets/images/retry_macao_m.jpg",
+    "license": "Wikimedia Commons (CC)",
+    "region": "澳门",
+    "type": "exterior",
+    "commons_page_url": "https://commons.wikimedia.org/wiki/File:Veduta_del_Museo_di_Macao,_Macao_(Museu_de_Macau).jpg"
+  },
+  "国立故宫博物院（台北主建筑正面）": {
+    "url": "/assets/images/retry_npm_front.jpg",
+    "license": "Wikimedia Commons (CC)",
+    "region": "台湾",
+    "type": "exterior",
+    "commons_page_url": "https://commons.wikimedia.org/wiki/File:NationalPalace_MuseumFrontView.jpg"
+  },
+  "香港艺术馆": {
+    "url": "/assets/images/remote_fix_00.jpg",
+    "license": "Wikimedia Commons",
+    "region": "香港",
+    "type": "exterior"
+  },
+  "澳门大赛车博物馆": {
+    "url": "/assets/images/remote_fix_01.jpg",
+    "license": "Wikimedia Commons",
+    "region": "澳门",
+    "type": "exterior"
+  },
+  "台北市立美术馆": {
+    "url": "/assets/images/remote_fix_02.jpg",
+    "license": "Wikimedia Commons",
+    "region": "台湾",
+    "type": "exterior"
+  },
+  "国立海洋生物博物馆": {
+    "url": "/assets/images/remote_fix_03.jpg",
+    "license": "Wikimedia Commons",
+    "region": "台湾",
+    "type": "exterior"
+  },
+  "新北市立莺歌陶瓷博物馆": {
+    "url": "/assets/images/remote_fix_04.jpg",
+    "license": "Wikimedia Commons",
+    "region": "台湾",
+    "type": "exterior"
+  },
+  "朱铭美术馆": {
+    "url": "/assets/images/remote_fix_05.jpg",
+    "license": "Wikimedia Commons",
+    "region": "台湾",
+    "type": "exterior"
+  }
+}

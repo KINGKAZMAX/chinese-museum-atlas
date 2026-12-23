@@ -1,0 +1,2797 @@
+[
+  {
+    "id": "sn-shaanxi-history-museum",
+    "name_zh": "陕西历史博物馆",
+    "name_en": "Shaanxi History Museum",
+    "region": "shaanxi",
+    "province": "陕西省",
+    "macro_region": "西北",
+    "district": "西安市雁塔区",
+    "grade": "国家一级博物馆",
+    "category": "历史考古",
+    "operator": "陕西省文物局",
+    "founded_year": 1991,
+    "status": "开放中",
+    "address": "陕西省西安市雁塔区小寨东路91号",
+    "coordinates": {
+      "lat": 34.22505,
+      "lng": 108.95063
+    },
+    "opening_hours": "周二至周日 09:00-17:30（16:30停止入馆）；周一闭馆（法定节假日除外，旺季或延长开放）",
+    "admission": "基本陈列免费（须实名预约）；唐代壁画珍品馆等专题展另行购票",
+    "official_url": "https://www.sxhm.com",
+    "architect": "张锦秋",
+    "building_style": "仿唐风现代馆舍建筑，采用“中央殿堂、四隅崇楼”对称布局，总建筑面积约55,600平方米",
+    "summary": "陕西历史博物馆于1991年6月20日建成开放，是中国第一座大型现代化国家级博物馆，素有“古都明珠、华夏宝库”之誉。馆藏覆盖自蓝田人至明清各个历史时期，集中展现周秦汉唐核心文明与丝绸之路交流。",
+    "highlights": [
+      "周秦汉唐基本陈列系统呈现陕西古代文明脉络",
+      "唐代壁画珍品馆收藏高等级唐墓壁画原件",
+      "张锦秋主持设计的仿唐“中央殿堂、四隅崇楼”建筑",
+      "大唐遗宝（何家村窖藏）等国宝级金银器与文物"
+    ],
+    "wikimedia_query": "Shaanxi History Museum Xi'an",
+    "sources": [
+      "https://www.sxhm.com",
+      "https://zh.wikipedia.org/wiki/%E9%99%95%E8%A5%BF%E5%8E%86%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A6%86"
+    ]
+  },
+  {
+    "id": "sn-shaanxi-history-museum-qinhan",
+    "name_zh": "陕西历史博物馆秦汉馆",
+    "name_en": "Shaanxi History Museum Qin-Han Branch",
+    "region": "shaanxi",
+    "province": "陕西省",
+    "macro_region": "西北",
+    "district": "西咸新区秦汉新城",
+    "grade": "国家一级博物馆（隶属陕西历史博物馆体系）",
+    "category": "历史考古",
+    "operator": "陕西省文物局（陕西历史博物馆）",
+    "founded_year": 2024,
+    "status": "新馆开放（2024年）",
+    "address": "陕西省西咸新区秦汉新城兰池三路东段",
+    "coordinates": {
+      "lat": 34.41368,
+      "lng": 108.8705
+    },
+    "opening_hours": "平日 09:00-17:00（16:30停止入馆），周二闭馆（法定节假日除外；旺季常取消闭馆并延时至19:00）",
+    "admission": "免费开放，须实名分时段预约",
+    "official_url": "https://www.sxhm.com",
+    "architect": "张锦秋",
+    "building_style": "“北斗七星”星座式布局，7座建筑以架空连廊贯通，体现秦汉“象天法地”“高台榭、美宫室”风格，建筑面积39,809平方米",
+    "summary": "紧邻秦咸阳城遗址核心宫殿区与西汉帝陵遗址带，2024年5月18日国际博物馆日中国主会场活动期间正式开馆。作为全国首座全面展示秦汉文明发展脉络的专题馆舍，展陈面积约10,362平方米。",
+    "highlights": [
+      "“天下同一——秦汉文明主题展”主陈列",
+      "张锦秋设计的北斗七星连廊建筑群",
+      "毗邻秦咸阳城宫殿遗址与西汉帝陵遗址带",
+      "2024年5·18国际博物馆日中国主会场举办地"
+    ],
+    "wikimedia_query": "Shaanxi History Museum Qinhan",
+    "sources": [
+      "https://www.sxhm.com",
+      "https://zh.wikipedia.org/wiki/%E9%99%95%E8%A5%BF%E5%8E%86%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A6%86%E7%A7%A6%E6%B1%89%E9%A6%86"
+    ]
+  },
+  {
+    "id": "sn-emperor-qinshihuangs-mausoleum",
+    "name_zh": "秦始皇帝陵博物院",
+    "name_en": "Emperor Qinshihuang's Mausoleum Site Museum",
+    "region": "shaanxi",
+    "province": "陕西省",
+    "macro_region": "西北",
+    "district": "西安市临潼区",
+    "grade": "国家一级博物馆",
+    "category": "遗址专题",
+    "operator": "陕西省文物局",
+    "founded_year": 1979,
+    "status": "开放中",
+    "address": "陕西省西安市临潼区秦陵北路",
+    "coordinates": {
+      "lat": 34.385,
+      "lng": 109.273
+    },
+    "opening_hours": "旺季（3月16日-11月15日）08:30-17:00停止检票；淡季（11月16日-次年3月15日）08:30-16:30停止检票",
+    "admission": "成人全票120元（淡旺季同价）；学生半价60元；16周岁及以下、65周岁及以上等免票，须实名分时预约",
+    "official_url": "https://www.bmy.com.cn",
+    "architect": null,
+    "building_style": "大跨度钢结构遗址保护展厅（一、二、三号坑）与利用自然冲沟半埋藏设计的铜车马博物馆",
+    "summary": "以1979年10月1日开放的秦始皇兵马俑博物馆为核心，整合秦始皇陵国家考古遗址公园（丽山园）与铜车马博物馆，是世界文化遗产秦始皇陵的依托管理与展示机构。",
+    "highlights": [
+      "一、二、三号兵马俑坑原址阵列展示",
+      "丽山园铜车马博物馆原址隐蔽式建筑与秦陵铜车马",
+      "世界文化遗产秦始皇陵遗址公园",
+      "军阵陶俑及兵器彩绘科技保护成果展示"
+    ],
+    "wikimedia_query": "Terracotta Army Museum Xi'an",
+    "sources": [
+      "https://www.bmy.com.cn",
+      "https://zh.wikipedia.org/wiki/%E7%A7%A6%E5%A7%8B%E7%9A%87%E5%85%B5%E9%A9%AC%E4%BF%91%E5%8D%9A%E7%89%A9%E9%A6%86"
+    ]
+  },
+  {
+    "id": "sn-beilin-museum",
+    "name_zh": "西安碑林博物馆",
+    "name_en": "Xi'an Beilin Museum (Forest of Stone Steles)",
+    "region": "shaanxi",
+    "province": "陕西省",
+    "macro_region": "西北",
+    "district": "西安市碑林区",
+    "grade": "国家一级博物馆",
+    "category": "历史考古",
+    "operator": "陕西省文物局",
+    "founded_year": 1944,
+    "status": "改扩建全面开放（2025年）",
+    "address": "陕西省西安市碑林区三学街15号",
+    "coordinates": {
+      "lat": 34.255,
+      "lng": 108.9483
+    },
+    "opening_hours": "09:00-18:30（17:00停止检票），周一正常开放（特殊情况详见公告）",
+    "admission": "全票85元；半票42元；6周岁以下、65周岁以上等免票，实行实名分时预约",
+    "official_url": "https://www.beilin-museum.com",
+    "architect": null,
+    "building_style": "老馆区依托西安文庙古建筑群；2025年5月12日开放的北区新馆为清水混凝土现代建筑",
+    "summary": "中国收藏古代碑石墓志时间最早、名碑林立的石刻艺术专题宝库。碑林始建于北宋元祐二年（1087年），现代博物馆前身成立于1944年。改扩建工程于2025年5月12日全面竣工开放，新增北区新馆及五大常设展览，展出文物从800余件扩充至2000余件。",
+    "highlights": [
+      "北区新馆（2025年5月开放）清水混凝土空间与颜柳珍贵碑刻",
+      "“星耀长安”“汉字·书法·碑林”“丝路石语”等常设展",
+      "依托西安文庙古建群的原址碑林老馆区",
+      "石刻造像、墓志铭与历代书法艺术集大成者"
+    ],
+    "wikimedia_query": "Xi'an Beilin Museum",
+    "sources": [
+      "https://www.beilin-museum.com",
+      "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%AE%89%E7%A2%91%E6%9E%97%E5%8D%9A%E7%89%A9%E9%A6%86"
+    ]
+  },
+  {
+    "id": "sn-xian-museum",
+    "name_zh": "西安博物院",
+    "name_en": "Xi'an Museum",
+    "region": "shaanxi",
+    "province": "陕西省",
+    "macro_region": "西北",
+    "district": "西安市碑林区",
+    "grade": "国家一级博物馆",
+    "category": "历史考古",
+    "operator": "西安市文物局",
+    "founded_year": 2007,
+    "status": "开放中",
+    "address": "陕西省西安市碑林区友谊西路72号",
+    "coordinates": null,
+    "opening_hours": "旺季（3月15日-11月14日）08:30-18:00（17:00停止入园）；淡季（11月15日-次年3月14日）09:00-17:30（16:30停止入园）；周二闭馆",
+    "admission": "免费开放，须提前实名预约",
+    "official_url": "https://www.xabwy.com",
+    "architect": "张锦秋",
+    "building_style": "融合现代博物馆、唐代小雁塔、荐福寺古建与古典园林的“馆、塔、寺、园”四位一体建筑群",
+    "summary": "2007年5月18日正式开放，由张锦秋院士主持设计。院内小雁塔始建于唐景龙元年（707年），为“丝绸之路：长安—天山廊道的路网”世界文化遗产点之一。",
+    "highlights": [
+      "“古都西安”基本陈列呈现十三朝古都城郭变迁",
+      "世界文化遗产小雁塔（唐代密檐砖塔）与“雁塔晨钟”",
+      "张锦秋设计的“馆、塔、寺、园”一体格局",
+      "荐福寺明清古建筑与历代佛教造像珍品"
+    ],
+    "wikimedia_query": "Xi'an Museum Small Wild Goose Pagoda",
+    "sources": [
+      "https://www.xabwy.com"
+    ]
+  },
+  {
+    "id": "sn-hanyangling-museum",
+    "name_zh": "汉景帝阳陵博物院",
+    "name_en": "Hanyangling Museum",
+    "region": "shaanxi",
+    "province": "陕西省",
+    "macro_region": "西北",
+    "district": "咸阳市渭城区",
+    "grade": "国家一级博物馆",
+    "category": "遗址专题",
+    "operator": "陕西省文物局",
+    "founded_year": 1999,
+    "status": "开放中",
+    "address": "陕西省咸阳市渭城区正阳街道（机场专线公路东段）",
+    "coordinates": {
+      "lat": 34.44347,
+      "lng": 108.94465
+    },
+    "opening_hours": "旺季（3月-11月）08:30-18:30；淡季（12月-次年2月）08:30-18:00",
+    "admission": "旺季参考票价70元；淡季55元；学生半价，65周岁以上、16周岁以下等免票",
+    "official_url": "http://www.hylae.com",
+    "architect": null,
+    "building_style": "全地下遗址保护展示厅采用透明玻璃地板与幕墙隔离恒温恒湿环境，与考古陈列馆构成陵园遗址集群",
+    "summary": "依托西汉景帝刘启与王皇后合葬陵而建，1999年考古陈列馆率先开放。其帝陵外藏坑遗址保护展示厅是世界最早采用先进玻璃幕墙全地下保护技术的遗址博物馆之一。",
+    "highlights": [
+      "帝陵外藏坑全地下遗址保护展示厅透明玻璃步道",
+      "81条放射状外藏坑及彩绘着衣式陶俑、动物陶塑",
+      "汉阳陵考古陈列馆与南阙门遗址保护建筑",
+      "西汉“文景之治”皇家陵寝制度实证"
+    ],
+    "wikimedia_query": "Han Yang Ling Mausoleum Museum",
+    "sources": [
+      "http://www.hylae.com",
+      "https://zh.wikipedia.org/wiki/%E6%BC%A2%E9%99%BD%E9%99%B5"
+    ]
+  },
+  {
+    "id": "sn-famen-temple-museum",
+    "name_zh": "法门寺博物馆",
+    "name_en": "Famen Temple Museum",
+    "region": "shaanxi",
+    "province": "陕西省",
+    "macro_region": "西北",
+    "district": "宝鸡市扶风县",
+    "grade": "国家一级博物馆（第五批）",
+    "category": "历史考古",
+    "operator": "陕西省宝鸡市文物部门",
+    "founded_year": 1988,
+    "status": "开放中",
+    "address": "陕西省宝鸡市扶风县法门镇",
+    "coordinates": null,
+    "opening_hours": "旺季（3月1日-11月30日）约08:30-18:00；淡季（12月1日-次年2月底）约09:00-17:00（具体以景区公告为准）",
+    "admission": "与法门寺文化景区实行通票制（旺季参考78-120元，淡季58-90元；学生/老人等享优惠）",
+    "official_url": "http://www.fmsbwg.com",
+    "architect": "李祖原（新景区合十舍利塔）",
+    "building_style": "核心珍宝阁以出土鎏金铜浮屠为原型设计，毗邻1988年重建真身宝塔与李祖原设计的合十舍利塔",
+    "summary": "为保护与展示1987年4月3日发现的唐代法门寺地宫文物而建，1988年11月9日对外开放，2024年第五批晋升国家一级博物馆。馆藏唐代皇室供佛珍宝2,499件。",
+    "highlights": [
+      "世界发现年代最久远、等级最高的唐代佛塔地宫",
+      "八重宝函、迎真身银金花十二环锡杖与鎏金铜浮屠",
+      "唐代皇室秘色瓷与玻璃器丝路瑰宝",
+      "珍宝阁藏2,499件地宫出土大唐皇家文物"
+    ],
+    "wikimedia_query": "Famen Temple Museum Baoji",
+    "sources": [
+      "http://www.fmsbwg.com",
+      "https://zh.wikipedia.org/wiki/%E6%B3%95%E9%97%A8%E5%AF%BA"
+    ]
+  },
+  {
+    "id": "sn-banpo-museum",
+    "name_zh": "西安半坡博物馆",
+    "name_en": "Xi'an Banpo Museum",
+    "region": "shaanxi",
+    "province": "陕西省",
+    "macro_region": "西北",
+    "district": "西安市灞桥区",
+    "grade": "国家一级博物馆",
+    "category": "遗址专题",
+    "operator": "西安市文物局",
+    "founded_year": 1958,
+    "status": "开放中",
+    "address": "陕西省西安市灞桥区半坡路155号",
+    "coordinates": {
+      "lat": 34.27323,
+      "lng": 109.05117
+    },
+    "opening_hours": "旺季（3月1日-11月30日）08:00-17:30（17:00停止入园）；淡季（12月1日-次年2月底）08:00-17:00（16:30停止入园）",
+    "admission": "旺季参考55元；淡季40元；学生半价，18周岁以下、65周岁以上等免票",
+    "official_url": "http://www.banpomuseum.com.cn",
+    "architect": null,
+    "building_style": "2006年改建大跨度钢结构遗址保护大厅，原址覆护史前房屋基址、陶窑与墓葬区",
+    "summary": "1958年4月建成开放，是新中国第一座史前聚落遗址博物馆。依托约6000年前仰韶文化母系氏族聚落遗址，完整保存房屋、窖穴、围沟、窑址与墓葬遗迹。",
+    "highlights": [
+      "新中国第一座原址建设的史前聚落遗址博物馆",
+      "大跨度钢结构保护大厅原址呈现仰韶村落",
+      "人面鱼纹彩陶盆相关仰韶彩陶文化展示",
+      "距今约6000年的居住区、墓葬区与制陶区布局"
+    ],
+    "wikimedia_query": "Banpo Museum Xi'an",
+    "sources": [
+      "http://www.banpomuseum.com.cn",
+      "https://zh.wikipedia.org/wiki/%E5%8D%8A%E5%9D%A1%E9%81%97%E5%9D%80"
+    ]
+  },
+  {
+    "id": "sn-shaanxi-archaeology-museum",
+    "name_zh": "陕西考古博物馆",
+    "name_en": "Shaanxi Archaeology Museum",
+    "region": "shaanxi",
+    "province": "陕西省",
+    "macro_region": "西北",
+    "district": "西安市长安区",
+    "grade": "省级重点专题博物馆（定级待核）",
+    "category": "历史考古",
+    "operator": "陕西省考古研究院",
+    "founded_year": 2022,
+    "status": "开放中",
+    "address": "陕西省西安市长安区终南大道与文苑南路交汇处西北侧",
+    "coordinates": {
+      "lat": 34.11908,
+      "lng": 108.88269
+    },
+    "opening_hours": "09:00-17:00（16:20停止检票）；周三闭馆（法定节假日除外）",
+    "admission": "免费开放，须通过“陕西考古博物馆”官方公众号实名预约",
+    "official_url": null,
+    "architect": "中国建筑西北设计研究院",
+    "building_style": "新唐风庭院式园林化建筑，“院馆一体”布局，黄土色外墙与深灰舒展屋顶呼应考古特色，总建筑面积约3.6万平方米",
+    "summary": "2022年4月28日试开放，是中国首座以考古学科为主题的博物馆，依托陕西省考古研究院20余万件出土标本。常设“考古圣地·华章陕西”展览，全景揭秘田野发掘与文保修复。",
+    "highlights": [
+      "中国首座考古学科专题博物馆，“院馆一体”创新模式",
+      "周原遗址贺家车马坑整体搬迁展示",
+      "颜真卿书丹《罗婉顺墓志》与上官婉儿墓志",
+      "文保科技展厅呈现文物修复与科技考古流程"
+    ],
+    "wikimedia_query": "Shaanxi Archaeology Museum Xi'an",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E9%99%95%E8%A5%BF%E8%80%83%E5%8F%A4%E5%8D%9A%E7%89%A9%E9%A6%86"
+    ]
+  },
+  {
+    "id": "sn-baoji-bronze-ware-museum",
+    "name_zh": "宝鸡青铜器博物院",
+    "name_en": "Baoji Bronze Ware Museum",
+    "region": "shaanxi",
+    "province": "陕西省",
+    "macro_region": "西北",
+    "district": "宝鸡市渭滨区",
+    "grade": "国家一级博物馆",
+    "category": "历史考古",
+    "operator": "宝鸡市文物局",
+    "founded_year": 2010,
+    "status": "开放中",
+    "address": "陕西省宝鸡市渭滨区滨河大道东段（中华石鼓园内）",
+    "coordinates": {
+      "lat": 34.3476,
+      "lng": 107.1939
+    },
+    "opening_hours": "周二至周日 09:00-17:00（16:30停止入馆）；周一闭馆（法定节假日除外）",
+    "admission": "免费开放，须通过官方公众号实名预约",
+    "official_url": "https://www.bjqtm.com",
+    "architect": null,
+    "building_style": "取意“青铜器破土而出”，运用“高台门阙、青铜厚土”设计语言，建筑面积3.48万平方米，呼应山顶石鼓阁",
+    "summary": "前身为1956年宝鸡市文物历史陈列室，1998年开放宝鸡青铜器博物馆，2010年9月28日中华石鼓园新馆落成并更名为宝鸡青铜器博物院。作为中国最大的青铜器专题博物馆，集中收藏与研究西周及春秋战国时期重器。",
+    "highlights": [
+      "全国最大规模的青铜器专题博物馆",
+      "“高台门阙、青铜厚土”标志性馆舍建筑",
+      "周秦礼乐文明与青铜铭文系统陈列",
+      "与中华石鼓园及石鼓阁形成联动展示格局"
+    ],
+    "wikimedia_query": "Baoji Bronze Ware Museum",
+    "sources": [
+      "https://www.bjqtm.com",
+      "https://zh.wikipedia.org/wiki/%E5%AE%9D%E9%B8%A1%E9%9D%92%E9%93%9C%E5%99%A8%E5%8D%9A%E7%89%A9%E9%99%A2"
+    ]
+  },
+  {
+    "id": "sn-xianyang-museum",
+    "name_zh": "咸阳博物院",
+    "name_en": "Xianyang Museum",
+    "region": "shaanxi",
+    "province": "陕西省",
+    "macro_region": "西北",
+    "district": "咸阳市渭城区",
+    "grade": "国家一级博物馆（第五批）",
+    "category": "历史考古",
+    "operator": "咸阳市文化和旅游局",
+    "founded_year": 1962,
+    "status": "开放中",
+    "address": "陕西省咸阳市渭城区中山街53号（文庙馆区）",
+    "coordinates": null,
+    "opening_hours": "09:00-17:30（17:00停止入场），周一闭馆（法定节假日除外）",
+    "admission": "免费开放，凭有效身份证件入馆（高峰期建议提前预约）",
+    "official_url": null,
+    "architect": null,
+    "building_style": "依托全国重点文物保护单位明代咸阳文庙，为标准四进院落明清传统木构砖瓦古建群",
+    "summary": "咸阳博物院依托明代咸阳文庙古建筑群而设，以秦咸阳都城与西汉帝陵陪葬墓出土文物见长，2024年第五批晋升为国家一级博物馆。",
+    "highlights": [
+      "全国重点文物保护单位明代咸阳文庙四进院落",
+      "西汉彩绘骑马俑阵列与秦汉都城遗珍",
+      "2024年第五批晋升国家一级博物馆"
+    ],
+    "wikimedia_query": "Xianyang Museum Shaanxi",
+    "sources": [
+      "https://www.chinamuseum.org.cn"
+    ]
+  },
+  {
+    "id": "sn-qianling-museum",
+    "name_zh": "乾陵博物馆",
+    "name_en": "Qianling Museum",
+    "region": "shaanxi",
+    "province": "陕西省",
+    "macro_region": "西北",
+    "district": "咸阳市乾县",
+    "grade": "国家一级博物馆（第五批）",
+    "category": "遗址专题",
+    "operator": "乾陵管理处",
+    "founded_year": 1978,
+    "status": "开放中",
+    "address": "陕西省咸阳市乾县城关街道永泰公主墓院内",
+    "coordinates": null,
+    "opening_hours": "旺季（3月-11月30日）08:00-19:00；淡季（12月-次年2月底）08:30-18:30",
+    "admission": "景区联票（含主陵、永泰公主墓/博物馆、懿德及章怀太子墓等），旺季约100-102元，淡季约80-82元",
+    "official_url": "https://www.shanxiqianling.com",
+    "architect": null,
+    "building_style": "唐代依山为陵皇家陵寝规制与陪葬墓地下砖券拱室遗址展示相结合",
+    "summary": "依托唐高宗李治与武则天合葬陵乾陵及永泰公主墓等陪葬墓建立，2024年第五批晋升为国家一级博物馆，是盛唐陵寝石刻与墓葬壁画艺术宝库。",
+    "highlights": [
+      "依梁山而建的唐代皇家合葬陵寝规制",
+      "永泰公主墓、懿德太子墓地下壁画与唐三彩",
+      "2024年第五批晋升国家一级博物馆"
+    ],
+    "wikimedia_query": "Qianling Mausoleum Museum",
+    "sources": [
+      "https://www.shanxiqianling.com",
+      "https://www.chinamuseum.org.cn"
+    ]
+  },
+  {
+    "id": "sn-shaanxi-natural-history-museum",
+    "name_zh": "陕西自然博物馆",
+    "name_en": "Shaanxi Natural History Museum",
+    "region": "shaanxi",
+    "province": "陕西省",
+    "macro_region": "西北",
+    "district": "西安市雁塔区",
+    "grade": "国家一级博物馆（第五批）",
+    "category": "自然科学",
+    "operator": "陕西省旅游投资集团 / 陕西省相关部门",
+    "founded_year": 2008,
+    "status": "开放中",
+    "address": "陕西省西安市雁塔区长安南路88号",
+    "coordinates": {
+      "lat": 34.19778,
+      "lng": 108.94194
+    },
+    "opening_hours": "常规周三至周日 09:00-17:00（16:30停止入园），周一、周二闭馆；旺季暑期常延时开放",
+    "admission": "分馆售票（自然展馆、贝林展馆及穹幕影院单独或组合票），6周岁以下/65周岁以上等免票",
+    "official_url": "http://www.sxnm.net",
+    "architect": null,
+    "building_style": "以陕西广播电视塔为对称轴，建筑呈玻璃球形与月牙形，寓意“日月同辉”",
+    "summary": "2008年1月5日建成开馆，2024年第五批晋升为国家一级博物馆。集自然展馆、贝林展馆及穹幕影院于一体，系统展示秦岭生态与地球生命演化。",
+    "highlights": [
+      "“日月同辉”球形与月牙形地标建筑",
+      "自然展馆秦岭生态及古生物标本陈列",
+      "贝林展馆全球珍稀动物标本展示",
+      "2024年第五批晋升国家一级博物馆"
+    ],
+    "wikimedia_query": "Shaanxi Natural History Museum Xi'an",
+    "sources": [
+      "http://www.sxnm.net",
+      "https://zh.wikipedia.org/wiki/%E9%99%95%E8%A5%BF%E8%87%AA%E7%84%B6%E5%8D%9A%E7%89%A9%E9%A6%86"
+    ]
+  },
+  {
+    "id": "sn-shaanxi-science-tech-museum",
+    "name_zh": "陕西科学技术馆",
+    "name_en": "Shaanxi Science and Technology Museum",
+    "region": "shaanxi",
+    "province": "陕西省",
+    "macro_region": "西北",
+    "district": "西安市新城区",
+    "grade": "省级综合性科技馆",
+    "category": "科技科普",
+    "operator": "陕西省科学技术协会",
+    "founded_year": null,
+    "status": "开放中",
+    "address": "陕西省西安市新城区东新街252号（新城广场东南角）",
+    "coordinates": null,
+    "opening_hours": "周三至周日 09:00-16:30（15:30停止检票）；周一、周二闭馆（法定节假日除外）",
+    "admission": "常设展厅免费开放，须通过官方公众号实名预约",
+    "official_url": null,
+    "architect": null,
+    "building_style": "现代化多层科普展教建筑，建筑面积约9,770平方米，展教面积约6,405平方米",
+    "summary": "全国首批免费开放的科技馆之一，立足西安新城广场，设机械、电磁、感知认知、人工智能等主题展区与科学工作室，面向公众提供常态化科普教育。",
+    "highlights": [
+      "全国首批免费开放科技馆之一",
+      "机械、电磁、人工智能及感知认知常设展区",
+      "青少年科学工作室与互动实验项目"
+    ],
+    "wikimedia_query": "Shaanxi Science and Technology Museum Xi'an",
+    "sources": [
+      "https://www.news.cn"
+    ]
+  },
+  {
+    "id": "sn-xian-incident-memorial",
+    "name_zh": "西安事变纪念馆",
+    "name_en": "Xi'an Incident Memorial Hall",
+    "region": "shaanxi",
+    "province": "陕西省",
+    "macro_region": "西北",
+    "district": "西安市碑林区",
+    "grade": "国家二级博物馆",
+    "category": "革命纪念",
+    "operator": "西安市文物局",
+    "founded_year": 1986,
+    "status": "开放中",
+    "address": "陕西省西安市碑林区建国路69号（张学良公馆旧址主展区）",
+    "coordinates": null,
+    "opening_hours": "09:00-17:00（16:30停止入馆）；周一闭馆（法定节假日和重要纪念日除外）",
+    "admission": "免费开放，通常须通过官方小程序实名预约",
+    "official_url": "http://www.xasb.net",
+    "architect": null,
+    "building_style": "依托张学良将军公馆与杨虎城将军止园别墅等民国历史建筑旧址群体",
+    "summary": "1983年筹建、1986年12月西安事变五十周年之际正式开放，涵盖张学良公馆、杨虎城止园别墅等旧址，是研究中国近现代抗战转折史的重要专题纪念馆。",
+    "highlights": [
+      "全国重点文物保护单位张学良将军公馆旧址",
+      "杨虎城将军止园别墅旧址（莲湖区青年路117号）",
+      "西安事变历史文献与实物全景陈列"
+    ],
+    "wikimedia_query": "Xi'an Incident Memorial Hall Zhang Xueliang",
+    "sources": [
+      "http://www.xasb.net",
+      "https://www.ncha.gov.cn"
+    ]
+  },
+  {
+    "id": "sn-yanan-revolutionary-memorial",
+    "name_zh": "延安革命纪念馆",
+    "name_en": "Yan'an Revolutionary Memorial Hall",
+    "region": "shaanxi",
+    "province": "陕西省",
+    "macro_region": "西北",
+    "district": "延安市宝塔区",
+    "grade": "国家一级博物馆",
+    "category": "革命纪念",
+    "operator": "延安市相关部门 / 延安革命纪念地管理局",
+    "founded_year": 1950,
+    "status": "开放中",
+    "address": "陕西省延安市宝塔区西北延河东岸（王家坪）",
+    "coordinates": {
+      "lat": 36.6096,
+      "lng": 109.472
+    },
+    "opening_hours": "夏季（4月1日-10月31日）08:00-17:00；冬季（11月1日-次年3月31日）08:00-16:00；周一闭馆（法定节假日除外）",
+    "admission": "免费开放，须实名预约",
+    "official_url": "http://www.yagmjng.com",
+    "architect": null,
+    "building_style": "新馆融合陕北民居、杨家岭七大会址及陕甘宁边区大礼堂建筑元素与现代纪念性建筑语言（2009年建成）",
+    "summary": "始建于1950年7月，是新中国成立后最早建成的革命纪念馆之一。王家坪新馆于2009年8月28日全面开放，系统展现党中央在延安十三年的光辉历程。",
+    "highlights": [
+      "新中国成立后最早建成的革命纪念馆之一",
+      "《伟大历程——中共中央在延安十三年历史陈列》",
+      "融合陕北传统与现代风貌的王家坪新馆建筑"
+    ],
+    "wikimedia_query": "Yan'an Revolutionary Memorial Hall",
+    "sources": [
+      "http://www.yagmjng.com"
+    ]
+  },
+  {
+    "id": "sn-zhaojin-memorial",
+    "name_zh": "陕甘边革命根据地照金纪念馆",
+    "name_en": "Zhaojin Memorial Hall of Shaanxi-Gansu Border Revolutionary Base",
+    "region": "shaanxi",
+    "province": "陕西省",
+    "macro_region": "西北",
+    "district": "铜川市耀州区",
+    "grade": "国家一级博物馆（第五批）",
+    "category": "革命纪念",
+    "operator": "铜川市耀州区 / 照金景区管委会",
+    "founded_year": 1993,
+    "status": "开放中",
+    "address": "陕西省铜川市耀州区照金镇",
+    "coordinates": null,
+    "opening_hours": "09:00-17:00/17:30（通常16:30停止入场）",
+    "admission": "免费开放",
+    "official_url": null,
+    "architect": null,
+    "building_style": "建筑面积约6,500平方米，通体红色建筑依山傍水，与照金丹霞地貌相呼应",
+    "summary": "1993年决定修建，2013年新馆建成开放，2024年第五批晋升为国家一级博物馆。全面记录刘志丹、谢子长、习仲勋等创立陕甘边革命根据地的历史。",
+    "highlights": [
+      "2024年第五批晋升国家一级博物馆",
+      "馆前刘志丹、谢子长、习仲勋群雕与红色建筑",
+      "西北地区首个山区革命根据地历史专题展"
+    ],
+    "wikimedia_query": "Zhaojin Revolutionary Base Memorial Tongchuan",
+    "sources": [
+      "https://www.chinamuseum.org.cn",
+      "https://www.cnr.cn"
+    ]
+  },
+  {
+    "id": "sn-eighth-route-army-xian-office",
+    "name_zh": "八路军西安办事处纪念馆",
+    "name_en": "Memorial Hall of the Xi'an Office of the Eighth Route Army",
+    "region": "shaanxi",
+    "province": "陕西省",
+    "macro_region": "西北",
+    "district": "西安市新城区",
+    "grade": "国家二级博物馆",
+    "category": "革命纪念",
+    "operator": "西安市文物局",
+    "founded_year": 1959,
+    "status": "开放中",
+    "address": "陕西省西安市新城区北新街七贤庄",
+    "coordinates": null,
+    "opening_hours": "09:00-17:00（16:30停止入馆）；周一闭馆（法定节假日除外）",
+    "admission": "免费开放，凭有效身份证件登记或预约入馆",
+    "official_url": "http://www.xabb.org.cn",
+    "architect": null,
+    "building_style": "依托七贤庄1号、3号、4号、7号院传统青砖灰瓦院落旧址群",
+    "summary": "1959年正式改建开放，是全国15个八路军、新四军办事处中成立最早、坚持时间最长、影响最大的旧址之一，完整保留抗战时期联络、物资转运与人员输送原状。",
+    "highlights": [
+      "七贤庄历史院落群原状陈列",
+      "抗战时期红军/八路军驻西安办事处珍贵史料",
+      "白求恩、周恩来等历史人物活动旧址"
+    ],
+    "wikimedia_query": "Eighth Route Army Xi'an Office Memorial",
+    "sources": [
+      "http://www.xabb.org.cn",
+      "https://www.ncha.gov.cn"
+    ]
+  },
+  {
+    "id": "sn-tang-west-market-museum",
+    "name_zh": "大唐西市博物馆",
+    "name_en": "Tang West Market Museum",
+    "region": "shaanxi",
+    "province": "陕西省",
+    "macro_region": "西北",
+    "district": "西安市莲湖区",
+    "grade": "国家一级博物馆（非国有）",
+    "category": "遗址专题",
+    "operator": "大唐西市集团（非国有）",
+    "founded_year": 2010,
+    "status": "开放中",
+    "address": "陕西省西安市莲湖区劳动南路118号",
+    "coordinates": {
+      "lat": 34.2423,
+      "lng": 108.9281
+    },
+    "opening_hours": "周二至周日 09:00-17:30（16:30停止入馆）；周一闭馆（法定节假日除外）",
+    "admission": "成人全票约60元；优惠人群详见景区公示",
+    "official_url": "http://www.dtxsmuseum.com",
+    "architect": "刘克成",
+    "building_style": "现代玻璃化钢结构建筑，外形如璀璨钻石，底层直接保护展示唐长安城西市东北“十字街”等原址遗迹",
+    "summary": "2010年4月7日开馆，是中国首家获评“国家一级博物馆”的非国有博物馆，也是在唐长安城西市遗址上建起的丝路商贸主题遗址博物馆。",
+    "highlights": [
+      "中国首家非国有国家一级博物馆",
+      "唐长安城西市东北“十字街”原址透明栈道展示",
+      "刘克成设计的钻石造型玻璃钢结构馆舍",
+      "丝绸之路商贸货币与胡风珍宝收藏"
+    ],
+    "wikimedia_query": "Tang West Market Museum Xi'an",
+    "sources": [
+      "http://www.dtxsmuseum.com",
+      "https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%94%90%E8%A5%BF%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A6%86"
+    ]
+  },
+  {
+    "id": "sn-hanzhong-museum",
+    "name_zh": "汉中市博物馆",
+    "name_en": "Hanzhong Museum",
+    "region": "shaanxi",
+    "province": "陕西省",
+    "macro_region": "西北",
+    "district": "汉中市汉台区",
+    "grade": "国家一级博物馆（第五批）",
+    "category": "历史考古",
+    "operator": "汉中市文化和旅游局",
+    "founded_year": 1958,
+    "status": "开放中",
+    "address": "陕西省汉中市汉台区东大街26号（古汉台馆区）",
+    "coordinates": null,
+    "opening_hours": "周二至周日 08:30-17:30（17:00停止入场）；周一闭馆（法定节假日除外）",
+    "admission": "免费开放，须凭身份证登记或公众号预约",
+    "official_url": null,
+    "architect": null,
+    "building_style": "依托“西汉三遗址”（古汉台、拜将坛、饮马池），含三级夯土台地与南宋始建的望江楼及传统碑廊院落",
+    "summary": "1958年建馆，2024年第五批晋升为国家一级博物馆。依托古汉台、拜将坛、饮马池遗址，以汉魏摩崖石刻瑰宝“石门十三品”与两汉三国文物蜚声中外。",
+    "highlights": [
+      "国家级书法摩崖瑰宝“石门十三品”原石陈列",
+      "古汉台、拜将坛、饮马池“西汉三遗址”格局",
+      "望江楼古典建筑与2024年第五批国家一级馆资质"
+    ],
+    "wikimedia_query": "Hanzhong Museum Guhantai",
+    "sources": [
+      "https://www.chinamuseum.org.cn",
+      "https://www.cnwest.com"
+    ]
+  },
+  {
+    "id": "sn-yulin-museum",
+    "name_zh": "榆林市博物馆",
+    "name_en": "Yulin Museum",
+    "region": "shaanxi",
+    "province": "陕西省",
+    "macro_region": "西北",
+    "district": "榆林市高新区",
+    "grade": "地市级新馆（筹建待定级）",
+    "category": "综合博物",
+    "operator": "榆林市文化和旅游局",
+    "founded_year": null,
+    "status": "新馆筹备中（所属“三馆”之榆林市展览馆已于2026年5月18日开馆）",
+    "address": "陕西省榆林市高新区明珠大道以西、沙河路以南（榆林“三馆”建筑群内）",
+    "coordinates": null,
+    "opening_hours": "新馆全面开馆日程以榆林市文化和旅游局最新公告为准（同群之榆林市展览馆2026年5月18日起开放）",
+    "admission": "规划为免费开放（以正式开馆公告为准）",
+    "official_url": null,
+    "architect": "崔愷（领衔设计“三馆”项目）",
+    "building_style": "“三馆”总建筑面积约21万㎡，其中规划博物馆单体约7.5万㎡，融合现代公共文化地标与陕北黄土地域特征",
+    "summary": "榆林市“三馆”（博物馆、图书馆、展览馆）于2018年8月开工，为陕北体量最大的综合文化建筑群。其中榆林市展览馆已于2026年5月18日正式开馆，市博物馆新馆正推进陈列布展。",
+    "highlights": [
+      "崔愷院士领衔设计的榆林“三馆”超级文化地标",
+      "规划博物馆单体建筑面积约7.5万平方米",
+      "紧邻沙河公园，与已开放的榆林市展览馆联动"
+    ],
+    "wikimedia_query": "Yulin Museum Shaanxi",
+    "sources": [
+      "https://www.cri.cn",
+      "https://www.chinadaily.com.cn"
+    ]
+  },
+  {
+    "id": "sn-weinan-museum",
+    "name_zh": "渭南市博物馆",
+    "name_en": "Weinan Museum",
+    "region": "shaanxi",
+    "province": "陕西省",
+    "macro_region": "西北",
+    "district": "渭南市临渭区",
+    "grade": "国家二级博物馆",
+    "category": "历史考古",
+    "operator": "渭南市文化和旅游局",
+    "founded_year": null,
+    "status": "开放中",
+    "address": "陕西省渭南市临渭区乐天大街中段（渭南市文化艺术中心聚落内）",
+    "coordinates": null,
+    "opening_hours": "09:00-17:00（16:30停止入馆）；周一闭馆（法定节假日除外）",
+    "admission": "免费开放",
+    "official_url": "http://www.wnsbwg.com",
+    "architect": "庄惟敏团队（清华大学建筑设计研究院）",
+    "building_style": "文化艺术中心聚落采用非对称布局方式，兼具现代空间感与关中东府文化气韵",
+    "summary": "位于渭南市文化艺术中心聚落内，为国家二级博物馆与国家4A级旅游景区，系统收藏和展示渭南作为华岳仙掌、三圣故里的历史文化遗产。",
+    "highlights": [
+      "庄惟敏院士团队设计的渭南文化艺术中心聚落",
+      "华山与黄河、渭河流域古代文明陈列",
+      "国家二级博物馆与国家4A级旅游景区"
+    ],
+    "wikimedia_query": "Weinan Museum Shaanxi",
+    "sources": [
+      "http://www.wnsbwg.com"
+    ]
+  },
+  {
+    "id": "sn-xian-art-museum",
+    "name_zh": "西安美术馆",
+    "name_en": "Xi'an Art Museum",
+    "region": "shaanxi",
+    "province": "陕西省",
+    "macro_region": "西北",
+    "district": "西安市雁塔区",
+    "grade": "城市公立美术馆",
+    "category": "艺术美术",
+    "operator": "西安曲江新区管理委员会",
+    "founded_year": 2009,
+    "status": "开放中",
+    "address": "陕西省西安市雁塔区雁南一路与雁塔南路交叉口西南角（大唐不夜城一区）",
+    "coordinates": null,
+    "opening_hours": "每日 10:00-22:00（21:30停止入馆）",
+    "admission": "免费开放（部分特展或需预约）",
+    "official_url": null,
+    "architect": null,
+    "building_style": "仿唐代风格现代美术馆建筑，内部配备灵活轨道式移动展墙",
+    "summary": "2009年9月正式开馆，坐落于大唐不夜城文化轴线，以夜间常态化开放至22:00为特色，聚焦当代艺术展览、国际交流与长安艺术生态推广。",
+    "highlights": [
+      "大唐不夜城核心区仿唐外观现代美术馆",
+      "常态化夜间开放至22:00的文化地标",
+      "西部当代艺术与国际交流主题展"
+    ],
+    "wikimedia_query": "Xi'an Art Museum",
+    "sources": [
+      "https://www.icity.ly"
+    ]
+  },
+  {
+    "id": "sn-nwu-museum",
+    "name_zh": "西北大学博物馆",
+    "name_en": "Northwest University Museum",
+    "region": "shaanxi",
+    "province": "陕西省",
+    "macro_region": "西北",
+    "district": "西安市碑林区",
+    "grade": "高校综合性博物馆",
+    "category": "综合博物",
+    "operator": "西北大学",
+    "founded_year": 2012,
+    "status": "开放中",
+    "address": "陕西省西安市碑林区太白北路229号（西北大学太白校区内）",
+    "coordinates": {
+      "lat": 34.25,
+      "lng": 108.92333
+    },
+    "opening_hours": "周二至周日 09:00-17:00（16:15停止入馆）；周一闭馆（节假日依高校公告调整）",
+    "admission": "免费开放，社会公众须通过官方公众号实名预约",
+    "official_url": null,
+    "architect": null,
+    "building_style": "现代化高校综合博物馆空间，内分校史、地球、生物、丝绸之路考古与历史多专题展馆",
+    "summary": "2012年正式开馆，整合西北大学百余年学科积淀与考古、地质、生物标本藏品，尤其以丝绸之路中亚考古成果与秦岭地质古生物标本著称。",
+    "highlights": [
+      "丝绸之路考古馆与中亚考古学科实证",
+      "地球馆与生物馆珍稀化石及秦岭标本",
+      "西北大学校史与百年学术传承展"
+    ],
+    "wikimedia_query": "Northwest University Museum Xi'an",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%8C%97%E5%A4%A7%E5%AD%A6%E5%8D%9A%E7%89%A9%E9%A6%86"
+    ]
+  },
+  {
+    "id": "sn-shaanxi-art-museum",
+    "name_zh": "陕西省美术博物馆",
+    "name_en": "Shaanxi Provincial Art Museum",
+    "region": "shaanxi",
+    "province": "陕西省",
+    "macro_region": "西北",
+    "district": "西安市碑林区",
+    "grade": "省级公立美术馆",
+    "category": "艺术美术",
+    "operator": "陕西省文化和旅游厅",
+    "founded_year": 2001,
+    "status": "开放中",
+    "address": "陕西省西安市碑林区长安北路14号",
+    "coordinates": null,
+    "opening_hours": "平日 09:00-17:00（16:30停止入馆）；周末及节假日 09:00-18:00；周一闭馆",
+    "admission": "免费开放",
+    "official_url": "https://www.sxpam.com.cn",
+    "architect": "张锦秋",
+    "building_style": "张锦秋院士担纲设计，总建筑面积10,760平方米，设多个专业展厅与学术报告厅",
+    "summary": "2000年4月建成、2001年正式成立机构并运营，紧邻陕西省图书馆，是收藏、研究与展示“长安画派”及西北近现代美术的核心省级艺术殿堂。",
+    "highlights": [
+      "张锦秋院士设计的省级专业美术馆建筑",
+      "“长安画派”及西北美术史典藏作品",
+      "常态化高规格全国性美术及书法特展"
+    ],
+    "wikimedia_query": "Shaanxi Provincial Art Museum Xi'an",
+    "sources": [
+      "https://www.sxpam.com.cn"
+    ]
+  },
+  {
+    "id": "sn-northern-shaanxi-folk-song-museum",
+    "name_zh": "陕北民歌博物馆",
+    "name_en": "Northern Shaanxi Folk Song Museum",
+    "region": "shaanxi",
+    "province": "陕西省",
+    "macro_region": "西北",
+    "district": "榆林市榆阳区",
+    "grade": "专题民俗音乐博物馆",
+    "category": "民族民俗",
+    "operator": "榆林市文化和旅游局",
+    "founded_year": 2018,
+    "status": "开放中",
+    "address": "陕西省榆林市榆阳区金沙路与红山东路十字路口西北角（陕北民歌文化广场内）",
+    "coordinates": null,
+    "opening_hours": "周二至周日 09:00-17:00（16:30停止入场）；周一闭馆（法定节假日除外）",
+    "admission": "免费开放，凭有效身份证件登记入馆",
+    "official_url": "https://www.sbmgbwg.com",
+    "architect": null,
+    "building_style": "总建筑面积约1.18万平方米，深度融入陕北窑洞、黄土沟壑线条与清涧石板等地域符号，配5D空中影院",
+    "summary": "2018年5月23日建成开放，是全国首家全面展示陕北民歌文化的专题性博物馆，运用声光电互动与多维沉浸场景打造“能用耳朵逛”的音乐馆。",
+    "highlights": [
+      "全国首家陕北民歌文化专题博物馆",
+      "窑洞、清涧石板与黄土沟壑空间美学",
+      "沉浸式视听体验区与5D空中影院"
+    ],
+    "wikimedia_query": "Northern Shaanxi Folk Song Museum Yulin",
+    "sources": [
+      "https://www.sbmgbwg.com",
+      "https://www.chinanews.com.cn"
+    ]
+  },
+  {
+    "id": "sn-shimao-museum",
+    "name_zh": "石峁博物馆",
+    "name_en": "Shimao Museum",
+    "region": "shaanxi",
+    "province": "陕西省",
+    "macro_region": "西北",
+    "district": "榆林市神木市",
+    "grade": "遗址专题博物馆",
+    "category": "遗址专题",
+    "operator": "神木市石峁遗址管理处",
+    "founded_year": 2023,
+    "status": "开放中（2023年底开馆）",
+    "address": "陕西省榆林市神木市高家堡镇南侧（石峁遗址区旁）",
+    "coordinates": null,
+    "opening_hours": "周二至周日 09:00-17:00（16:30停止入场）；周一闭馆（法定节假日除外）",
+    "admission": "免费开放（遗址区联动或特展详见官方预约平台）",
+    "official_url": null,
+    "architect": null,
+    "building_style": "规划用地约80亩，总建筑面积约12,890平方米，展区面积5,943平方米，毗邻秃尾河与石峁石城遗址",
+    "summary": "2023年11月29日正式建成开放，依托中国史前超大型石城遗址——石峁遗址，展出688件（组）珍贵出土文物，以“中华古国·文明王都”实证4000年前文明曙光。",
+    "highlights": [
+      "距今约4000年史前石城遗址石峁出土688件（组）珍宝",
+      "“巍巍石峁”“王者之城”“都邑生活”“赫赫之名”四大展区",
+      "石雕、玉器与骨针乐器实证早期中华古国文明"
+    ],
+    "wikimedia_query": "Shimao Museum Shenmu",
+    "sources": [
+      "https://www.cctv.com",
+      "https://www.sxggwhy.com"
+    ]
+  },
+  {
+    "id": "gs-gansu-provincial-museum",
+    "name_zh": "甘肃省博物馆",
+    "name_en": "Gansu Provincial Museum",
+    "region": "gansu",
+    "province": "甘肃省",
+    "macro_region": "西北",
+    "district": "兰州市七里河区",
+    "grade": "国家一级博物馆",
+    "category": "历史考古",
+    "operator": "甘肃省文物局",
+    "founded_year": 1956,
+    "status": "开放中",
+    "address": "甘肃省兰州市七里河区西津西路3号",
+    "coordinates": null,
+    "opening_hours": "周二至周日 09:00-17:00（16:00停止入馆，16:30清场）；周一闭馆（法定节假日除外）",
+    "admission": "免费开放，须实名预约",
+    "official_url": "https://www.gansumuseum.com",
+    "architect": null,
+    "building_style": "现代智能化综合性展览大楼，建筑面积约28,000平方米，展厅面积约9,000平方米",
+    "summary": "前身为1939年成立的甘肃省科学教育馆，1956年正式命名甘肃省博物馆，为国家首批一级博物馆。以马家窑彩陶、铜奔马（马踏飞燕）、汉唐丝路珍品与古生物化石享誉海内外。",
+    "highlights": [
+      "镇馆之宝东汉铜奔马（马踏飞燕）原件",
+      "“丝绸之路文明展”汇聚汉唐中西交流重器",
+      "甘肃彩陶展系统呈现大地湾至马家窑史前艺术",
+      "甘肃古生物化石展含黄河古象等巨型骨架"
+    ],
+    "wikimedia_query": "Gansu Provincial Museum Lanzhou",
+    "sources": [
+      "https://www.gansumuseum.com",
+      "https://zh.wikipedia.org/wiki/%E7%94%98%E8%82%83%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86"
+    ]
+  },
+  {
+    "id": "gs-dunhuang-academy-mogao",
+    "name_zh": "敦煌研究院（敦煌石窟文物保护研究陈列中心 / 莫高窟数字展示中心）",
+    "name_en": "Dunhuang Academy (Exhibition Center & Mogao Caves Digital Center)",
+    "region": "gansu",
+    "province": "甘肃省",
+    "macro_region": "西北",
+    "district": "酒泉市敦煌市",
+    "grade": "国家一级博物馆",
+    "category": "石窟艺术",
+    "operator": "敦煌研究院（甘肃省文物局）",
+    "founded_year": 1944,
+    "status": "开放中",
+    "address": "甘肃省酒泉市敦煌市阳关东路8899号（数字展示中心）/ 鸣沙山东麓莫高窟窟区",
+    "coordinates": {
+      "lat": 40.038,
+      "lng": 94.805
+    },
+    "opening_hours": "旺季（4月1日-11月30日）08:00-18:00（16:10停止检票）；淡季（12月1日-次年3月31日）09:00-17:00（15:10停止检票）；陈列中心一般09:00-17:30",
+    "admission": "旺季A类票238元、应急B类100元；淡季140元；陈列中心凭莫高窟门票免费参观，须通过“莫高窟参观预约网”实名分时预约",
+    "official_url": "https://www.dha.ac.cn",
+    "architect": null,
+    "building_style": "数字展示中心融合球幕影院与大漠现代建筑形态；陈列中心毗邻莫高窟崖体，展示原大复制洞窟与石窟保护成果",
+    "summary": "敦煌研究院前身为1944年成立的国立敦煌艺术研究所，管理世界文化遗产莫高窟。参观莫高窟须先至数字展示中心观影再乘摆渡车赴实体窟区，陈列中心呈现敦煌石窟科技保护与数字化成果。",
+    "highlights": [
+      "世界文化遗产莫高窟实体洞窟与壁画彩塑",
+      "数字展示中心球幕影院《梦幻佛宫》沉浸式导览",
+      "敦煌石窟文物保护研究陈列中心原大复制特窟",
+      "国家一级博物馆资质与“数字敦煌”研究典范"
+    ],
+    "wikimedia_query": "Mogao Caves Digital Exhibition Center Dunhuang",
+    "sources": [
+      "https://www.dha.ac.cn",
+      "https://www.mgk.org.cn",
+      "https://zh.wikipedia.org/wiki/%E8%8E%AB%E9%AB%98%E7%AA%9F"
+    ]
+  },
+  {
+    "id": "gs-gansu-jiandu-museum",
+    "name_zh": "甘肃简牍博物馆",
+    "name_en": "Gansu Jiandu Museum (Bamboo and Wooden Slips Museum)",
+    "region": "gansu",
+    "province": "甘肃省",
+    "macro_region": "西北",
+    "district": "兰州市七里河区",
+    "grade": "国家一级博物馆（第五批）",
+    "category": "历史考古",
+    "operator": "甘肃省文物局",
+    "founded_year": 2012,
+    "status": "新馆开放（2023年9月）",
+    "address": "甘肃省兰州市七里河区银滩南路12号（马滩文化岛）",
+    "coordinates": {
+      "lat": 36.07755,
+      "lng": 103.72914
+    },
+    "opening_hours": "周二至周日 09:00-17:00（16:30停止入馆）；周一闭馆（法定节假日除外）",
+    "admission": "免费开放，须通过官方公众号或小程序实名预约",
+    "official_url": "https://www.jiandumuseum.cn",
+    "architect": null,
+    "building_style": "汲取“左简右牍”文化意象与汉代书卷造型，浅灰色石材立面浑厚大气，总建筑面积37,987.75平方米",
+    "summary": "目前中国汉简藏量最大的专题博物馆，新馆于2023年9月建成开放，2024年第五批晋升为国家一级博物馆。展厅近1万平方米，设“简牍时代”“简述丝路”“边塞人家”“书于简帛”四大基本陈列。",
+    "highlights": [
+      "中国汉简藏量最大的专题博物馆（居延、悬泉汉简等）",
+      "“左简右牍”标志性书卷新馆建筑（2023年开放）",
+      "“简述丝路”“边塞人家”还原两汉敦煌烽燧与驿站生活",
+      "2024年第五批晋升国家一级博物馆"
+    ],
+    "wikimedia_query": "Gansu Jiandu Museum Lanzhou",
+    "sources": [
+      "https://www.jiandumuseum.cn",
+      "https://zh.wikipedia.org/wiki/%E7%94%98%E8%82%83%E7%B0%A1%E7%89%98%E5%8D%9A%E7%89%A9%E9%A4%A8"
+    ]
+  },
+  {
+    "id": "gs-tianshui-museum",
+    "name_zh": "天水市博物馆",
+    "name_en": "Tianshui Museum",
+    "region": "gansu",
+    "province": "甘肃省",
+    "macro_region": "西北",
+    "district": "天水市秦州区",
+    "grade": "国家一级博物馆",
+    "category": "历史考古",
+    "operator": "天水市文化和旅游局",
+    "founded_year": 1979,
+    "status": "开放中",
+    "address": "甘肃省天水市秦州区伏羲路110号",
+    "coordinates": {
+      "lat": 34.58056,
+      "lng": 105.70306
+    },
+    "opening_hours": "周二至周日 08:30-18:00（17:30停止入馆）；周一闭馆（法定节假日除外）",
+    "admission": "免费开放（实行“免费不免票”，须预约或凭身份证领票）",
+    "official_url": "http://www.tssbwg.com.cn",
+    "architect": null,
+    "building_style": "与明代全国重点文物保护单位伏羲庙“馆庙合一”，占地约3.5万㎡，融传统宗庙建筑与现代历史陈列馆于一体",
+    "summary": "1958年首建、1979年恢复建馆，为国家一级博物馆。依托伏羲庙古建筑群，系统展示大地湾史前文化、先秦早期文化及陇东南丝路历史。",
+    "highlights": [
+      "与明代伏羲庙“馆庙合一”的独特空间格局",
+      "先秦与汉唐陇右丝路重要考古遗存",
+      "国家级首批后续评定的国家一级博物馆之一"
+    ],
+    "wikimedia_query": "Tianshui Museum Fuxi Temple",
+    "sources": [
+      "http://www.tssbwg.com.cn",
+      "https://zh.wikipedia.org/wiki/%E5%A4%A9%E6%B0%B4%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A6%86"
+    ]
+  },
+  {
+    "id": "gs-maijishan-grottoes",
+    "name_zh": "麦积山石窟艺术研究所（麦积山石窟）",
+    "name_en": "Maijishan Grottoes Art Research Institute",
+    "region": "gansu",
+    "province": "甘肃省",
+    "macro_region": "西北",
+    "district": "天水市麦积区",
+    "grade": "世界文化遗产 / 敦煌研究院直属",
+    "category": "石窟艺术",
+    "operator": "敦煌研究院（麦积山石窟艺术研究所）",
+    "founded_year": 1953,
+    "status": "开放中",
+    "address": "甘肃省天水市麦积区泉湖路2号（麦积山石窟景区）",
+    "coordinates": {
+      "lat": 34.35,
+      "lng": 106.006
+    },
+    "opening_hours": "旺季（4月1日-10月31日）08:00/08:30-18:00（16:30/17:00停止售票）；淡季（11月1日-次年3月31日）08:30/09:00-17:00",
+    "admission": "A型/组合参观票全价参考约80元（半价约40元）；特窟另行限流预约购票",
+    "official_url": "http://www.mjssk.cn",
+    "architect": null,
+    "building_style": "凌空开凿于高142米的麦垛形孤峰峭壁上，留存罕见的北周仿木崖阁建筑（如第4号散花楼）与悬空栈道",
+    "summary": "前身为1953年9月成立的天水麦积山文物保管所，1986年更名为麦积山石窟艺术研究所，现隶属敦煌研究院。麦积山为中国四大石窟之一，被誉为“东方雕塑艺术陈列馆”。",
+    "highlights": [
+      "世界文化遗产、中国四大石窟之一",
+      "被誉为“东方雕塑艺术陈列馆”的泥塑艺术杰作",
+      "第4号散花楼等珍贵北周仿木崖阁建筑",
+      "凌空栈道上的1600年佛教石窟长廊"
+    ],
+    "wikimedia_query": "Maijishan Grottoes Tianshui",
+    "sources": [
+      "http://www.mjssk.cn",
+      "https://www.dha.ac.cn",
+      "https://zh.wikipedia.org/wiki/%E9%BA%A6%E7%A7%AF%E5%B1%B1%E7%9F%B3%E7%AA%9F"
+    ]
+  },
+  {
+    "id": "gs-lanzhou-museum",
+    "name_zh": "兰州市博物馆",
+    "name_en": "Lanzhou Museum",
+    "region": "gansu",
+    "province": "甘肃省",
+    "macro_region": "西北",
+    "district": "兰州市城关区",
+    "grade": "国家一级博物馆（第五批）",
+    "category": "历史考古",
+    "operator": "兰州市文化和旅游局",
+    "founded_year": 1984,
+    "status": "开放中",
+    "address": "甘肃省兰州市城关区庆阳路240号（白衣寺内）",
+    "coordinates": null,
+    "opening_hours": "周二至周日 09:00-17:00（16:30停止入馆）；周一闭馆（法定节假日除外）",
+    "admission": "免费开放，须通过线上平台实名预约",
+    "official_url": null,
+    "architect": null,
+    "building_style": "馆区与全国重点文物保护单位明代白衣寺塔古建筑群融为一体，升级展馆建筑面积3,600平方米",
+    "summary": "创建于1984年，1991年迁入白衣寺现址，2019年改陈重开，2024年第五批晋升为国家一级博物馆。以马家窑文化彩陶与黄河古都历史为特色。",
+    "highlights": [
+      "明代白衣寺塔古建群与城市历史展馆共生",
+      "2024年第五批晋升国家一级博物馆",
+      "“大河流韵——兰州历史文物展”"
+    ],
+    "wikimedia_query": "Lanzhou Museum White Pagoda",
+    "sources": [
+      "https://www.gs.gov.cn",
+      "https://zh.wikipedia.org/wiki/%E5%85%B0%E5%B7%9E%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A6%86"
+    ]
+  },
+  {
+    "id": "gs-jiayuguan-great-wall-museum",
+    "name_zh": "嘉峪关长城博物馆",
+    "name_en": "Jiayuguan Great Wall Museum",
+    "region": "gansu",
+    "province": "甘肃省",
+    "macro_region": "西北",
+    "district": "嘉峪关市",
+    "grade": "专题博物馆（具体定级待核）",
+    "category": "历史考古",
+    "operator": "嘉峪关丝路（长城）文化研究院",
+    "founded_year": 1989,
+    "status": "开放中",
+    "address": "甘肃省嘉峪关市嘉峪关文物景区内（关城北侧）",
+    "coordinates": null,
+    "opening_hours": "09:00-17:00（旺季常延至17:30，提前30分钟停止入馆）",
+    "admission": "博物馆免费参观（须凭身份证进入；游览关城景区需购景区大门票）",
+    "official_url": null,
+    "architect": null,
+    "building_style": "主体建筑外形呈“烽火台”造型，古朴厚重，与大漠雄关相呼应",
+    "summary": "1989年成立、2003年迁入关城景区内新馆，是中国第一座以长城历史文化为主题的专题性博物馆，全面阐释长城修筑、军事防御与丝路边塞史。",
+    "highlights": [
+      "中国第一座长城历史文化专题博物馆",
+      "“烽火台”造型地标建筑",
+      "历代长城修筑技术与河西军镇文物展示"
+    ],
+    "wikimedia_query": "Jiayuguan Great Wall Museum",
+    "sources": [
+      "https://www.gansu.gov.cn"
+    ]
+  },
+  {
+    "id": "gs-wuwei-museum",
+    "name_zh": "武威市博物馆",
+    "name_en": "Wuwei Museum",
+    "region": "gansu",
+    "province": "甘肃省",
+    "macro_region": "西北",
+    "district": "武威市凉州区",
+    "grade": "国家一级博物馆（第五批）",
+    "category": "历史考古",
+    "operator": "武威市文体广电和旅游局",
+    "founded_year": 1982,
+    "status": "开放中",
+    "address": "甘肃省武威市凉州区宣武街姑臧路25号",
+    "coordinates": null,
+    "opening_hours": "周二至周日 09:00-17:00（16:30停止入馆）；周一闭馆（法定节假日除外）",
+    "admission": "免费开放，凭有效身份证件入馆",
+    "official_url": "http://www.wwsbwg.cn",
+    "architect": null,
+    "building_style": "2019年新馆建筑面积近2万㎡，呈规整方形，外立面青铜色，兼具古典厚重与现代简约",
+    "summary": "1982年建馆、2019年5月新馆开放，2024年第五批晋升为国家一级博物馆，馆藏总量在甘肃14个市州中位居第一，以“河西都会”历史与天梯山石窟专题展闻名。",
+    "highlights": [
+      "馆藏总量居甘肃省市州级博物馆第一",
+      "天梯山石窟专题陈列与丝路凉州佛造像",
+      "青铜色方形现代新馆建筑（2019年开放）",
+      "2024年第五批晋升国家一级博物馆"
+    ],
+    "wikimedia_query": "Wuwei Museum Gansu",
+    "sources": [
+      "http://www.wwsbwg.cn",
+      "https://www.gs.gov.cn"
+    ]
+  },
+  {
+    "id": "gs-leitai-han-tomb",
+    "name_zh": "雷台汉文化博物馆（雷台汉墓）",
+    "name_en": "Leitai Han Culture Museum (Leitai Han Tomb)",
+    "region": "gansu",
+    "province": "甘肃省",
+    "macro_region": "西北",
+    "district": "武威市凉州区",
+    "grade": "国家4A级旅游景区 / 国保遗址博物馆",
+    "category": "遗址专题",
+    "operator": "武威市雷台汉文化博物馆",
+    "founded_year": 1969,
+    "status": "开放中",
+    "address": "甘肃省武威市凉州区北关中路257号",
+    "coordinates": null,
+    "opening_hours": "夏秋季约08:30-18:00（17:30停止入园；详见景区公告）",
+    "admission": "雷台汉墓核心参观门票参考价45元",
+    "official_url": null,
+    "architect": null,
+    "building_style": "地上为明清雷台观道教建筑与铜奔马雕塑广场，地下为东汉晚期砖室墓前中后室及耳室",
+    "summary": "依托1969年发掘的东汉晚期大型砖室墓——雷台汉墓而建，因出土中国旅游标志“铜奔马（马踏飞燕）”及99件铜车马仪仗俑而享誉世界。",
+    "highlights": [
+      "中国旅游标志“马踏飞燕（铜奔马）”出土地",
+      "东汉晚期张将军大型砖室墓地下原址",
+      "宏大的铜车马仪仗俑雕塑矩阵广场"
+    ],
+    "wikimedia_query": "Leitai Han Tomb Wuwei",
+    "sources": [
+      "https://www.gansu.gov.cn",
+      "https://zh.wikipedia.org/wiki/%E9%9B%B7%E5%8F%B0%E6%BC%A2%E5%A2%93"
+    ]
+  },
+  {
+    "id": "gs-zhangye-museum",
+    "name_zh": "张掖市博物馆",
+    "name_en": "Zhangye Museum",
+    "region": "gansu",
+    "province": "甘肃省",
+    "macro_region": "西北",
+    "district": "张掖市甘州区",
+    "grade": "国家二级博物馆",
+    "category": "历史考古",
+    "operator": "张掖市文化广电和旅游局",
+    "founded_year": 1987,
+    "status": "开放中",
+    "address": "甘肃省张掖市甘州区县府街南段（毗邻大佛寺文化广场）",
+    "coordinates": null,
+    "opening_hours": "09:00-17:30（17:00停止入场）；周一闭馆（法定节假日除外）",
+    "admission": "免费开放，须通过官方公众号或现场实名预约",
+    "official_url": null,
+    "architect": null,
+    "building_style": "与市图书馆、文化馆同处一组现代文化建筑群，紧邻张掖大佛寺文化广场",
+    "summary": "1987年成立，为国家二级博物馆。立足河西走廊咽喉重镇甘州，系统展示黑水国汉墓群、丝绸之路商贸与西夏、元代多民族交融历史。",
+    "highlights": [
+      "黑水国汉墓群出土珍贵文物展示",
+      "毗邻西夏国寺张掖大佛寺历史片区",
+      "河西走廊多民族交往交流史通史陈列"
+    ],
+    "wikimedia_query": "Zhangye Museum Gansu",
+    "sources": [
+      "https://www.zhangye.gov.cn"
+    ]
+  },
+  {
+    "id": "gs-west-route-army-memorial",
+    "name_zh": "中国工农红军西路军纪念馆",
+    "name_en": "Memorial Hall of the West Route Army of the Chinese Workers' and Peasants' Red Army",
+    "region": "gansu",
+    "province": "甘肃省",
+    "macro_region": "西北",
+    "district": "张掖市高台县",
+    "grade": "国家一级博物馆（第五批）",
+    "category": "革命纪念",
+    "operator": "张掖市高台县 / 相关退役军人及文旅部门",
+    "founded_year": 1957,
+    "status": "开放中",
+    "address": "甘肃省张掖市高台县城关镇人民东路47号（高台烈士陵园内）",
+    "coordinates": null,
+    "opening_hours": "09:00-17:00（17:00停止入场）；周一闭馆（法定节假日除外）",
+    "admission": "免费开放，可通过官方公众号提前预约",
+    "official_url": "http://www.xljjng.cn",
+    "architect": null,
+    "building_style": "庄严肃穆的纪念陵园建筑群，含纪念碑、陈列馆与烈士墓区",
+    "summary": "始建于1957年（前身为高台烈士陵园），2024年第五批晋升为国家一级博物馆，是全国百家爱国主义教育示范基地，系统记载红西路军河西浴血奋战历史。",
+    "highlights": [
+      "2024年第五批晋升国家一级博物馆",
+      "红西路军转战河西走廊文献及实物陈列",
+      "高台烈士陵园纪念性轴线建筑"
+    ],
+    "wikimedia_query": "West Route Army Memorial Gaotai Zhangye",
+    "sources": [
+      "http://www.xljjng.cn",
+      "https://www.gs.gov.cn"
+    ]
+  },
+  {
+    "id": "gs-pingliang-museum",
+    "name_zh": "平凉市博物馆",
+    "name_en": "Pingliang Museum",
+    "region": "gansu",
+    "province": "甘肃省",
+    "macro_region": "西北",
+    "district": "平凉市崆峒区",
+    "grade": "国家一级博物馆",
+    "category": "历史考古",
+    "operator": "平凉市文旅局",
+    "founded_year": 1979,
+    "status": "开放中",
+    "address": "甘肃省平凉市崆峒区龙隐寺公园内",
+    "coordinates": {
+      "lat": 35.56182,
+      "lng": 106.61066
+    },
+    "opening_hours": "周二至周日 09:00-17:00（16:30停止入场）；周一闭馆（法定节假日除外）",
+    "admission": "免费开放，凭有效身份证入馆",
+    "official_url": "http://www.plsbwg.cn",
+    "architect": "中国建筑西北设计研究院（张锦秋院士团队）",
+    "building_style": "建筑面积22,611㎡，主楼采用重檐庑殿顶、角楼攒尖屋顶并应用隔震技术，融汉唐风韵与现代展陈",
+    "summary": "前身为1979年成立的平凉地区博物馆，新馆于2019年9月建成开放，系国家一级博物馆，集中展示泾河流域先周文化、陇东石窟造像及丝路西出咽喉史。",
+    "highlights": [
+      "张锦秋团队设计的重檐庑殿顶隔震新馆",
+      "陇东地区北朝至唐宋佛教造像艺术珍品",
+      "丝路古道与泾河流域古代历史陈列"
+    ],
+    "wikimedia_query": "Pingliang Museum Gansu",
+    "sources": [
+      "http://www.plsbwg.cn",
+      "https://zh.wikipedia.org/wiki/%E5%B9%B3%E5%87%89%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A6%86"
+    ]
+  },
+  {
+    "id": "gs-linxia-museum",
+    "name_zh": "临夏回族自治州博物馆",
+    "name_en": "Linxia Hui Autonomous Prefecture Museum",
+    "region": "gansu",
+    "province": "甘肃省",
+    "macro_region": "西北",
+    "district": "临夏州临夏市",
+    "grade": "国家一级博物馆（第五批）",
+    "category": "历史考古",
+    "operator": "临夏回族自治州文化广电和旅游局",
+    "founded_year": 1979,
+    "status": "开放中",
+    "address": "甘肃省临夏回族自治州临夏市东城区（市政府广场西侧）",
+    "coordinates": null,
+    "opening_hours": "周二至周日 09:00-17:00（16:30停止入场）；周一闭馆",
+    "admission": "免费开放，可通过官方公众号预约或现场领票",
+    "official_url": "https://www.lxzbwg.cn",
+    "architect": null,
+    "building_style": "新馆占地约13.2万㎡、建筑面积8,687.2㎡，立足河州地域文化与彩陶艺术流线规划",
+    "summary": "始建于1979年1月，又常称临夏州彩陶馆，2024年第五批晋升为国家一级博物馆。以马家窑文化、齐家文化及辛店文化精美彩陶藏品享誉全国。",
+    "highlights": [
+      "中国史前彩陶之乡核心博物馆（马家窑文化等）",
+      "2024年第五批晋升国家一级博物馆",
+      "河州多元民族历史与非物质文化遗产陈列"
+    ],
+    "wikimedia_query": "Linxia Museum Painted Pottery",
+    "sources": [
+      "https://www.lxzbwg.cn",
+      "https://www.gs.gov.cn"
+    ]
+  },
+  {
+    "id": "gs-hezheng-paleozoological-museum",
+    "name_zh": "和政古动物化石博物馆",
+    "name_en": "Hezheng Paleozoological Museum",
+    "region": "gansu",
+    "province": "甘肃省",
+    "macro_region": "西北",
+    "district": "临夏州和政县",
+    "grade": "国家一级博物馆（第五批）",
+    "category": "自然科学",
+    "operator": "和政县 / 临夏州相关部门",
+    "founded_year": 2003,
+    "status": "开放中",
+    "address": "甘肃省临夏回族自治州和政县城关镇梁家庄村（迎宾路2号）",
+    "coordinates": null,
+    "opening_hours": "夏季 08:30-18:00；冬季 09:00-17:30（提前30分钟停止入馆）",
+    "admission": "免费开放，实行分时段实名预约",
+    "official_url": "http://www.gshzmuseum.com",
+    "architect": null,
+    "building_style": "占地135亩，建筑面积超2万㎡，由三座大跨度独立主馆（临夏地质馆、生命进化馆、和政化石陈列馆）组团而成",
+    "summary": "2003年建成开放，2024年第五批晋升为国家一级博物馆，是亚洲著名的晚新生代古哺乳动物化石专题馆，藏有三趾马动物群、铲齿象、巨犀等世界级标本。",
+    "highlights": [
+      "三趾马动物群、铲齿象、巨犀等世界级化石群",
+      "三大独立大跨度组团展馆（地质、进化、化石）",
+      "2024年第五批晋升国家一级博物馆"
+    ],
+    "wikimedia_query": "Hezheng Paleozoological Museum Gansu",
+    "sources": [
+      "http://www.gshzmuseum.com",
+      "https://www.gs.gov.cn"
+    ]
+  },
+  {
+    "id": "gs-dunhuang-city-museum",
+    "name_zh": "敦煌市博物馆",
+    "name_en": "Dunhuang Museum",
+    "region": "gansu",
+    "province": "甘肃省",
+    "macro_region": "西北",
+    "district": "酒泉市敦煌市",
+    "grade": "国家二级博物馆",
+    "category": "历史考古",
+    "operator": "敦煌市文体广电和旅游局",
+    "founded_year": 1979,
+    "status": "开放中",
+    "address": "甘肃省酒泉市敦煌市鸣山北路1390号",
+    "coordinates": null,
+    "opening_hours": "旺季（5月1日-9月30日）周二至周日 09:00-18:30（17:30停止入馆）；淡季（10月1日-次年4月30日）09:00-18:00；周一闭馆",
+    "admission": "免费开放，须通过“敦煌市博物馆”公众号实名预约",
+    "official_url": null,
+    "architect": null,
+    "building_style": "建筑面积7,500㎡，外观与色调巧妙融入长城、烽燧与古代城堡符号",
+    "summary": "前身为1979年设立的敦煌县文化馆考古组，2011年新馆开放，2020年晋升国家二级博物馆。收藏汉简、丝绸、写经与敦煌边塞历史文物极富特色。",
+    "highlights": [
+      "长城烽燧与城堡意象黄土色调馆舍",
+      "汉代悬泉/玉门关简牍及汉晋丝绸写经珍品",
+      "国家二级博物馆（2020年晋升）"
+    ],
+    "wikimedia_query": "Dunhuang City Museum",
+    "sources": [
+      "https://www.idai.ly"
+    ]
+  },
+  {
+    "id": "gs-qingyang-museum",
+    "name_zh": "庆阳市博物馆",
+    "name_en": "Qingyang Museum",
+    "region": "gansu",
+    "province": "甘肃省",
+    "macro_region": "西北",
+    "district": "庆阳市西峰区",
+    "grade": "地市级综合博物馆",
+    "category": "综合博物",
+    "operator": "庆阳市文体广电和旅游局",
+    "founded_year": 2012,
+    "status": "开放中",
+    "address": "甘肃省庆阳市西峰区弘化西路4号",
+    "coordinates": null,
+    "opening_hours": "周二至周日 09:00-17:00；周一闭馆（法定节假日除外）",
+    "admission": "免费开放",
+    "official_url": "https://www.qysbwg.cn",
+    "architect": null,
+    "building_style": "现代综合性展馆设计，设古生物化石、历史文物及庆阳剪纸、香包、皮影非遗展厅",
+    "summary": "新馆于2012年前后建成开放，收藏商代“乍册吾”玉戈、汉代“彭阳”铜鼎等珍贵文物，并集中展示陇东民俗“三绝”（香包、剪纸、皮影）。",
+    "highlights": [
+      "商代“乍册吾”玉戈与汉代“彭阳”铜鼎",
+      "庆阳香包、剪纸、皮影非物质文化遗产展",
+      "黄土高原古生物化石与周祖农耕文化陈列"
+    ],
+    "wikimedia_query": "Qingyang Museum Gansu",
+    "sources": [
+      "https://www.qysbwg.cn"
+    ]
+  },
+  {
+    "id": "gs-jiuquan-museum",
+    "name_zh": "酒泉市博物馆",
+    "name_en": "Jiuquan Museum",
+    "region": "gansu",
+    "province": "甘肃省",
+    "macro_region": "西北",
+    "district": "酒泉市肃州区",
+    "grade": "国家二级博物馆",
+    "category": "历史考古",
+    "operator": "酒泉市文体广电和旅游局",
+    "founded_year": 1979,
+    "status": "开放中",
+    "address": "甘肃省酒泉市肃州区盘旋西路10号",
+    "coordinates": null,
+    "opening_hours": "周二至周日 09:00-17:00（16:30停止入馆）；周一闭馆（法定节假日除外）",
+    "admission": "免费开放，个人持身份证核验入馆",
+    "official_url": null,
+    "architect": null,
+    "building_style": "2015年新馆总建筑面积17,400㎡，体现“天圆地方、正大开放”理念，以现代手法呈现汉唐柱廊与深远挑檐",
+    "summary": "前身为1979年成立的酒泉县博物馆，2015年12月新馆免费开放，为国家二级博物馆。聚焦河西汉唐军政屯戍、魏晋壁画砖与近代航天精神脉络。",
+    "highlights": [
+      "“天圆地方、正大开放”汉唐韵味新馆建筑",
+      "魏晋墓彩绘画像砖与河西汉唐边塞文物",
+      "国家二级博物馆"
+    ],
+    "wikimedia_query": "Jiuquan Museum Gansu",
+    "sources": [
+      "https://www.iwenbo.fun"
+    ]
+  },
+  {
+    "id": "gs-longnan-museum",
+    "name_zh": "陇南市博物馆",
+    "name_en": "Longnan Museum",
+    "region": "gansu",
+    "province": "甘肃省",
+    "macro_region": "西北",
+    "district": "陇南市武都区",
+    "grade": "地市级综合博物馆",
+    "category": "综合博物",
+    "operator": "陇南市文化广电和旅游局",
+    "founded_year": 1997,
+    "status": "开放中",
+    "address": "甘肃省陇南市武都区东江新区长江大道44号",
+    "coordinates": null,
+    "opening_hours": "周二至周日 09:00-17:00（16:30停止入园）；周一闭馆（法定节假日除外）",
+    "admission": "免费开放（通常需提前预约）",
+    "official_url": null,
+    "architect": null,
+    "building_style": "灾后重建现代综合博物馆建筑，2015年竣工、2016年投用",
+    "summary": "1997年12月成立，2016年新馆全面开放。立足甘肃唯一属于长江流域的陇南地区，以先秦陶器、青铜器（如战国变形龙凤纹铜壶）及漆器为特色。",
+    "highlights": [
+      "战国变形龙凤纹铜壶等珍贵青铜与漆器",
+      "西秦与蜀道咽喉历史文化陈列",
+      "灾后重建现代公共文化展馆（2016年投用）"
+    ],
+    "wikimedia_query": "Longnan Museum Gansu",
+    "sources": [
+      "https://www.gsskl.gov.cn"
+    ]
+  },
+  {
+    "id": "gs-bingling-temple-grottoes",
+    "name_zh": "炳灵寺文物保护研究所（炳灵寺石窟）",
+    "name_en": "Bingling Temple Grottoes Cultural Relics Protection Research Institute",
+    "region": "gansu",
+    "province": "甘肃省",
+    "macro_region": "西北",
+    "district": "临夏州永靖县",
+    "grade": "世界文化遗产 / 敦煌研究院直属",
+    "category": "石窟艺术",
+    "operator": "敦煌研究院（炳灵寺文物保护研究所）",
+    "founded_year": 1955,
+    "status": "开放中",
+    "address": "甘肃省临夏回族自治州永靖县王台镇塔坪村（小积石山大寺沟西侧崖壁）",
+    "coordinates": {
+      "lat": 35.805,
+      "lng": 103.044
+    },
+    "opening_hours": "旺季（4月1日-10月31日）08:00/09:00-18:00；淡季（11月1日-次年3月31日）09:00-17:00",
+    "admission": "石窟门票一般50元（优惠政策详见公告）；乘船游览刘家峡炳灵湖船票另计",
+    "official_url": "https://www.dha.ac.cn",
+    "architect": null,
+    "building_style": "依傍黄河刘家峡水库大寺沟红砂岩丹霞崖壁开凿的石窟群建筑与摩崖大佛",
+    "summary": "创建于西秦建弘元年（420年），所辖保护机构始建于1955年11月，现隶属敦煌研究院。2014年随“丝绸之路：长安—天山廊道的路网”入选世界文化遗产。",
+    "highlights": [
+      "世界文化遗产与第一批全国重点文物保护单位",
+      "保存中国现存最早有明确纪年的西秦第169窟壁画题记",
+      "黄河岸边红砂岩峭壁摩崖造像与丹霞奇观"
+    ],
+    "wikimedia_query": "Bingling Temple Grottoes Yongjing",
+    "sources": [
+      "https://www.dha.ac.cn",
+      "https://zh.wikipedia.org/wiki/%E7%82%B3%E7%81%B5%E5%AF%BA%E7%9F%B3%E7%AA%9F"
+    ]
+  },
+  {
+    "id": "qh-qinghai-provincial-museum",
+    "name_zh": "青海省博物馆",
+    "name_en": "Qinghai Provincial Museum",
+    "region": "qinghai",
+    "province": "青海省",
+    "macro_region": "西北",
+    "district": "西宁市城西区",
+    "grade": "国家一级博物馆",
+    "category": "历史考古",
+    "operator": "青海省文化和旅游厅",
+    "founded_year": 1986,
+    "status": "开放中",
+    "address": "青海省西宁市城西区西关大街58号（新宁广场东侧）",
+    "coordinates": {
+      "lat": 36.63028,
+      "lng": 101.75417
+    },
+    "opening_hours": "周二至周日 09:00-17:00（16:30停止入场）；周一闭馆（法定节假日除外）",
+    "admission": "免费开放，须提前实名预约",
+    "official_url": null,
+    "architect": null,
+    "building_style": "2001年新馆建筑面积20,800平方米，兼具青海民族特色与现代建筑语言",
+    "summary": "青海省第一座综合性现代化博物馆，1986年正式建馆，2001年新馆开放，为青海仅有的两家国家一级博物馆之一，系统展现江河源史前文明至近现代多民族历程。",
+    "highlights": [
+      "马家窑文化舞蹈纹彩陶盆（复制/原件依展期轮展）与齐家文化石磬",
+      "《江河源文明——青海历史文物展》",
+      "青海省国家一级博物馆龙头场馆"
+    ],
+    "wikimedia_query": "Qinghai Provincial Museum Xining",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E9%9D%92%E6%B5%B7%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86",
+      "https://www.qinghai.gov.cn"
+    ]
+  },
+  {
+    "id": "qh-tibetan-culture-museum",
+    "name_zh": "青海藏文化博物院（青海藏医药文化博物馆）",
+    "name_en": "Qinghai Tibetan Culture Museum",
+    "region": "qinghai",
+    "province": "青海省",
+    "macro_region": "西北",
+    "district": "西宁市城北区",
+    "grade": "国家一级博物馆",
+    "category": "民族民俗",
+    "operator": "青海藏文化博物院",
+    "founded_year": 2006,
+    "status": "开放中",
+    "address": "青海省西宁市城北区生物产业园区经二路36号",
+    "coordinates": null,
+    "opening_hours": "夏季（4月16日-10月15日）09:00-17:30（16:30停止入场）；冬季（10月16日-4月15日）09:00-17:00",
+    "admission": "北馆（藏医药主题）基础展厅免费须预约；南馆及《彩绘大观》特展成人约60元",
+    "official_url": null,
+    "architect": null,
+    "building_style": "“一院两馆”布局：北馆以藏传佛教“坛城”理念设计，南馆以转经筒与经书造型呼应藏式传统与现代建筑艺术",
+    "summary": "2006年9月建成、2007年5月开馆，为国家一级博物馆。是全球唯一以藏医药文化为核心并全面展示藏族历史、艺术与科技的专题博物院。",
+    "highlights": [
+      "吉尼斯世界纪录巨作618米《中国藏族文化艺术彩绘大观》",
+      "“坛城”北馆与转经筒/经书南馆建筑群",
+      "四部医典古籍、曼唐挂图与藏医药器械珍藏"
+    ],
+    "wikimedia_query": "Qinghai Tibetan Culture Museum Xining",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E9%9D%92%E6%B5%B7%E8%97%8F%E5%8C%BB%E8%8D%AF%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A6%86"
+    ]
+  },
+  {
+    "id": "qh-xining-museum",
+    "name_zh": "西宁市博物馆",
+    "name_en": "Xining Museum",
+    "region": "qinghai",
+    "province": "青海省",
+    "macro_region": "西北",
+    "district": "西宁市城中区",
+    "grade": "城市综合博物馆",
+    "category": "综合博物",
+    "operator": "西宁市文化旅游广电局",
+    "founded_year": 2021,
+    "status": "开放中",
+    "address": "青海省西宁市城中区南川片区（宏觉寺旁 / 南川西路附近）",
+    "coordinates": null,
+    "opening_hours": "周二至周日 09:00-18:30（18:00停止入馆）；周一闭馆（法定节假日除外）",
+    "admission": "免费开放，须通过官方公众号实名预约",
+    "official_url": "http://www.xnsbwg.cn",
+    "architect": null,
+    "building_style": "现代城市综合性博物馆，聚焦河湟谷地文化叙事",
+    "summary": "立足西宁地方历史与河湟文化脉络的综合性城市博物馆，于2021-2022年前后全面建成对外开放，丰富青海省会公共文博供给。",
+    "highlights": [
+      "河湟文化与古西宁丝路青海道专题展示",
+      "西宁城市发展与民族交融脉络",
+      "毗邻宏觉寺的城中文化节点"
+    ],
+    "wikimedia_query": "Xining Museum Qinghai",
+    "sources": [
+      "http://www.xnsbwg.cn"
+    ]
+  },
+  {
+    "id": "qh-natural-resources-museum",
+    "name_zh": "青海省自然资源博物馆",
+    "name_en": "Qinghai Natural Resources Museum",
+    "region": "qinghai",
+    "province": "青海省",
+    "macro_region": "西北",
+    "district": "西宁市城西区",
+    "grade": "省级行业博物馆",
+    "category": "自然科学",
+    "operator": "青海省自然资源厅",
+    "founded_year": 1956,
+    "status": "开放中",
+    "address": "青海省西宁市城西区文景街/新宁路片区",
+    "coordinates": null,
+    "opening_hours": "周二至周日 10:00-16:30（16:00停止入馆）；周一闭馆（法定节假日除外）",
+    "admission": "免费开放，可通过官方公众号预约",
+    "official_url": null,
+    "architect": null,
+    "building_style": "现代自然科学与矿产地质陈列空间",
+    "summary": "前身为始建于1956年的青海省地质陈列馆，2019年更名并改扩建为青海省自然资源博物馆，展现三江源地质演化、高原生态与察尔汗盐湖等矿产资源。",
+    "highlights": [
+      "源自1956年青海省地质陈列馆的深厚标本底蕴",
+      "青藏高原隆升地质历史与盐湖矿产资源",
+      "三江源生态文明保护科普专题"
+    ],
+    "wikimedia_query": "Qinghai Natural Resources Museum",
+    "sources": [
+      "https://www.xinhuanet.com"
+    ]
+  },
+  {
+    "id": "qh-liuwan-painted-pottery-museum",
+    "name_zh": "青海柳湾彩陶博物馆",
+    "name_en": "Qinghai Liuwan Painted Pottery Museum",
+    "region": "qinghai",
+    "province": "青海省",
+    "macro_region": "西北",
+    "district": "海东市乐都区",
+    "grade": "国家二级博物馆",
+    "category": "遗址专题",
+    "operator": "海东市乐都区 / 青海省文物局",
+    "founded_year": 2004,
+    "status": "开放中",
+    "address": "青海省海东市乐都区高庙镇柳湾村",
+    "coordinates": {
+      "lat": 36.44639,
+      "lng": 102.56111
+    },
+    "opening_hours": "周二至周日白天常规开放（约09:00-17:00，冬夏季略有调整），周一闭馆",
+    "admission": "免费开放，凭有效身份证件登记入馆",
+    "official_url": null,
+    "architect": null,
+    "building_style": "依托全国重点文物保护单位柳湾遗址建设的中国最大专题彩陶博物馆",
+    "summary": "2001年设立机构，2004年4月28日正式开馆，2018年评为国家二级博物馆。依托柳湾遗址出土数万件马家窑、齐家等新石器至青铜时代彩陶，被誉为“彩陶王国”。",
+    "highlights": [
+      "全国最大规模的新石器—青铜时代彩陶专题博物馆",
+      "依托国保柳湾遗址出土的数万件珍贵彩陶",
+      "国家二级博物馆（2018年入选）"
+    ],
+    "wikimedia_query": "Liuwan Painted Pottery Museum Qinghai",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E9%9D%92%E6%B5%B7%E6%9F%B3%E6%B9%BE%E5%BD%A9%E9%99%B6%E5%8D%9A%E7%89%A9%E9%A6%86"
+    ]
+  },
+  {
+    "id": "qh-atomic-city-memorial",
+    "name_zh": "青海原子城纪念馆",
+    "name_en": "Qinghai Atomic City Memorial Hall",
+    "region": "qinghai",
+    "province": "青海省",
+    "macro_region": "西北",
+    "district": "海北州海晏县",
+    "grade": "国家级爱国主义教育示范基地 / 国保旧址纪念馆",
+    "category": "革命纪念",
+    "operator": "海北藏族自治州 / 原子城纪念馆管理处",
+    "founded_year": 2009,
+    "status": "开放中",
+    "address": "青海省海北藏族自治州海晏县西海镇原子路",
+    "coordinates": null,
+    "opening_hours": "周二至周日 09:00-17:00；周一闭馆（具体以景区公告为准）",
+    "admission": "免费开放，凭身份证登记或预约参观",
+    "official_url": null,
+    "architect": null,
+    "building_style": "庄重的军工历史纪念馆，依托中国第一个核武器研制基地（221基地）旧址建筑群",
+    "summary": "2009年5月建成开放，坐落于海拔3000多米的金银滩草原“原子城”，全面展示中国第一颗原子弹、氢弹研制历程及“两弹一星”精神。",
+    "highlights": [
+      "中国第一个核武器研制基地（221厂）旧址",
+      "第一颗原子弹与氢弹研发历史实物及档案",
+      "全国重点文物保护单位与国家级爱国主义教育基地"
+    ],
+    "wikimedia_query": "Atomic City Memorial Hall Haiyan Qinghai",
+    "sources": [
+      "https://www.qhio.gov.cn",
+      "https://www.people.com.cn"
+    ]
+  },
+  {
+    "id": "qh-science-tech-museum",
+    "name_zh": "青海省科学技术馆",
+    "name_en": "Qinghai Science and Technology Museum",
+    "region": "qinghai",
+    "province": "青海省",
+    "macro_region": "西北",
+    "district": "西宁市城西区",
+    "grade": "省级综合性科技馆",
+    "category": "科技科普",
+    "operator": "青海省科学技术协会",
+    "founded_year": 2011,
+    "status": "开放中",
+    "address": "青海省西宁市城西区五四西路74号（海湖新区）",
+    "coordinates": null,
+    "opening_hours": "周三至周日 09:30-16:30；周一、周二闭馆",
+    "admission": "免费开放，实行网络实名预约",
+    "official_url": "https://www.qhskjg.org.cn",
+    "architect": null,
+    "building_style": "海湖新区现代科普场馆建筑，临近青海大剧院",
+    "summary": "前身始建于1984年，海湖新区新馆于2011年10月24日建成开馆，系省级综合性科技馆与国家级科普教育基地（注：西关大街143号为省科协机关办公地）。",
+    "highlights": [
+      "海湖新区核心科普地标（2011年新馆开馆）",
+      "高原生态科技与基础科学互动展区",
+      "国家级科普教育基地"
+    ],
+    "wikimedia_query": "Qinghai Science and Technology Museum Xining",
+    "sources": [
+      "https://www.qhskjg.org.cn",
+      "https://www.cdstm.cn"
+    ]
+  },
+  {
+    "id": "qh-yushu-museum",
+    "name_zh": "玉树藏族自治州博物馆",
+    "name_en": "Yushu Tibetan Autonomous Prefecture Museum",
+    "region": "qinghai",
+    "province": "青海省",
+    "macro_region": "西北",
+    "district": "玉树州玉树市",
+    "grade": "州级综合博物馆",
+    "category": "民族民俗",
+    "operator": "玉树藏族自治州文化体育广电局",
+    "founded_year": 2014,
+    "status": "开放中",
+    "address": "青海省玉树藏族自治州玉树市结古街道桑朵巷2号",
+    "coordinates": null,
+    "opening_hours": "周二至周日 10:30-16:30；周一闭馆（出行前宜核实）",
+    "admission": "免费开放",
+    "official_url": null,
+    "architect": null,
+    "building_style": "玉树灾后重建标志性公共文化建筑（2011年开工援建、2014年9月竣工）",
+    "summary": "位于三江源核心区域结古镇，是玉树地震灾后重建标志性建筑之一，集中呈现三江源生态、康巴藏族历史人文及高原非遗技艺。",
+    "highlights": [
+      "玉树灾后重建标志性文化工程",
+      "三江源生态文化与康巴藏族历史专题展",
+      "唐卡、石刻等高原非物质文化遗产展示"
+    ],
+    "wikimedia_query": "Yushu Museum Qinghai",
+    "sources": [
+      "https://www.qstheory.cn",
+      "https://www.iwenbo.fun"
+    ]
+  },
+  {
+    "id": "qh-haixi-ethnic-museum",
+    "name_zh": "海西州民族博物馆",
+    "name_en": "Haixi Prefecture Ethnic Museum",
+    "region": "qinghai",
+    "province": "青海省",
+    "macro_region": "西北",
+    "district": "海西州德令哈市",
+    "grade": "州级民族历史博物馆",
+    "category": "民族民俗",
+    "operator": "海西蒙古族藏族自治州文体旅游广电局",
+    "founded_year": null,
+    "status": "开放中（部分展陈近年暂迁至海西州民族文化活动中心二楼）",
+    "address": "青海省海西蒙古族藏族自治州德令哈市滨河西路（海西州民族文化活动中心二楼）",
+    "coordinates": null,
+    "opening_hours": "周二至周五 09:00-11:00，14:30-16:00；周一闭馆",
+    "admission": "免费开放，团体参观须提前预约",
+    "official_url": null,
+    "architect": null,
+    "building_style": "设于海西州民族文化活动中心内的现代民族文物展陈空间",
+    "summary": "展示柴达木盆地多元民族历史与考古成果，尤为瞩目的是吐谷浑及唐代时期热水墓群相关考古成果陈列。",
+    "highlights": [
+      "都兰热水墓群考古成果特色陈列",
+      "柴达木盆地蒙古族、藏族等多元民族史",
+      "海西州历史文化展示窗口"
+    ],
+    "wikimedia_query": "Haixi Prefecture Ethnic Museum Delingha",
+    "sources": [
+      "https://www.xinhuanet.com"
+    ]
+  },
+  {
+    "id": "qh-huangzhong-museum",
+    "name_zh": "湟中区博物馆",
+    "name_en": "Huangzhong District Museum",
+    "region": "qinghai",
+    "province": "青海省",
+    "macro_region": "西北",
+    "district": "西宁市湟中区",
+    "grade": "国家二级博物馆",
+    "category": "民族民俗",
+    "operator": "西宁市湟中区文体旅游局",
+    "founded_year": null,
+    "status": "开放中",
+    "address": "青海省西宁市湟中区鲁沙尔镇（紧邻塔尔寺区域）",
+    "coordinates": null,
+    "opening_hours": "周二至周日 09:00-17:00；周一闭馆",
+    "admission": "免费开放，持有效身份证入馆",
+    "official_url": null,
+    "architect": null,
+    "building_style": "兼具河湟地域文化与宗教民俗展示特色的区级博物馆",
+    "summary": "紧邻著名的藏传佛教圣地塔尔寺所在镇区，系青海省内少数国家二级博物馆之一，集中收藏展示当地宗教、民俗及历史文物。",
+    "highlights": [
+      "青海省国家二级博物馆之一",
+      "毗邻塔尔寺的河湟历史与民俗文物收藏",
+      "堆绣、酥油花等地方特色文化脉络展示"
+    ],
+    "wikimedia_query": "Huangzhong Museum Xining Qinghai",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E9%9D%92%E6%B5%B7%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86%E5%88%97%E8%A1%A8"
+    ]
+  },
+  {
+    "id": "nx-ningxia-museum",
+    "name_zh": "宁夏回族自治区博物馆",
+    "name_en": "Ningxia Museum",
+    "region": "ningxia",
+    "province": "宁夏回族自治区",
+    "macro_region": "西北",
+    "district": "银川市金凤区",
+    "grade": "国家一级博物馆",
+    "category": "历史考古",
+    "operator": "宁夏回族自治区文化和旅游厅",
+    "founded_year": 1959,
+    "status": "开放中",
+    "address": "宁夏回族自治区银川市金凤区人民广场东街6号",
+    "coordinates": {
+      "lat": 38.48,
+      "lng": 106.22917
+    },
+    "opening_hours": "周二至周日 09:00-17:00（16:30停止入馆）；周一闭馆（法定节假日除外）",
+    "admission": "免费开放，须通过官方公众号实名预约",
+    "official_url": "http://www.nxbwg.com",
+    "architect": null,
+    "building_style": "新馆于2008年8月建成，平面布局呈独特“回”字型，呼应地域及民族文化符号",
+    "summary": "前身为1959年成立的宁夏地志博物馆筹备处，2008年宁夏回族自治区成立五十周年之际新馆免费开放，为国家一级博物馆，馆藏丝路及西夏珍宝极丰。",
+    "highlights": [
+      "镇馆之宝西夏鎏金铜牛、力士志文支座",
+      "唐代胡旋舞石刻墓门实证丝路粟特文化",
+      "平面“回”字型庄重新馆建筑（2008年）"
+    ],
+    "wikimedia_query": "Ningxia Museum Yinchuan",
+    "sources": [
+      "http://www.nxbwg.com",
+      "https://zh.wikipedia.org/wiki/%E5%AE%81%E5%A4%8F%E5%9B%9E%E6%97%8F%E8%87%AA%E6%B2%BB%E5%8C%BA%E5%8D%9A%E7%89%A9%E9%A6%86"
+    ]
+  },
+  {
+    "id": "nx-guyuan-museum",
+    "name_zh": "宁夏固原博物馆",
+    "name_en": "Guyuan Museum",
+    "region": "ningxia",
+    "province": "宁夏回族自治区",
+    "macro_region": "西北",
+    "district": "固原市原州区",
+    "grade": "国家一级博物馆",
+    "category": "历史考古",
+    "operator": "固原市文化旅游广电局",
+    "founded_year": 1988,
+    "status": "开放中",
+    "address": "宁夏回族自治区固原市原州区西城路133号",
+    "coordinates": {
+      "lat": 36.0056,
+      "lng": 106.2718
+    },
+    "opening_hours": "周二至周日 09:00-17:00（17:00停止入场）；周一闭馆（法定节假日除外）",
+    "admission": "免费开放，须提前预约",
+    "official_url": null,
+    "architect": null,
+    "building_style": "四角攒尖宝刹式仿唐结构陈列大楼，建筑面积约1.1万至1.4万平方米，色泽庄重",
+    "summary": "1983年始建、1988年9月25日开放，为西北极具代表性的地市级国家一级博物馆，尤以北方系青铜器及丝路东段北魏北周中亚舶来珍宝闻名中外。",
+    "highlights": [
+      "国宝北周鎏金银壶（萨珊风格）与凸钉玻璃碗",
+      "北魏漆棺画与北方系草原青铜器珍藏",
+      "四角攒尖宝刹式仿唐大楼建筑"
+    ],
+    "wikimedia_query": "Guyuan Museum Ningxia",
+    "sources": [
+      "https://www.mct.gov.cn",
+      "https://zh.wikipedia.org/wiki/%E5%9B%BA%E5%8E%9F%E5%8D%9A%E7%89%A9%E9%A6%86"
+    ]
+  },
+  {
+    "id": "nx-western-xia-museum",
+    "name_zh": "西夏陵博物馆",
+    "name_en": "Western Xia Imperial Tombs Museum",
+    "region": "ningxia",
+    "province": "宁夏回族自治区",
+    "macro_region": "西北",
+    "district": "银川市西夏区",
+    "grade": "国家一级博物馆（第五批）",
+    "category": "遗址专题",
+    "operator": "银川西夏陵区管理处",
+    "founded_year": 1998,
+    "status": "开放中（2025年7月西夏陵列入世界遗产名录）",
+    "address": "宁夏回族自治区银川市西夏区贺兰山东麓西夏王陵景区内",
+    "coordinates": {
+      "lat": 38.44167,
+      "lng": 106.01333
+    },
+    "opening_hours": "08:20-18:30（17:30停止入场；淡旺季或有调整）",
+    "admission": "包含在西夏陵景区大门票内，实行实名预约制",
+    "official_url": null,
+    "architect": "中国建筑设计研究院（一合建筑团队）",
+    "building_style": "新馆（2019年开放）强调“尊敬、借景”与“消隐、起伏”，纯矩形体量嵌入斜屋面并隐于贺兰山苍凉背景之中",
+    "summary": "原名西夏博物馆，2024年4月更名为西夏陵博物馆，同年5月第五批晋升国家一级博物馆。2025年7月11日“西夏陵”作为中国第60项世界遗产成功列入《世界遗产名录》。",
+    "highlights": [
+      "2025年7月11日列入《世界遗产名录》（中国第60项）",
+      "中国建筑设计研究院“消隐、起伏”新馆建筑（2019年）",
+      "2024年第五批晋升国家一级博物馆",
+      "西夏文字、建筑构件、鎏金铜牛与王陵考古成果"
+    ],
+    "wikimedia_query": "Western Xia Museum Tombs Yinchuan",
+    "sources": [
+      "https://whc.unesco.org",
+      "https://www.news.cn",
+      "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%A4%8F%E5%8D%9A%E7%89%A9%E9%A6%86"
+    ]
+  },
+  {
+    "id": "nx-shuidonggou-site-museum",
+    "name_zh": "水洞沟遗址博物馆",
+    "name_en": "Shuidonggou Site Museum",
+    "region": "ningxia",
+    "province": "宁夏回族自治区",
+    "macro_region": "西北",
+    "district": "银川市灵武市",
+    "grade": "史前遗址专题博物馆（依托国保单位）",
+    "category": "遗址专题",
+    "operator": "宁夏水洞沟旅游区管理方",
+    "founded_year": null,
+    "status": "开放中",
+    "address": "宁夏回族自治区银川市灵武市临河镇水洞沟旅游区内",
+    "coordinates": {
+      "lat": 38.2988,
+      "lng": 106.5018
+    },
+    "opening_hours": "旺季约08:00/09:00-17:30/18:00停止入场（依景区季节公告）",
+    "admission": "含于水洞沟旅游区门票/套票内（约70-200元不等）",
+    "official_url": null,
+    "architect": null,
+    "building_style": "紧邻旧石器时代遗址与明长城体系的现代沉浸式遗址展示馆",
+    "summary": "依托1923年发现、距今约三四万年的旧石器时代晚期遗址——水洞沟遗址建设，全景展示中国早期史前考古发掘史与明代藏兵洞长城边塞遗址。",
+    "highlights": [
+      "中国最早发掘的旧石器时代文化遗址之一（1923年）",
+      "动感体验与实景还原远古人类生存环境",
+      "毗邻明长城及罕见军事设施藏兵洞"
+    ],
+    "wikimedia_query": "Shuidonggou Site Museum Ningxia",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E6%B0%B4%E6%B4%9E%E6%B2%9F%E9%81%97%E5%9D%80"
+    ]
+  },
+  {
+    "id": "nx-helan-mountain-rock-art-museum",
+    "name_zh": "贺兰山岩画博物馆（银川世界岩画馆）",
+    "name_en": "Helan Mountain Rock Art Museum (Yinchuan World Rock Art Museum)",
+    "region": "ningxia",
+    "province": "宁夏回族自治区",
+    "macro_region": "西北",
+    "district": "银川市贺兰县",
+    "grade": "岩画专题博物馆",
+    "category": "遗址专题",
+    "operator": "银川市贺兰山岩画管理处",
+    "founded_year": 2008,
+    "status": "开放中",
+    "address": "宁夏回族自治区银川市贺兰县贺兰山东麓贺兰口（贺兰山岩画遗址公园内）",
+    "coordinates": {
+      "lat": 38.7437,
+      "lng": 106.0217
+    },
+    "opening_hours": "旺季（4月1日-10月26日）约08:00-18:30/19:00；淡季约08:30-17:30",
+    "admission": "展馆随贺兰山岩画遗址公园通票免费参观（景区门票参考约70元，观光车另计）",
+    "official_url": null,
+    "architect": null,
+    "building_style": "低矮厚重、与贺兰山荒漠岩石地貌相融合的岩画专题博物馆建筑",
+    "summary": "2008年11月26日建成开馆，系中国唯一的全球岩画主题博物馆，依托贺兰口古代北方游牧民族数千幅岩画遗存，系统展示世界各地岩画艺术。",
+    "highlights": [
+      "中国唯一、世界规模领先的岩画专题博物馆",
+      "贺兰口“太阳神”岩画及数千幅史前岩刻",
+      "五大洲岩画对比展与拓片艺术收藏"
+    ],
+    "wikimedia_query": "Helan Mountain Rock Art Museum Yinchuan",
+    "sources": [
+      "https://www.news.cn",
+      "https://zh.wikipedia.org/wiki/%E8%B4%BA%E5%85%B0%E5%B1%B1%E5%B2%A9%E7%94%BB"
+    ]
+  },
+  {
+    "id": "nx-moca-yinchuan",
+    "name_zh": "银川当代美术馆",
+    "name_en": "Museum of Contemporary Art Yinchuan (MOCA Yinchuan)",
+    "region": "ningxia",
+    "province": "宁夏回族自治区",
+    "macro_region": "西北",
+    "district": "银川市兴庆区",
+    "grade": "非国有当代美术馆",
+    "category": "艺术美术",
+    "operator": "银川当代美术馆（非国有）",
+    "founded_year": 2015,
+    "status": "开放中（换展期间偶有临时闭馆，出行前请查公告）",
+    "address": "宁夏回族自治区银川市兴庆区禾乐路12号（黄河故道东侧）",
+    "coordinates": null,
+    "opening_hours": "夏季周二至周五10:00-18:00、周末及节假日09:30-18:00；冬季闭馆至17:00；周一闭馆",
+    "admission": "全价票20元；学生/未成年人半价10元；6岁以下、60岁以上、现役军人等免票",
+    "official_url": "https://www.moca-yinchuan.com",
+    "architect": "张迪（WAA未觉建筑事务所）",
+    "building_style": "解构主义地标建筑，灵感源自千年黄河冲积形成的岩石褶皱肌理，系中国西北最大单体当代美术馆",
+    "summary": "2015年8月8日开馆，坐落于黄河故道生态公园之间。由WAA未觉建筑事务所张迪主持设计，长期收藏中国晚清油画、古代地图及国际当代艺术作品。",
+    "highlights": [
+      "WAA张迪设计的“黄河岩石褶皱”解构主义建筑",
+      "中国西北地区最大单体当代美术馆",
+      "中国晚清油画、历史地图与当代艺术双年展体系"
+    ],
+    "wikimedia_query": "MOCA Yinchuan Museum of Contemporary Art",
+    "sources": [
+      "https://www.moca-yinchuan.com",
+      "https://zh.wikipedia.org/wiki/%E9%93%B6%E5%B7%9D%E5%BD%93%E4%BB%A3%E7%BE%8E%E6%9C%AF%E9%A6%86"
+    ]
+  },
+  {
+    "id": "nx-geological-museum",
+    "name_zh": "宁夏地质博物馆",
+    "name_en": "Ningxia Geological Museum",
+    "region": "ningxia",
+    "province": "宁夏回族自治区",
+    "macro_region": "西北",
+    "district": "银川市金凤区",
+    "grade": "省级地学专题博物馆",
+    "category": "自然科学",
+    "operator": "宁夏回族自治区地质局 / 自然资源厅",
+    "founded_year": 2011,
+    "status": "开放中",
+    "address": "宁夏回族自治区银川市金凤区人民广场东街301号",
+    "coordinates": {
+      "lat": 38.47083,
+      "lng": 106.23472
+    },
+    "opening_hours": "周二至周日 09:30-17:00（16:30停止入场）；周一闭馆（法定节假日另行公告）",
+    "admission": "免费开放，须提前线上预约",
+    "official_url": null,
+    "architect": null,
+    "building_style": "毗邻宁夏博物馆与地质文化广场的现代化地学专题场馆",
+    "summary": "2008年启建、2011年12月31日正式开馆运行，藏岩石、矿物及古生物化石标本逾16,000件，设有地球科学、生命演化、地质环境与矿产资源厅。",
+    "highlights": [
+      "逾1.6万件岩石、矿物与古生物化石标本",
+      "灵武恐龙化石相关生命演化展区",
+      "贺兰山地质剖面与宁夏矿产环境厅"
+    ],
+    "wikimedia_query": "Ningxia Geological Museum Yinchuan",
+    "sources": [
+      "https://www.museum.cn"
+    ]
+  },
+  {
+    "id": "nx-zhongwei-museum",
+    "name_zh": "中卫市博物馆",
+    "name_en": "Zhongwei Museum",
+    "region": "ningxia",
+    "province": "宁夏回族自治区",
+    "macro_region": "西北",
+    "district": "中卫市沙坡头区",
+    "grade": "国家二级博物馆（第五批）",
+    "category": "历史考古",
+    "operator": "中卫市旅游和文化体育广电局",
+    "founded_year": null,
+    "status": "开放中",
+    "address": "宁夏回族自治区中卫市沙坡头区应理南街五馆一中心",
+    "coordinates": null,
+    "opening_hours": "周二至周日 09:00-17:00（16:00停止入馆）；周一闭馆（法定节假日除外）",
+    "admission": "免费开放，凭有效身份证或预约入馆",
+    "official_url": null,
+    "architect": null,
+    "building_style": "位于中卫市“五馆一中心”综合文化建筑群内",
+    "summary": "2024年第五批全国博物馆定级评估晋升国家二级博物馆，并牵头组建中卫博物馆联盟（2023年挂牌），系统展示大漠黄河之交与长城文化。",
+    "highlights": [
+      "2024年第五批晋升国家二级博物馆",
+      "大漠黄河地理脉络与沙坡头边塞史陈列",
+      "五馆一中心综合文化服务枢纽"
+    ],
+    "wikimedia_query": "Zhongwei Museum Ningxia",
+    "sources": [
+      "https://www.chinadaily.com.cn"
+    ]
+  },
+  {
+    "id": "nx-shizuishan-museum",
+    "name_zh": "石嘴山市博物馆",
+    "name_en": "Shizuishan Museum",
+    "region": "ningxia",
+    "province": "宁夏回族自治区",
+    "macro_region": "西北",
+    "district": "石嘴山市大武口区",
+    "grade": "国家三级博物馆",
+    "category": "综合博物",
+    "operator": "石嘴山市文化旅游广电局",
+    "founded_year": 2009,
+    "status": "开放中",
+    "address": "宁夏回族自治区石嘴山市大武口区世纪大道696号（三馆一中心内）",
+    "coordinates": null,
+    "opening_hours": "周二至周日 09:00-17:00；周一闭馆（法定节假日除外）",
+    "admission": "免费开放",
+    "official_url": null,
+    "architect": null,
+    "building_style": "建于石嘴山市建市50周年之际的现代“三馆一中心”展馆",
+    "summary": "2009年建成开放，现为国家三级博物馆，聚焦贺兰山北段岩画文化、长城沿线遗址与宁夏煤工业城市记忆。",
+    "highlights": [
+      "宁夏煤炭工业遗产与移民建设记忆展",
+      "贺兰山北段史前岩画及历史文物",
+      "国家三级博物馆"
+    ],
+    "wikimedia_query": "Shizuishan Museum Ningxia",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E5%AE%81%E5%A4%8F%E5%9B%9E%E6%97%8F%E8%87%AA%E6%B2%BB%E5%8C%BA%E5%8D%9A%E7%89%A9%E9%A6%86%E5%88%97%E8%A1%A8"
+    ]
+  },
+  {
+    "id": "nx-wuzhong-museum",
+    "name_zh": "吴忠市博物馆",
+    "name_en": "Wuzhong Museum",
+    "region": "ningxia",
+    "province": "宁夏回族自治区",
+    "macro_region": "西北",
+    "district": "吴忠市利通区",
+    "grade": "国家三级博物馆",
+    "category": "综合博物",
+    "operator": "吴忠市文化旅游体育广电局",
+    "founded_year": null,
+    "status": "开放中",
+    "address": "宁夏回族自治区吴忠市利通区开元大道“两馆一中心”",
+    "coordinates": null,
+    "opening_hours": "周二至周日 09:00-17:00（16:30停止入馆）；周一闭馆（法定节假日除外）",
+    "admission": "免费开放（节假日建议提前预约）",
+    "official_url": null,
+    "architect": null,
+    "building_style": "“两馆一中心”现代公共文化综合体建筑",
+    "summary": "位于吴忠市利通区核心文体带，现为国家三级博物馆，依托宁夏引黄灌区腹地，展现黄河农耕文明、古城变迁与多元民俗。",
+    "highlights": [
+      "宁夏引黄灌区水利与黄河农耕文化",
+      "国家三级博物馆",
+      "吴忠地方通史及民族融合非遗展示"
+    ],
+    "wikimedia_query": "Wuzhong Museum Ningxia",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E5%AE%81%E5%A4%8F%E5%9B%9E%E6%97%8F%E8%87%AA%E6%B2%BB%E5%8C%BA%E5%8D%9A%E7%89%A9%E9%A6%86%E5%88%97%E8%A1%A8"
+    ]
+  },
+  {
+    "id": "xj-xinjiang-regional-museum",
+    "name_zh": "新疆维吾尔自治区博物馆",
+    "name_en": "Xinjiang Uygur Autonomous Region Museum",
+    "region": "xinjiang",
+    "province": "新疆维吾尔自治区",
+    "macro_region": "西北",
+    "district": "乌鲁木齐市沙依巴克区",
+    "grade": "国家一级博物馆",
+    "category": "历史考古",
+    "operator": "新疆维吾尔自治区文化和旅游厅",
+    "founded_year": 1959,
+    "status": "二期新馆全面开放（2022年）",
+    "address": "新疆维吾尔自治区乌鲁木齐市沙依巴克区西北路581号",
+    "coordinates": {
+      "lat": 43.81833,
+      "lng": 87.58111
+    },
+    "opening_hours": "周二至周日 10:30-19:00（18:00停止入馆）；周一闭馆（法定节假日除外）",
+    "admission": "免费开放，须提前通过官方公众号/小程序实名预约",
+    "official_url": null,
+    "architect": "杭州国美建筑设计研究院（二期）",
+    "building_style": "一期“一”字型西域对称风格与二期“口”字型新馆融为“合”字平面，寓意民族融合，总建筑面积约49,608㎡",
+    "summary": "1958年始建、1959年8月正式成立，朱德委员长题写馆名。2022年二期改扩建全面开放，为新疆文博龙头和国家一级博物馆，藏“五星出东方利中国”织锦、楼兰干尸及汉唐丝路文书。",
+    "highlights": [
+      "镇馆之宝“五星出东方利中国”锦护臂（尼雅遗址）",
+      "《新疆历史文物展》与丝绸之路干尸标本陈列",
+      "2022年开放“合”字型一二期综合馆舍（约4.96万㎡）",
+      "吐鲁番晋唐文书与西域多元文化实证"
+    ],
+    "wikimedia_query": "Xinjiang Uygur Autonomous Region Museum Urumqi",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E6%96%B0%E7%96%86%E7%BB%B4%E5%90%BE%E5%B0%94%E8%87%AA%E6%B2%BB%E5%8C%BA%E5%8D%9A%E7%89%A9%E9%A6%86"
+    ]
+  },
+  {
+    "id": "xj-turpan-museum",
+    "name_zh": "吐鲁番博物馆",
+    "name_en": "Turpan Museum",
+    "region": "xinjiang",
+    "province": "新疆维吾尔自治区",
+    "macro_region": "西北",
+    "district": "吐鲁番市高昌区",
+    "grade": "国家一级博物馆",
+    "category": "历史考古",
+    "operator": "吐鲁番市文博院",
+    "founded_year": 1989,
+    "status": "开放中",
+    "address": "新疆维吾尔自治区吐鲁番市高昌区木纳尔路1268号",
+    "coordinates": {
+      "lat": 42.94083,
+      "lng": 89.18861
+    },
+    "opening_hours": "周二至周日 10:00-18:00；周一闭馆（法定节假日除外，季节略有微调）",
+    "admission": "免费开放，须通过“吐鲁番市文博院”微信小程序实名预约",
+    "official_url": null,
+    "architect": null,
+    "building_style": "融合浓郁西域绿洲特色与现代博物馆理念，建筑面积13,291.3平方米",
+    "summary": "始建于1989年12月，2009年9月新馆开放，系国家一级博物馆。馆藏高昌故城、交河故城、阿斯塔那古墓群出土之干尸、文书与巨型兽类化石蜚声国际。",
+    "highlights": [
+      "阿斯塔那古墓群晋唐文书、泥俑与伏羲女娲图",
+      "古尸厅展示极干荒漠保存的千年前木乃伊",
+      "巨犀等吐鲁番盆地古生物化石厅"
+    ],
+    "wikimedia_query": "Turpan Museum Xinjiang",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E5%90%90%E9%B2%81%E7%95%AA%E5%8D%9A%E7%89%A9%E9%A6%86"
+    ]
+  },
+  {
+    "id": "xj-hami-museum",
+    "name_zh": "哈密市博物馆",
+    "name_en": "Hami Museum",
+    "region": "xinjiang",
+    "province": "新疆维吾尔自治区",
+    "macro_region": "西北",
+    "district": "哈密市伊州区",
+    "grade": "国家一级博物馆（第五批）",
+    "category": "历史考古",
+    "operator": "哈密市文博院",
+    "founded_year": 1988,
+    "status": "开放中",
+    "address": "新疆维吾尔自治区哈密市伊州区环城路72号",
+    "coordinates": null,
+    "opening_hours": "周二至周日 10:00-18:00（17:40停止入馆）；周一闭馆（法定节假日除外）",
+    "admission": "免费开放，凭有效身份证登记或提前预约",
+    "official_url": "https://wap.hamimuseum.com",
+    "architect": null,
+    "building_style": "四层多元融合建筑（建筑面积约6,896㎡），大厅标志性雕塑以馆藏战国羊形柄铜镜为原型",
+    "summary": "1988年成立、2009年新馆开放，2020年获评国家二级，2024年5月第五批正式晋升国家一级博物馆，成为新疆第三家国家一级博物馆。以天山青铜至清代东疆历史文物闻名。",
+    "highlights": [
+      "2024年第五批晋升新疆第三家国家一级博物馆",
+      "哈密天山北麓青铜器及战国羊形柄铜镜",
+      "毗邻哈密回王府历史景区"
+    ],
+    "wikimedia_query": "Hami Museum Xinjiang",
+    "sources": [
+      "https://wap.hamimuseum.com",
+      "https://www.hami.gov.cn",
+      "https://www.people.com.cn"
+    ]
+  },
+  {
+    "id": "xj-natural-history-museum",
+    "name_zh": "新疆自然博物馆",
+    "name_en": "Xinjiang Nature Museum",
+    "region": "xinjiang",
+    "province": "新疆维吾尔自治区",
+    "macro_region": "西北",
+    "district": "乌鲁木齐市新市区",
+    "grade": "中科院科研科普专题博物馆",
+    "category": "自然科学",
+    "operator": "中国科学院新疆生态与地理研究所",
+    "founded_year": 1998,
+    "status": "开放中",
+    "address": "新疆维吾尔自治区乌鲁木齐市新市区北京南路40号（中科院新疆生地所内）",
+    "coordinates": null,
+    "opening_hours": "周二至周日 11:00-18:30（上午场11:00-14:00，下午场15:30-18:30）；周一闭馆",
+    "admission": "免费开放，须通过“中科院新疆生地所新疆自然博物馆”公众号预约",
+    "official_url": null,
+    "architect": null,
+    "building_style": "依托国家级科研院所建设的现代化自然科学展馆",
+    "summary": "依托中国科学院新疆生态与地理研究所建立，全景呈现新疆“三山夹两盆”地貌形成、荒漠绿洲生态系统、野马野骆驼等珍稀动植物及矿产资源标本。",
+    "highlights": [
+      "中科院科研院所背景的权威西北自然科普馆",
+      "塔克拉玛干荒漠、天山山地与湿地生态标本",
+      "普氏野马、雪豹、蒙古野驴等珍稀动物展示"
+    ],
+    "wikimedia_query": "Xinjiang Nature Museum Urumqi",
+    "sources": [
+      "https://www.cas.cn"
+    ]
+  },
+  {
+    "id": "xj-science-tech-museum",
+    "name_zh": "新疆科技馆",
+    "name_en": "Xinjiang Science and Technology Museum",
+    "region": "xinjiang",
+    "province": "新疆维吾尔自治区",
+    "macro_region": "西北",
+    "district": "乌鲁木齐市沙依巴克区",
+    "grade": "自治区级综合性科技馆",
+    "category": "科技科普",
+    "operator": "新疆维吾尔自治区科学技术协会",
+    "founded_year": 1985,
+    "status": "开放中",
+    "address": "新疆维吾尔自治区乌鲁木齐市沙依巴克区新医路686号",
+    "coordinates": {
+      "lat": 43.83328,
+      "lng": 87.57947
+    },
+    "opening_hours": "周二至周日 10:30-18:00；周一闭馆（法定节假日除外）及除夕至初二",
+    "admission": "免费开放（特展或影院另行管理，须预约）",
+    "official_url": "https://www.xast.org.cn/kjg/",
+    "architect": null,
+    "building_style": "1985年首建、2008年改扩建落成的新型现代化科普展教综合体",
+    "summary": "1985年10月作为自治区成立30周年献礼工程建成，2008年新馆改扩建开放，是新疆最具规模和影响力的综合性科普教育基地。",
+    "highlights": [
+      "自治区成立30周年献礼建馆（2008年新馆改扩建）",
+      "基础科学、航天航空、信息技术等互动展厅",
+      "新疆青少年科普教育核心枢纽"
+    ],
+    "wikimedia_query": "Xinjiang Science and Technology Museum",
+    "sources": [
+      "https://www.xast.org.cn/kjg/",
+      "https://zh.wikipedia.org/wiki/%E6%96%B0%E7%96%86%E7%A7%91%E6%8A%80%E9%A6%86"
+    ]
+  },
+  {
+    "id": "xj-geological-mineral-museum",
+    "name_zh": "新疆地质矿产博物馆",
+    "name_en": "Xinjiang Geological and Mineral Museum",
+    "region": "xinjiang",
+    "province": "新疆维吾尔自治区",
+    "macro_region": "西北",
+    "district": "乌鲁木齐市头屯河区",
+    "grade": "自治区级地学专题博物馆",
+    "category": "自然科学",
+    "operator": "新疆维吾尔自治区地质矿产勘查开发局",
+    "founded_year": 1984,
+    "status": "新馆开放",
+    "address": "新疆维吾尔自治区乌鲁木齐市经济技术开发区（头屯河区）万盛大街1001号",
+    "coordinates": {
+      "lat": 43.82816,
+      "lng": 87.51028
+    },
+    "opening_hours": "周二至周日 10:00-18:00（17:30停止入馆）；周一闭馆",
+    "admission": "免费开放，凭身份证或提前线上预约",
+    "official_url": "http://www.xjdzkc.cn",
+    "architect": null,
+    "building_style": "搬迁新建于乌鲁木齐经开区的现代化大型地学矿产博物馆",
+    "summary": "前身为1956年西北地质局新疆分局陈列室，1984年开放、2004年更名新疆地质矿产博物馆，近年整体迁建至万盛大街新馆。集中展示新疆宝玉石、石油、金属矿产与奇台恐龙化石。",
+    "highlights": [
+      "新疆和田玉、宝石矿物晶体与大型自然金银标本",
+      "三山两盆地质演化与石油/煤炭矿产资源",
+      "整体迁建至经开区万盛大街的现代化新馆"
+    ],
+    "wikimedia_query": "Xinjiang Geological Mineral Museum Urumqi",
+    "sources": [
+      "http://www.xjdzkc.cn",
+      "https://zh.wikipedia.org/wiki/%E6%96%B0%E7%96%86%E5%9C%B0%E8%B4%A8%E7%9F%BF%E4%BA%A7%E5%8D%9A%E7%89%A9%E9%A6%86"
+    ]
+  },
+  {
+    "id": "xj-kashgar-museum",
+    "name_zh": "喀什地区博物馆",
+    "name_en": "Kashgar Museum",
+    "region": "xinjiang",
+    "province": "新疆维吾尔自治区",
+    "macro_region": "西北",
+    "district": "喀什地区喀什市",
+    "grade": "国家二级博物馆（第五批）",
+    "category": "历史考古",
+    "operator": "喀什地区文博院",
+    "founded_year": 1992,
+    "status": "开放中（2020年迁入新馆）",
+    "address": "新疆维吾尔自治区喀什地区喀什市天山西路20号院（新馆）",
+    "coordinates": null,
+    "opening_hours": "一般 10:00-19:00（18:30停止入馆；周一例行闭馆安排详见公告）",
+    "admission": "免费开放，可分时预约或现场凭身份证入馆",
+    "official_url": null,
+    "architect": null,
+    "building_style": "2020年新馆建筑面积15,100㎡，融合现代展馆功能与南疆地域文化特色",
+    "summary": "老馆1992年建于塔吾古孜路19号，2020年迁入天山西路新馆，2024年8月第五批获评国家二级博物馆。全面呈现古疏勒、帕米尔丝路重镇与多元文明交汇历史。",
+    "highlights": [
+      "2024年第五批获评国家二级博物馆",
+      "昆仑流域与古疏勒历史文物陈列",
+      "15,100㎡天山西路现代化新馆（2020年）"
+    ],
+    "wikimedia_query": "Kashgar Museum Xinjiang",
+    "sources": [
+      "https://www.chinanews.com.cn",
+      "https://www.people.com.cn"
+    ]
+  },
+  {
+    "id": "xj-hotan-museum",
+    "name_zh": "和田地区博物馆",
+    "name_en": "Hotan Museum",
+    "region": "xinjiang",
+    "province": "新疆维吾尔自治区",
+    "macro_region": "西北",
+    "district": "和田地区和田市",
+    "grade": "国家二级博物馆（第五批）",
+    "category": "历史考古",
+    "operator": "和田地区文物局",
+    "founded_year": 2005,
+    "status": "开放中（2020年新馆开馆）",
+    "address": "新疆维吾尔自治区和田地区和田市昆仑路8号（新馆）",
+    "coordinates": null,
+    "opening_hours": "周二至周日分午休两段开放（夏秋10:00-13:30, 15:30-19:00；冬春午后16:00-19:30）；周一闭馆",
+    "admission": "免费开放，持身份证登记或预约",
+    "official_url": null,
+    "architect": null,
+    "building_style": "2020年新馆总建筑面积超1.3万㎡、展陈面积6,100多㎡，兼具现代气派与古于阗元素",
+    "summary": "前身为1979年和田文管所，2005年建馆、2020年5月迁入昆仑路新馆，2024年8月第五批晋升国家二级博物馆。以尼雅遗址、汉晋简牍、“五星出东方”相关展陈及古于阗羊脂玉器著称。",
+    "highlights": [
+      "尼雅遗址与“五星出东方利中国”专题展厅",
+      "2024年第五批晋升国家二级博物馆",
+      "和田历史文化与古于阗玉器丝路展"
+    ],
+    "wikimedia_query": "Hotan Museum Xinjiang",
+    "sources": [
+      "https://www.people.com.cn",
+      "https://zh.wikipedia.org/wiki/%E5%92%8C%E7%94%B0%E5%9C%B0%E5%8C%BA%E5%8D%9A%E7%89%A9%E9%A6%86"
+    ]
+  },
+  {
+    "id": "xj-ili-museum",
+    "name_zh": "伊犁哈萨克自治州博物馆",
+    "name_en": "Ili Kazakh Autonomous Prefecture Museum",
+    "region": "xinjiang",
+    "province": "新疆维吾尔自治区",
+    "macro_region": "西北",
+    "district": "伊犁州伊宁市",
+    "grade": "国家二级博物馆（第五批）",
+    "category": "历史考古",
+    "operator": "伊犁哈萨克自治州文化广播电视和旅游局",
+    "founded_year": 1993,
+    "status": "开放中（2021年迁入新馆）",
+    "address": "新疆维吾尔自治区伊犁哈萨克自治州伊宁市如意街44号",
+    "coordinates": {
+      "lat": 43.91267,
+      "lng": 81.26036
+    },
+    "opening_hours": "周二至周日开放，夏季约10:30-19:00、冬季约10:30-18:00；周一闭馆",
+    "admission": "免费开放（通常需预约）",
+    "official_url": null,
+    "architect": null,
+    "building_style": "2021年新馆建筑面积约16,197㎡，具备现代公共文化地标形象",
+    "summary": "前身为1984年文物陈列厅，1993年成立，2021年6月迁入如意街新馆，2024年第五批获评国家二级博物馆。聚焦草原丝路乌孙至伊犁将军府历史与自然资源。",
+    "highlights": [
+      "伊犁河谷草原丝路乌孙及察合台历史文物",
+      "2024年第五批获评国家二级博物馆",
+      "伊犁将军府戍边史与中华民族共同体展厅"
+    ],
+    "wikimedia_query": "Ili Museum Yining Xinjiang",
+    "sources": [
+      "https://www.xinjiang.gov.cn",
+      "https://www.people.com.cn",
+      "https://zh.wikipedia.org/wiki/%E4%BC%8A%E7%8A%81%E5%93%88%E8%90%A8%E5%85%8B%E8%87%AA%E6%B2%BB%E5%B7%9E%E5%8D%9A%E7%89%A9%E9%A6%86"
+    ]
+  },
+  {
+    "id": "xj-bayingolin-museum",
+    "name_zh": "巴音郭楞蒙古自治州博物馆",
+    "name_en": "Bayingolin Mongol Autonomous Prefecture Museum",
+    "region": "xinjiang",
+    "province": "新疆维吾尔自治区",
+    "macro_region": "西北",
+    "district": "巴州库尔勒市",
+    "grade": "国家二级博物馆",
+    "category": "历史考古",
+    "operator": "巴音郭楞蒙古自治州文化体育广播电视和旅游局",
+    "founded_year": 1990,
+    "status": "开放中",
+    "address": "新疆维吾尔自治区巴音郭楞蒙古自治州库尔勒市石化大道迎宾路口",
+    "coordinates": null,
+    "opening_hours": "周二至周日 10:00-18:00（17:30停止入馆）；周一闭馆（法定节假日除外）",
+    "admission": "免费开放，须通过官方公众号实名预约",
+    "official_url": null,
+    "architect": null,
+    "building_style": "2012年新馆逾1.8万㎡，主体外观取法古代长城烽燧与蒙古金刚舍利佛塔基底",
+    "summary": "1990年3月成立，2012年12月新馆开放，为国家二级博物馆。核心特色为楼兰古城、小河墓地、营盘墓地出土文物及东归文化史陈列。",
+    "highlights": [
+      "楼兰古城、小河与营盘墓地珍贵出土文物",
+      "“烽燧+金刚舍利佛塔”标志性馆舍建筑",
+      "土尔扈特部万里东归历史专题展示"
+    ],
+    "wikimedia_query": "Bayingolin Museum Korla Xinjiang",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E5%B7%B4%E9%9F%B3%E9%83%AD%E6%A5%9E%E8%92%99%E5%8F%A4%E8%87%AA%E6%B2%BB%E5%B7%9E%E5%8D%9A%E7%89%A9%E9%A6%86"
+    ]
+  },
+  {
+    "id": "xj-aksu-museum",
+    "name_zh": "阿克苏地区文博院（博物馆）",
+    "name_en": "Aksu Prefecture Museum",
+    "region": "xinjiang",
+    "province": "新疆维吾尔自治区",
+    "macro_region": "西北",
+    "district": "阿克苏地区阿克苏市",
+    "grade": "地区级综合博物馆",
+    "category": "历史考古",
+    "operator": "阿克苏地区文化体育广播电视和旅游局",
+    "founded_year": 1994,
+    "status": "开放中",
+    "address": "新疆维吾尔自治区阿克苏地区阿克苏市友谊北路11号（四馆一中心院内）",
+    "coordinates": {
+      "lat": 41.17167,
+      "lng": 80.23889
+    },
+    "opening_hours": "周二至周日：夏季 10:30-19:00（18:30停止入馆），冬季 10:30-18:30；周一闭馆",
+    "admission": "免费开放，实名预约",
+    "official_url": null,
+    "architect": null,
+    "building_style": "位于多浪河二期对面“四馆一中心”综合文化建筑群（2017年底落成开放）",
+    "summary": "1994年正式成立、2017年底新馆开放，2019年更名为阿克苏地区文博院（博物馆）。全面展示温宿/姑墨/龟兹区域考古及丝路天山南麓文明交融。",
+    "highlights": [
+      "龟兹、姑墨与多浪河历史文物陈列",
+      "克孜尔及丝路沿线石窟复制洞窟与数字化展示",
+      "多浪河畔“四馆一中心”现代文化综合体"
+    ],
+    "wikimedia_query": "Aksu Museum Xinjiang",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E9%98%BF%E5%85%8B%E8%8B%8F%E5%9C%B0%E5%8C%BA%E6%96%87%E5%8D%9A%E9%99%A2"
+    ]
+  },
+  {
+    "id": "xj-karamay-museum",
+    "name_zh": "克拉玛依市文博院（展览馆）",
+    "name_en": "Karamay Museum (Exhibition Hall)",
+    "region": "xinjiang",
+    "province": "新疆维吾尔自治区",
+    "macro_region": "西北",
+    "district": "克拉玛依市克拉玛依区",
+    "grade": "国家二级博物馆（第五批）",
+    "category": "综合博物",
+    "operator": "克拉玛依市文博院",
+    "founded_year": 1983,
+    "status": "开放中",
+    "address": "新疆维吾尔自治区克拉玛依市克拉玛依区准噶尔路22号",
+    "coordinates": {
+      "lat": 45.60528,
+      "lng": 84.9
+    },
+    "opening_hours": "周二至周日常规开放（具体时段参考馆方最新公告）；周一闭馆",
+    "admission": "免费开放",
+    "official_url": null,
+    "architect": null,
+    "building_style": "依托原克拉玛依油田矿史陈列馆发展的综合展览建筑",
+    "summary": "1982年筹建、1983年建成开放，前身为克拉玛依油田矿史陈列馆。2024年8月第五批全国博物馆定级评估中获评国家二级博物馆，以新中国第一大油田创业史为核心。",
+    "highlights": [
+      "2024年第五批晋升国家二级博物馆",
+      "新中国首个大油田（克拉玛依）勘探创业矿史陈列",
+      "石油工业遗产与准噶尔盆地城市记忆"
+    ],
+    "wikimedia_query": "Karamay Museum Oilfield Xinjiang",
+    "sources": [
+      "https://www.people.com.cn",
+      "https://zh.wikipedia.org/wiki/%E5%85%8B%E6%8B%89%E7%8E%9B%E4%BE%9D%E5%B8%82%E6%96%87%E5%8D%9A%E9%99%A2"
+    ]
+  },
+  {
+    "id": "xj-bingtuan-reclamation-museum",
+    "name_zh": "新疆兵团军垦博物馆",
+    "name_en": "Xinjiang Production and Construction Corps Reclamation Museum",
+    "region": "xinjiang",
+    "province": "新疆维吾尔自治区",
+    "macro_region": "西北",
+    "district": "石河子市",
+    "grade": "国家二级博物馆",
+    "category": "革命纪念",
+    "operator": "新疆生产建设兵团 / 石河子市文旅局",
+    "founded_year": 1995,
+    "status": "开放中",
+    "address": "新疆维吾尔自治区石河子市北三路59号（军垦第一楼旧址）",
+    "coordinates": {
+      "lat": 44.30111,
+      "lng": 86.03722
+    },
+    "opening_hours": "周二至周日 10:00-18:00（17:40停止入馆）；周一闭馆",
+    "admission": "免费开放，须凭有效身份证提前预约",
+    "official_url": null,
+    "architect": null,
+    "building_style": "依托原二十二兵团领导机关办公大楼“军垦第一楼”苏式/兵团历史建筑群",
+    "summary": "1988年筹建、1995年开馆，2004年迁至“军垦第一楼”现址并定名，系国家二级博物馆与国家4A级景区，全景记录兵团屯垦戍边历史与军垦文化。",
+    "highlights": [
+      "依托历史地标“军垦第一楼”旧址",
+      "兵团屯垦戍边实物、地窝子复原与老照片档案",
+      "国家二级博物馆（兵团系统核心代表）"
+    ],
+    "wikimedia_query": "Xinjiang Bingtuan Military Reclamation Museum Shihezi",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E6%96%B0%E7%96%86%E5%85%B5%E5%9B%A2%E5%86%9B%E5%9E%A6%E5%8D%9A%E7%89%A9%E9%A6%86"
+    ]
+  },
+  {
+    "id": "xj-qiuci-museum",
+    "name_zh": "龟兹博物馆",
+    "name_en": "Qiuci (Kucha) Museum",
+    "region": "xinjiang",
+    "province": "新疆维吾尔自治区",
+    "macro_region": "西北",
+    "district": "阿克苏地区库车市",
+    "grade": "专题综合博物馆（新馆2025年开馆）",
+    "category": "历史考古",
+    "operator": "库车市 / 新疆龟兹文化保护机构",
+    "founded_year": 2005,
+    "status": "新馆开放（2025年5月）",
+    "address": "新疆维吾尔自治区阿克苏地区库车市友谊路（毗邻龟兹魏晋遗址博物馆）",
+    "coordinates": {
+      "lat": 41.71231,
+      "lng": 82.95681
+    },
+    "opening_hours": "夏季约10:30-19:00（18:30停止入馆）；周一闭馆",
+    "admission": "免费开放（特展或高峰期须错峰预约）",
+    "official_url": null,
+    "architect": null,
+    "building_style": "2025年5月18日开馆的新馆建筑面积超1.6万㎡，以现代宏大展陈空间诠释龟兹故城文化",
+    "summary": "前身可追溯至1977年库车县历史文物陈列馆，2005年挂牌龟兹博物馆；全新大体量新馆于2025年5月18日开馆，是国内首家以龟兹文化为核心的综合性博物馆，展出文物约700件（套）。",
+    "highlights": [
+      "2025年5月18日新馆正式开馆，建筑面积超1.6万㎡",
+      "国内首家龟兹文化核心综合博物馆",
+      "唐代石刻佛像、龟兹文书及千佛壁画残块等700件（套）文物"
+    ],
+    "wikimedia_query": "Kucha Qiuci Museum Xinjiang",
+    "sources": [
+      "https://www.chinadaily.com.cn",
+      "https://zh.wikipedia.org/wiki/%E9%BE%9F%E5%85%B9%E5%8D%9A%E7%89%A9%E9%A6%86"
+    ]
+  },
+  {
+    "id": "xj-qiuci-weijin-site-museum",
+    "name_zh": "龟兹魏晋遗址博物馆",
+    "name_en": "Qiuci Wei-Jin Site Museum",
+    "region": "xinjiang",
+    "province": "新疆维吾尔自治区",
+    "macro_region": "西北",
+    "district": "阿克苏地区库车市",
+    "grade": "地下古墓遗址博物馆（2024年开馆）",
+    "category": "遗址专题",
+    "operator": "库车市文化体育广播电视和旅游局",
+    "founded_year": 2024,
+    "status": "新馆开放（2024年7月）",
+    "address": "新疆维吾尔自治区阿克苏地区库车市友谊路（库车友谊路墓群原址）",
+    "coordinates": null,
+    "opening_hours": "常规白天开放（具体时段详见库车文旅最新公告）",
+    "admission": "景区/遗址馆预约参观（具体收费标准以现场窗口公告为准）",
+    "official_url": null,
+    "architect": null,
+    "building_style": "建筑面积约9,720㎡，遗址展厅深埋地下7-9米（展陈面积约5,000㎡），曾获美国缪斯设计奖（MUSE）金奖",
+    "summary": "2024年7月正式开馆，是新疆首座地下古墓遗址博物馆，依托“2007年全国十大考古新发现”库车友谊路墓群原址建造，实景呈现15座魏晋十六国汉式砖室墓。",
+    "highlights": [
+      "新疆首座地下古墓遗址博物馆（2024年7月开馆）",
+      "原址展示15座魏晋十六国汉式砖室墓",
+      "实证中央政权对西域的有效管辖（2007十大考古发现）",
+      "荣获美国MUSE缪斯设计奖金奖"
+    ],
+    "wikimedia_query": "Qiuci Wei Jin Site Museum Kucha",
+    "sources": [
+      "https://www.news.cn",
+      "https://www.mct.gov.cn",
+      "https://zh.wikipedia.org/wiki/%E9%BE%9F%E5%85%B9%E9%AD%8F%E6%99%8B%E9%81%97%E5%9D%80%E5%8D%9A%E7%89%A9%E9%A6%86"
+    ]
+  },
+  {
+    "id": "xj-kizil-caves",
+    "name_zh": "克孜尔石窟（新疆龟兹研究院）",
+    "name_en": "Kizil Caves (Xinjiang Qiuci Research Institute)",
+    "region": "xinjiang",
+    "province": "新疆维吾尔自治区",
+    "macro_region": "西北",
+    "district": "阿克苏地区拜城县",
+    "grade": "世界文化遗产 / 第一批国保单位",
+    "category": "石窟艺术",
+    "operator": "新疆龟兹研究院",
+    "founded_year": 1985,
+    "status": "开放中",
+    "address": "新疆维吾尔自治区阿克苏地区拜城县克孜尔乡东南7公里木扎提河北岸断崖",
+    "coordinates": {
+      "lat": 41.784,
+      "lng": 82.505
+    },
+    "opening_hours": "夏季（5月1日-10月7日）09:30-19:00；冬季（10月8日-4月30日）10:00-18:00",
+    "admission": "全价票约70元；须通过“龟兹研究”公众号提前实名限额预约（每日限流），讲解员带队分批入窟",
+    "official_url": null,
+    "architect": null,
+    "building_style": "开凿于木扎提河北岸却勒塔格/明屋塔格山断崖的中心柱式早期石窟群建筑",
+    "summary": "开凿于公元3世纪末，是中国开凿最早的大型石窟群之一，较敦煌莫高窟更早。1961年列为第一批国保单位，由1985年创立的新疆龟兹研究院负责保护研究，2014年列入世界文化遗产。",
+    "highlights": [
+      "中国开凿最早、保存龟兹石窟壁画最丰的大型石窟群",
+      "世界文化遗产“丝绸之路：长安—天山廊道的路网”遗产点",
+      "独特的“中心柱式”窟形与青金石菱格壁画艺术"
+    ],
+    "wikimedia_query": "Kizil Caves Baicheng Xinjiang",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E5%85%8B%E5%AD%9C%E5%B0%94%E7%9F%B3%E7%AA%9F",
+      "https://www.aksxw.com"
+    ]
+  },
+  {
+    "id": "xj-western-regions-protectorate-museum",
+    "name_zh": "西域都护府博物馆",
+    "name_en": "Western Regions Protectorate Museum",
+    "region": "xinjiang",
+    "province": "新疆维吾尔自治区",
+    "macro_region": "西北",
+    "district": "巴州轮台县",
+    "grade": "专题博物馆（2025年5月开馆）",
+    "category": "历史考古",
+    "operator": "巴音郭楞蒙古自治州轮台县文旅部门",
+    "founded_year": 2025,
+    "status": "新馆开放（2025年5月）",
+    "address": "新疆维吾尔自治区巴音郭楞蒙古自治州轮台县西域都护府历史文化园（纵十一路与安远路交叉口东北侧）",
+    "coordinates": {
+      "lat": 41.77573,
+      "lng": 84.23178
+    },
+    "opening_hours": "夏季周二至周日 10:00-18:30（18:00停止入馆）；冬季 10:00-18:00；周一闭馆",
+    "admission": "免费开放，须通过“西域都护府博物”微信小程序预约",
+    "official_url": null,
+    "architect": null,
+    "building_style": "融合中原歇山顶、秦汉黑干挂砖与青龙白虎青铜浮雕门头，内部“天圆地方”中庭采用汉代斗拱；建筑面积9,950㎡",
+    "summary": "2025年5月正式开馆，配合国家“考古中国·汉代西域都护府军政建置”项目建设，展出卓尔库特古城、奎玉克协海尔古城等遗址463件（套）珍贵文物，重现汉设西域都护府史诗。",
+    "highlights": [
+      "2025年5月开馆，国家“考古中国”重要转化成果",
+      "“悬旌万里”五大常设展区展出463件（套）珍贵文物",
+      "汉代歇山顶、斗拱与青龙白虎青铜浮雕建筑美学"
+    ],
+    "wikimedia_query": "Western Regions Protectorate Museum Luntai",
+    "sources": [
+      "https://www.xjlt.gov.cn",
+      "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%9F%9F%E9%83%BD%E6%8A%A4%E5%BA%9C%E5%8D%9A%E7%89%A9%E9%A6%86"
+    ]
+  },
+  {
+    "id": "xj-urumqi-city-museum",
+    "name_zh": "乌鲁木齐市博物馆",
+    "name_en": "Urumqi Museum",
+    "region": "xinjiang",
+    "province": "新疆维吾尔自治区",
+    "macro_region": "西北",
+    "district": "乌鲁木齐市水磨沟区",
+    "grade": "国家三级博物馆",
+    "category": "历史考古",
+    "operator": "乌鲁木齐市文化和旅游局",
+    "founded_year": 1989,
+    "status": "开放中（2021年底迁入新馆）",
+    "address": "新疆维吾尔自治区乌鲁木齐市水磨沟区凤起街111号（乌鲁木齐文化中心内）",
+    "coordinates": {
+      "lat": 43.86997,
+      "lng": 87.6161
+    },
+    "opening_hours": "夏季（5月-10月）10:30-20:00（19:30停止入馆）；冬季（11月-次年4月）10:30-19:00；周一闭馆",
+    "admission": "免费开放，须通过“乐活乌鲁木齐”等官方平台预约",
+    "official_url": null,
+    "architect": null,
+    "building_style": "坐落于乌鲁木齐文化中心“六馆一心”现代地标建筑群内",
+    "summary": "1989年底正式成立，历经文庙、南湖阶段后，2021年底在乌鲁木齐文化中心新馆正式开馆，全面讲述迪化/乌鲁木齐从先秦至当代的丝路枢纽与城市发展史。",
+    "highlights": [
+      "乌鲁木齐文化中心“六馆一心”核心场馆（2021年底开馆）",
+      "阿拉沟、乌拉泊古城等地方考古珍品",
+      "夏季延时开放至20:00的城市公共文化空间"
+    ],
+    "wikimedia_query": "Urumqi Museum Cultural Center Xinjiang",
+    "sources": [
+      "https://zh.wikipedia.org/wiki/%E4%B9%8C%E9%B2%81%E6%9C%A8%E9%BD%90%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A6%86"
+    ]
+  }
+]

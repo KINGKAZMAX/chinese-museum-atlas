@@ -1,0 +1,3486 @@
+{
+  "region": "hong_kong",
+  "title": "中国香港特别行政区博物馆及文博展馆名录（2026年12月核实版）",
+  "updated_at": "2026-12-23",
+  "total_count": 84,
+  "notes": "本名录系统涵盖康乐及文化事务署（LCSD）辖下所有主要公立博物馆/分馆/艺术空间、古物古迹办事处辖下展馆、西九文化区两大旗舰馆、大学博物馆、纪律部队及政府专题展馆、大型非牟利/私人博物馆、活化历史建筑文化馆、自然生态教育中心、新界东北/离岛故事馆、以及已永久闭馆的重要航空展馆（香港航空探知馆）等。未核实字段统一填 null 或空数组，不作任何编造。",
+  "key_updates_2024_2026": [
+    "香港海防博物馆于2024年9月3日正式更名为“香港抗战及海防博物馆”，提升抗战历史展陈。",
+    "香港历史博物馆常设展“香港故事”历时五年半更新后于2026年4月1日重开（8展区增至10展厅）。",
+    "国家安全展览厅于2024年8月6日在香港历史博物馆二楼开幕；2026年12月28日起闭馆扩建，预计2027年第二季重开。",
+    "孙中山纪念馆（甘棠第）经维修改善后已于2025年11月7日重开。",
+    "香港文化博物馆在经历2023年底搬迁争议后确认保留原址，2025年举办25周年展，2026年正常营运。",
+    "东华三院文物馆因广华医院整体重建目前暂停开放；香港金融大会堂2026年起闭馆翻新至2027年年中。",
+    "虎豹乐圃已于2022年12月停运；虎豹别墅新活化“文化别墅”项目自2026年底起分阶段重开至2028年。",
+    "香港航空探知馆因赤鱲角机场T2重建已于2019年10月永久闭馆；民航处航空教育径与T1天际走廊为现行替代参访点。",
+    "近年新开馆：香港文学馆（2024年）、古魏博物馆（2024年）、DX设计馆（2024年底）、香港大学校史馆（2025年）、香港都会大学中国现代文学馆（2025年）、中文大学文物馆新翼“罗桂祥阁”启用；一新美术馆已迁至西营盘。"
+  ],
+  "summary_stats": {
+    "by_category": {
+      "文化民俗": 21,
+      "艺术美术": 15,
+      "特色专题": 15,
+      "自然科技": 13,
+      "大学馆藏": 9,
+      "海事交通": 5,
+      "历史考古": 4,
+      "纪念馆": 2
+    },
+    "by_district": {
+      "中西区": 20,
+      "油尖旺区": 10,
+      "东区": 8,
+      "湾仔区": 8,
+      "西贡区": 6,
+      "沙田区": 4,
+      "深水埗区": 4,
+      "大埔区": 4,
+      "元朗区": 4,
+      "北区": 4,
+      "九龙城区": 3,
+      "离岛区": 3,
+      "荃湾区": 2,
+      "南区": 2,
+      "屯门区": 1,
+      "观塘区": 1
+    },
+    "by_status_bucket": {
+      "开放中": 77,
+      "翻新/维护中": 4,
+      "临时闭馆": 1,
+      "状态待核实": 1,
+      "永久闭馆": 1
+    },
+    "with_coordinates": 55,
+    "with_official_url": 78
+  },
+  "museums": [
+    {
+      "id": "hk-palace-museum",
+      "name_zh": "香港故宫文化博物馆",
+      "name_original": "香港故宮文化博物館",
+      "name_en": "Hong Kong Palace Museum",
+      "region": "hong_kong",
+      "district": "油尖旺区",
+      "category": "艺术美术",
+      "operator": "西九文化区管理局",
+      "founded_year": 2022,
+      "status": "开放中",
+      "address": "香港九龙西九文化区博物馆道8号",
+      "coordinates": {
+        "lat": 22.3021,
+        "lng": 114.1556
+      },
+      "opening_hours": "周一、周三、周四、周日 10:00-18:00；周五、周六及公众假期 10:00-20:00；周二（公众假期除外）、农历年初一及初二休馆（闭馆前1小时停止入场）",
+      "admission": "专题展览成人约港币70-100元起，全馆通行门票成人约港币180元起；特惠票约半价，6岁及以下免费（建议网上预约购票）",
+      "official_url": "https://www.hkpm.org.hk",
+      "architect": "严迅奇（严迅奇建筑师事务所 Rocco Design Architects）",
+      "building_style": "上宽下聚方鼎造型、米金色流线金属铝板幕墙、仿紫禁城中轴线与三层递进中庭、维港海景大玻璃窗",
+      "summary": "香港故宫文化博物馆于2022年7月3日正式对公众开放，是西九文化区的核心文化地标。由北京故宫博物院与西九文化区管理局合作筹建，展示逾900件来自故宫博物院的珍贵文物及世界各大文博机构的借展珍品。建筑高7层（约近40米），由香港建筑师严迅奇以中国传统方鼎为灵感设计，将紫禁城中轴线纵深意境转化为垂直递进的空间序列，串联三大面海与面城中庭，并设有9个展厅。",
+      "highlights": [
+        {
+          "name": "北宋定窑白釉孩儿枕",
+          "description": "故宫博物院借展的国家一级珍贵文物，开幕首批重磅展品，刻画伏卧榻上神态生动的孩童，深得清代乾隆皇帝珍爱。"
+        },
+        {
+          "name": "紫禁城建筑与宫廷历史常设展（展厅1-2）",
+          "description": "系统呈现紫禁城的营造格局、中轴美学与明清帝后宫廷生活器物。"
+        },
+        {
+          "name": "故宫藏中国书画、陶瓷及器物专题展（展厅3-5）",
+          "description": "汇集历代官窑瓷器、宫廷珍玩、珐琅器与书画名品，多为首次赴港公开展出。"
+        },
+        {
+          "name": "香港与中国艺术收藏展（展厅6）",
+          "description": "回溯香港百年艺术收藏史及民间藏家捐赠给公共文化机构的珍贵文物。"
+        }
+      ],
+      "wikimedia_query": "Hong Kong Palace Museum",
+      "sources": [
+        "https://www.hkpm.org.hk",
+        "https://www.westk.hk",
+        "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E6%95%85%E5%AE%AE%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      ]
+    },
+    {
+      "id": "m-plus-museum",
+      "name_zh": "M+博物馆",
+      "name_original": "M+博物館",
+      "name_en": "M+",
+      "region": "hong_kong",
+      "district": "油尖旺区",
+      "category": "艺术美术",
+      "operator": "西九文化区管理局",
+      "founded_year": 2021,
+      "status": "开放中",
+      "address": "香港九龙西九文化区博物馆道38号",
+      "coordinates": {
+        "lat": 22.301,
+        "lng": 114.1596
+      },
+      "opening_hours": "周二至周四、周六及周日 10:00-18:00；周五 10:00-22:00；周一休馆（闭馆前30分钟停止入场）",
+      "admission": "标准门票成人港币190元，特惠票港币100元；6岁及以下免费；特别展览另行收费；地下大台阶等部分公共空间免费开放",
+      "official_url": "https://www.mplus.org.hk",
+      "architect": "赫尔佐格和德梅隆（Herzog & de Meuron）联同 TFP Farrells 及奥雅纳（Arup）",
+      "building_style": "倒T字形粗犷极简体块、横向展厅基座与纵向薄片塔楼、面向维港巨型LED多媒体幕墙、陶土砖外立面",
+      "summary": "M+于2021年11月12日正式开放，是亚洲首间全球性当代视觉文化博物馆，专注于20及21世纪视觉艺术、设计与建筑及流动影像。大楼由瑞士建筑事务所赫尔佐格和德梅隆联合设计，呈标志性倒“T”字形，横向基座设33个展厅，纵向塔楼嵌有面向维港的巨型LED屏幕“M+幕墙”，地下更围绕机场快线隧道开辟了独特的工业空间“潜空间”（Found Space）。",
+      "highlights": [
+        {
+          "name": "M+希克藏品（M+ Sigg Collection）",
+          "description": "源自瑞士藏家乌利·希克捐赠及出让的逾1,500件作品，涵盖1972至2012年中国当代艺术发展脉络，专设二楼希克展厅轮展。"
+        },
+        {
+          "name": "“潜空间”（Found Space）",
+          "description": "直接围绕地下运行中的机场快线隧道开凿的混凝土工业展厅，呈现大型特定场地装置艺术。"
+        },
+        {
+          "name": "M+幕墙（M+ Facade）",
+          "description": "位于纵向塔楼南立面的大型LED多媒体幕墙，每晚以维港天际线为背景展映艺术家流动影像委约作品。"
+        },
+        {
+          "name": "设计与建筑及香港视觉文化常设展",
+          "description": "系统收藏亚洲战后设计、建筑图纸模型、霓虹招牌及本土大众视觉文化遗存。"
+        }
+      ],
+      "wikimedia_query": "M+ museum Hong Kong",
+      "sources": [
+        "https://www.mplus.org.hk",
+        "https://www.westk.hk",
+        "https://zh.wikipedia.org/wiki/M%2B"
+      ]
+    },
+    {
+      "id": "hk-museum-of-art",
+      "name_zh": "香港艺术馆",
+      "name_original": "香港藝術館",
+      "name_en": "Hong Kong Museum of Art",
+      "region": "hong_kong",
+      "district": "油尖旺区",
+      "category": "艺术美术",
+      "operator": "康乐及文化事务署",
+      "founded_year": 1962,
+      "status": "开放中",
+      "address": "香港九龙尖沙咀梳士巴利道10号",
+      "coordinates": {
+        "lat": 22.2936,
+        "lng": 114.172
+      },
+      "opening_hours": "周一至周三、周五 10:00-18:00；周六、周日及公众假期 10:00-21:00；农历新年除夕 10:00-17:00；周四（公众假期除外）、农历年初一及初二休馆",
+      "admission": "常设展览免费入场；部分特别展览另行收费",
+      "official_url": "https://hk.art.museum",
+      "architect": "原馆设计：李铭根（工务局）；2015-2019年扩建翻新：香港建筑署（主创团队包括刘伟健、冯慧雯等）",
+      "building_style": "现代主义方块体量、凹凸波浪水泥纤维板外墙、大面积通透落地玻璃幕墙、顶层270度维港观景展厅及新翼别馆",
+      "summary": "香港艺术馆前身为1962年成立的“大会堂美术博物馆”，1974年分拆独立，1991年迁入尖沙咀维港海旁现址。2015年8月至2019年11月闭馆进行大规模扩建翻新，展厅由7个增至12个，空间扩容逾四成。现馆外墙以水泥纤维板拼出凹凸海浪纹理呼应维港，馆藏逾19,500件，分为中国文物、中国书画、外销艺术及现代与香港艺术四大核心。",
+      "highlights": [
+        {
+          "name": "吴冠中艺术作品与个人文献",
+          "description": "全球收藏与研究吴冠中作品及文献最丰富的机构之一，长期呈献其水墨与油画杰作。"
+        },
+        {
+          "name": "至乐楼藏中国书画",
+          "description": "何耀光先生家族捐赠的珍贵明清书画典藏，尤以明末清初遗民书画名品最为瞩目。"
+        },
+        {
+          "name": "虚白斋及静观楼中国书画文物",
+          "description": "分别涵盖古代书画精品及近现代名家书画与文房清供珍玩。"
+        },
+        {
+          "name": "中国外销艺术与浮云轩鼻烟壶",
+          "description": "展现18至19世纪粤港澳外销绘画与工艺，以及体系完备的中国鼻烟壶精品收藏。"
+        }
+      ],
+      "wikimedia_query": "Hong Kong Museum of Art",
+      "sources": [
+        "https://hk.art.museum",
+        "https://www.devb.gov.hk",
+        "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E8%97%9D%E8%A1%93%E9%A4%A8"
+      ]
+    },
+    {
+      "id": "hk-museum-of-history",
+      "name_zh": "香港历史博物馆",
+      "name_original": "香港歷史博物館",
+      "name_en": "Hong Kong Museum of History",
+      "region": "hong_kong",
+      "district": "油尖旺区",
+      "category": "历史考古",
+      "operator": "康乐及文化事务署",
+      "founded_year": 1975,
+      "status": "开放中",
+      "address": "香港九龙尖沙咀漆咸道南100号",
+      "coordinates": {
+        "lat": 22.302,
+        "lng": 114.1774
+      },
+      "opening_hours": "周一、周三至周五 10:00-18:00；周六、周日及公众假期 10:00-19:00；周二（公众假期除外）、农历年初一及初二休馆（建议出发前核实官网最新时段）",
+      "admission": "常设展览“香港故事”及国家安全展览厅免费入场；部分专题展览可能另行收费",
+      "official_url": "https://hk.history.museum",
+      "architect": "概念设计：威拿·庄信（E. Verner Johnson）；深化设计：巴马丹拿建筑及工程师有限公司（P&T Group）",
+      "building_style": "宽阔现代文化综合体、浅色花岗岩与玻璃幕墙、阶梯式大型中庭与广场连廊",
+      "summary": "香港历史博物馆源起于1962年大会堂美术博物馆，1975年独立为香港博物馆，1998年迁入尖沙咀现址并易名。其经典常设展“香港故事”自2020年10月起闭馆进行约五年半的大规模更新工程，已于2026年4月1日全新重开！新展由8个展区扩充至10个展厅，围绕“文化根源”“东西交汇”“抗日战争”及“香港作为全球大都会”四大主题展出逾2,800件文物。二楼另设2024年揭幕的“国家安全展览厅”（2026年12月28日起闭馆扩建）。",
+      "highlights": [
+        {
+          "name": "全新常设展“香港故事”（2026年重开）",
+          "description": "覆盖10个展厅、逾2,800件珍贵文物与多媒体装置，纵览香港从史前至当代的沧桑巨变。"
+        },
+        {
+          "name": "南丫岛出土史前牙璋",
+          "description": "香港出土的国家一级文物，印证早在新石器时代晚期至青铜时代香港已与中原礼制文明紧密联系。"
+        },
+        {
+          "name": "“抗日战争”历史展厅",
+          "description": "系统呈现香港沦陷岁月及东江纵队港九独立大队敌后抗战的珍贵史料与实物。"
+        },
+        {
+          "name": "“国家安全展览厅”（二楼）",
+          "description": "香港首个系统性国安教育实体展厅，2024年8月开幕（注：2026年12月28日起闭馆扩建至2027年第二季）。"
+        }
+      ],
+      "wikimedia_query": "Hong Kong Museum of History",
+      "sources": [
+        "https://hk.history.museum",
+        "https://www.info.gov.hk",
+        "https://www.youth.gov.hk",
+        "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E6%AD%B7%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      ]
+    },
+    {
+      "id": "national-security-exhibition-gallery",
+      "name_zh": "国家安全展览厅",
+      "name_original": "國家安全展覽廳",
+      "name_en": "National Security Exhibition Gallery",
+      "region": "hong_kong",
+      "district": "油尖旺区",
+      "category": "特色专题",
+      "operator": "香港特别行政区维护国家安全委员会（设于香港历史博物馆二楼）",
+      "founded_year": 2024,
+      "status": "开放中（2026年12月28日起闭馆扩建至2027年第二季）",
+      "address": "香港九龙尖沙咀漆咸道南100号香港历史博物馆二楼",
+      "coordinates": {
+        "lat": 22.302,
+        "lng": 114.1774
+      },
+      "opening_hours": "与香港历史博物馆同步（2026年12月28日起闭馆进行扩建工程，预计2027年第二季重开）",
+      "admission": "免费入场",
+      "official_url": "https://www.nsed.gov.hk",
+      "architect": "位于香港历史博物馆既有展厅内部（占地逾1,100平方米）",
+      "building_style": "现代化多媒体专题展厅、沉浸式影院与弧形展墙",
+      "summary": "国家安全展览厅是香港首个系统性介绍国家安全的实体教育基地，于2024年8月6日在香港历史博物馆二楼揭幕，占地逾1,100平方米。厅内综合运用实物、历史文献、3D影院及互动多媒体呈现国家安全概念、法治框架及国家科技航天成就。根据2026年底最新公告，该厅于2026年12月28日起再次闭馆扩建，增设“十五五”规划及香港首个“五年规划”等内容，预计2027年第二季重开。",
+      "highlights": [
+        {
+          "name": "月球土壤展品",
+          "description": "国家航天科技及深空探测成果的标志性借展珍品。"
+        },
+        {
+          "name": "总体国家安全观互动展区",
+          "description": "以多媒体沙盘及互动屏幕阐释涵盖政治、经济、科技、生态等20个安全领域的内涵。"
+        },
+        {
+          "name": "历史与法治文献展廊",
+          "description": "展示近代历史脉络及《香港国安法》《维护国家安全条例》相关图文资料。"
+        }
+      ],
+      "wikimedia_query": "Hong Kong Museum of History",
+      "sources": [
+        "https://www.nsed.gov.hk",
+        "https://www.news.gov.hk",
+        "https://www.hkcna.hk"
+      ]
+    },
+    {
+      "id": "hk-science-museum",
+      "name_zh": "香港科学馆",
+      "name_original": "香港科學館",
+      "name_en": "Hong Kong Science Museum",
+      "region": "hong_kong",
+      "district": "油尖旺区",
+      "category": "自然科技",
+      "operator": "康乐及文化事务署",
+      "founded_year": 1991,
+      "status": "开放中",
+      "address": "香港九龙尖沙咀东部科学馆道2号",
+      "coordinates": {
+        "lat": 22.3012,
+        "lng": 114.1774
+      },
+      "opening_hours": "周一、二、三、五 10:00-19:00；周六、周日及公众假期 10:00-21:00；圣诞前夕及农历除夕 10:00-17:00；周四（公众假期除外）、农历年初一及初二休馆",
+      "admission": "标准票港币20元，优惠票港币10元；4岁以下由成人陪同免费；逢周三常设展厅免费入场",
+      "official_url": "https://hk.science.museum",
+      "architect": "香港政府工务局 / 建筑署",
+      "building_style": "多组立体与几何金属块面拼合、现代科技工业感中庭、玻璃幕墙与大型悬吊空间",
+      "summary": "香港科学馆于1991年4月18日开幕，毗邻香港历史博物馆，以高互动性科普体验著称，馆藏约500件常设展品，逾七成可供观众亲手操作。馆舍由香港建筑署及工务局策划设计，呈现几何体块组合的现代工业风貌。2023年底曾有将科学馆迁往沙田香港文化博物馆现址的初步构想，引发社会广泛讨论后政策已作调整，目前科学馆维持原址正常营运并按蓝图推进自身扩建规划。",
+      "highlights": [
+        {
+          "name": "能量穿梭机（Energy Machine）",
+          "description": "高达22米、贯穿四层中庭的镇馆之宝，90颗圆球沿逾1.6公里轨道穿梭触发声光机械，生动演绎位能与动能转换。"
+        },
+        {
+          "name": "国泰航空DC-3客机“贝茜号”（Betsy）",
+          "description": "悬吊于展厅上空的香港首架民航客机实物，见证战后香港航空业起步。"
+        },
+        {
+          "name": "地球科学厅与生物多样性展廊",
+          "description": "覆盖板块构造、台风气象、生态标本及香港本土自然环境科普。"
+        },
+        {
+          "name": "电与磁、力学及光学互动展区",
+          "description": "以直观实验装置激发公众探索物理原理与科技应用。"
+        }
+      ],
+      "wikimedia_query": "Hong Kong Science Museum",
+      "sources": [
+        "https://hk.science.museum",
+        "https://www.lcsd.gov.hk",
+        "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E7%A7%91%E5%AD%B8%E9%A4%A8"
+      ]
+    },
+    {
+      "id": "hk-space-museum",
+      "name_zh": "香港太空馆",
+      "name_original": "香港太空館",
+      "name_en": "Hong Kong Space Museum",
+      "region": "hong_kong",
+      "district": "油尖旺区",
+      "category": "自然科技",
+      "operator": "康乐及文化事务署",
+      "founded_year": 1980,
+      "status": "开放中",
+      "address": "香港九龙尖沙咀梳士巴利道10号",
+      "coordinates": {
+        "lat": 22.2944,
+        "lng": 114.1719
+      },
+      "opening_hours": "周一、三至五 13:00-21:00；周六、周日及公众假期 10:00-21:00；圣诞前夕及农历除夕 17:00休馆；周二（公众假期除外）、农历年初一及初二休馆",
+      "admission": "展览厅标准票港币10元（优惠票5元），逢周三免费；天象厅节目正价前座30元/后座40元（优惠票15/20元，3岁以下恕不招待）",
+      "official_url": "https://hk.space.museum",
+      "architect": "李铭根（工务局总建筑师）；蛋形外壳概念由创馆馆长廖庆齐提出",
+      "building_style": "标志性白色网格瓷砖半球蛋形穹顶、低层水平裙房展馆、极简未来主义地标",
+      "summary": "香港太空馆于1980年10月7日启用，紧邻维多利亚港和香港艺术馆，是香港最具辨识度的建筑地标之一。东翼白色半球形“蛋壳”穹顶由创馆馆长廖庆齐构思、工务局总建筑师李铭根设计，内设世界首个全自动化天文馆——何鸿燊天象厅，配有直径23米的无缝半球银幕；西翼则为常设天文及航天展览厅。",
+      "highlights": [
+        {
+          "name": "何鸿燊天象厅",
+          "description": "直径23米的无缝拼接半球形银幕，配备数码天象投影及立体球幕电影系统。"
+        },
+        {
+          "name": "宇宙展览厅",
+          "description": "以由近及远的维度展示太阳系、恒星演化、星系结构与宇宙学奥秘。"
+        },
+        {
+          "name": "太空探索展览厅",
+          "description": "聚焦航天科技发展、中国探月与载人航天模型及失重模拟互动体验。"
+        }
+      ],
+      "wikimedia_query": "Hong Kong Space Museum",
+      "sources": [
+        "https://hk.space.museum",
+        "https://www.gov.hk",
+        "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%A4%AA%E7%A9%BA%E9%A4%A8"
+      ]
+    },
+    {
+      "id": "hk-heritage-museum",
+      "name_zh": "香港文化博物馆",
+      "name_original": "香港文化博物館",
+      "name_en": "Hong Kong Heritage Museum",
+      "region": "hong_kong",
+      "district": "沙田区",
+      "category": "文化民俗",
+      "operator": "康乐及文化事务署",
+      "founded_year": 2000,
+      "status": "开放中",
+      "address": "香港新界沙田文林路1号",
+      "coordinates": {
+        "lat": 22.3772,
+        "lng": 114.1853
+      },
+      "opening_hours": "周一、周三至周五 10:00-18:00；周六、周日及公众假期 10:00-19:00；周二（公众假期除外）、农历年初一及初二休馆",
+      "admission": "常设展览免费入场；部分专题展览可能另行收费",
+      "official_url": "https://hk.heritage.museum",
+      "architect": "香港特区政府建筑署",
+      "building_style": "中式四合院现代演绎、灰白墙体与深灰斜瓦坡屋顶、庭院回廊与城门河畔水平布局",
+      "summary": "香港文化博物馆于2000年12月17日开幕，坐落于沙田城门河畔，是香港面积最大的综合性博物馆之一。建筑由香港建筑署采用现代演绎的中国传统四合院布局，设多个常设与专题展馆，深耕本地流行文化、粤剧艺术、岭南书画与设计传统。2023年底曾传出搬迁/取代方案并引发社会强烈关注，后政府调整规划予以保留；2025年该馆顺利举办25周年银禧展，2026年持续正常开放策展。",
+      "highlights": [
+        {
+          "name": "金庸馆",
+          "description": "全港首个以查良镛（金庸）武侠文学及生平为主题的常设展厅，展出逾300组早期小说版本、《天龙八部》修订手稿与珍贵剧照。"
+        },
+        {
+          "name": "“平凡·不平凡——李小龙”长期专题展",
+          "description": "展出约400件珍贵文物与相片，含经典戏服、武术器械、手稿及1:1矽胶像。"
+        },
+        {
+          "name": "粤剧文物馆",
+          "description": "还原戏棚竹架与后台场景，呈献岭南粤剧戏服、盔头、手抄剧本及名伶档案。"
+        },
+        {
+          "name": "“瞧潮香港60+”及赵少昂艺术馆",
+          "description": "回顾香港流行音乐与影视黄金岁月，并专馆珍藏岭南画派大师赵少昂书画作品。"
+        }
+      ],
+      "wikimedia_query": "Hong Kong Heritage Museum",
+      "sources": [
+        "https://hk.heritage.museum",
+        "https://www.info.gov.hk",
+        "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E6%96%87%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      ]
+    },
+    {
+      "id": "hk-museum-war-resistance-coastal-defence",
+      "name_zh": "香港抗战及海防博物馆",
+      "name_original": "香港抗戰及海防博物館",
+      "name_en": "Hong Kong Museum of the War of Resistance and Coastal Defence",
+      "region": "hong_kong",
+      "district": "东区",
+      "category": "历史考古",
+      "operator": "康乐及文化事务署",
+      "founded_year": 2000,
+      "status": "开放中（2024年9月3日由“香港海防博物馆”更名）",
+      "address": "香港筲箕湾东喜道175号",
+      "coordinates": {
+        "lat": 22.2817,
+        "lng": 114.2358
+      },
+      "opening_hours": "3月至9月 10:00-18:00；10月至2月 10:00-17:00；周四（公众假期除外）、农历年初一及初二休馆",
+      "admission": "免费入场",
+      "official_url": "https://www.waranddefence.museum",
+      "architect": "原鲤鱼门炮台：英国皇家工程兵（1887年建成）；2000年博物馆改建：香港建筑署",
+      "building_style": "山海岬角地下军事堡垒、石筑壕沟与暗道、标志性米白色张拉膜帐篷天幕覆盖中庭",
+      "summary": "前身为建于1887年的驻港英军鲤鱼门炮台，经香港建筑署改建于2000年8月31日以“香港海防博物馆”开馆，是香港唯一的军事与海防历史博物馆。为加强抗战历史与爱国主义教育，该馆于2024年9月3日正式更名为“香港抗战及海防博物馆”。馆体依山临海扼守维港东水道，核心建筑隐蔽于地下堡垒内，顶部覆盖白色张拉膜天幕，室外则串联起布满历史遗迹的古迹径。",
+      "highlights": [
+        {
+          "name": "抗战主题展览厅",
+          "description": "增设并重点展现1941年香港保卫战及东江纵队港九独立大队敌后活动的珍贵史料、纪念章、报刊与老兵口述历史。"
+        },
+        {
+          "name": "“香港海防故事”常设展",
+          "description": "以明清海防至现代驻防为主线，梳理香港数百年的海上防务与军事演进。"
+        },
+        {
+          "name": "布伦南鱼雷发射站",
+          "description": "藏身海岸岩洞内的罕见19世纪末早期可控水下鱼雷发射设施遗迹，乃史蹟径重磅看点。"
+        },
+        {
+          "name": "1887年鲤鱼门地下堡垒与张拉膜天幕",
+          "description": "香港现存规模最大的英军军事堡垒遗存与现代轻盈天幕的古今建筑对话。"
+        }
+      ],
+      "wikimedia_query": "Hong Kong Museum of Coastal Defence",
+      "sources": [
+        "https://www.waranddefence.museum",
+        "https://www.amo.gov.hk",
+        "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E6%8A%97%E6%88%B0%E5%8F%8A%E6%B5%B7%E9%98%B2%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      ]
+    },
+    {
+      "id": "flagstaff-house-museum-of-tea-ware",
+      "name_zh": "茶具文物馆",
+      "name_original": "茶具文物館",
+      "name_en": "Flagstaff House Museum of Tea Ware",
+      "region": "hong_kong",
+      "district": "中西区",
+      "category": "文化民俗",
+      "operator": "康乐及文化事务署（香港艺术馆分馆）",
+      "founded_year": 1984,
+      "status": "开放中",
+      "address": "香港中环红棉路10号（香港公园内）",
+      "coordinates": {
+        "lat": 22.2785,
+        "lng": 114.1625
+      },
+      "opening_hours": "周一、周三至周日 10:00-18:00；圣诞前夕及农历除夕 10:00-17:00；周二（公众假期除外）、农历年初一及初二休馆",
+      "admission": "免费入场",
+      "official_url": "https://hk.art.museum",
+      "architect": "原旗杆屋（1846年）为早期殖民地军事建筑（希腊复兴风格）；1995年罗桂祥茶艺馆新翼增建",
+      "building_style": "希腊复兴风格纯白两层洋楼、对称多立克柱廊与百叶木窗、斜瓦屋顶与园林池畔",
+      "summary": "茶具文物馆坐落于中环香港公园内，前身为建于1846年的驻港英军总司令官邸“旗杆屋”（Flagstaff House），是香港现存最古老的西式殖民地建筑之一及法定古迹。1984年辟为茶具文物馆，1995年增建“罗桂祥茶艺馆”新翼。馆藏核心源于罗桂祥博士捐赠的历代茶具及印章珍品，是亚洲罕见专注于中国茶文化与茶器史的专题博物馆。",
+      "highlights": [
+        {
+          "name": "旗杆屋（1846年法定古迹）",
+          "description": "纯白两层希腊复兴建筑，柱廊与木百叶设计巧妙适应香港亚热带气候。"
+        },
+        {
+          "name": "明清宜兴紫砂茶具珍藏",
+          "description": "源自罗桂祥博士捐赠，涵盖众多明清名家紫砂壶艺精品。"
+        },
+        {
+          "name": "宋代建窑黑釉兔毫斑茶碗",
+          "description": "展现两宋点茶美学与窑变工艺的经典传世器物。"
+        },
+        {
+          "name": "罗桂祥茶艺馆及篆刻印章藏品",
+          "description": "新翼兼备岭南印章与茶艺展示空间，定期举行茶事示范活动。"
+        }
+      ],
+      "wikimedia_query": "Flagstaff House Museum of Tea Ware",
+      "sources": [
+        "https://hk.art.museum",
+        "https://www.museums.gov.hk",
+        "https://zh.wikipedia.org/wiki/%E8%8C%B6%E5%85%B7%E6%96%87%E7%89%A9%E9%A4%A8"
+      ]
+    },
+    {
+      "id": "dr-sun-yat-sen-museum",
+      "name_zh": "孙中山纪念馆",
+      "name_original": "孫中山紀念館",
+      "name_en": "Dr Sun Yat-sen Museum",
+      "region": "hong_kong",
+      "district": "中西区",
+      "category": "纪念馆",
+      "operator": "康乐及文化事务署（香港历史博物馆分馆）",
+      "founded_year": 2006,
+      "status": "开放中（维修工程后已于2025年11月7日重开）",
+      "address": "香港中环半山卫城道7号",
+      "coordinates": {
+        "lat": 22.282,
+        "lng": 114.1508
+      },
+      "opening_hours": "周一至周三、周五 10:00-18:00；周六、周日及公众假期 10:00-19:00；圣诞前夕及农历除夕 10:00-17:00；周四（公众假期、孙中山诞辰11月12日及忌辰3月12日除外）、农历年初一及初二休馆",
+      "admission": "免费入场",
+      "official_url": "https://www.drsunyatsen.museum",
+      "architect": "甘棠第原建于1914年（红砖与花岗岩爱德华古典主义风格）",
+      "building_style": "爱德华时代古典豪宅、弧形外廊与爱奥尼克双柱、红砖石材立面、绚丽彩绘玻璃与法式白厅",
+      "summary": "孙中山纪念馆于2006年12月12日开幕，选址建于1914年的法定古迹“甘棠第”（原富商何甘棠宅第），系统展现孙中山生平及其与香港维新、革命运动的深厚渊源。该馆此前曾闭馆进行维修与改善工程，已于2025年11月7日顺利重开，并推出“从医人到医国——孙中山与粤港澳文物展”。门外竖有雕塑家朱达诚创作的青年孙中山全身铜像。",
+      "highlights": [
+        {
+          "name": "甘棠第爱德华古典建筑",
+          "description": "完整保留柚木楼梯、彩色玻璃窗、爱奥尼克巨柱露台及优雅的法式“白厅”内饰。"
+        },
+        {
+          "name": "“孙中山与近代中国”常设展",
+          "description": "以珍贵文献、照片及实物梳理辛亥革命脉络与香港在近代变革中的角色。"
+        },
+        {
+          "name": "“孙中山时期的香港”常设展",
+          "description": "再现19世纪末至20世纪初孙中山在港求学及策划革命活动的社会图景。"
+        },
+        {
+          "name": "青年孙中山铜像",
+          "description": "伫立于庭院前的全身雕像，塑像原型源自其青年时期在港求学影像。"
+        }
+      ],
+      "wikimedia_query": "Kom Tong Hall Dr Sun Yat-sen Museum",
+      "sources": [
+        "https://www.drsunyatsen.museum",
+        "https://www.info.gov.hk",
+        "https://zh.wikipedia.org/wiki/%E5%AD%AB%E4%B8%AD%E5%B1%B1%E7%B4%80%E5%BF%B5%E9%A4%A8_(%E9%A6%99%E6%B8%AF)"
+      ]
+    },
+    {
+      "id": "lei-cheng-uk-han-tomb-museum",
+      "name_zh": "李郑屋汉墓博物馆",
+      "name_original": "李鄭屋漢墓博物館",
+      "name_en": "Lei Cheng Uk Han Tomb Museum",
+      "region": "hong_kong",
+      "district": "深水埗区",
+      "category": "历史考古",
+      "operator": "康乐及文化事务署（香港历史博物馆分馆）",
+      "founded_year": 1957,
+      "status": "开放中",
+      "address": "香港九龙长沙湾东京街41号",
+      "coordinates": {
+        "lat": 22.3381,
+        "lng": 114.16
+      },
+      "opening_hours": "周一至周三、周五至周日 10:00-18:00；圣诞前夕及农历除夕 10:00-17:00；周四（公众假期除外）、农历年初一及初二休馆",
+      "admission": "免费入场",
+      "official_url": "https://hk.history.museum",
+      "architect": "香港政府工务部门设计保护外壳与展厅（1988年列法定古迹并扩建为现今博物馆）",
+      "building_style": "覆土山丘保护罩结构、现代低层汉风门廊展览厅与汉代园林花园",
+      "summary": "1955年香港政府在深水埗兴建李郑屋邨时意外发掘出东汉砖室墓，这是香港目前发现年代最早、保存最完整的古墓之一，1957年率先对外开放，1988年列为法定古迹并完善现今博物馆设施。墓室呈“十字形”穹窿拱顶结构，因文物保护需要仅能透过入口恒温玻璃屏障远观内貌，旁侧展览厅则展出出土的58件汉代陶器及青铜器。",
+      "highlights": [
+        {
+          "name": "东汉十字形砖室古墓",
+          "description": "距今约两千年，由前室、穹窿顶及三个侧室构成，砖面模印“大吉番禺”等铭文与几何花纹。"
+        },
+        {
+          "name": "出土58件汉代随葬文物",
+          "description": "涵盖陶屋模型、陶鼎、陶仓、陶井及青铜镜、铜碗等，折射汉代岭南生活与建筑形制。"
+        },
+        {
+          "name": "汉代墓葬结构与生活常设展",
+          "description": "运用剖面模型及多媒体诠释砖室构筑技艺与岭南汉代风俗。"
+        }
+      ],
+      "wikimedia_query": "Lei Cheng Uk Han Tomb Museum",
+      "sources": [
+        "https://hk.history.museum",
+        "https://zh.wikipedia.org/wiki/%E6%9D%8E%E9%84%AD%E5%B1%8B%E6%BC%A2%E5%A2%93%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      ]
+    },
+    {
+      "id": "sam-tung-uk-museum",
+      "name_zh": "三栋屋博物馆（香港非物质文化遗产中心）",
+      "name_original": "三棟屋博物館（香港非物質文化遺產中心）",
+      "name_en": "Sam Tung Uk Museum (Hong Kong Intangible Cultural Heritage Centre)",
+      "region": "hong_kong",
+      "district": "荃湾区",
+      "category": "文化民俗",
+      "operator": "康乐及文化事务署（非物质文化遗产办事处）",
+      "founded_year": 1987,
+      "status": "开放中",
+      "address": "香港新界荃湾西楼角古屋里2号",
+      "coordinates": {
+        "lat": 22.3718,
+        "lng": 114.1199
+      },
+      "opening_hours": "周一、周三至周日 10:00-18:00；圣诞前夕及农历除夕 10:00-17:00；周二（公众假期除外）、农历年初一及初二休馆",
+      "admission": "免费入场",
+      "official_url": "https://www.icho.hk",
+      "architect": "清代乾隆五十一年（1786年）客家陈氏族人兴建；1980年代复修为博物馆",
+      "building_style": "传统棋盘式对称客家围村、青砖灰瓦硬山顶、中轴线三进祠堂与四周民居环抱",
+      "summary": "三栋屋原为清乾隆五十一年（1786年）由广东客家陈氏家族兴建的围村，1981年列为法定古迹，1987年11月重修开放为博物馆。2016年起增设为“香港非物质文化遗产中心”展示基地，兼具历史古迹与非遗传承功能。围村呈严整的棋盘式对称布局，中轴线上依次排列前厅、中厅及祠堂，四周分布传统客家民居、农具与非遗工艺展室。",
+      "highlights": [
+        {
+          "name": "二百多年历史客家围村古建",
+          "description": "保存完好的“三栋”祠堂中轴线格局、青砖外墙与木构瓦顶民居群。"
+        },
+        {
+          "name": "香港非物质文化遗产中心常设展",
+          "description": "“循声觅道——香港非物质文化遗产”展览，涵盖节庆巡游、舞麒麟、扎作、凉茶及传统表演艺术。"
+        },
+        {
+          "name": "客家传统农具与生活复原室",
+          "description": "展出风柜、石磨、木家具与厨房灶台，还原新界早年客家耕读生活。"
+        }
+      ],
+      "wikimedia_query": "Sam Tung Uk Museum",
+      "sources": [
+        "https://www.icho.hk",
+        "https://zh.wikipedia.org/wiki/%E4%B8%89%E6%A3%9F%E5%B1%8B%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      ]
+    },
+    {
+      "id": "hk-railway-museum",
+      "name_zh": "香港铁路博物馆",
+      "name_original": "香港鐵路博物館",
+      "name_en": "Hong Kong Railway Museum",
+      "region": "hong_kong",
+      "district": "大埔区",
+      "category": "海事交通",
+      "operator": "康乐及文化事务署（香港文化博物馆分馆）",
+      "founded_year": 1985,
+      "status": "开放中",
+      "address": "香港新界大埔墟崇德街13号（旧大埔墟火车站）",
+      "coordinates": {
+        "lat": 22.4483,
+        "lng": 114.1637
+      },
+      "opening_hours": "周一、周三至周日及公众假期 10:00-18:00；圣诞前夕及农历除夕 10:00-17:00；周二（公众假期除外）、农历年初一及初二休馆",
+      "admission": "免费入场",
+      "official_url": "https://hk.heritage.museum",
+      "architect": "九广铁路早期建筑（1913年建成，融合传统中式“金字顶”歇山屋脊造型）",
+      "building_style": "中式金字顶琉璃瓦火车站、红砖拱廊站台与露天历史铁道股道",
+      "summary": "香港铁路博物馆是一座户外露天铁路专题博物馆，由建于1913年的旧大埔墟火车站（1984年列为法定古迹）修复改建而成，于1985年12月正式开放。原站舍采用独树一帜的中国传统“金字顶”屋面配雕花檐脊，与香港铁路史上其余西式车站形成鲜明对比。户外轨道静置多款退役蒸汽、柴油机车及六卡历史车厢，观众可登车体验不同年代的九广铁路旅途风情。",
+      "highlights": [
+        {
+          "name": "旧大埔墟火车站大楼（1913年）",
+          "description": "九广铁路沿线罕见的中式金字顶站舍，保留昔日售票窗口、候车室与铁路文物图文展。"
+        },
+        {
+          "name": "“亚历山大爵士号”51号柴油电动机车",
+          "description": "1955年投入服务的香港首辆柴油机车，开启九广铁路内燃牵引时代。"
+        },
+        {
+          "name": "窄轨蒸汽机车W.G.Bagnall（沙头角支线）",
+          "description": "见证早期新界沙头角窄轨铁路历史的珍贵蒸汽机车头。"
+        },
+        {
+          "name": "六卡历史旅客车厢",
+          "description": "横跨1911至1970年代的三等木椅车厢至头等车厢，开放入内近距离参观。"
+        }
+      ],
+      "wikimedia_query": "Hong Kong Railway Museum",
+      "sources": [
+        "https://hk.heritage.museum",
+        "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E9%90%B5%E8%B7%AF%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      ]
+    },
+    {
+      "id": "sheung-yiu-folk-museum",
+      "name_zh": "上窑民俗文物馆",
+      "name_original": "上窰民俗文物館",
+      "name_en": "Sheung Yiu Folk Museum",
+      "region": "hong_kong",
+      "district": "西贡区",
+      "category": "文化民俗",
+      "operator": "康乐及文化事务署（香港文化博物馆分馆）",
+      "founded_year": 1984,
+      "status": "开放中（具体维修安排出行前宜核实官网）",
+      "address": "香港新界西贡北潭涌自然教育径",
+      "coordinates": {
+        "lat": 22.3926,
+        "lng": 114.3214
+      },
+      "opening_hours": "通常周一、周三至周日 10:00-18:00（部分季节资料为09:00-16:00，周二、农历年初一及初二休馆；宜以康文署官网最新公告为准）",
+      "admission": "免费入场",
+      "official_url": "https://hk.heritage.museum",
+      "architect": "19世纪末客家黄姓族人兴建（1981年列为法定古迹）",
+      "building_style": "青砖夯土客家村舍、6米高防御更楼、弧形晒坪（禾坪）、临海石灰窑遗迹",
+      "summary": "上窑民俗文物馆坐落于风景秀美的西贡北潭涌郊野公园内，原为19世纪末客家黄姓族人兴建的上窑村，昔日以烧制珊瑚灰窑业维生。村落连同灰窑于1981年列为法定古迹，1984年经复修后开放。建筑群由夯土青砖筑成的排屋、6米高更楼、晒谷坪、猪舍牛栏及门楼组成，完整留存了山海间的客家村落肌理。",
+      "highlights": [
+        {
+          "name": "19世纪末客家围屋与6米高更楼",
+          "description": "高耸门楼与防御更楼俯瞰北潭涌水湾，墙体保留射击孔与传统石砌肌理。"
+        },
+        {
+          "name": "复原客家民居、猪舍与牛栏",
+          "description": "按原貌陈列传统木制家具、灶具与农具，再现山村原生态生活。"
+        },
+        {
+          "name": "传统灰窑遗址",
+          "description": "记录当地村民昔日采掘珊瑚石烧制石灰膏用以筑屋的特色手工业。"
+        }
+      ],
+      "wikimedia_query": "Sheung Yiu Folk Museum",
+      "sources": [
+        "https://hk.heritage.museum",
+        "https://www.info.gov.hk",
+        "https://zh.wikipedia.org/wiki/%E4%B8%8A%E7%AA%91%E6%B0%91%E4%BF%97%E6%96%87%E7%89%A9%E9%A4%A8"
+      ]
+    },
+    {
+      "id": "law-uk-folk-museum",
+      "name_zh": "罗屋民俗馆",
+      "name_original": "羅屋民俗館",
+      "name_en": "Law Uk Folk Museum",
+      "region": "hong_kong",
+      "district": "东区",
+      "category": "文化民俗",
+      "operator": "康乐及文化事务署（香港历史博物馆分馆）",
+      "founded_year": 1990,
+      "status": "开放中",
+      "address": "香港柴湾吉胜街14号",
+      "coordinates": {
+        "lat": 22.2725,
+        "lng": 114.2389
+      },
+      "opening_hours": "周一至周三、周五至周日 10:00-18:00；圣诞前夕及农历除夕 10:00-17:00；周四（公众假期除外）、农历年初一及初二休馆",
+      "admission": "免费入场",
+      "official_url": "https://hk.history.museum",
+      "architect": "清代乾隆年间传统客家村屋（1989年列为法定古迹）",
+      "building_style": "“三间两廊”单进客家民居、灰瓦斜坡顶、青砖墙与前院禾坪",
+      "summary": "罗屋民俗馆位于港岛柴湾高楼林立的社区之间，是区内硕果仅存、拥有逾200年历史的清代客家古村屋。罗屋建于乾隆年间，1989年11月列为香港法定古迹，1990年1月20日正式对外开放。屋舍呈典型的“三间两廊”客家建筑格局，馆内悉心复原灶房、卧房、农具与木家具，在现代都市中定格了早期柴湾客家先民的质朴日常。",
+      "highlights": [
+        {
+          "name": "“三间两廊”清代客家古民居",
+          "description": "柴湾现存唯一百年古村屋，天井采光与青砖灰瓦体现传统岭南民居营造智慧。"
+        },
+        {
+          "name": "复原客家家居与传统农具",
+          "description": "保留旧式睡房、大厅神位、厨房及耕作器具，生动呈现简朴生活。"
+        },
+        {
+          "name": "柴湾地区变迁展示角",
+          "description": "通过历史照片与模型对比昔日农渔村落与现代工业住宅新市镇的转型。"
+        }
+      ],
+      "wikimedia_query": "Law Uk Folk Museum",
+      "sources": [
+        "https://hk.history.museum",
+        "https://www.amo.gov.hk",
+        "https://zh.wikipedia.org/wiki/%E7%BE%85%E5%B1%8B%E6%B0%91%E4%BF%97%E9%A4%A8"
+      ]
+    },
+    {
+      "id": "fireboat-alexander-grantham-gallery",
+      "name_zh": "葛量洪号灭火轮展览馆",
+      "name_original": "葛量洪號滅火輪展覽館",
+      "name_en": "Fireboat Alexander Grantham Exhibition Gallery",
+      "region": "hong_kong",
+      "district": "东区",
+      "category": "海事交通",
+      "operator": "康乐及文化事务署（香港历史博物馆分馆）",
+      "founded_year": 2007,
+      "status": "开放中",
+      "address": "香港鲗鱼涌公园海滨花园中央广场",
+      "coordinates": {
+        "lat": 22.2893,
+        "lng": 114.2192
+      },
+      "opening_hours": "周一、周三至周日 10:00-18:00；圣诞前夕及农历除夕 10:00-17:00；周二（公众假期除外）、农历年初一及初二休馆",
+      "admission": "免费入场",
+      "official_url": "https://hk.history.museum",
+      "architect": "黄埔船坞制造船体（1953年）；香港建筑署设计半开放水池展馆（2007年）",
+      "building_style": "退役钢铁消防轮户外干坞陈列、红白船身配喷水炮塔、环绕式弧形玻璃半地下展廊",
+      "summary": "葛量洪号灭火轮展览馆于2007年9月29日开幕，坐落于鲗鱼涌公园维港海滨。其主体展品“葛量洪号”于1953年由香港黄埔船坞建造，长38.9米，曾是亚洲最大的灭火轮，服役近半个世纪并于2002年退役，是康文署收藏的首艘船舶文物及香港博物馆体积最大的馆藏。展馆半地下环形展廊环抱置于浅水池中央的巨轮，讲述维港海上消防与救援史诗。",
+      "highlights": [
+        {
+          "name": "“葛量洪号”灭火轮实物",
+          "description": "长38.9米，曾为亚洲最大灭火轮，见证1972年“伊利沙白皇后号”大火等重大海上救援行动。"
+        },
+        {
+          "name": "驾驶室、机房与船员舱室",
+          "description": "观众可登船踏上甲板，参观昔日铜制仪表操舵室、水炮设施与海上消防工作环境。"
+        },
+        {
+          "name": "香港海上消防历史展览厅",
+          "description": "通过消防装备、模型及影音资料介绍香港水上救援与造船工艺成就。"
+        }
+      ],
+      "wikimedia_query": "Fireboat Alexander Grantham Exhibition Gallery",
+      "sources": [
+        "https://hk.history.museum",
+        "https://zh.wikipedia.org/wiki/%E8%91%9B%E9%87%8F%E6%B4%AA%E8%99%9F%E6%BB%85%E7%81%AB%E8%BC%AA%E5%B1%95%E8%A6%BD%E9%A4%A8"
+      ]
+    },
+    {
+      "id": "hk-film-archive",
+      "name_zh": "香港电影资料馆",
+      "name_original": "香港電影資料館",
+      "name_en": "Hong Kong Film Archive",
+      "region": "hong_kong",
+      "district": "东区",
+      "category": "特色专题",
+      "operator": "康乐及文化事务署",
+      "founded_year": 2001,
+      "status": "开放中",
+      "address": "香港西湾河鲤景道50号",
+      "coordinates": {
+        "lat": 22.2851,
+        "lng": 114.222
+      },
+      "opening_hours": "资源中心：周一、三至五 10:00-19:00，周六 10:00-17:00，周日及公众假期 13:00-17:00；展览厅通常 10:00-18:00；周二（公众假期除外）、农历年初一及初二休馆",
+      "admission": "展览厅免费入场；电影放映节目需另行购票",
+      "official_url": "https://www.filmarchive.gov.hk",
+      "architect": "香港特区政府建筑署",
+      "building_style": "五层现代方正馆体、浅灰石材与胶片格栅装饰立面、内设影院与温控片库",
+      "summary": "香港电影资料馆大楼于2001年1月3日正式启用（机构筹备自1993年），专注于搜集、保存、修复和研究百年香港电影遗产。大楼高五层，内设电影院、展览厅、资料中心及严格控温控湿的电影胶片珍藏库，常年举办经典港片修复重映、名导专题展及电影口述历史研究，是亚洲重要的电影档案与展示机构之一。",
+      "highlights": [
+        {
+          "name": "1898年爱迪生公司香港风光短片",
+          "description": "馆藏历史最悠久的珍贵电影影像记录，留存晚清时期维港街景与航运面貌。"
+        },
+        {
+          "name": "1939年蔡楚生导演抗战名作《孤岛天堂》",
+          "description": "早期华语与香港电影修复珍品，具极高历史与艺术文献价值。"
+        },
+        {
+          "name": "粤语片与港产片海报剧本典藏",
+          "description": "汇集跨世纪手绘电影海报、剧照、剧本与电影器材实物。"
+        },
+        {
+          "name": "电影院与资源中心",
+          "description": "定期放映数码修复经典电影，并向研究者与公众开放视听文献查阅。"
+        }
+      ],
+      "wikimedia_query": "Hong Kong Film Archive",
+      "sources": [
+        "https://www.filmarchive.gov.hk",
+        "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E9%9B%BB%E5%BD%B1%E8%B3%87%E6%96%99%E9%A4%A8"
+      ]
+    },
+    {
+      "id": "hk-visual-arts-centre",
+      "name_zh": "香港视觉艺术中心",
+      "name_original": "香港視覺藝術中心",
+      "name_en": "Hong Kong Visual Arts Centre (vA!)",
+      "region": "hong_kong",
+      "district": "中西区",
+      "category": "艺术美术",
+      "operator": "康乐及文化事务署（艺术推广办事处）",
+      "founded_year": 1992,
+      "status": "开放中",
+      "address": "香港中半山坚尼地道7A号（香港公园内）",
+      "coordinates": {
+        "lat": 22.2768,
+        "lng": 114.1593
+      },
+      "opening_hours": "周一、三至日 10:00-21:00；中秋、冬至、圣诞前夕、元旦除夕及农历除夕 10:00-17:00；周二、圣诞及翌日、元旦、农历年初一至三休馆",
+      "admission": "免费入场参观展览（专业工作室及课程需预约/缴费）",
+      "official_url": "https://www.apo.hk",
+      "architect": "前身卡素楼建于1900-1910年间（爱德华古典复兴军营建筑）；1992年活化为艺术中心",
+      "building_style": "爱德华古典复兴三层殖民地营房、弧形砖砌拱廊与宽阔游廊、白色外墙配斜瓦坡顶",
+      "summary": "香港视觉艺术中心（vA!）位于香港公园林荫高地，馆址前身为建于1900至1910年间的已婚英军宿舍“卡素楼”（Cassels Block），现列香港一级历史建筑。1992年活化为开放式艺术交流与实验空间，不同于传统静态美术馆，内部配备陶瓷、雕塑及版画等9个专业工作室与展览厅、演讲厅，常年举办跨界艺术展览、驻留计划与公众工作坊。",
+      "highlights": [
+        {
+          "name": "一级历史建筑“卡素楼”",
+          "description": "典型爱德华古典军营宿舍建筑，宽阔半户外回廊尽显历史韵味。"
+        },
+        {
+          "name": "陶瓷、雕塑及版画专业工作室",
+          "description": "面向本地艺术家与市民的稀缺大型手工艺术创作与教学基地。"
+        },
+        {
+          "name": "当代表达专题展览厅",
+          "description": "持续呈献香港本地新生代与跨媒介艺术家的实验性作品展。"
+        }
+      ],
+      "wikimedia_query": "Hong Kong Visual Arts Centre Cassels Block",
+      "sources": [
+        "https://www.apo.hk",
+        "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E8%A6%96%E8%A6%BA%E8%97%9D%E8%A1%93%E4%B8%AD%E5%BF%83"
+      ]
+    },
+    {
+      "id": "oil-street-art-space",
+      "name_zh": "油街实现",
+      "name_original": "油街實現",
+      "name_en": "Oi!",
+      "region": "hong_kong",
+      "district": "东区",
+      "category": "艺术美术",
+      "operator": "康乐及文化事务署（艺术推广办事处）",
+      "founded_year": 2013,
+      "status": "开放中",
+      "address": "香港北角油街12号",
+      "coordinates": {
+        "lat": 22.29,
+        "lng": 114.19
+      },
+      "opening_hours": "周一 14:00-20:00；周二至日 10:00-20:00；圣诞前夕及农历除夕 10:00-17:00",
+      "admission": "免费入场",
+      "official_url": "https://www.apo.hk",
+      "architect": "前香港皇家游艇会会所（1908年红砖建筑）；2022年扩建“油街玻璃屋”由香港建筑署团队设计",
+      "building_style": "爱德华风格红砖灰瓦二级历史建筑、弧形柱廊草坪庭院、两层现代透明玻璃展厅“油街玻璃屋”",
+      "summary": "油街实现（Oi!）名称取自地址“油街12号”谐音，前身为建于1908年的香港皇家游艇会会所（二级历史建筑），2013年活化为闹市中的实验性当代艺术空间。2022年扩建落成后，新增逾3,000平方米的户外绿化广场及两层高透明“油街玻璃屋”，令红砖百年古建筑与当代多媒体艺术装置在北角高楼间相映成趣。",
+      "highlights": [
+        {
+          "name": "1908年前皇家游艇会红砖会所",
+          "description": "采用红砖瓦顶与拱廊造型的二级历史建筑，曾毗邻填海前的维港岸线。"
+        },
+        {
+          "name": "“油街玻璃屋”（2022年新扩建）",
+          "description": "通透双层现代玻璃展厅，与草坪广场及外墙裸眼3D大屏联动呈现当代视觉艺术。"
+        },
+        {
+          "name": "社区共创与户外公共艺术草坪",
+          "description": "结合都市绿洲与互动艺术计划，打破传统美术馆白盒子的边界。"
+        }
+      ],
+      "wikimedia_query": "Oi! Oil Street Art Space Hong Kong",
+      "sources": [
+        "https://www.apo.hk",
+        "https://www.archsd.gov.hk",
+        "https://zh.wikipedia.org/wiki/%E6%B2%B9%E8%A1%97%E5%AF%A6%E7%8F%BE"
+      ]
+    },
+    {
+      "id": "hk-heritage-discovery-centre",
+      "name_zh": "香港文物探知馆",
+      "name_original": "香港文物探知館",
+      "name_en": "Hong Kong Heritage Discovery Centre",
+      "region": "hong_kong",
+      "district": "油尖旺区",
+      "category": "历史考古",
+      "operator": "古物古迹办事处（发展局 / 康文署合作推广）",
+      "founded_year": 2005,
+      "status": "开放中",
+      "address": "香港九龙尖沙咀海防道九龙公园内",
+      "coordinates": {
+        "lat": 22.2974,
+        "lng": 114.172
+      },
+      "opening_hours": "周一至周三、周五 10:00-18:00；周六、周日及公众假期 10:00-19:00；圣诞前夕及农历除夕 10:00-17:00；周四（公众假期除外）、农历年初一及初二休馆",
+      "admission": "免费入场",
+      "official_url": "https://www.amo.gov.hk",
+      "architect": "前威菲路军营S61及S62座（建于约1910年）；2003-2005年香港建筑署主导复修改建",
+      "building_style": "两栋对称长条形英军兵房、维多利亚/爱德华柱廊外墙、斜瓦坡屋顶与中庭现代玻璃天幕连廊",
+      "summary": "香港文物探知馆隐身于尖沙咀九龙公园绿荫之中，由建于约1910年的前驻港英军威菲路军营S61及S62座两栋历史营房复修合并而成，2005年正式启用，现由发展局辖下古物古迹办事处管理。馆内设常设文物建筑展厅、专题展厅、演讲厅及参考图书馆，集中展现香港从新石器时代至今的考古发现及古迹保育实践。",
+      "highlights": [
+        {
+          "name": "“文物探索之旅”常设展览",
+          "description": "从香港出土石器、青铜器、唐宋窑炉到中式祠堂与西式建筑保育，梳理香港六千年文明印记。"
+        },
+        {
+          "name": "威菲路军营S61及S62座营房",
+          "description": "保留维多利亚与爱德华时期柱廊、木百叶及红瓦斜顶的百年军营建筑。"
+        },
+        {
+          "name": "专题考古与文物修复特展厅",
+          "description": "定期展出香港与大湾区最新考古发掘成果及建筑构件标本。"
+        }
+      ],
+      "wikimedia_query": "Hong Kong Heritage Discovery Centre",
+      "sources": [
+        "https://www.amo.gov.hk",
+        "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E6%96%87%E7%89%A9%E6%8E%A2%E7%9F%A5%E9%A4%A8"
+      ]
+    },
+    {
+      "id": "ping-shan-tang-clan-gallery",
+      "name_zh": "屏山邓族文物馆暨文物径访客中心",
+      "name_original": "屏山鄧族文物館暨文物徑訪客中心",
+      "name_en": "Ping Shan Tang Clan Gallery cum Heritage Trail Visitors Centre",
+      "region": "hong_kong",
+      "district": "元朗区",
+      "category": "文化民俗",
+      "operator": "古物古迹办事处",
+      "founded_year": 2007,
+      "status": "开放中",
+      "address": "香港新界元朗屏山坑头村",
+      "coordinates": {
+        "lat": 22.4404,
+        "lng": 114.0076
+      },
+      "opening_hours": "3月至9月：周二至周日 10:00-18:00；10月至2月：周二至周日 10:00-17:00；周一（公众假期除外）、农历年初一及初二休馆",
+      "admission": "免费入场",
+      "official_url": "https://www.amo.gov.hk",
+      "architect": "香港政府工务司署（1900年建成旧屏山警署）",
+      "building_style": "维多利亚殖民地两层警署、连续弧形砖石拱廊、附设山顶瞭望塔与浅黄色灰泥立面",
+      "summary": "屏山邓族文物馆于2007年启用，馆址为建于1900年的“旧屏山警署”，是新界现存极少数的战前警署建筑，也是香港首条文物径“屏山文物径”沿途唯一的西式建筑。建筑坐落于山岗之上，由早期工务司署设计，带有连续弧形拱廊和瞭望台。馆内系统介绍新界五大氏族之一屏山邓族的千年迁徙史、民俗文物及沿途古迹。",
+      "highlights": [
+        {
+          "name": "1900年旧屏山警署建筑",
+          "description": "新界早年接管后建成的西式拱廊警署，见证新界管治与村落治安变迁。"
+        },
+        {
+          "name": "屏山邓族历史与民俗文物展",
+          "description": "借由族谱、仪仗牌匾、祭祀器物与村民捐赠文物展现宗族文化传承。"
+        },
+        {
+          "name": "屏山文物径起点导览枢纽",
+          "description": "串联起聚星楼、邓氏宗祠、愈乔二公祠等十余处古迹的访客信息中心。"
+        }
+      ],
+      "wikimedia_query": "Ping Shan Tang Clan Gallery",
+      "sources": [
+        "https://www.amo.gov.hk",
+        "https://zh.wikipedia.org/wiki/%E5%B1%8F%E5%B1%B1%E9%84%A7%E6%97%8F%E6%96%87%E7%89%A9%E9%A4%A8"
+      ]
+    },
+    {
+      "id": "hk-maritime-museum",
+      "name_zh": "香港海事博物馆",
+      "name_original": "香港海事博物館",
+      "name_en": "Hong Kong Maritime Museum",
+      "region": "hong_kong",
+      "district": "中西区",
+      "category": "海事交通",
+      "operator": "香港海事博物馆信托基金（非牟利机构，获政府支持）",
+      "founded_year": 2005,
+      "status": "开放中",
+      "address": "香港中环8号码头",
+      "coordinates": {
+        "lat": 22.2868,
+        "lng": 114.1621
+      },
+      "opening_hours": "周一至周五 09:30-17:30；周六、周日及公众假期 10:00-19:00；农历年初一及初二休馆",
+      "admission": "成人港币30元；儿童（3-18岁）、全日制学生、60岁及以上长者及残疾人士港币15元（持康文署博物馆通行证购成人票半价）",
+      "official_url": "https://www.hkmaritimemuseum.org",
+      "architect": "2013年由赤柱美利楼迁至中环8号码头改建",
+      "building_style": "维港水岸三层玻璃幕墙现代码头建筑、观景露台与流线型室内航运展廊",
+      "summary": "香港海事博物馆最初于2005年创立于赤柱美利楼，2013年迁至维多利亚港畔的中环8号码头并大幅扩容，是华南及香港最具规模的航海与海贸专题博物馆。博物馆由航运界与民间发起、特区政府拨款资助，三层共设十余个展厅，系统追溯中国南方沿岸贸易、近代蒸汽船航运、海盗史、现代集装箱港口及海洋生态保育。",
+      "highlights": [
+        {
+          "name": "《靖海全图》18米数码长卷",
+          "description": "描绘清代嘉庆年间官军平定华南洋面海患（含张保仔）的壮阔叙事画卷，结合多媒体动态展示。"
+        },
+        {
+          "name": "《广州十三行洪氏卷轴》（1772年）",
+          "description": "世界级的十三行外销画巨构，融合西方写实透视与中国传统手卷装裱。"
+        },
+        {
+          "name": "“海上巨人”号36吨巨型船锚",
+          "description": "矗立于馆外海滨广场的全球史上最大油轮原装巨锚，极具视觉震撼力。"
+        },
+        {
+          "name": "模拟维港船舶驾驶室与现代航海展厅",
+          "description": "提供沉浸式操舵体验，直观呈献现代海事科技与维多利亚港航运枢纽地位。"
+        }
+      ],
+      "wikimedia_query": "Hong Kong Maritime Museum Pier 8",
+      "sources": [
+        "https://www.hkmaritimemuseum.org",
+        "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E6%B5%B7%E4%BA%8B%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      ]
+    },
+    {
+      "id": "tai-kwun",
+      "name_zh": "大馆——古迹及艺术馆",
+      "name_original": "大館—古蹟及藝術館",
+      "name_en": "Tai Kwun - Centre for Heritage and Arts",
+      "region": "hong_kong",
+      "district": "中西区",
+      "category": "艺术美术",
+      "operator": "香港赛马会慈善信托基金 / 大馆文化艺术有限公司",
+      "founded_year": 2018,
+      "status": "开放中",
+      "address": "香港中环荷李活道10号",
+      "coordinates": {
+        "lat": 22.2814,
+        "lng": 114.1539
+      },
+      "opening_hours": "大馆园区：每日 08:00-23:00；赛马会艺方展厅通常 11:00-19:00（周一闭馆，部分夜间节目延至23:00，宜查官网）",
+      "admission": "免费入场（可提前在线登记大馆通行证；个别特展及演出另行收费）",
+      "official_url": "https://www.taikwun.hk",
+      "architect": "赫尔佐格和德梅隆（Herzog & de Meuron）负责整体规划及新建筑，Purcell 负责古迹保育",
+      "building_style": "维多利亚红砖警署、新古典法院与花岗岩监狱古建筑群 + 再生铸铝像素砖现代“赛马会艺方”“赛马会立方”",
+      "summary": "大馆于2018年5月29日正式开放，由原中区警署、中央裁判司署和域多利监狱三大法定古迹群（共16座历史建筑）活化而成，是香港迄今最大规模的古迹保育与当代艺术综合体。瑞士建筑事务所赫尔佐格和德梅隆在古迹外侧嵌入两座再生铝制像素砖外墙的当代建筑——赛马会艺方（JC Contemporary）与赛马会立方，形成强烈而和谐的古今对话。",
+      "highlights": [
+        {
+          "name": "中区警署与域多利监狱古迹群",
+          "description": "含警察总部大楼、检阅广场、裁判司署及19世纪至20世纪监狱B仓、D仓与放射状监仓遗迹。"
+        },
+        {
+          "name": "赛马会艺方（JC Contemporary）",
+          "description": "再生铝铸像素外立面现代美术馆，常年策展高水准国际及亚洲当代视觉艺术展。"
+        },
+        {
+          "name": "大馆常设历史故事空间",
+          "description": "通过多媒介史料重现百年香港警政、司法及监狱社群的集体记忆。"
+        },
+        {
+          "name": "“监狱操场”与洗衣场石阶剧场",
+          "description": "承接户外装置、文化讲座与城市艺术节的公共空间枢纽。"
+        }
+      ],
+      "wikimedia_query": "Tai Kwun Hong Kong",
+      "sources": [
+        "https://www.taikwun.hk",
+        "https://www.heritage.gov.hk",
+        "https://zh.wikipedia.org/wiki/%E5%A4%A7%E9%A4%A8"
+      ]
+    },
+    {
+      "id": "asia-society-hk",
+      "name_zh": "亚洲协会香港中心",
+      "name_original": "亞洲協會香港中心",
+      "name_en": "Asia Society Hong Kong Center",
+      "region": "hong_kong",
+      "district": "中西区",
+      "category": "艺术美术",
+      "operator": "亚洲协会香港中心（非牟利机构）",
+      "founded_year": 2012,
+      "status": "开放中",
+      "address": "香港金钟正义道9号",
+      "coordinates": {
+        "lat": 22.2758,
+        "lng": 114.165
+      },
+      "opening_hours": "周二至周日 11:00-18:00；周一休馆（部分夜间活动除外）",
+      "admission": "园区及多数常设开放区域免费入场（个别特展或讲座需购票/预约）",
+      "official_url": "https://asiasociety.org/hong-kong",
+      "architect": "Tod Williams Billie Tsien Architects（纽约）",
+      "building_style": "旧军火库石墙拱顶古迹群与悬空玻璃钢构空中连桥、深绿色铜板与石材新馆融入山林峡谷",
+      "summary": "亚洲协会香港中心于2012年2月9日对公众开放，选址金钟山腰建于19世纪中叶的旧域多利军营军火库遗址（涵盖四座受保护历史建筑：前炸药库、军火库A/B及GG座）。纽约建筑师夫妇Tod Williams与Billie Tsien以优雅的悬空廊桥跨过翠绿山溪与果蝠栖息谷地，将历史石筑军火库无缝连接为麦礼贤夫人艺术馆、剧场与园林露台。",
+      "highlights": [
+        {
+          "name": "前域多利军营军火库遗址群",
+          "description": "包括厚重拱顶炸药库与护土防爆墙，见证19世纪香港军事史。"
+        },
+        {
+          "name": "麦礼贤夫人艺术馆（Chantal Miller Gallery）",
+          "description": "由历史军火库改造的顶级气候控制艺术展厅，定期举办亚洲艺术名家回顾展。"
+        },
+        {
+          "name": "康本天桥与山林空中花园",
+          "description": "连接现代访客大楼与古迹山丘的标志性双层折线玻璃步道，可俯瞰金钟天际线。"
+        }
+      ],
+      "wikimedia_query": "Asia Society Hong Kong Center",
+      "sources": [
+        "https://asiasociety.org/hong-kong",
+        "https://zh.wikipedia.org/wiki/%E4%BA%9E%E6%B4%B2%E5%8D%94%E6%9C%83%E9%A6%99%E6%B8%AF%E4%B8%AD%E5%BF%83"
+      ]
+    },
+    {
+      "id": "the-mills-chat",
+      "name_zh": "南丰纱厂（CHAT六厂纺织文化艺术馆）",
+      "name_original": "南豐紗廠（CHAT 六廠紡織文化藝術館）",
+      "name_en": "The Mills / Centre for Heritage, Arts and Textile (CHAT)",
+      "region": "hong_kong",
+      "district": "荃湾区",
+      "category": "艺术美术",
+      "operator": "南丰集团 / 六厂基金会（Mill 6 Foundation）",
+      "founded_year": 2019,
+      "status": "开放中",
+      "address": "香港新界荃湾白田坝街45号",
+      "coordinates": {
+        "lat": 22.375,
+        "lng": 114.1103
+      },
+      "opening_hours": "南丰纱厂公共空间：每日 10:00-22:00；CHAT六厂展厅：周三至周一 11:00-19:00，周二休馆",
+      "admission": "免费入场（特定工作坊或特展需提前预约/收费）",
+      "official_url": "https://www.mill6chat.org",
+      "architect": "南丰纱厂整体保育：Oval Partnership；CHAT六厂空间：Architecture Commons",
+      "building_style": "保留粗粝混凝土梁柱的工业厂房群（四、五、六厂）、锯齿天窗、红砖外立面与悬挑玻璃连桥中庭",
+      "summary": "南丰纱厂前身为始创于1954年的南丰纺织厂，2018年12月完成保育活化全面开业，核心文化机构“CHAT六厂”（六厂纺织文化艺术馆）于2019年3月16日正式开幕。场馆保留老纺厂的铁门、旧消防沙桶、楼梯墙标及工业肌理，致力于延续香港战后纺织业历史记忆，并以当代艺术、手作体验及纺织科技连结全球创作者。",
+      "highlights": [
+        {
+          "name": "“纱厂坊”与工业建筑遗产",
+          "description": "贯通三座旧厂房的挑高中庭，保留锯齿屋顶采光与“南丰纺织”历史印记。"
+        },
+        {
+          "name": "陈廷骅基金会展厅常设及专题展",
+          "description": "结合历史档案、棉纱织机与当代纤维艺术装置，探讨纺织文化与社会变迁。"
+        },
+        {
+          "name": "六厂种籽及客席工作室",
+          "description": "通过织布体验、植物染艺及口述史活动传承手工技艺。"
+        }
+      ],
+      "wikimedia_query": "The Mills Tsuen Wan Hong Kong",
+      "sources": [
+        "https://www.mill6chat.org",
+        "https://www.themills.com.hk",
+        "https://zh.wikipedia.org/wiki/%E5%85%AD%E5%BB%A0%E7%B4%A1%E7%B9%94%E6%96%87%E5%8C%96%E8%97%9D%E8%A1%93%E9%A4%A8"
+      ]
+    },
+    {
+      "id": "jao-tsung-i-academy",
+      "name_zh": "饶宗颐文化馆",
+      "name_original": "饒宗頤文化館",
+      "name_en": "Jao Tsung-I Academy",
+      "region": "hong_kong",
+      "district": "深水埗区",
+      "category": "文化民俗",
+      "operator": "香港中华文化促进中心（发展局“活化历史建筑伙伴计划”）",
+      "founded_year": 2012,
+      "status": "开放中",
+      "address": "香港九龙荔枝角青山道800号",
+      "coordinates": {
+        "lat": 22.3378,
+        "lng": 114.1417
+      },
+      "opening_hours": "下区园区：08:00-18:00；中区园区：08:00-22:00；艺术馆及保育馆：周二至周日 10:00-18:00（周一休馆，公众假期除外）",
+      "admission": "免费入场（文化旅馆“翠雅山房”及特定工作坊另行收费）",
+      "official_url": "https://www.jtia.hk",
+      "architect": "百年山地医疗/隔离建筑群（三级历史建筑），经“活化历史建筑伙伴计划”首批复修",
+      "building_style": "梯级山岗红砖灰瓦建筑群、中西合璧拱廊与中式飞檐翘角、莲花水池庭院",
+      "summary": "饶宗颐文化馆依托荔枝角山坡上逾百年历史的建筑群（先后曾作海关分厂、华工屯舍、检疫站、监狱、传染病及精神康复医院）保育而成，第一期于2012年6月开放，2014年6月16日全馆开幕，是以国学大师饶宗颐教授命名的中华文化传承地标。园区分为上、中、下三区，红砖洋楼与中式荷塘园林错落分布。",
+      "highlights": [
+        {
+          "name": "保育馆（上世纪荔枝角历史变迁）",
+          "description": "记录建筑群百年来作为检疫站、监狱及医院的罕见历史角色与建筑复修故事。"
+        },
+        {
+          "name": "饶宗颐艺术馆",
+          "description": "展示国学泰斗饶宗颐教授的书画、学术手稿及“选堂”治学精神。"
+        },
+        {
+          "name": "下区莲花池与红砖历史建筑群",
+          "description": "中西合璧红砖回廊与中式荷塘园林相映成趣，是城区难得的幽静文化庭院。"
+        }
+      ],
+      "wikimedia_query": "Jao Tsung-I Academy",
+      "sources": [
+        "https://www.jtia.hk",
+        "https://zh.wikipedia.org/wiki/%E9%A5%92%E5%AE%97%E9%A0%A4%E6%96%87%E5%8C%96%E9%A4%A8"
+      ]
+    },
+    {
+      "id": "hk-museum-of-medical-sciences",
+      "name_zh": "香港医学博物馆",
+      "name_original": "香港醫學博物館",
+      "name_en": "Hong Kong Museum of Medical Sciences",
+      "region": "hong_kong",
+      "district": "中西区",
+      "category": "自然科技",
+      "operator": "香港医学博物馆学会（非牟利慈善机构）",
+      "founded_year": 1996,
+      "status": "开放中",
+      "address": "香港上环半山坚巷2号",
+      "coordinates": {
+        "lat": 22.2833,
+        "lng": 114.1486
+      },
+      "opening_hours": "周二至周六 10:00-17:00；周日及公众假期 13:00-17:00；周一、圣诞节、元旦及农历年初一至三休馆",
+      "admission": "成人港币20元；学生、60岁及以上长者、残疾人士及6岁以下港币10元；家庭套票50元",
+      "official_url": "https://www.hkmms.org.hk",
+      "architect": "利安（Leigh & Orange）于1906年设计（旧细菌学检验所，爱德华红砖法定古迹）",
+      "building_style": "爱德华时期红砖三层建筑、宽阔柱廊阳台、中式斜瓦屋顶与高烟囱、室外草药花园",
+      "summary": "香港医学博物馆于1996年创立，馆址前身为建于1906年的香港“旧细菌学检验所”（法定古迹），也是香港首间专为抗击1894年鼠疫而兴建的病理学实验楼。作为全球罕见的医学史专题博物馆，馆内生动记录了鼠疫、天花、非典（SARS）等公共卫生战疫史以及中西医药在香港并存发展的历程。",
+      "highlights": [
+        {
+          "name": "旧病理检验室（1906年原貌）",
+          "description": "完整保存的20世纪初木质实验台、显微镜、高压灭菌炉及玻璃器具。"
+        },
+        {
+          "name": "百年人体解剖模型与产科器械",
+          "description": "珍藏早期医学教学模型与旧医院医疗仪器。"
+        },
+        {
+          "name": "鼠疫历史及公共卫生展厅",
+          "description": "回溯1894年太平山街鼠疫疫情及香港近代防疫卫生体系的建立。"
+        },
+        {
+          "name": "传统中药百子柜与户外草药园",
+          "description": "对照展示岭南中草药标本与传统凉茶药铺文化。"
+        }
+      ],
+      "wikimedia_query": "Hong Kong Museum of Medical Sciences",
+      "sources": [
+        "https://www.hkmms.org.hk",
+        "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E9%86%AB%E5%AD%B8%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      ]
+    },
+    {
+      "id": "hk-news-expo",
+      "name_zh": "香港新闻博览馆",
+      "name_original": "香港新聞博覽館",
+      "name_en": "Hong Kong News-Expo",
+      "region": "hong_kong",
+      "district": "中西区",
+      "category": "特色专题",
+      "operator": "新闻教育基金（第三期活化历史建筑伙伴计划）",
+      "founded_year": 2018,
+      "status": "开放中",
+      "address": "香港中环必列者士街2号",
+      "coordinates": {
+        "lat": 22.2833,
+        "lng": 114.1508
+      },
+      "opening_hours": "周二至周日 10:00-19:00；周一、农历年初一至初三休馆",
+      "admission": "免费入场（特定导赏或体验活动另行安排）",
+      "official_url": "https://hkne.org.hk",
+      "architect": "前必列啫士街街市（建于1953年，三级历史建筑，战后现代主义设计）",
+      "building_style": "包豪斯与现代主义平顶水泥街市、横带百叶窗与水磨石楼梯、保留昔日家禽档口地坪",
+      "summary": "香港新闻博览馆于2018年12月开放，是亚洲首个以新闻为主题的展览及教育设施。馆址为建于1953年的前必列啫士街街市（三级历史建筑），毗邻孙中山少年求学旧址及昔日华人报业集中地。展馆以丰富报刊原件、互动新闻主播体验及多媒体设施，回溯香港百余年间报纸、广播、电视与新媒体的演进。",
+      "highlights": [
+        {
+          "name": "百年香港报刊与历史大事件展区",
+          "description": "呈献自香港开埠以来跨世纪的重要报章原件与突发新闻影像档案。"
+        },
+        {
+          "name": "必列啫士街街市建筑遗迹",
+          "description": "保留水磨石楼梯与昔日街市摊位肌理，兼具工业与战后现代美学。"
+        },
+        {
+          "name": "互动主播室与新闻制作体验",
+          "description": "让访客亲身模拟新闻播报、查核资讯及体验媒体伦理抉择。"
+        }
+      ],
+      "wikimedia_query": "Hong Kong News-Expo Bridges Street Market",
+      "sources": [
+        "https://hkne.org.hk",
+        "https://www.heritage.gov.hk",
+        "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E6%96%B0%E8%81%9E%E5%8D%9A%E8%A6%BD%E9%A4%A8"
+      ]
+    },
+    {
+      "id": "museum-of-hk-literature",
+      "name_zh": "香港文学馆",
+      "name_original": "香港文學館",
+      "name_en": "The Museum of Hong Kong Literature",
+      "region": "hong_kong",
+      "district": "湾仔区",
+      "category": "文化民俗",
+      "operator": "香港文学馆（获政府及香港赛马会慈善信托基金支持）",
+      "founded_year": 2024,
+      "status": "开放中",
+      "address": "香港湾仔茂萝街7号3楼",
+      "coordinates": {
+        "lat": 22.2772,
+        "lng": 114.1767
+      },
+      "opening_hours": "通常每日 10:00-19:00（具体特展时段及休馆安排请查阅官网）",
+      "admission": "免费入场",
+      "official_url": "https://mhkl.com.hk",
+      "architect": "茂萝街7号“绿屋”（1910年代战前唐楼建筑群，二级历史建筑）",
+      "building_style": "中式战前唐楼骑楼群、绿色木百叶窗、红砖木楼板结构与户外休憩内院",
+      "summary": "香港文学馆于2024年5月正式开馆，是香港首个大型文学主题博物馆，选址湾仔二级历史建筑“茂萝街7号”（俗称绿屋）。馆内设常设文学展厅、专题展区、儿童故事室、文学阅读室及交流空间，以珍贵手稿、初版书籍及数码互动装置，梳理百余年来香港文学的脉络与张爱玲、金庸、刘以鬯、西西等作家的城市书写。",
+      "highlights": [
+        {
+          "name": "香港百年文学发展常设展",
+          "description": "串联南来作家、本土现代派、通俗武侠及新生代创作图谱。"
+        },
+        {
+          "name": "茂萝街7号战前骑楼历史建筑",
+          "description": "保存完好的1910年代香港典型“下铺上居”唐楼风貌。"
+        },
+        {
+          "name": "儿童故事室与香港文学阅读室",
+          "description": "营造兼具互动启蒙与文学典藏查阅的开放型社区文艺客厅。"
+        }
+      ],
+      "wikimedia_query": "7 Mallory Street Wan Chai",
+      "sources": [
+        "https://mhkl.com.hk",
+        "https://www.gohk.gov.hk",
+        "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E6%96%87%E5%AD%B8%E9%A4%A8"
+      ]
+    },
+    {
+      "id": "guwei-museum",
+      "name_zh": "古魏博物馆",
+      "name_original": "古魏博物館",
+      "name_en": "Guwei Museum",
+      "region": "hong_kong",
+      "district": "南区",
+      "category": "艺术美术",
+      "operator": "Sapientia基金会（私人博物馆）",
+      "founded_year": 2024,
+      "status": "开放中",
+      "address": "香港香港岛南区黄竹坑道21号环汇广场33楼3301室",
+      "coordinates": null,
+      "opening_hours": "详见官方网站预约及开放日程公告",
+      "admission": "详见官方网站最新票务政策（部分展览需提前预约）",
+      "official_url": "https://www.guweimuseum.com",
+      "architect": "现代商厦内定制博物馆展陈空间",
+      "building_style": "现代简约美术馆室内展厅、暗调聚光展柜与数字化教育空间",
+      "summary": "古魏博物馆由Sapientia基金会（古楚璧与魏昭凤伉俪）创办，于2024年在黄竹坑开幕，是香港南区首座私人博物馆。馆藏逾千件跨越新石器时代至今的中外文物及艺术品，秉持“中西文化交融”定位，汇聚中国历代陶瓷、书画、家具、唐卡以及欧洲银器、珠宝、中亚地毯等珍品，致力于艺术教育与跨文化交流。",
+      "highlights": [
+        {
+          "name": "中国古代陶瓷与青花瓷收藏",
+          "description": "涵盖新石器彩陶至明清官民窑瓷器代表作。"
+        },
+        {
+          "name": "欧洲古典银器与珠宝装饰艺术",
+          "description": "与东方瓷器家具对话，展现全球贸易与工艺互鉴。"
+        },
+        {
+          "name": "喜马拉雅唐卡及中亚古董地毯",
+          "description": "呈献丝绸之路沿线多元宗教艺术与织造技艺。"
+        }
+      ],
+      "wikimedia_query": "Guwei Museum Hong Kong",
+      "sources": [
+        "https://www.guweimuseum.com",
+        "https://www.investhk.gov.hk",
+        "https://www.discoverhongkong.com"
+      ]
+    },
+    {
+      "id": "liang-yi-museum",
+      "name_zh": "两依藏博物馆",
+      "name_original": "兩依藏博物館",
+      "name_en": "Liang Yi Museum",
+      "region": "hong_kong",
+      "district": "中西区",
+      "category": "艺术美术",
+      "operator": "私人博物馆（冯耀辉家族创办）",
+      "founded_year": 2014,
+      "status": "开放中（全预约制）",
+      "address": "香港上环荷李活道181-199号",
+      "coordinates": null,
+      "opening_hours": "周二至周六 10:00-18:00；周日、周一及公众假期休馆（必须提前预约，不接待walk-in）",
+      "admission": "标准门票港币200元（含专业导赏）；逢周三全日制学生预约免费；12岁以下儿童谢绝进入展区",
+      "official_url": "https://www.liangyimuseum.com",
+      "architect": "荷李活道现代商厦改装多层精品私家博物馆",
+      "building_style": "典雅暗色系现代精品展厅、对称中式庭院家具陈列廊",
+      "summary": "两依藏博物馆坐落于古董街荷李活道，是全球规模最大的私人工艺博物馆之一。馆名寓意东西方艺术之交融，主打两大核心体系：中国明清黄花梨与紫檀古典家具（近400件），以及19世纪末至20世纪中叶欧洲顶级珠宝粉盒与化妆盒（逾800件）。全馆实行预约导赏制，让访客得以近距离体味顶级匠艺。",
+      "highlights": [
+        {
+          "name": "明清黄花梨与紫檀古典家具",
+          "description": "近400件传世明式官帽椅、画案与炕桌，部分曾赴北京故宫博物院借展。"
+        },
+        {
+          "name": "欧洲顶级珠宝粉盒与手袋（逾800件）",
+          "description": "涵盖卡地亚、梵克雅宝、宝诗龙等名家于装饰艺术时期的极尽繁复金工杰作。"
+        },
+        {
+          "name": "全预约一对一/小团深度导赏",
+          "description": "由专业讲解员深入剖析榫卯木作与西方珐琅珠宝工艺。"
+        }
+      ],
+      "wikimedia_query": "Liang Yi Museum Hong Kong",
+      "sources": [
+        "https://www.liangyimuseum.com",
+        "https://zh.wikipedia.org/wiki/%E5%85%A9%E4%BE%9D%E8%97%8F%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      ]
+    },
+    {
+      "id": "tsz-shan-buddhist-art-museum",
+      "name_zh": "慈山寺佛教艺术博物馆",
+      "name_original": "慈山寺佛教藝術博物館",
+      "name_en": "Tsz Shan Monastery Buddhist Art Museum",
+      "region": "hong_kong",
+      "district": "大埔区",
+      "category": "艺术美术",
+      "operator": "慈山寺（李嘉诚基金会捐建）",
+      "founded_year": 2019,
+      "status": "开放中（需网上预约）",
+      "address": "香港新界大埔普门路88号（慈山寺观音圣像莲台下）",
+      "coordinates": {
+        "lat": 22.4742,
+        "lng": 114.2056
+      },
+      "opening_hours": "周二至周日 10:00-13:00 及 14:00-17:00（分别于12:15及16:15停止入馆）；周一休馆（公众假期除外）",
+      "admission": "免费入场（须提前透过慈山寺官网进行个人或团体参学预约）",
+      "official_url": "https://www.tszshanmuseum.org",
+      "architect": "隐于76米高素白青铜观音圣像底座莲台内部空间",
+      "building_style": "唐代汉传佛寺木构建筑群下的环形现代静谧地宫展厅、柔和天顶灯幕",
+      "summary": "慈山寺佛教艺术博物馆于2019年开馆，巧妙构筑于大埔八仙岭下慈山寺76米高观音圣像底部的莲台之内，是香港首个以佛教艺术为主题的专题博物馆。馆藏逾百尊历代佛教造像、经卷及法器，涵盖犍陀罗、北魏、隋唐、辽宋及藏传佛教艺术精华，营造出庄严幽静的禅意鉴赏空间。",
+      "highlights": [
+        {
+          "name": "观音圣像莲台下环形展廊",
+          "description": "空间依莲台结构盘旋展开，灯光克制内敛，极具宗教与建筑仪式感。"
+        },
+        {
+          "name": "跨地域古代佛教造像珍藏",
+          "description": "囊括古印度犍陀罗石雕、中国南北朝及唐宋金铜木石佛菩萨像。"
+        },
+        {
+          "name": "敦煌经卷与历代佛教法器",
+          "description": "呈献丝绸之路佛教艺术传播与汉藏交融的历史脉络。"
+        }
+      ],
+      "wikimedia_query": "Tsz Shan Monastery Hong Kong",
+      "sources": [
+        "https://www.tszshanmuseum.org",
+        "https://www.tszshan.org",
+        "https://zh.wikipedia.org/wiki/%E6%85%88%E5%B1%B1%E5%AF%BA"
+      ]
+    },
+    {
+      "id": "hk-police-museum",
+      "name_zh": "警队博物馆",
+      "name_original": "警隊博物館",
+      "name_en": "Police Museum",
+      "region": "hong_kong",
+      "district": "湾仔区",
+      "category": "特色专题",
+      "operator": "香港警务处",
+      "founded_year": 1988,
+      "status": "开放中（2022年9月15日翻新重开）",
+      "address": "香港山顶甘道27号（前湾仔峡警署）",
+      "coordinates": {
+        "lat": 22.2676,
+        "lng": 114.1692
+      },
+      "opening_hours": "周二至周日及公众假期 09:00-17:00；周一（公众假期除外）、农历年初一及初二休馆",
+      "admission": "免费入场（可现场参观，建议留意官网团体及导览预约）",
+      "official_url": "https://www.police.gov.hk",
+      "architect": "前湾仔峡警署（建于1939年，二级历史建筑）",
+      "building_style": "蓝白相间战前山地警署、弧形入口柱廊与山林石梯庭院",
+      "summary": "警队博物馆1988年迁入建于1939年的前湾仔峡警署（二级历史建筑），历经2020年至2022年的全面活化升级后于2022年9月15日重开。全馆珍藏逾千件文物，引入AR互动及侦探体验，通过历史厅、严重罪案厅、三合会及毒品厅和专题厅四大区域，追溯香港警队自1844年创立以来的执法与城市治安历程。",
+      "highlights": [
+        {
+          "name": "百年“上水虎头标本”",
+          "description": "源自1915年早期警员在上水猎杀伤人猛虎的传奇馆藏证物。"
+        },
+        {
+          "name": "8米长“警队百年历史图”",
+          "description": "翻新重开后增设的标志性全景时间长卷，系统呈现装备、制服与职能变迁。"
+        },
+        {
+          "name": "严重罪案、三合会及毒品展厅",
+          "description": "展出历年经典重案证物、早期反黑文物及禁毒教育展品。"
+        },
+        {
+          "name": "1939年前湾仔峡警署古迹",
+          "description": "坐落山顶绿林峡口的经典蓝白殖民警署建筑。"
+        }
+      ],
+      "wikimedia_query": "Hong Kong Police Museum",
+      "sources": [
+        "https://www.police.gov.hk",
+        "https://zh.wikipedia.org/wiki/%E8%AD%A6%E9%9A%8A%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      ]
+    },
+    {
+      "id": "hk-correctional-services-museum",
+      "name_zh": "香港惩教博物馆",
+      "name_original": "香港懲教博物館",
+      "name_en": "Hong Kong Correctional Services Museum",
+      "region": "hong_kong",
+      "district": "南区",
+      "category": "特色专题",
+      "operator": "香港惩教署",
+      "founded_year": 2002,
+      "status": "开放中",
+      "address": "香港赤柱东头湾道45号（香港惩教学院旁）",
+      "coordinates": {
+        "lat": 22.2119,
+        "lng": 114.2189
+      },
+      "opening_hours": "周二至周日 10:00-17:00；周一及公众假期休馆",
+      "admission": "免费入场",
+      "official_url": "https://www.csd.gov.hk",
+      "architect": "香港惩教署两层专题展馆建筑（顶设模拟监狱瞭望塔）",
+      "building_style": "素灰色庄重砖石建筑、屋顶高耸模拟监狱瞭望塔及铁栅窗元素",
+      "summary": "香港惩教博物馆于2002年11月在赤柱开幕，毗邻历史悠久的赤柱监狱及惩教学院。全馆楼高两层，设10间展览室及一座副楼，陈列逾600件珍贵文物，追溯自1841年至今香港狱政与刑罚制度从严厉隔离惩戒向现代更生康复的演变。建筑顶部建有一座极具象征意义的模拟监狱瞭望塔。",
+      "highlights": [
+        {
+          "name": "1:1模拟绞刑台与模拟囚室",
+          "description": "直观呈现1966年香港废除执行死刑前的旧式监禁与刑罚实景。"
+        },
+        {
+          "name": "屋顶模拟瞭望塔",
+          "description": "赤柱海岸线上极具主题识别度的惩教博物馆建筑标志。"
+        },
+        {
+          "name": "早期狱卒制服、刑具及囚犯手工艺",
+          "description": "展示百年执法装备演变以及现代更生教育和职业训练成果。"
+        }
+      ],
+      "wikimedia_query": "Hong Kong Correctional Services Museum",
+      "sources": [
+        "https://www.csd.gov.hk",
+        "https://www.gohk.gov.hk"
+      ]
+    },
+    {
+      "id": "fire-ambulance-education-centre-museum",
+      "name_zh": "消防及救护教育中心暨博物馆",
+      "name_original": "消防及救護教育中心暨博物館",
+      "name_en": "Fire and Ambulance Services Education Centre cum Museum",
+      "region": "hong_kong",
+      "district": "西贡区",
+      "category": "特色专题",
+      "operator": "香港消防处",
+      "founded_year": 2016,
+      "status": "开放中（平日需预约，特定开放日免预约）",
+      "address": "香港新界将军澳百胜角路11号（消防及救护学院内）",
+      "coordinates": null,
+      "opening_hours": "一般须透过消防处网上预约系统按核准时段参观（国庆日等特定开放日面向公众开放）",
+      "admission": "免费入场（须预约）",
+      "official_url": "https://www.cefs.gov.hk",
+      "architect": "香港特区政府建筑署（随将军澳消防及救护学院于2016年落成）",
+      "building_style": "现代防火红与白灰金属玻璃综合教学馆、宽敞消防车展陈大厅",
+      "summary": "消防及救护教育中心暨博物馆位于将军澳消防及救护学院内，于2016年落成启用。馆内分设多个主题展廊与互动体验区，系统回顾香港消防处与救护服务逾150年的历史发展，展出珍贵古董消防车、灭火器具、制服徽章及救护车演变，兼备市民应急防灾实训功能。",
+      "highlights": [
+        {
+          "name": "历史消防车与救护装备珍藏",
+          "description": "多辆见证不同年代香港重大火警救援的退役消防车辆与泵具实物。"
+        },
+        {
+          "name": "消防及救护百年历史展廊",
+          "description": "通过图文档案与制服演进呈献香港防火与院前急救史。"
+        },
+        {
+          "name": "模拟烟雾体验及应急防灾教育区",
+          "description": "面向青少年及家庭的沉浸式火场逃生与急救教学空间。"
+        }
+      ],
+      "wikimedia_query": "Fire and Ambulance Services Academy Hong Kong",
+      "sources": [
+        "https://www.cefs.gov.hk",
+        "https://www.hkfsd.gov.hk"
+      ]
+    },
+    {
+      "id": "icac-exhibition-hall",
+      "name_zh": "廉政公署展览厅",
+      "name_original": "廉政公署展覽廳",
+      "name_en": "ICAC Exhibition Hall",
+      "region": "hong_kong",
+      "district": "东区",
+      "category": "特色专题",
+      "operator": "香港廉政公署",
+      "founded_year": 2007,
+      "status": "开放中（完成数码升级，附设“一九七四”咖啡厅）",
+      "address": "香港北角渣华道303号廉政公署大楼2楼",
+      "coordinates": {
+        "lat": 22.2931,
+        "lng": 114.2056
+      },
+      "opening_hours": "详见廉政公署官网最新开放与导赏预约安排",
+      "admission": "免费入场（可预约参观或团体导赏）",
+      "official_url": "https://www.icac.org.hk",
+      "architect": "位于廉政公署总部大楼（2007年启用）二楼",
+      "building_style": "现代玻璃幕墙办公总部内嵌高科技互动展厅与沉浸式时光隧道",
+      "summary": "廉政公署展览厅设于北角廉政公署总部大楼二楼，全面呈现香港从贪污横行走向廉洁之都的反贪历程及“执法、预防、教育”三管齐下策略。展厅近年全面数码升级，引入AI助手“深博士”及虚拟时光隧道，并首度展出“葛柏数簿”等标志性反贪证物，地下更设“一九七四”咖啡厅重塑闻名的“廉署咖啡”文化。",
+      "highlights": [
+        {
+          "name": "“葛柏数簿”等经典反贪证物",
+          "description": "记录1970年代震惊全港大案与廉署成立导火线的核心历史原件。"
+        },
+        {
+          "name": "沉浸式虚拟时光隧道及AI助手“深博士”",
+          "description": "升级后的互动导览系统，直观演绎重大廉政调查与防贪实务。"
+        },
+        {
+          "name": "“一九七四”咖啡厅（大楼地下）",
+          "description": "以廉署成立年份命名的主题空间，呼应公众熟知的“廉署请饮咖啡”典故。"
+        }
+      ],
+      "wikimedia_query": "ICAC Headquarters Building North Point",
+      "sources": [
+        "https://www.icac.org.hk",
+        "https://zh.wikipedia.org/wiki/%E5%BB%89%E6%94%BF%E5%85%AC%E7%BD%B2%E7%B8%BD%E9%83%A8%E5%A4%A7%E6%A8%93"
+      ]
+    },
+    {
+      "id": "hk-customs-exhibition-gallery",
+      "name_zh": "香港海关总部大楼展览廊",
+      "name_original": "香港海關總部大樓展覽廊",
+      "name_en": "Customs Headquarters Building Exhibition Gallery",
+      "region": "hong_kong",
+      "district": "东区",
+      "category": "特色专题",
+      "operator": "香港海关",
+      "founded_year": null,
+      "status": "开放中（需预约团体/指定参观）",
+      "address": "香港北角渣华道222号海关总部大楼",
+      "coordinates": {
+        "lat": 22.2925,
+        "lng": 114.2031
+      },
+      "opening_hours": "通常仅接受预约参观，具体以香港海关官网公告为准",
+      "admission": "免费（需提前预约）",
+      "official_url": "https://www.customs.gov.hk",
+      "architect": "海关总部大楼（北角海滨高层办公楼）",
+      "building_style": "现代高层政府大楼内设主题光影廊与多媒体展厅",
+      "summary": "香港海关总部大楼展览廊以“香港海关，百年光影”为主题，设“关闸”“时光隧道”及“主场馆”三大核心展区，回顾香港海关自1909年缉私队创立以来的执法与口岸变迁。馆内汇集历年查获的冒牌货、濒危物种制品、巧藏走私毒品工具及历史文献，凸显其在护法守关、税收保障与知识产权保护中的角色。",
+      "highlights": [
+        {
+          "name": "“关闸”与“时光隧道”展区",
+          "description": "重现不同年代香港海关口岸场景与百年职责演进。"
+        },
+        {
+          "name": "历年典型缉获走私证物",
+          "description": "展示走私隐藏手法、濒危物种保育执法与打击侵权伪冒成果。"
+        }
+      ],
+      "wikimedia_query": "Customs Headquarters Building Hong Kong",
+      "sources": [
+        "https://www.customs.gov.hk",
+        "https://zh.wikipedia.org/wiki/%E6%B5%B7%E9%97%9C%E7%B8%BD%E9%83%A8%E5%A4%A7%E6%A8%93"
+      ]
+    },
+    {
+      "id": "city-gallery",
+      "name_zh": "展城馆",
+      "name_original": "展城館",
+      "name_en": "City Gallery",
+      "region": "hong_kong",
+      "district": "中西区",
+      "category": "特色专题",
+      "operator": "规划署（发展局）",
+      "founded_year": 2012,
+      "status": "开放中",
+      "address": "香港中环爱丁堡广场3号（近大会堂低座）",
+      "coordinates": {
+        "lat": 22.2819,
+        "lng": 114.1592
+      },
+      "opening_hours": "周一、周三、周四 10:00-18:00；周五、周六、周日及公众假期 10:00-19:00；周二（公众假期除外）、农历年初一及初二休馆",
+      "admission": "免费入场（无需预约）",
+      "official_url": "https://www.citygallery.gov.hk",
+      "architect": "前市政局大楼改造（毗邻现代主义香港大会堂）",
+      "building_style": "五层现代主义白灰网格立面、大面积采光中庭及巨型全港沙盘模型展厅",
+      "summary": "展城馆是香港首个以城市规划和大型基建为主题的常设展览馆，2012年8月在前市政局大楼旧址升级开幕，面向皇后像广场与维港海滨。五层空间综合运用互动屏幕、巨幅投影及精密城市沙盘，回溯香港百年填海造地与新市镇演进，并展示北部都会区、交通网络与可持续发展愿景。",
+      "highlights": [
+        {
+          "name": "香港全貌互动城市沙盘模型",
+          "description": "结合光雕投影呈现港岛、九龙及新界地形与未来发展蓝图。"
+        },
+        {
+          "name": "百年维港填海与新市镇演变展",
+          "description": "对比历史地图与航空照片，清晰解码香港高密度都市生长逻辑。"
+        },
+        {
+          "name": "“明日基建与宜居城市”互动区",
+          "description": "介绍轨道交通、海滨长廊、绿建节能及跨境基建项目。"
+        }
+      ],
+      "wikimedia_query": "City Gallery Hong Kong",
+      "sources": [
+        "https://www.citygallery.gov.hk",
+        "https://zh.wikipedia.org/wiki/%E5%B1%95%E5%9F%8E%E9%A4%A8"
+      ]
+    },
+    {
+      "id": "hkma-information-centre",
+      "name_zh": "香港金融管理局资讯中心",
+      "name_original": "香港金融管理局資訊中心",
+      "name_en": "HKMA Information Centre",
+      "region": "hong_kong",
+      "district": "中西区",
+      "category": "特色专题",
+      "operator": "香港金融管理局",
+      "founded_year": 2003,
+      "status": "开放中",
+      "address": "香港中环金融街8号国际金融中心二期55楼",
+      "coordinates": null,
+      "opening_hours": "周一至周五 10:00-18:00；周六 10:00-13:00（部分最新公告或仅周一至周五开放，出发前建议核实官网）；周日及公众假期休馆（闭馆前20分钟停止入场）",
+      "admission": "免费入场（须于ifc二期大堂接待处出示附相片及姓名的身份证明文件登记）",
+      "official_url": "https://www.hkma.gov.hk",
+      "architect": "位于国际金融中心二期（César Pelli设计）55楼高层空间",
+      "building_style": "超高层摩天楼高空玻璃观景展馆、弧形现代科技展墙",
+      "summary": "香港金融管理局资讯中心于2003年12月1日正式开放，雄踞中环国际金融中心二期55楼，坐拥俯瞰维港的绝佳视野，既是香港货币金融史展览馆，亦是公共金融图书馆。馆内详述联系汇率制度、香港纸币硬币演进、防伪工艺、金管局职能与金融科技发展。",
+      "highlights": [
+        {
+          "name": "香港历代货币与钞票防伪展区",
+          "description": "呈献19世纪以来各发钞银行经典钞票、纪念钞与硬币演变实物。"
+        },
+        {
+          "name": "联系汇率及中央银行职能互动区",
+          "description": "以通俗易懂的多媒体模型解析香港货币稳定机制。"
+        },
+        {
+          "name": "55楼高空维港金融区全景视野",
+          "description": "透过巨幅幕墙俯瞰维多利亚港及两岸金融建筑群。"
+        }
+      ],
+      "wikimedia_query": "Two International Finance Centre Hong Kong",
+      "sources": [
+        "https://www.hkma.gov.hk"
+      ]
+    },
+    {
+      "id": "hkex-connect-hall",
+      "name_zh": "香港金融大会堂",
+      "name_original": "香港金融大會堂",
+      "name_en": "HKEX Connect Hall",
+      "region": "hong_kong",
+      "district": "中西区",
+      "category": "特色专题",
+      "operator": "香港交易所（HKEX）",
+      "founded_year": 2018,
+      "status": "翻新中（2026年起闭馆翻新，预计2027年年中重开）",
+      "address": "香港中环交易广场1座及2座1楼香港交易所大堂",
+      "coordinates": null,
+      "opening_hours": "不设散客 walk-in，平日仅接受指定团体电邮预约（注：2026年起关闭进行翻新工程，预计2027年年中完成）",
+      "admission": "仅限获邀或预约团体参观",
+      "official_url": "https://www.hkex.com.hk",
+      "architect": "前身为1986年交易广场交易大堂及2006年香港交易所展览馆，2018年改建",
+      "building_style": "标志性上市敲锣大型圆弧交易大厅与企业历史博物馆结合",
+      "summary": "香港金融大会堂前身为2006年开幕的“香港交易所展览馆”（依托原交易广场标志性交易大堂改建），2018年2月20日焕新开幕为“香港金融大会堂”，既承担新股上市敲锣与金融峰会功能，亦设香港金融博物馆呈现资本市场百年风云。2026年起该馆闭馆展开新一轮翻新工程，预计于2027年年中竣工。",
+      "highlights": [
+        {
+          "name": "标志性上市铜锣与敲锣仪式台",
+          "description": "香港作为国际金融中心IPO敲钟上市的经典象征。"
+        },
+        {
+          "name": "香港证券市场百年史展览",
+          "description": "收藏昔日“红马甲”出市员交易马甲、老式黑板报价牌与股票实物。"
+        }
+      ],
+      "wikimedia_query": "Exchange Square Hong Kong Stock Exchange",
+      "sources": [
+        "https://www.hkex.com.hk",
+        "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E9%87%91%E8%9E%8D%E5%A4%A7%E6%9C%83%E5%A0%82"
+      ]
+    },
+    {
+      "id": "hk-racing-museum",
+      "name_zh": "香港赛马博物馆",
+      "name_original": "香港賽馬博物館",
+      "name_en": "The Hong Kong Racing Museum",
+      "region": "hong_kong",
+      "district": "湾仔区",
+      "category": "特色专题",
+      "operator": "香港赛马会",
+      "founded_year": 1996,
+      "status": "开放中",
+      "address": "香港跑马地马场快活看台2楼",
+      "coordinates": {
+        "lat": 22.2744,
+        "lng": 114.18
+      },
+      "opening_hours": "通常周一至周日 12:00-18:00（夜马及黄昏赛马日 12:00-21:00；逢周二非赛马日及部分假期或有调整，宜核实马会官网）",
+      "admission": "免费入场",
+      "official_url": "https://corporate.hkjc.com",
+      "architect": "位于跑马地马场快活看台二楼现代看台建筑内",
+      "building_style": "面向绿茵赛道的现代化弧形玻璃看台展馆、经典木质马房与奖杯展柜",
+      "summary": "香港赛马博物馆于1996年12月正式开幕，坐落于历史逾180年的跑马地马场快活看台二楼。博物馆拥有多个展厅、小影院及纪念品店，系统讲述赛马运动自19世纪传入香港的发展史、快活谷与沙田马场变迁，以及香港赛马会在百年慈善、教育及公益领域对社会的巨大贡献。",
+      "highlights": [
+        {
+          "name": "三届马王“翠河”骨架标本",
+          "description": "香港传奇赛驹“翠河”的完整骨骼标本，深受市民与马迷瞩目。"
+        },
+        {
+          "name": "跑马地马场百年历史与赛马文物",
+          "description": "展示早年骑师彩衣、奖杯、马鞍、照片及沙田填海建场档案。"
+        },
+        {
+          "name": "香港赛马会慈善传承展厅",
+          "description": "回顾赛马收益如何反哺医院、大学及大馆等文化保育工程。"
+        }
+      ],
+      "wikimedia_query": "Hong Kong Racing Museum",
+      "sources": [
+        "https://corporate.hkjc.com",
+        "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E8%B3%BD%E9%A6%AC%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      ]
+    },
+    {
+      "id": "tung-wah-museum",
+      "name_zh": "东华三院文物馆",
+      "name_original": "東華三院文物館",
+      "name_en": "Tung Wah Museum",
+      "region": "hong_kong",
+      "district": "油尖旺区",
+      "category": "文化民俗",
+      "operator": "东华三院档案及历史文化办公室",
+      "founded_year": 1970,
+      "status": "临时闭馆（因应广华医院重建工程暂停开放）",
+      "address": "香港九龙油麻地窝打老道25号（广华医院内）",
+      "coordinates": {
+        "lat": 22.315,
+        "lng": 114.1719
+      },
+      "opening_hours": "原常规时间为周一至周六 10:00-18:00（目前因广华医院整体重建暂停开放，重开时间待官方公布）",
+      "admission": "免费入场（待重开）",
+      "official_url": "https://rho.tungwah.org.hk",
+      "architect": "前广华医院大堂（1911年建成，中西合璧法定古迹）",
+      "building_style": "中式青砖琉璃金字顶与西式花岗岩拱柱廊结合、雕刻精致彩绘檐板与牌匾礼堂",
+      "summary": "东华三院文物馆前身为建于1911年的九龙首间华人医院“广华医院”主大堂（列为香港法定古迹）。1970年东华三院创院百年之际改设为文物馆，1993年起全面向公众开放，珍藏了香港华人慈善、医疗、义学、赈灾及全球华侨原籍归葬网络的稀世档案与文物。注：因广华医院整体重建工程，该馆目前暂停对外开放。",
+      "highlights": [
+        {
+          "name": "1911年广华医院大堂（法定古迹）",
+          "description": "融合岭南彩绘梁架、灰塑门楣与西方石柱回廊的中西合璧典范。"
+        },
+        {
+          "name": "东华三院百年华人慈善历史档案",
+          "description": "入选联合国教科文组织亚太区记忆名录相关脉络的早期信札、征信录与木刻匾额。"
+        },
+        {
+          "name": "光绪皇帝“神威普济”御赐牌匾与传统药具",
+          "description": "见证晚清朝廷与早期香港华商领袖共同办医济世的珍贵信物。"
+        }
+      ],
+      "wikimedia_query": "Tung Wah Museum Kwong Wah Hospital",
+      "sources": [
+        "https://rho.tungwah.org.hk",
+        "https://www.tungwah.org.hk",
+        "https://zh.wikipedia.org/wiki/%E6%9D%B1%E8%8F%AF%E4%B8%89%E9%99%A2%E6%96%87%E7%89%A9%E9%A4%A8"
+      ]
+    },
+    {
+      "id": "po-leung-kuk-museum",
+      "name_zh": "保良局历史博物馆",
+      "name_original": "保良局歷史博物館",
+      "name_en": "Po Leung Kuk Museum",
+      "region": "hong_kong",
+      "district": "湾仔区",
+      "category": "文化民俗",
+      "operator": "保良局",
+      "founded_year": 1998,
+      "status": "开放中",
+      "address": "香港铜锣湾礼顿道66号保良局中座大楼地下",
+      "coordinates": null,
+      "opening_hours": "周一至周六 09:30-17:30（闭馆前30分钟停止入场）；周日及公众假期休馆",
+      "admission": "免费入场",
+      "official_url": "https://www.poleungkuk.org.hk",
+      "architect": "保良局总部中座大楼（建于1932年，二级历史建筑）",
+      "building_style": "新古典对称白色大楼、宏伟门廊与宽阔阶梯、中式传统礼堂神龛“关帝厅”",
+      "summary": "保良局历史博物馆于1998年正式开幕，坐落于铜锣湾礼顿道建于1932年的保良局总部中座大楼（二级历史建筑）内。博物馆系统保存了自1878年创局以来“保赤安良”打击拐卖、收容妇女儿童、办学兴医的历史文献、早年总理会议记录及珍贵档案，反映香港百余年社会福利制度变迁。",
+      "highlights": [
+        {
+          "name": "1932年保良局中座大楼及“关帝厅”",
+          "description": "兼具西洋对称立面与庄严中式祠堂大厅的历史建筑典范。"
+        },
+        {
+          "name": "创局以来救济妇女儿童珍贵档案",
+          "description": "完整留存19世纪末至20世纪中叶的诉状、户籍簿及往来书信。"
+        },
+        {
+          "name": "社会服务与现代教育发展常设展",
+          "description": "呈现保良局从传统慈善机构拓展为现代多元社福教育网络的轨迹。"
+        }
+      ],
+      "wikimedia_query": "Po Leung Kuk Museum Hong Kong",
+      "sources": [
+        "https://www.poleungkuk.org.hk"
+      ]
+    },
+    {
+      "id": "hku-umag",
+      "name_zh": "香港大学美术博物馆",
+      "name_original": "香港大學美術博物館",
+      "name_en": "University Museum and Art Gallery, The University of Hong Kong (UMAG)",
+      "region": "hong_kong",
+      "district": "中西区",
+      "category": "大学馆藏",
+      "operator": "香港大学",
+      "founded_year": 1953,
+      "status": "开放中",
+      "address": "香港薄扶林般咸道90号（香港大学东闸口冯平山楼及徐展堂楼低层）",
+      "coordinates": {
+        "lat": 22.2858,
+        "lng": 114.1392
+      },
+      "opening_hours": "周二至周六 09:30-18:00；周日 13:00-18:00；周一、公众假期及大学假期休馆",
+      "admission": "免费入场",
+      "official_url": "https://umag.hku.hk",
+      "architect": "冯平山楼：利安（Leigh & Orange）1932年建成",
+      "building_style": "新古典红砖半圆扇形主楼（冯平山楼）、拱券窗洞与古典木地板展厅，连通徐展堂楼",
+      "summary": "香港大学美术博物馆创立于1953年，原称“冯平山博物馆”，是香港现存历史最悠久的博物馆。主馆设于1932年落成的香港法定古迹“冯平山楼”（红砖扇形新古典建筑）及邻近徐展堂楼低层。馆藏约1,800件中国古代青铜器、陶瓷、书画与雕刻，兼具学术研究与国际化特展功能，被誉为港岛最优雅的学术殿堂之一。",
+      "highlights": [
+        {
+          "name": "唐代釉里蓝点三足水注",
+          "description": "中国陶瓷史上极珍罕的早期青花瓷例证，为馆藏重磅名品。"
+        },
+        {
+          "name": "元代景教十字碑刻",
+          "description": "全港最丰富、全球举足轻重的元代景教（聂斯脱里派）青铜十字架收藏脉络。"
+        },
+        {
+          "name": "冯平山楼（1932年法定古迹）",
+          "description": "极富对称美感的弧形红砖校园历史建筑，曾为港大中文图书馆。"
+        },
+        {
+          "name": "商周青铜器与明清书画典藏",
+          "description": "跨越数千年的礼器、汉唐明清瓷器及岭南书画名迹。"
+        }
+      ],
+      "wikimedia_query": "Fung Ping Shan Building University Museum and Art Gallery HKU",
+      "sources": [
+        "https://umag.hku.hk",
+        "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%A4%A7%E5%AD%B8%E7%BE%8E%E8%A1%93%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      ]
+    },
+    {
+      "id": "hku-stephen-hui-geological-museum",
+      "name_zh": "香港大学许士芬地质博物馆",
+      "name_original": "香港大學許士芬地質博物館",
+      "name_en": "Stephen Hui Geological Museum",
+      "region": "hong_kong",
+      "district": "中西区",
+      "category": "大学馆藏",
+      "operator": "香港大学地球科学系",
+      "founded_year": 2009,
+      "status": "开放中",
+      "address": "香港薄扶林大学道4号香港大学厉树雄科学馆地下及一楼",
+      "coordinates": null,
+      "opening_hours": "周一至周五 13:00-18:00（上午预留导赏）；周六、周日、公众假期及大学假期休馆",
+      "admission": "免费入场（访客进入港大校园须遵守当时校方预约入校规定）",
+      "official_url": "https://www.shgm.hku.hk",
+      "architect": "位于港大本部校园厉树雄科学馆内",
+      "building_style": "现代大学科研教学楼内嵌双层石材与矿石专题展厅",
+      "summary": "香港大学许士芬地质博物馆于2009年1月16日正式对公众开放，是香港首个且目前唯一的地质学专题博物馆。馆藏核心由著名矿业家许士芬博士捐赠，涵盖大量稀有矿物晶体、岩石、陨石及古生物化石标本，通过“动感地球”“地球物质”“地球演变”与“香港地质历史”四大常设展区，深入科普地球科学奥秘。",
+      "highlights": [
+        {
+          "name": "许士芬博士捐赠稀有矿物与荧光矿物暗房",
+          "description": "紫外灯下绽放绚丽荧光的珍稀矿石晶体收藏。"
+        },
+        {
+          "name": "古生物化石与地球演变廊",
+          "description": "呈现从寒武纪三叶虫至中生代古生物化石标本。"
+        },
+        {
+          "name": "香港地质历史专展",
+          "description": "剖析香港花岗岩、火山六角柱状节理岩及本地矿产遗迹。"
+        }
+      ],
+      "wikimedia_query": "Stephen Hui Geological Museum HKU",
+      "sources": [
+        "https://www.shgm.hku.hk",
+        "https://zh.wikipedia.org/wiki/%E8%A8%B1%E5%A3%AB%E8%8A%AC%E5%9C%B0%E8%B3%AA%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      ]
+    },
+    {
+      "id": "hk-biodiversity-museum",
+      "name_zh": "香港生物多样性博物馆",
+      "name_original": "香港生物多樣性博物館",
+      "name_en": "Hong Kong Biodiversity Museum (HKBM)",
+      "region": "hong_kong",
+      "district": "中西区",
+      "category": "自然科技",
+      "operator": "香港大学生物科学学院",
+      "founded_year": 2021,
+      "status": "开放中（全网上预约制）",
+      "address": "香港薄扶林道香港大学嘉道理生物科学大楼南翼2楼2S-18室",
+      "coordinates": null,
+      "opening_hours": "主要为周三、周六、周日 10:30-17:15（部分假期加开周五；具体须依官网日历确认）",
+      "admission": "免费入场，须至少提前1天在官方网站网上预约",
+      "official_url": "https://www.hkbiodiversitymuseum.org",
+      "architect": "位于港大嘉道理生物科学大楼现代科研楼宇内",
+      "building_style": "自然原木标本柜墙、通透玻璃陈列箱构成的紧凑型现代自然史展室",
+      "summary": "香港生物多样性博物馆于2021年5月22日国际生物多样性日正式开幕，是香港首个以生物多样性为主题的博物馆。依托香港大学生物科学学院逾百年的学术积累，馆藏逾万件本地及全球珍稀生物标本（涵盖鸟类、哺乳动物、爬行两栖类、昆虫及海洋无脊椎动物等），并设“生命树”墙面阐释演化学脉络，兼具教学科研与自然保育功能。",
+      "highlights": [
+        {
+          "name": "逾万件本地及全球珍稀生物标本",
+          "description": "部分标本拥有超过百年历史，见证华南及香港生态变迁。"
+        },
+        {
+          "name": "演化“生命树”主题展陈",
+          "description": "从原生动物到脊索动物，直观诠释物种演化与生物多样性联系。"
+        },
+        {
+          "name": "濒危物种与本土生态科普",
+          "description": "揭示中华白海豚、穿山甲及香港特有两栖爬虫与昆虫生态特征。"
+        }
+      ],
+      "wikimedia_query": "Hong Kong Biodiversity Museum HKU",
+      "sources": [
+        "https://www.hkbiodiversitymuseum.org",
+        "https://www.bih.gov.hk"
+      ]
+    },
+    {
+      "id": "hku-university-history-gallery",
+      "name_zh": "香港大学校史馆",
+      "name_original": "香港大學校史館",
+      "name_en": "HKU Heritage Gallery / University History Gallery",
+      "region": "hong_kong",
+      "district": "中西区",
+      "category": "大学馆藏",
+      "operator": "香港大学",
+      "founded_year": 2025,
+      "status": "开放中（需网上预约）",
+      "address": "香港薄扶林道香港大学百周年校园智华馆地下层",
+      "coordinates": {
+        "lat": 22.2842,
+        "lng": 114.1356
+      },
+      "opening_hours": "周一至周日 09:30-17:30（每日分四个两小时参观时段）",
+      "admission": "免费入场，公众须透过港大预约系统提前网上登记",
+      "official_url": "https://www.hku.hk",
+      "architect": "香港大学百周年校园智华馆（现代石材与玻璃幕墙建筑群）",
+      "building_style": "现代大学综合体底层通透展厅与时间廊",
+      "summary": "香港大学校史馆于2025年落成开放，位于港大百周年校园智华馆地下。展馆全面梳理香港历史最悠久高等学府自1887年香港华人西医书院及1911年建校以来的百年发展历程，展示创校文献、知名校友足迹（如孙中山、张爱玲等）以及科研、建筑与社会贡献。",
+      "highlights": [
+        {
+          "name": "港大创校及百年学府文献档案",
+          "description": "涵盖西医书院起源、本部大楼奠基与跨世纪校史珍贵照片。"
+        },
+        {
+          "name": "著名校友与时代人物叙事",
+          "description": "呈现孙中山等杰出校友与香港社会发展的紧密交织。"
+        }
+      ],
+      "wikimedia_query": "Centennial Campus University of Hong Kong",
+      "sources": [
+        "https://www.hku.hk",
+        "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%8D%9A%E7%89%A9%E9%A4%A8%E5%88%97%E8%A1%A8"
+      ]
+    },
+    {
+      "id": "cuhk-art-museum",
+      "name_zh": "香港中文大学文物馆（含新翼罗桂祥阁）",
+      "name_original": "香港中文大學文物館（含新翼羅桂祥閣）",
+      "name_en": "Art Museum, The Chinese University of Hong Kong",
+      "region": "hong_kong",
+      "district": "沙田区",
+      "category": "大学馆藏",
+      "operator": "香港中文大学中国文化研究所",
+      "founded_year": 1971,
+      "status": "开放中（新翼罗桂祥阁已落成启用）",
+      "address": "香港新界沙田马料水香港中文大学百万大道旁（中国文化研究所内）",
+      "coordinates": {
+        "lat": 22.4192,
+        "lng": 114.2058
+      },
+      "opening_hours": "周一至周三、周五、周六 10:00-17:00；周日及公众假期 13:00-17:00；周四休馆（公众假期除外）及指定大学假期闭馆",
+      "admission": "免费入场（无须预约）",
+      "official_url": "https://www.artmuseum.cuhk.edu.hk",
+      "architect": "原馆与中国文化研究所（1971年）；新翼“罗桂祥阁”由严迅奇等参与设计（获香港建筑师学会全年建筑大奖相关评价见报道）",
+      "building_style": "中式传统合院素白混凝土体块 + 现代岭南美学悬挑新翼“罗桂祥阁”俯瞰吐露港",
+      "summary": "香港中文大学文物馆创立于1971年，坐落于中大百万大道旁的山岗上，是中国文化研究所的重要组成部分。现馆藏逾15,000件珍贵中国古代文物，尤以明清至近代广东书画、宜兴紫砂、历代陶瓷、古代玺印与拓片闻名国际学界。近年新建的东翼“罗桂祥阁”正式落成启用，以现代岭南美学大幅拓展展览与教育空间。",
+      "highlights": [
+        {
+          "name": "新翼“罗桂祥阁”建筑",
+          "description": "悬挑面向吐露港与林荫山谷，融汇岭南园林借景与现代极简混凝土语言。"
+        },
+        {
+          "name": "明清及近代广东书画与岭南画派藏品",
+          "description": "含高剑父、高奇峰、陈树人及明清粤籍文人墨宝的体系化典藏。"
+        },
+        {
+          "name": "北山堂藏古代碑帖拓片与玺印",
+          "description": "学术声誉极高的金石学与书法研究珍藏，常设高水准专题大展。"
+        },
+        {
+          "name": "宜兴紫砂及中国历代陶瓷",
+          "description": "跨越汉唐宋元明清的茶器、官民窑名瓷及古代玉器。"
+        }
+      ],
+      "wikimedia_query": "Art Museum Chinese University of Hong Kong",
+      "sources": [
+        "https://www.artmuseum.cuhk.edu.hk",
+        "https://www.openhousehk.org",
+        "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E4%B8%AD%E6%96%87%E5%A4%A7%E5%AD%B8%E6%96%87%E7%89%A9%E9%A4%A8"
+      ]
+    },
+    {
+      "id": "cuhk-climate-change-museum",
+      "name_zh": "赛马会气候变化博物馆",
+      "name_original": "賽馬會氣候變化博物館",
+      "name_en": "Jockey Club Museum of Climate Change",
+      "region": "hong_kong",
+      "district": "沙田区",
+      "category": "自然科技",
+      "operator": "香港中文大学",
+      "founded_year": 2013,
+      "status": "开放中",
+      "address": "香港新界沙田马料水香港中文大学康本国际学术园8楼",
+      "coordinates": {
+        "lat": 22.4163,
+        "lng": 114.2111
+      },
+      "opening_hours": "周一、二、四至六 09:30-17:00；周三、周日、公众假期及大学假期休馆",
+      "admission": "免费入场",
+      "official_url": "https://www.mocc.cuhk.edu.hk",
+      "architect": "位于中大康本国际学术园（毗邻港铁大学站）8楼",
+      "building_style": "现代高校绿色低碳学术楼内多媒体环保主题展馆",
+      "summary": "赛马会气候变化博物馆于2013年12月开幕，获香港赛马会慈善信托基金捐建，是全球首间以气候变化为主题的博物馆。展品源自极地探险家李乐诗博士毕生于南极、北极及珠穆朗玛峰“三极”采集的珍贵动植物标本、冰川影像与科考设备，结合港中大科研成果倡导低碳减排与气候行动。",
+      "highlights": [
+        {
+          "name": "李乐诗博士“三极”科考珍藏",
+          "description": "涵盖南极、北极与青藏高原/珠峰地区的珍稀标本、科考装备与影像记录。"
+        },
+        {
+          "name": "极地冰川融化与全球气候互动沙盘",
+          "description": "通过科学数据可视化呈献海平面上升与极端天气趋势。"
+        },
+        {
+          "name": "赛马会环保创意及生态足迹展区",
+          "description": "指导市民与学生量化碳足迹并探索绿色科技方案。"
+        }
+      ],
+      "wikimedia_query": "Jockey Club Museum of Climate Change CUHK",
+      "sources": [
+        "https://www.mocc.cuhk.edu.hk",
+        "https://zh.wikipedia.org/wiki/%E8%B3%BD%E9%A6%AC%E6%9C%83%E6%B0%A3%E5%80%99%E8%AE%8A%E5%8C%96%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      ]
+    },
+    {
+      "id": "cityu-indra-harry-banga-gallery",
+      "name_zh": "香港城市大学般哥展览馆",
+      "name_original": "香港城市大學般哥展覽館",
+      "name_en": "Indra and Harry Banga Gallery, City University of Hong Kong",
+      "region": "hong_kong",
+      "district": "九龙城区",
+      "category": "大学馆藏",
+      "operator": "香港城市大学",
+      "founded_year": 2016,
+      "status": "开放中（建议非校内访客提前网上预约）",
+      "address": "香港九龙达之路83号香港城市大学刘鸣炜学术楼18楼",
+      "coordinates": {
+        "lat": 22.3364,
+        "lng": 114.173
+      },
+      "opening_hours": "周二至周日 11:00-19:00；周一休馆",
+      "admission": "免费入场（非城大访客强烈建议预先在网上系统登记入校预约）",
+      "official_url": "https://www.cityu.edu.hk/bg",
+      "architect": "位于城大刘鸣炜学术楼18楼全层高空空间",
+      "building_style": "现代化全层暗场新媒体融合艺术展厅、结合沉浸式3D环幕与AR/VR交互",
+      "summary": "香港城市大学般哥展览馆（原称城大展览馆）占据刘鸣炜学术楼18楼全层，是香港最具代表性的“艺术与科技（Art + Tech）”交叉学科大学美术馆。该馆擅长与北京故宫博物院、台北故宫、大英博物馆等机构合作，运用高分辨率数码扫描、沉浸式环幕及AR/VR技术，重磅呈献丝绸之路、海事贸易及盛清宫廷艺术特展。",
+      "highlights": [
+        {
+          "name": "“艺术×科技”沉浸式跨媒介策展",
+          "description": "擅长将传统青铜、书画、瓷器与城大顶尖新媒体数字技术结合演绎。"
+        },
+        {
+          "name": "丝绸之路与全球文化交流系列大展",
+          "description": "曾先后举办“敦煌”“海上丝绸之路”“动物与自然”等多档现象级特展。"
+        }
+      ],
+      "wikimedia_query": "City University of Hong Kong Lau Ming Wai Academic Building",
+      "sources": [
+        "https://www.cityu.edu.hk/bg"
+      ]
+    },
+    {
+      "id": "hkbu-museum-of-chinese-medicine",
+      "name_zh": "香港浸会大学孔宪绍博士伉俪中医药博物馆",
+      "name_original": "香港浸會大學孔憲紹博士伉儷中醫藥博物館",
+      "name_en": "Dr. & Mrs. Hung Hin Shiu Museum of Chinese Medicine, HKBU",
+      "region": "hong_kong",
+      "district": "九龙城区",
+      "category": "大学馆藏",
+      "operator": "香港浸会大学中医药学院",
+      "founded_year": 2007,
+      "status": "开放中",
+      "address": "香港九龙塘浸会大学道7号香港浸会大学赛马会中医药学院大楼地下",
+      "coordinates": {
+        "lat": 22.3389,
+        "lng": 114.1819
+      },
+      "opening_hours": "周一至周六 10:00-17:00；周日及公众假期休馆",
+      "admission": "免费入场",
+      "official_url": "https://scm.hkbu.edu.hk",
+      "architect": "位于香港浸会大学赛马会中医药学院大楼底层",
+      "building_style": "中式百子柜木构药房意象与现代科研展厅相结合",
+      "summary": "香港浸会大学孔宪绍博士伉俪中医药博物馆于2007年12月14日正式开放，是香港首个以中医药为主题的大学博物馆。馆内通过历史文物厅及“中国银行（香港）中药标本中心”，呈献自远古至清代的中医药器具、文献、名贵动植物药材标本以及香港中医药发展脉络，兼具专业教学与大众科普功能。",
+      "highlights": [
+        {
+          "name": "仿宋针灸铜人复制品",
+          "description": "展现中国古代经络穴位学与铸造医学教学器具精髓。"
+        },
+        {
+          "name": "中国银行（香港）中药标本中心",
+          "description": "系统陈列数百种道地中药材及珍稀动物、矿物药标本。"
+        },
+        {
+          "name": "清代与民国医药古籍及煎药器具",
+          "description": "回溯中医典籍传承与岭南凉茶保健文化。"
+        }
+      ],
+      "wikimedia_query": "Hong Kong Baptist University Jockey Club School of Chinese Medicine Building",
+      "sources": [
+        "https://scm.hkbu.edu.hk",
+        "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E6%B5%B8%E6%9C%83%E5%A4%A7%E5%AD%B8%E5%AD%94%E6%86%B2%E7%B4%B9%E5%8D%9A%E5%A3%AB%E4%BC%89%E5%84%B7%E4%B8%AD%E9%86%AB%E8%97%A5%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      ]
+    },
+    {
+      "id": "eduhk-hk-museum-of-education",
+      "name_zh": "香港教育大学香港教育博物馆",
+      "name_original": "香港教育大學香港教育博物館",
+      "name_en": "Hong Kong Museum of Education (HKME)",
+      "region": "hong_kong",
+      "district": "大埔区",
+      "category": "大学馆藏",
+      "operator": "香港教育大学",
+      "founded_year": 2009,
+      "status": "开放中",
+      "address": "香港新界大埔露屏路10号香港教育大学D1座平台",
+      "coordinates": {
+        "lat": 22.4664,
+        "lng": 114.1936
+      },
+      "opening_hours": "配合大学教学及开放日程，公众参观前宜于官网核实最新时段及预约安排",
+      "admission": "免费入场",
+      "official_url": "https://www.museum.eduhk.hk",
+      "architect": "位于香港教育大学大埔校园D1座平台",
+      "building_style": "现代高校校园内明亮开放式文史专题展厅",
+      "summary": "香港教育博物馆由香港教育大学于2009年5月设立，是香港唯一专注于“教育历史”的专题博物馆。馆藏涵盖不同年代的中小学教科书、旧式校服、粉笔黑板教具、学生手记、奖杯及历史影像，通过常设展及“校服变迁”“幼儿教育”“课外活动”等怀旧主题展，唤起香港数代人的求学集体记忆。",
+      "highlights": [
+        {
+          "name": "香港历代教科书及旧教具藏品",
+          "description": "记录从战前私塾蒙学到现代通识及数码教学的演变。"
+        },
+        {
+          "name": "跨年代香港校服与学生活动展览",
+          "description": "通过实物及老照片重现本土校园文化与青春记忆。"
+        },
+        {
+          "name": "师范教育及教大校史档案",
+          "description": "溯源罗富国、葛量洪、柏立基等历代师范学院传承。"
+        }
+      ],
+      "wikimedia_query": "The Education University of Hong Kong",
+      "sources": [
+        "https://www.museum.eduhk.hk",
+        "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E6%95%99%E8%82%B2%E5%8D%9A%E7%89%A9%E9%A4%A8"
+      ]
+    },
+    {
+      "id": "hkmu-chinese-modern-literature-museum",
+      "name_zh": "香港都会大学中国现代文学馆",
+      "name_original": "香港都會大學中國現代文學館",
+      "name_en": "HKMU Museum of Modern Chinese Literature",
+      "region": "hong_kong",
+      "district": "九龙城区",
+      "category": "大学馆藏",
+      "operator": "香港都会大学",
+      "founded_year": 2025,
+      "status": "开放中（需网上预约及配合导赏入场）",
+      "address": "香港九龙何文田牧爱街30号香港都会大学正校园何鸿燊图书馆内",
+      "coordinates": {
+        "lat": 22.316,
+        "lng": 114.1804
+      },
+      "opening_hours": "周一、周三至周日按预约时段开放；周二及公众假期休馆",
+      "admission": "免费入场，须提前在网上系统预约并配合导赏团进场",
+      "official_url": "https://www.hkmu.edu.hk",
+      "architect": "位于都大何鸿燊图书馆内专题文学馆空间",
+      "building_style": "现代大学图书馆内书卷气人文展厅",
+      "summary": "香港都会大学中国现代文学馆于2025年落成启用，设于都大何文田正校园何鸿燊图书馆内。该馆致力于搜集、保存与展示中国现代及当代文学珍贵版本、作家手稿、书信及文学期刊，并透过专业导赏推广人文阅读与两岸三地及香港文学研究。",
+      "highlights": [
+        {
+          "name": "中国现代文学珍本与作家手稿",
+          "description": "聚焦五四以来中国现当代经典文学脉络与重要刊物。"
+        },
+        {
+          "name": "导赏式深度文学参访体验",
+          "description": "依托大学中文学科优势提供系统导览与学术活动。"
+        }
+      ],
+      "wikimedia_query": "Hong Kong Metropolitan University Ho Man Tin",
+      "sources": [
+        "https://www.hkmu.edu.hk",
+        "https://www.stheadline.com",
+        "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%8D%9A%E7%89%A9%E9%A4%A8%E5%88%97%E8%A1%A8"
+      ]
+    },
+    {
+      "id": "lingnan-chamber-of-young-snow-gallery",
+      "name_zh": "岭南大学少雪斋艺术展览馆",
+      "name_original": "嶺南大學少雪齋藝術展覽館",
+      "name_en": "Chamber of Young Snow Art Gallery, Lingnan University",
+      "region": "hong_kong",
+      "district": "屯门区",
+      "category": "大学馆藏",
+      "operator": "岭南大学（少雪斋支持）",
+      "founded_year": null,
+      "status": "开放中（需网上预约）",
+      "address": "香港新界屯门青山公路8号岭南大学李运强教学大楼南翼3楼",
+      "coordinates": null,
+      "opening_hours": "周一至周五 10:00-17:00（闭馆前30分钟停止入场）；周六、周日及公众假期休息",
+      "admission": "免费入场，公众须提前在网上登记预约",
+      "official_url": "https://www.ln.edu.hk",
+      "architect": "位于岭南大学李运强教学大楼三楼",
+      "building_style": "校园博雅学院内现代中国书画艺术展厅",
+      "summary": "岭南大学少雪斋艺术展览馆坐落于屯门岭南大学校园，由少雪斋与校方合作推动设立，致力于中国传统书画、古代陶瓷及现当代水墨艺术的展示与博雅教育交流。馆内定期举办高质量专题展，面向师生及预约公众免费开放。",
+      "highlights": [
+        {
+          "name": "中国书画、陶瓷及当代水墨特展",
+          "description": "定期精选私人珍藏与名家杰作，呈献传统艺术的当代演绎。"
+        },
+        {
+          "name": "校内美育与学者讲座联动",
+          "description": "与博雅教育课程深度融合的校园艺廊。"
+        }
+      ],
+      "wikimedia_query": "Lingnan University Hong Kong",
+      "sources": [
+        "https://www.ln.edu.hk",
+        "https://www.chamberofyoungsnow.com"
+      ]
+    },
+    {
+      "id": "sun-museum",
+      "name_zh": "一新美术馆",
+      "name_original": "一新美術館",
+      "name_en": "Sun Museum",
+      "region": "hong_kong",
+      "district": "中西区",
+      "category": "艺术美术",
+      "operator": "孙少文基金会（非牟利私立美术馆）",
+      "founded_year": 2015,
+      "status": "开放中（已由观塘/中环迁至西营盘新址）",
+      "address": "香港西营盘西源里1号瑧蓺地下及1楼",
+      "coordinates": null,
+      "opening_hours": "周二至周日 10:00-18:00；周一及公众假期休馆",
+      "admission": "一般展览免费入场",
+      "official_url": "https://www.sunmuseum.org.hk",
+      "architect": "迁入西营盘住宅商业综合体地下及一楼现代艺廊空间",
+      "building_style": "通透临街玻璃门面与极简白墙多层中国书画艺术展厅",
+      "summary": "一新美术馆由孙少文基金会于2015年创办，早期设于观塘工业大厦，后曾迁至中环，现已正式落户西营盘西源里1号。美术馆聚焦推广中国文化与香港当代艺术，长期策划高水准的香港水墨、中国书画、陶瓷及跨界工艺特展，是香港最具口碑的非牟利私立美术馆之一。",
+      "highlights": [
+        {
+          "name": "中国文化与香港当代艺术专题策展",
+          "description": "每年推出多档学术性强且雅俗共赏的免费书画、摄影与工艺展览。"
+        },
+        {
+          "name": "西营盘双层新展空间",
+          "description": "邻近西营盘港铁站，与社区日常街道生活紧密衔接。"
+        }
+      ],
+      "wikimedia_query": "Sun Museum Hong Kong",
+      "sources": [
+        "https://www.sunmuseum.org.hk"
+      ]
+    },
+    {
+      "id": "f11-foto-museum",
+      "name_zh": "F11摄影博物馆",
+      "name_original": "F11攝影博物館",
+      "name_en": "F11 Foto Museum",
+      "region": "hong_kong",
+      "district": "湾仔区",
+      "category": "艺术美术",
+      "operator": "私人摄影博物馆（苏彰德创办）",
+      "founded_year": 2014,
+      "status": "开放中（预约/特定展期开放制）",
+      "address": "香港跑马地毓秀街11号（11 Yuk Sau Street, Happy Valley）",
+      "coordinates": null,
+      "opening_hours": "通常周二至周六 14:00-19:00；周日、周一及公众假期休馆（采取预约及展期调整制，出行前务必电邮或官网确认）",
+      "admission": "成人港币100元；学生及65岁或以上长者港币50元；残疾人士及11岁或以下儿童免费",
+      "official_url": "https://www.f11.com",
+      "architect": "1930年代三层Art Deco装饰艺术风格历史建筑",
+      "building_style": "30年代Art Deco几何线条奶油色小洋楼、拱窗阳台与复古楼梯间",
+      "summary": "F11摄影博物馆于2014年成立，坐落于跑马地一幢经完整保育的1930年代三层Art Deco装饰艺术风格历史洋楼内，是香港唯一专注于摄影艺术的私人博物馆。馆内一、二楼举办世界摄影大师特展，三楼则陈列全球罕见且系统完整的古董徕卡（Leica）相机珍藏与摄影书库。",
+      "highlights": [
+        {
+          "name": "1930年代Art Deco保育洋楼",
+          "description": "从铁艺窗花到木楼梯均保留典型装饰艺术时期风情。"
+        },
+        {
+          "name": "珍稀古董徕卡相机私家收藏",
+          "description": "三楼常设多款具历史里程碑意义的经典Leica相机与摄影画册。"
+        },
+        {
+          "name": "国际纪实与艺术摄影特展",
+          "description": "曾先后举办马格南摄影师及Elliott Erwitt等大师在港首展。"
+        }
+      ],
+      "wikimedia_query": "F11 Foto Museum Happy Valley Hong Kong",
+      "sources": [
+        "https://www.f11.com"
+      ]
+    },
+    {
+      "id": "heritage-of-mei-ho-house",
+      "name_zh": "美荷楼生活馆",
+      "name_original": "美荷樓生活館",
+      "name_en": "Heritage of Mei Ho House",
+      "region": "hong_kong",
+      "district": "深水埗区",
+      "category": "文化民俗",
+      "operator": "香港青年旅舍协会（发展局“活化历史建筑伙伴计划”）",
+      "founded_year": 2013,
+      "status": "开放中",
+      "address": "香港九龙深水埗巴域街70号石硖尾邨41座",
+      "coordinates": {
+        "lat": 22.3341,
+        "lng": 114.1636
+      },
+      "opening_hours": "周二至周日及公众假期 10:00-18:00；周一（公众假期除外）、农历年初一至初三休馆",
+      "admission": "免费入场（无需预约）",
+      "official_url": "https://www.yha.org.hk",
+      "architect": "前石硖尾邨第一代H型徙置大厦（建于1954年，二级历史建筑）",
+      "building_style": "六层H型钢筋混凝土早期公屋、开放式走廊与外露楼梯、明黄色/浅米白复古立面",
+      "summary": "美荷楼生活馆于2013年10月开幕，依托香港硕果仅存的第一代“H型”徙置大厦——石硖尾邨第41座（二级历史建筑）活化设立，同址并营YHA美荷楼青年旅舍。石硖尾大火促成香港现代公屋政策诞生，馆内保留原汁原味的公共走廊、公用浴室与复原居住单位，生动记录基层狮子山下的邻里温情与奋斗史。",
+      "highlights": [
+        {
+          "name": "1950年代及1970年代复原公屋单位",
+          "description": "实景还原昔日狭小居住空间、双层床、公共走廊炊具与旧日家具。"
+        },
+        {
+          "name": "香港公屋起源与石硖尾大火史料",
+          "description": "梳理1953年木屋区大火如何开启香港大型公共房屋建设纪元。"
+        },
+        {
+          "name": "“老街坊”口述历史与深水埗社区档案",
+          "description": "收录数以千计的旧物件、粮票与老居民亲述记忆。"
+        }
+      ],
+      "wikimedia_query": "Mei Ho House Hong Kong",
+      "sources": [
+        "https://www.yha.org.hk",
+        "https://zh.wikipedia.org/wiki/%E7%BE%8E%E8%8D%B7%E6%A8%93"
+      ]
+    },
+    {
+      "id": "hk-house-of-stories-blue-house",
+      "name_zh": "香港故事馆（湾仔蓝屋）",
+      "name_original": "香港故事館（灣仔藍屋建築群）",
+      "name_en": "Hong Kong House of Stories (Blue House Cluster)",
+      "region": "hong_kong",
+      "district": "湾仔区",
+      "category": "文化民俗",
+      "operator": "圣雅各福群会",
+      "founded_year": 2006,
+      "status": "开放中",
+      "address": "香港湾仔石水渠街72A号地铺（蓝屋建筑群）",
+      "coordinates": {
+        "lat": 22.2739,
+        "lng": 114.1742
+      },
+      "opening_hours": "周四至周二 10:00-18:00；周三及特定公众假期休馆",
+      "admission": "免费入场",
+      "official_url": "https://vivabluehouse.hk",
+      "architect": "建于1920年代初的岭南唐楼建筑群（蓝屋为一级历史建筑，获2017年UNESCO亚太区文化遗产保护卓越大奖）",
+      "building_style": "艳蓝色外墙岭南木结构骑楼唐楼、高挑楼底与雕花铁栏阳台",
+      "summary": "香港故事馆坐落于湾仔著名的“蓝屋建筑群”（蓝屋、黄屋、橙屋）地铺，前身为湾仔民间生活馆（2006年成立），由圣雅各福群会与街坊共同营运。蓝屋建于1920年代，是香港现存少数保留露台的岭南唐楼，“留屋留人”活化模式更斩获2017年联合国教科文组织亚太区文化遗产保护卓越大奖。",
+      "highlights": [
+        {
+          "name": "一级历史建筑“蓝屋”群",
+          "description": "经典艳蓝外墙源自政府早年余留的蓝色油漆，至今仍保留原居民居住生活。"
+        },
+        {
+          "name": "湾仔民间日常旧物与社区展览",
+          "description": "展示旧街坊捐赠的传统手工艺品、生活器具与社区口述历史。"
+        },
+        {
+          "name": "“好邻居”共居社区文化活动",
+          "description": "定期举行导赏、露天影展及旧城手作分享。"
+        }
+      ],
+      "wikimedia_query": "Blue House Wan Chai Hong Kong",
+      "sources": [
+        "https://vivabluehouse.hk",
+        "https://zh.wikipedia.org/wiki/%E8%97%8D%E5%B1%8B"
+      ]
+    },
+    {
+      "id": "dx-design-hub",
+      "name_zh": "DX设计馆",
+      "name_original": "DX設計館",
+      "name_en": "DX design hub",
+      "region": "hong_kong",
+      "district": "深水埗区",
+      "category": "艺术美术",
+      "operator": "香港设计中心（HKDC）",
+      "founded_year": 2024,
+      "status": "开放中",
+      "address": "香港九龙深水埗通州街280号（映岸基座）",
+      "coordinates": null,
+      "opening_hours": "周一、周三至周日 11:00-19:00（公众假期照常）；周二（公众假期除外）休馆",
+      "admission": "免费入场",
+      "official_url": "https://www.hkdesigncentre.org",
+      "architect": "映岸基座多层现代设计中心空间",
+      "building_style": "五层通透玻璃工业时尚设计展馆、开放式物料库与秀场中庭",
+      "summary": "DX设计馆由香港设计中心营运，于2024年底在深水埗通州街全新开幕，毗邻深水埗传统布艺与服饰批发街区。场馆楼高五层，集主题展览厅、亚洲领先的可持续物料馆、时装设计秀场与社区设计体验于一体，是香港融合老街纺织底蕴与前沿创意设计的全新文化地标。",
+      "highlights": [
+        {
+          "name": "深水埗特色与时装设计主题展厅",
+          "description": "聚焦时装、产品、建筑与可持续设计跨界展览。"
+        },
+        {
+          "name": "创新与环保物料馆",
+          "description": "陈列前沿可再生、生物基及工业创新材料样本供公众与设计师触摸探索。"
+        },
+        {
+          "name": "连接社区的开放创意工坊",
+          "description": "呼应原“棚仔”布市文化记忆，举办设计市集与分享会。"
+        }
+      ],
+      "wikimedia_query": "DX design hub Sham Shui Po Hong Kong",
+      "sources": [
+        "https://www.hkdesigncentre.org",
+        "https://www.gohk.gov.hk"
+      ]
+    },
+    {
+      "id": "hk-arts-centre",
+      "name_zh": "香港艺术中心",
+      "name_original": "香港藝術中心",
+      "name_en": "Hong Kong Arts Centre",
+      "region": "hong_kong",
+      "district": "湾仔区",
+      "category": "艺术美术",
+      "operator": "香港艺术中心（独立非牟利机构）",
+      "founded_year": 1977,
+      "status": "开放中",
+      "address": "香港湾仔港湾道2号",
+      "coordinates": {
+        "lat": 22.2802,
+        "lng": 114.1708
+      },
+      "opening_hours": "每日 08:00-23:00（农历年初一至初三休息；各展厅/剧场时段依个别节目安排）",
+      "admission": "包氏画廊等展厅多免费入场；电影院及剧场演出另行购票",
+      "official_url": "https://www.hkac.org.hk",
+      "architect": "何弢（Tao Ho）",
+      "building_style": "1970年代粗犷主义混凝土三角形几何体量、旋转采光中庭及深斜挑高幕墙",
+      "summary": "香港艺术中心于1977年开幕，由香港著名建筑师何弢设计，是香港第一座独立非政府营运的多元艺术殿堂。紧凑巧妙的三角形平面在高密度湾仔地块中塞入包氏画廊（Pao Galleries）、古天乐电影院、寿臣剧院及香港艺术学院等设施，近半个世纪以来持续孕育香港本土视觉艺术、独立电影与舞台创作。",
+      "highlights": [
+        {
+          "name": "何弢设计粗犷主义三角形建筑",
+          "description": "香港现代主义建筑史上的地标杰作，空间利用率与采光极富戏剧张力。"
+        },
+        {
+          "name": "包氏画廊（Pao Galleries）",
+          "description": "跨层无柱当代艺术展示空间，常年举办国内外知名与新锐艺术展。"
+        },
+        {
+          "name": "古天乐电影院及寿臣剧院",
+          "description": "独立艺术电影展映及实验剧场的重要据点。"
+        }
+      ],
+      "wikimedia_query": "Hong Kong Arts Centre",
+      "sources": [
+        "https://www.hkac.org.hk",
+        "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E8%97%9D%E8%A1%93%E4%B8%AD%E5%BF%83"
+      ]
+    },
+    {
+      "id": "lui-seng-chun",
+      "name_zh": "雷生春堂",
+      "name_original": "雷生春堂",
+      "name_en": "Lui Seng Chun",
+      "region": "hong_kong",
+      "district": "油尖旺区",
+      "category": "文化民俗",
+      "operator": "香港浸会大学中医药学院（发展局首批“活化历史建筑伙伴计划”）",
+      "founded_year": 2012,
+      "status": "开放中（地下展示区自由参观，楼上诊所不对外开放）",
+      "address": "香港九龙旺角荔枝角道119号",
+      "coordinates": null,
+      "opening_hours": "地下展示区通常于日间诊所营运时段开放（导赏团须官网预约）",
+      "admission": "地下展示区免费参观",
+      "official_url": "https://scm.hkbu.edu.hk",
+      "architect": "布莱尔与安德鲁（W. H. Bourne）1931年设计（2012年浸大活化）",
+      "building_style": "弧形转角四层意大利新古典唐楼、宽阔深凹走马骑楼与古典柱头檐饰、顶设“雷生春”灰塑招牌",
+      "summary": "雷生春由九巴创办人之一雷亮于1931年兴建，原为“下铺上居”的跌打药店与宅第，2022年5月20日正式刊宪列为香港法定古迹。2012年由香港浸会大学活化为“雷生春堂”中医药保健中心，地面层保留古老木柜、雷氏家族与凉茶历史展示区，并售卖传统草本凉茶。",
+      "highlights": [
+        {
+          "name": "1931年弧形转角骑楼古迹建筑",
+          "description": "屹立于旺角三角街口的经典意大利新古典式唐楼，辨识度极高。"
+        },
+        {
+          "name": "雷氏家族与药铺历史展示区",
+          "description": "地下保留昔日“雷生春”匾额、药酒历史文献及建筑构件科普。"
+        }
+      ],
+      "wikimedia_query": "Lui Seng Chun Hong Kong",
+      "sources": [
+        "https://scm.hkbu.edu.hk",
+        "https://www.amo.gov.hk",
+        "https://zh.wikipedia.org/wiki/%E9%9B%B7%E7%94%9F%E6%98%A5"
+      ]
+    },
+    {
+      "id": "haw-par-mansion",
+      "name_zh": "虎豹别墅（原虎豹乐圃）",
+      "name_original": "虎豹別墅（原虎豹樂圃）",
+      "name_en": "Haw Par Mansion (former Haw Par Music)",
+      "region": "hong_kong",
+      "district": "湾仔区",
+      "category": "文化民俗",
+      "operator": "FAC艺术文化基金会（新一轮活化接手机构）",
+      "founded_year": 1935,
+      "status": "翻新中（虎豹乐圃2022年12月停运；新“文化别墅”2026年底起分阶段重开至2028年）",
+      "address": "香港大坑大坑道15A号",
+      "coordinates": {
+        "lat": 22.2754,
+        "lng": 114.1953
+      },
+      "opening_hours": "活化后全面开放预计为每日 10:00-18:00，逢周二休馆（目前按2026年底起分阶段重开安排，请先查公告）",
+      "admission": "视分阶段重开具体展区及活动而定",
+      "official_url": null,
+      "architect": "原别墅1935年落成（“万金油大王”胡文虎宅第，一级历史建筑）",
+      "building_style": "中西折衷主义红白金顶大宅、中式飞檐月洞门与西式彩绘玻璃大厅、私家园林与虎豹标志雕塑",
+      "summary": "虎豹别墅建于1935年，为华商胡文虎家族故居，以独树一帜的中西折衷红墙绿瓦豪宅与昔日“十殿阎罗”浮雕花园闻名。2019年曾活化为音乐教育场所“虎豹乐圃”，惟于2022年12月1日停运并交还政府。其后政府交由FAC艺术文化基金会接手活化为香港首座“文化别墅”，规划自2026年底起分三阶段（2026-2028年）逐步重开花园与展馆。",
+      "highlights": [
+        {
+          "name": "一级历史建筑虎豹大宅",
+          "description": "糅合中式雕梁飞檐、月洞门与西式彩绘玻璃窗、大理石壁炉的传奇折衷主义豪宅。"
+        },
+        {
+          "name": "私人花园与历史遗迹",
+          "description": "保留旧万金油花园部分历史景观与狮子石像，2026年底起率先分阶段重开。"
+        }
+      ],
+      "wikimedia_query": "Haw Par Mansion Hong Kong",
+      "sources": [
+        "https://www.info.gov.hk",
+        "https://zh.wikipedia.org/wiki/%E8%99%8E%E8%B1%B9%E5%88%A5%E5%A2%85_(%E9%A6%99%E6%B8%AF)"
+      ]
+    },
+    {
+      "id": "hk-holocaust-tolerance-centre",
+      "name_zh": "香港犹太大屠杀及宽容中心",
+      "name_original": "香港猶太大屠殺及寬容中心",
+      "name_en": "Hong Kong Holocaust and Tolerance Centre (HKHTC)",
+      "region": "hong_kong",
+      "district": "中西区",
+      "category": "纪念馆",
+      "operator": "香港犹太大屠杀及宽容中心（非牟利教育机构）",
+      "founded_year": 2011,
+      "status": "开放中（教育及预约参访制）",
+      "address": "香港港岛中西区（具体地址及参访须透过官网联系预约）",
+      "coordinates": null,
+      "opening_hours": "主要接待提前预约之学校及公众团体参访",
+      "admission": "教育参访及展览请透过官网查询预约",
+      "official_url": "https://hkhtc.org",
+      "architect": "室内教育资源与展览中心空间",
+      "building_style": "现代简约历史文献与教育展室",
+      "summary": "香港犹太大屠杀及宽容中心创立于2011年（资源中心于2012年5月正式开幕），是亚洲具代表性的犹太大屠杀历史教育与反歧视倡导机构。中心保存文献档案、幸存者口述影像与教育展板，面向香港学校及社会公众推动人权与跨文化宽容对话。",
+      "highlights": [
+        {
+          "name": "大屠杀历史资源中心",
+          "description": "汇集文献、书籍、影像记录与幸存者证言资料。"
+        },
+        {
+          "name": "宽容与跨文化对话教育项目",
+          "description": "面向大中小学生举办历史讲座、巡展与纪念活动。"
+        }
+      ],
+      "wikimedia_query": "Hong Kong Holocaust and Tolerance Centre",
+      "sources": [
+        "https://hkhtc.org"
+      ]
+    },
+    {
+      "id": "hk-wetland-park",
+      "name_zh": "香港湿地公园",
+      "name_original": "香港濕地公園",
+      "name_en": "Hong Kong Wetland Park",
+      "region": "hong_kong",
+      "district": "元朗区",
+      "category": "自然科技",
+      "operator": "渔农自然护理署",
+      "founded_year": 2006,
+      "status": "开放中",
+      "address": "香港新界天水围湿地公园路",
+      "coordinates": {
+        "lat": 22.4687,
+        "lng": 114.0051
+      },
+      "opening_hours": "周一、周三至周日 10:00-17:00（售票截至16:00）；周二（公众假期除外）、农历年初一及初二休馆",
+      "admission": "标准票成人港币30元；3-17岁儿童、学生、65岁及以上长者及残疾人士港币15元；3岁以下免费",
+      "official_url": "https://www.wetlandpark.gov.hk",
+      "architect": "香港特区政府建筑署（林云胜团队等）",
+      "building_style": "覆土绿化斜屋顶生态建筑、木构格栅立面、清水混凝土与大片湿地水面无缝融合",
+      "summary": "香港湿地公园于2006年5月全面开幕，占地约61公顷，是兼具大型生态保护区与“湿地互动世界”科普展馆的国家级生态教育地标。由建筑署设计的访客中心采用倾斜绿化草坡屋顶与木质百叶，令建筑如同从湿地中自然生长而出，曾夺香港建筑师学会全年建筑大奖等多项殊荣。",
+      "highlights": [
+        {
+          "name": "生态绿化斜顶访客中心建筑",
+          "description": "荣获多项国际生态与建筑大奖的绿色示范建筑。"
+        },
+        {
+          "name": "“湿地互动世界”五大主题展览廊",
+          "description": "包含湿地知多少、湿地世界、人类文化及沼泽历奇互动区。"
+        },
+        {
+          "name": "户外溪畔漫游径、红树林浮桥及观鸟屋",
+          "description": "可近距离观察弹涂鱼、招潮蟹及冬季过境候鸟（如黑脸琵鹭）。"
+        },
+        {
+          "name": "湾鳄“贝贝”之家（室外展区）",
+          "description": "曾经轰动全港的传奇湾鳄贝贝的长期居所与湿地生态教育点。"
+        }
+      ],
+      "wikimedia_query": "Hong Kong Wetland Park",
+      "sources": [
+        "https://www.wetlandpark.gov.hk",
+        "https://www.1823.gov.hk",
+        "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E6%BF%95%E5%9C%B0%E5%85%AC%E5%9C%92"
+      ]
+    },
+    {
+      "id": "lung-fu-shan-env-education-centre",
+      "name_zh": "龙虎山环境教育中心",
+      "name_original": "龍虎山環境教育中心",
+      "name_en": "Lung Fu Shan Environmental Education Centre",
+      "region": "hong_kong",
+      "district": "中西区",
+      "category": "自然科技",
+      "operator": "环境保护署与香港大学合作",
+      "founded_year": 2008,
+      "status": "维护/调整中（部分内部展馆开放时间或暂停，出行前宜核实官网）",
+      "address": "香港半山旭龢道50号（香港大学后山）",
+      "coordinates": null,
+      "opening_hours": "历史建筑维护与休整期间内部展厅开放安排可能有变动，建议行前查阅官网",
+      "admission": "免费入场",
+      "official_url": "https://www.lfseec.hku.hk",
+      "architect": "前水务署职工宿舍三幢历史平房（建于1940年代或更早，二级历史建筑）",
+      "building_style": "隐匿山林的三座殖民地灰白砖石小平房、斜瓦顶与露天生态池塘庭院",
+      "summary": "龙虎山环境教育中心于2008年开幕，由环保署与香港大学共同营运，选址港大后山三幢建于1940年代或更早期的二级历史建筑平房（前水务署员工宿舍）。中心毗邻龙虎山郊野公园，通过植物标本、生态展览、自然导赏及环保工作坊，向公众普及香港山林物种保育与可持续发展理念。",
+      "highlights": [
+        {
+          "name": "三幢1940年代前水务署宿舍平房",
+          "description": "隐于茂密都市森林中的二级历史建筑群。"
+        },
+        {
+          "name": "龙虎山郊野公园生物多样性展示",
+          "description": "结合实地步径呈现港岛山林蝴蝶、鸟类、两栖类及百年防空历史遗迹。"
+        }
+      ],
+      "wikimedia_query": "Lung Fu Shan Environmental Education Centre",
+      "sources": [
+        "https://www.hkchronicles.org.hk"
+      ]
+    },
+    {
+      "id": "h2ope-centre",
+      "name_zh": "水知园（水资源教育中心）",
+      "name_original": "水知園（水資源教育中心）",
+      "name_en": "H2OPE Centre",
+      "region": "hong_kong",
+      "district": "元朗区",
+      "category": "自然科技",
+      "operator": "水务署",
+      "founded_year": 2019,
+      "status": "开放中（一般需网上预约）",
+      "address": "香港新界天水围天柏路20号水务署天水围大楼1楼及2楼",
+      "coordinates": null,
+      "opening_hours": "周一、二、四至日 10:00-18:00（最后入场17:30）；周三及农历年初一、初二休馆",
+      "admission": "免费入场（通常须提前在网上预约）",
+      "official_url": "https://www.h2opecentre.gov.hk",
+      "architect": "水务署天水围大楼一、二楼主题科普空间",
+      "building_style": "水波蓝光幕墙与弧形流线水滴造型互动展厅",
+      "summary": "水知园是香港水务署设立的首个水资源教育中心，位于天水围。两层空间配备超过40件沉浸式多媒体与实体实验展品，生动阐释全球水循环、水资源危机、东江水供港历史、香港水塘与现代净水技术，并设270度沉浸式球幕水世界影院，引导公众珍视每一滴水。",
+      "highlights": [
+        {
+          "name": "东江水供港历史与香港供水网展区",
+          "description": "追溯1960年代克服水荒及跨流域东江供水工程成就。"
+        },
+        {
+          "name": "沉浸式水循环影院与互动实验",
+          "description": "结合水幕、光影及动手装置演示过滤净化与节水科技。"
+        }
+      ],
+      "wikimedia_query": "H2OPE Centre Tin Shui Wai Hong Kong",
+      "sources": [
+        "https://www.h2opecentre.gov.hk"
+      ]
+    },
+    {
+      "id": "volcano-discovery-centre",
+      "name_zh": "火山探知馆",
+      "name_original": "火山探知館",
+      "name_en": "Volcano Discovery Centre",
+      "region": "hong_kong",
+      "district": "西贡区",
+      "category": "自然科技",
+      "operator": "渔农自然护理署（香港联合国教科文组织世界地质公园）",
+      "founded_year": 2014,
+      "status": "翻新/调整中（阶段性关闭优化，出行前请查官网公告）",
+      "address": "香港新界西贡惠民路西贡海滨公园（西贡巴士总站旁）",
+      "coordinates": {
+        "lat": 22.3819,
+        "lng": 114.2739
+      },
+      "opening_hours": "常规为每日 09:30-16:30（或09:00-17:00，翻新工程期间请先查地质公园官网）",
+      "admission": "免费入场",
+      "official_url": "https://www.geopark.gov.hk",
+      "architect": "西贡海滨公园内低层专题科普展馆",
+      "building_style": "仿六角柱状火山岩几何纹理外观与现代地质陈列廊",
+      "summary": "火山探知馆是香港联合国教科文组织世界地质公园的核心旅客信息与科普基地，坐落于西贡海滨公园。展馆集中展示一亿四千万年前香港超级火山爆发的震撼地质史，呈献西贡粮船湾及果洲群岛标志性的六角形凝灰岩柱实物与全球火山岩石标本。注：近年该馆曾展开翻新优化工程，到访前建议核实最新开放状态。",
+      "highlights": [
+        {
+          "name": "1:1西贡六角形火山岩柱模型与岩样",
+          "description": "直观解码世界罕见的酸性火山流纹质六角岩柱形成原理。"
+        },
+        {
+          "name": "香港超级火山喷发科普剧场",
+          "description": "多媒体模拟远古粮船湾破火山口地貌演变。"
+        },
+        {
+          "name": "世界主要火山岩石对比标本墙",
+          "description": "集齐多国火山岩样本并衔接地质公园船游线路资讯。"
+        }
+      ],
+      "wikimedia_query": "Volcano Discovery Centre Sai Kung",
+      "sources": [
+        "https://www.geopark.gov.hk",
+        "https://www.discoverhongkong.com"
+      ]
+    },
+    {
+      "id": "green-hub-old-tai-po-police-station",
+      "name_zh": "绿汇学苑（旧大埔警署）",
+      "name_original": "綠匯學苑（舊大埔警署）",
+      "name_en": "Green Hub (Old Tai Po Police Station)",
+      "region": "hong_kong",
+      "district": "大埔区",
+      "category": "文化民俗",
+      "operator": "嘉道理农场暨植物园（发展局“活化历史建筑伙伴计划”）",
+      "founded_year": 2015,
+      "status": "开放中",
+      "address": "香港新界大埔运头角里11号",
+      "coordinates": {
+        "lat": 22.4464,
+        "lng": 114.1697
+      },
+      "opening_hours": "周一、周三至周日 10:00-17:00（最后入场16:30）；周二及特定公众假期休馆",
+      "admission": "免费入场（慧食堂及工作坊另行收费）",
+      "official_url": "https://www.greenhub.hk",
+      "architect": "旧大埔警署（1899年建成，法定古迹；新界首间永久警署）",
+      "building_style": "殖民地灰白红砖平房群、拱形砖柱宽游廊、瓦顶烟囱与翠绿古树庭院",
+      "summary": "绿汇学苑由建于1899年的法定古迹“旧大埔警署”（新界首座永久警署及1899年英国接管新界升旗处）活化而成，2015年正式开放，获2016年UNESCO亚太区文化遗产保护荣誉奖。项目兼备文物展览与低碳永续生活教育功能，内设旧警署历史文物室、低碳食堂“慧食堂”及香草园。",
+      "highlights": [
+        {
+          "name": "1899年旧大埔警署主楼及报案室",
+          "description": "新界最早建成的永久殖民地警署，保留昔日拘留室、枪械库与木构窗廊。"
+        },
+        {
+          "name": "文物展览廊",
+          "description": "追溯新界百年警政变迁、周边村落风情与建筑可持续复修技艺。"
+        },
+        {
+          "name": "慧食堂与古树香草庭院",
+          "description": "倡导本地有机蔬食及零厨余环保生活实践。"
+        }
+      ],
+      "wikimedia_query": "Old Tai Po Police Station Green Hub",
+      "sources": [
+        "https://www.greenhub.hk",
+        "https://zh.wikipedia.org/wiki/%E8%88%8A%E5%A4%A7%E5%9F%94%E8%AD%A6%E7%BD%B2"
+      ]
+    },
+    {
+      "id": "cic-zero-carbon-park",
+      "name_zh": "建造业零碳天地",
+      "name_original": "建造業零碳天地",
+      "name_en": "CIC Zero Carbon Park",
+      "region": "hong_kong",
+      "district": "观塘区",
+      "category": "自然科技",
+      "operator": "建造业议会（CIC）",
+      "founded_year": 2012,
+      "status": "开放中",
+      "address": "香港九龙湾常悦道8号",
+      "coordinates": null,
+      "opening_hours": "室内展览中心：每日 09:30-17:30（农历年初一至初三除外）；户外景观区：每日 07:00-20:00",
+      "admission": "免费入场（导赏团可官网预约）",
+      "official_url": "https://zcp.cic.hk",
+      "architect": "吕元祥建筑师事务所（Ronald Lu & Partners）联合奥雅纳（Arup）",
+      "building_style": "流线曲面木格栅与光伏板倾斜天幕、低层通透低碳绿建屋体、环绕式都市原生林公园",
+      "summary": "建造业零碳天地（原称零碳天地）于2012年6月落成、2013年1月对公众开放，是香港首座零碳排放建筑及绿色建筑科普基地。设计巧妙融合亚热带自然通风、高能效光伏板与生物柴油三联供系统，不仅自身实现全年发电量高于耗电量，更借室内展览中心向市民科普绿色建筑与碳中和路径。",
+      "highlights": [
+        {
+          "name": "香港首座零碳示范建筑",
+          "description": "流线倾斜屋面整合高效太阳能板与被动式自然采光导风设计。"
+        },
+        {
+          "name": "低碳建筑与碳中和展览厅",
+          "description": "展示装配式环保建材、智慧楼宇能耗管理与节能科技。"
+        },
+        {
+          "name": "户外都市原生林景观园",
+          "description": "种植逾40种本地原生树木，营造高密度九龙湾中的微气候生态绿肺。"
+        }
+      ],
+      "wikimedia_query": "Zero Carbon Building Kowloon Bay Hong Kong",
+      "sources": [
+        "https://zcp.cic.hk",
+        "https://zh.wikipedia.org/wiki/%E5%BB%BA%E9%80%A0%E6%A5%AD%E9%9B%B6%E7%A2%B3%E5%A4%A9%E5%9C%B0"
+      ]
+    },
+    {
+      "id": "lions-nature-education-centre",
+      "name_zh": "狮子会自然教育中心",
+      "name_original": "獅子會自然教育中心",
+      "name_en": "Lions Nature Education Centre",
+      "region": "hong_kong",
+      "district": "西贡区",
+      "category": "自然科技",
+      "operator": "渔农自然护理署",
+      "founded_year": 1991,
+      "status": "开放中",
+      "address": "香港新界西贡对面海蕉坑（蕉坑特别地区）",
+      "coordinates": {
+        "lat": 22.3742,
+        "lng": 114.2653
+      },
+      "opening_hours": "展览馆：周一、周三至周日及公众假期 09:30-16:30；周二（公众假期除外）、农历年初一及初二休馆",
+      "admission": "免费入场",
+      "official_url": "https://www.afcd.gov.hk",
+      "architect": "香港政府相关部门与国际狮子总会港澳三〇三区合作兴建",
+      "building_style": "林间低层白墙斜瓦多馆散点式自然园区（含地质、贝壳、昆虫、农馆及渔馆）",
+      "summary": "狮子会自然教育中心于1991年6月8日揭幕，占地约34公顷，坐落于西贡蕉坑特别地区，是香港首座综合性自然教育中心。园区由多座主题科普展馆（地质公园游客中心、贝壳馆、昆虫馆、渔馆、农馆）及户外生态径、药用植物园、荷塘组成，深受本地亲子家庭与自然爱好者喜爱。",
+      "highlights": [
+        {
+          "name": "香港地质公园游客中心与野外岩石标本园",
+          "description": "陈列巨型本土火山岩与沉积岩实体标本，是实地入门地质公园的窗口。"
+        },
+        {
+          "name": "贝壳馆与昆虫馆",
+          "description": "收藏丰富华南及全球贝类、蝶类与甲虫标本。"
+        },
+        {
+          "name": "渔馆及农馆",
+          "description": "回溯香港传统耕作农具、本地有机作物及渔业水产养殖史。"
+        }
+      ],
+      "wikimedia_query": "Lions Nature Education Centre Sai Kung",
+      "sources": [
+        "https://www.afcd.gov.hk",
+        "https://zh.wikipedia.org/wiki/%E7%8D%85%E5%AD%90%E6%9C%83%E8%87%AA%E7%84%B6%E6%95%99%E8%82%B2%E4%B8%AD%E5%BF%83"
+      ]
+    },
+    {
+      "id": "hoi-ha-visitor-centre",
+      "name_zh": "香港海下游客中心",
+      "name_original": "海下遊客中心",
+      "name_en": "Hoi Ha Visitor Centre",
+      "region": "hong_kong",
+      "district": "西贡区",
+      "category": "自然科技",
+      "operator": "渔农自然护理署",
+      "founded_year": 2021,
+      "status": "开放中",
+      "address": "香港新界西贡西郊野公园（毗邻海下湾海岸公园）",
+      "coordinates": null,
+      "opening_hours": "展览厅：周一、周三至周日及公众假期 09:30-16:00（接待处至16:30）；周二（公众假期除外）、农历年初一及初二休馆",
+      "admission": "免费入场",
+      "official_url": "https://www.afcd.gov.hk",
+      "architect": "香港特区政府建筑署主导低碳自然木构设计",
+      "building_style": "原木格栅与玻璃幕墙融合海岸山林、大悬挑遮阳屋檐与开放草坪庭院",
+      "summary": "海下游客中心于2021年6月8日正式启用，是香港首个以海岸公园为主题的生态游客与科普展馆，紧邻珊瑚生态丰富的海下湾海岸公园。建筑以可持续木构与通透玻璃呼应乡村与山海地貌，馆内借助多媒体及珊瑚标本展现香港水下生态奇观、海岸公园保育法规及海下石灰窑历史。",
+      "highlights": [
+        {
+          "name": "海下湾珊瑚与海洋生物多媒体展厅",
+          "description": "呈献香港逾60种石珊瑚及鱼类水下生态，免潜水亦能探索南海海底世界。"
+        },
+        {
+          "name": "海下湾灰窑文化遗产介绍",
+          "description": "衔接邻近保存完好的传统珊瑚石灰窑历史遗迹。"
+        },
+        {
+          "name": "低碳木构环保建筑示范",
+          "description": "融合雨水收集、自然通风及林木呼应的现代郊野建筑佳作。"
+        }
+      ],
+      "wikimedia_query": "Hoi Ha Visitor Centre Hong Kong",
+      "sources": [
+        "https://www.afcd.gov.hk",
+        "https://www.info.gov.hk"
+      ]
+    },
+    {
+      "id": "ap-chau-story-room",
+      "name_zh": "鸭洲故事馆",
+      "name_original": "鴨洲故事館",
+      "name_en": "Ap Chau Story Room",
+      "region": "hong_kong",
+      "district": "北区",
+      "category": "文化民俗",
+      "operator": "渔农自然护理署 / 当地村民与民间团体合作",
+      "founded_year": 2018,
+      "status": "开放中（仅周日及公众假期开放）",
+      "address": "香港新界东北鸭洲鸭洲村73号",
+      "coordinates": null,
+      "opening_hours": "周日及公众假期开放（农历年初一至初三休馆；周六通常不开放，出行须核对马料水街渡航班）",
+      "admission": "免费入场",
+      "official_url": "https://www.geopark.gov.hk",
+      "architect": "前鸭洲村小学/村屋改建（地质公园社区故事馆）",
+      "building_style": "朴素白墙红瓦离岛村落平房，紧邻独特红色角砾岩海岸",
+      "summary": "鸭洲是香港面积最小的有居民离岛之一，亦是世界地质公园重要园区。鸭洲故事馆由村屋活化而成，生动讲述昔日蜑家渔民上岸建村、迁居海外又回乡守根的跨世纪故事，并科普鸭洲独有的白燕岩海蚀拱与罕见红色角砾岩地质地貌。",
+      "highlights": [
+        {
+          "name": "蜑家渔民聚落与海外侨乡史",
+          "description": "通过渔具、老照片与口述记录留存离岛微型渔村的集体记忆。"
+        },
+        {
+          "name": "鸭洲红色角砾岩地质科普",
+          "description": "搭配环岛步道近距离探访“鸭眼洞”海蚀拱奇观。"
+        }
+      ],
+      "wikimedia_query": "Ap Chau Story Room Hong Kong",
+      "sources": [
+        "https://www.geopark.gov.hk",
+        "https://www.mingpao.com"
+      ]
+    },
+    {
+      "id": "kat-o-story-room",
+      "name_zh": "吉澳故事馆",
+      "name_original": "吉澳故事館",
+      "name_en": "Kat O Story Room",
+      "region": "hong_kong",
+      "district": "北区",
+      "category": "文化民俗",
+      "operator": "渔农自然护理署 / 吉澳村民及民间团体合作",
+      "founded_year": 2018,
+      "status": "开放中（仅周末及公众假期开放）",
+      "address": "香港新界吉澳大街143号（吉澳西澳天后宫侧室）",
+      "coordinates": null,
+      "opening_hours": "周六、周日及公众假期 10:00-15:30（农历正月初一至初十休馆）",
+      "admission": "免费入场",
+      "official_url": "https://www.geopark.gov.hk",
+      "architect": "紧邻具逾200年历史的吉澳天后宫侧室历史平房",
+      "building_style": "岭南传统青砖灰瓦庙宇偏殿与离岛村落古街风貌",
+      "summary": "吉澳故事馆设于拥有逾两百年历史的吉澳西澳天后宫侧室，呈献吉澳（Crooked Island）作为昔日印洲塘航运避风重镇与繁盛渔村的兴衰变迁。馆内保存天后诞巡游传统、水上人婚嫁与渔业老照片、古老木刻及文物，是认识香港新界东北海岸文化的重要窗口。",
+      "highlights": [
+        {
+          "name": "吉澳天后宫与十年一届安龙太平清醮文化",
+          "description": "毗邻古庙记录海神信仰及离岛渔村盛大节庆传统。"
+        },
+        {
+          "name": "昔日繁盛避风港渔村历史档案",
+          "description": "回溯“吉澳大街”旧日商铺林立、渔船云集的时代风华。"
+        }
+      ],
+      "wikimedia_query": "Kat O Tin Hau Temple Hong Kong",
+      "sources": [
+        "https://www.geopark.gov.hk",
+        "https://www.mingpao.com"
+      ]
+    },
+    {
+      "id": "lai-chi-wo-story-room",
+      "name_zh": "荔枝窝故事馆",
+      "name_original": "荔枝窩故事館",
+      "name_en": "Lai Chi Wo Story Room",
+      "region": "hong_kong",
+      "district": "北区",
+      "category": "文化民俗",
+      "operator": "荔枝窝村民与永续乡郊复育团体",
+      "founded_year": 2018,
+      "status": "开放中（仅周末及公众假期开放）",
+      "address": "香港新界沙头角荔枝窝村10号",
+      "coordinates": null,
+      "opening_hours": "周六、周日及公众假期 10:00-16:00（农历年初一至初三休馆）",
+      "admission": "免费入场",
+      "official_url": "https://www.geopark.gov.hk",
+      "architect": "荔枝窝村逾三百年历史客家围村内传统排屋修复改造",
+      "building_style": "青砖灰瓦客家传统围村排屋、三纵九横棋盘街巷与背山面海风水林",
+      "summary": "荔枝窝故事馆藏身于拥有逾300年历史、获UNESCO亚太区文化遗产保护特别嘉许的新界东北客家古村荔枝窝村内。馆内集中陈列传统客家农耕器具、族谱文物、婚俗及乡郊复耕历程，展示村民与环保及学术机构携手复兴荒废农田与风水林的香港乡郊保育典范。",
+      "highlights": [
+        {
+          "name": "三百年客家围村及风水林生态",
+          "description": "依山傍海保存完整的古村肌理、红树林与百年白花鱼藤古林。"
+        },
+        {
+          "name": "客家耕读文物与乡郊永续复育展",
+          "description": "记录稻米、姜黄等复耕实践及离乡原居民回归的故事。"
+        }
+      ],
+      "wikimedia_query": "Lai Chi Wo Hong Kong",
+      "sources": [
+        "https://www.geopark.gov.hk"
+      ]
+    },
+    {
+      "id": "kau-sai-village-story-room",
+      "name_zh": "滘西村故事馆",
+      "name_original": "滘西村故事館",
+      "name_en": "Kau Sai Village Story Room",
+      "region": "hong_kong",
+      "district": "西贡区",
+      "category": "文化民俗",
+      "operator": "渔农自然护理署 / 滘西村村民与民间组织",
+      "founded_year": null,
+      "status": "开放中（仅周日及公众假期开放）",
+      "address": "香港新界西贡滘西村（洪圣古庙旁村办公室底层）",
+      "coordinates": null,
+      "opening_hours": "周日及公众假期 10:00-16:00（农历年初一至初三及特定春节时段休息）",
+      "admission": "免费入场",
+      "official_url": "https://www.geopark.gov.hk",
+      "architect": "滘西村洪圣古庙侧村公所底层修复空间",
+      "building_style": "离岛传统白墙村屋平房，紧邻获UNESCO奖誉之洪圣古庙",
+      "summary": "滘西村故事馆位于西贡外海滘西洲最南端的古老渔村滘西村，紧邻获联合国教科文组织亚太区文化遗产保护奖的洪圣古庙。故事馆聚焦展示本地渔民海上作业、鱼排养殖、船上生活器具及洪圣诞酬神戏等濒危传统渔村文化，保留西贡外海离岛罕见的在地记忆。",
+      "highlights": [
+        {
+          "name": "西贡海岛渔民作业与传统生活旧物",
+          "description": "展示旧式捕鱼网具、生活器皿与世代捕鱼家族影像。"
+        },
+        {
+          "name": "洪圣古庙信仰与节庆传承",
+          "description": "毗邻具逾百年历史的古庙，呈现海洋信仰与渔村凝聚力。"
+        }
+      ],
+      "wikimedia_query": "Kau Sai Chau Hung Shing Temple Hong Kong",
+      "sources": [
+        "https://www.geopark.gov.hk",
+        "https://www.pierimprovement.gov.hk"
+      ]
+    },
+    {
+      "id": "sha-tau-kok-story-house",
+      "name_zh": "沙头角故事馆",
+      "name_original": "沙頭角故事館",
+      "name_en": "Sha Tau Kok Story House",
+      "region": "hong_kong",
+      "district": "北区",
+      "category": "文化民俗",
+      "operator": "民间保育机构（沙头角文化生态协会）",
+      "founded_year": null,
+      "status": "开放中（位于边境禁区内，须预先申请禁区通行证）",
+      "address": "香港新界沙头角新楼街7号二楼阁楼",
+      "coordinates": null,
+      "opening_hours": "周一至周六 09:00-18:00；周日休息",
+      "admission": "免费或按预约活动安排（访客须先向警务处网上申领沙头角边境禁区通行证）",
+      "official_url": "https://www.stkstoryhouse.hk",
+      "architect": "新楼街1930年代岭南骑楼排屋（二级历史建筑群）",
+      "building_style": "广州式下铺上居连廊骑楼街屋、木结构阁楼与花阶砖地面",
+      "summary": "沙头角故事馆设于沙头角边境禁区内现存最完整的岭南骑楼群“新楼街7号”二楼阁楼，伴随着沙头角禁区逐步开放旅游而备受瞩目。展馆以沙头角“一街两制”中英街周边历史、客家与鹤佬海陆民俗、抗日抗争记忆及边境农墟商贸为主题，留存香港独一无二的边城人文印记。",
+      "highlights": [
+        {
+          "name": "新楼街1930年代二级历史骑楼群",
+          "description": "保存香港罕见成排广州式骑楼街景与木构旧商铺阁楼。"
+        },
+        {
+          "name": "沙头角边境史与多元民俗档案",
+          "description": "呈现“一街两制”中英街沿革及客家、蜑家、鹤佬三族群共存风貌。"
+        }
+      ],
+      "wikimedia_query": "San Lau Street Sha Tau Kok Hong Kong",
+      "sources": [
+        "https://www.stkstoryhouse.hk"
+      ]
+    },
+    {
+      "id": "tai-o-cultural-workshop",
+      "name_zh": "大澳文化工作室",
+      "name_original": "大澳文化工作室",
+      "name_en": "Tai O Cultural Workshop",
+      "region": "hong_kong",
+      "district": "离岛区",
+      "category": "文化民俗",
+      "operator": "民间自资筹办",
+      "founded_year": 2001,
+      "status": "状态待核实（历史上曾因业主重建调整或需提前致电预约）",
+      "address": "香港大屿山大澳永安街54号地下",
+      "coordinates": null,
+      "opening_hours": "原资料为每日 13:00-17:00（周一至周五须致电预约；出发前务必核实是否仍在原址营业）",
+      "admission": "免费参观",
+      "official_url": null,
+      "architect": "大澳传统街屋铺位",
+      "building_style": "水乡渔村木石老街地铺、传统手工渔网与生活器物陈列",
+      "summary": "大澳文化工作室于2001年6月由热心本地渔村保育的居民黄惠琼自资创立，被视为香港首个民间自办渔村历史展示空间。屋内收集展示大澳水上棚屋生活用具、婚嫁服饰、咸鱼虾酱制作器具及旧照，记录“东方威尼斯”大澳百年渔盐史。注：受重建与租务因素影响，历年偶有休馆变动。",
+      "highlights": [
+        {
+          "name": "大澳棚屋与传统渔业生活用具",
+          "description": "呈现蜑家水上居民日常起居、婚嫁礼俗与捕鱼劳作记忆。"
+        },
+        {
+          "name": "咸鱼与盐田历史影像记录",
+          "description": "追溯大澳昔日晒盐与渔产加工重镇风华。"
+        }
+      ],
+      "wikimedia_query": "Tai O Hong Kong",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%BE%B3%E6%96%87%E5%8C%96%E5%B7%A5%E4%BD%9C%E5%AE%A4"
+      ]
+    },
+    {
+      "id": "aviation-discovery-centre",
+      "name_zh": "香港航空探知馆",
+      "name_original": "香港航空探知館",
+      "name_en": "Aviation Discovery Centre",
+      "region": "hong_kong",
+      "district": "离岛区",
+      "category": "海事交通",
+      "operator": "香港机场管理局（曾委托康文署等协作）",
+      "founded_year": 2007,
+      "status": "永久闭馆（2019年10月因二号客运大楼重建扩建关闭）",
+      "address": "香港国际机场赤鱲角第二客运大楼翔天廊6楼（原址已拆卸重建）",
+      "coordinates": {
+        "lat": 22.3164,
+        "lng": 113.9383
+      },
+      "opening_hours": "已永久闭馆（原址随T2重建不复存在）",
+      "admission": "已永久闭馆",
+      "official_url": null,
+      "architect": "位于原香港国际机场二号客运大楼翔天廊内（SOM/创盟等原T2工程体系）",
+      "building_style": "原机场商厦高挑玻璃大厅及户外飞机展望台",
+      "summary": "香港航空探知馆曾位于香港国际机场第二客运大楼（T2）翔天廊6楼，2007年启用，是香港首个以民航及机场发展为主题的博物馆，配备大型飞机模型、模拟驾驶舱及展望台。因应香港国际机场三跑道系统及二号客运大楼全面拆卸重建工程，该馆已于2019年10月正式永久关闭；机场旅客现可前往连接T1与卫星廊的“天际走廊”（Sky Bridge）透明玻璃廊桥高空观赏飞机滑行。",
+      "highlights": [
+        {
+          "name": "原馆模拟飞行驾驶舱与大型客机模型（已拆除）",
+          "description": "曾深受航空迷及亲子欢迎的科普展区，见证香港机场从启德至赤鱲角的飞跃。"
+        },
+        {
+          "name": "替代观景地标：天际走廊（Sky Bridge）",
+          "description": "现于T1运营中的全长200米高空透明玻璃地板廊桥，巨型航机可直接从脚下滑过。"
+        }
+      ],
+      "wikimedia_query": "Hong Kong International Airport Terminal 2",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E8%88%AA%E7%A9%BA%E6%8E%A2%E7%9F%A5%E9%A4%A8"
+      ]
+    },
+    {
+      "id": "cad-aviation-education-path",
+      "name_zh": "民航处航空教育径",
+      "name_original": "民航處航空教育徑",
+      "name_en": "Civil Aviation Department Aviation Education Path",
+      "region": "hong_kong",
+      "district": "离岛区",
+      "category": "海事交通",
+      "operator": "香港民航处",
+      "founded_year": 2013,
+      "status": "开放中（通常须预约及配合特别开放日）",
+      "address": "香港离岛区大屿山赤鱲角东辉路1号民航处总部",
+      "coordinates": null,
+      "opening_hours": "主要接待提前预约团体参观及周年纪念公众开放日",
+      "admission": "免费（须预约）",
+      "official_url": "https://www.cad.gov.hk",
+      "architect": "香港民航处总部大楼（2013年启用）内设常设航空科普廊",
+      "building_style": "流线型航空翼面灵感现代总部大厦与高层观景窗廊",
+      "summary": "在二号客运大楼“香港航空探知馆”关闭后，毗邻机场的民航处总部内设“航空教育径”成为香港现存系统介绍本地民航史与空中交通管制的官方专题展馆。展径展示启德机场至赤鱲角机场的发展档案、雷达与导航设备演变以及民航安全法规，开放日期间更提供塔台模拟器体验。",
+      "highlights": [
+        {
+          "name": "启德至赤鱲角香港百年民航史廊",
+          "description": "呈献民航处历史档案、旧式空管仪具与跑道布局模型。"
+        },
+        {
+          "name": "航空交通管制（ATC）科普与模拟体验",
+          "description": "特定开放日及导赏中揭示现代机场空管运作与塔台指挥奥秘。"
+        }
+      ],
+      "wikimedia_query": "Civil Aviation Department Headquarters Hong Kong",
+      "sources": [
+        "https://www.cad.gov.hk"
+      ]
+    },
+    {
+      "id": "hang-heung-bakery-cultural-centre",
+      "name_zh": "恒香唐饼文化馆",
+      "name_original": "恆香唐餅文化館",
+      "name_en": "Hang Heung Chinese Bakery Cultural Centre",
+      "region": "hong_kong",
+      "district": "元朗区",
+      "category": "特色专题",
+      "operator": "恒香老饼家",
+      "founded_year": null,
+      "status": "开放中",
+      "address": "香港新界元朗青山公路－元朗段62号（旗舰店内）",
+      "coordinates": null,
+      "opening_hours": "每日 08:00-20:00",
+      "admission": "免费参观（手作体验工作坊另行收费）",
+      "official_url": "https://www.hangheung.com.hk",
+      "architect": "元朗老字号旗舰店融合中式饼铺与二楼文化体验空间",
+      "building_style": "复古传统霓虹招牌与深木色饼模展墙、透明玻璃制饼工坊",
+      "summary": "恒香唐饼文化馆坐落于元朗青山公路百年老字号恒香旗舰店内，以香港传统唐饼文化（尤以元朗老婆饼、皮蛋酥及嫁女饼）为主题。馆内陈列多件珍贵旧式木制月饼饼模、包装纸盒、历史老照片及制饼器具，并设DIY烘焙体验，传承香港饮食非遗与老店故事。",
+      "highlights": [
+        {
+          "name": "传统手雕木制月饼及嫁女饼饼模墙",
+          "description": "展示跨越数十年的瑞兽吉祥纹样木雕模具。"
+        },
+        {
+          "name": "元朗老婆饼起源与百年品牌史",
+          "description": "重溯恒香从传统茶楼演变至现代饼艺老店的历程。"
+        }
+      ],
+      "wikimedia_query": "Hang Heung Yuen Long Hong Kong",
+      "sources": [
+        "https://www.hangheung.com.hk"
+      ]
+    },
+    {
+      "id": "watsons-185-heritage-gallery",
+      "name_zh": "屈臣氏集团185周年历史馆",
+      "name_original": "屈臣氏集團185週年歷史館",
+      "name_en": "AS Watson 185th Anniversary Heritage Gallery",
+      "region": "hong_kong",
+      "district": "沙田区",
+      "category": "特色专题",
+      "operator": "屈臣氏集团",
+      "founded_year": null,
+      "status": "开放中（需配合集团活动或会员导赏预约）",
+      "address": "香港新界火炭禾寮坑路1-5号屈臣氏中心地下大堂",
+      "coordinates": null,
+      "opening_hours": "主要透过易赏钱会员活动及指定免费导赏团时段预约参观",
+      "admission": "免费导赏预约",
+      "official_url": null,
+      "architect": "位于火炭屈臣氏中心总部大楼地下大堂",
+      "building_style": "现代企业总部中庭镶嵌复古药房药柜与历史玻璃展橱",
+      "summary": "屈臣氏集团185周年历史馆设于火炭屈臣氏中心地下大堂，回溯屈臣氏自1841年在香港创立“香港大药房”至今横跨近两个世纪的西药零售、汽水饮品及现代跨国健美零售演变史，展陈古老玻璃药瓶、复古广告海报及历史账册，是折射香港商贸历史的罕见企业博物馆。",
+      "highlights": [
+        {
+          "name": "香港大药房早期玻璃药瓶与药典",
+          "description": "记录19世纪香港开埠时期西药引入与本地卫生发展。"
+        },
+        {
+          "name": "百年广告海报与汽水瓶设计演进",
+          "description": "展现屈臣氏蒸溜水、汽水及个人护理品牌的时代美学记忆。"
+        }
+      ],
+      "wikimedia_query": "Watsons Centre Fo Tan Hong Kong",
+      "sources": [
+        "https://www.mingpao.com",
+        "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%8D%9A%E7%89%A9%E9%A4%A8%E5%88%97%E8%A1%A8"
+      ]
+    },
+    {
+      "id": "little-museum-of-the-world",
+      "name_zh": "世界小博物馆",
+      "name_original": "世界小博物館",
+      "name_en": "The Little Museum of the World",
+      "region": "hong_kong",
+      "district": "东区",
+      "category": "自然科技",
+      "operator": "Eco-Sys Action Foundation（非牟利组织）",
+      "founded_year": null,
+      "status": "开放中（全预约制）",
+      "address": "香港柴湾（具体地址经官方预约确认后提供）",
+      "coordinates": null,
+      "opening_hours": "须透过电邮或官网提前预约安排",
+      "admission": "按预约导赏安排",
+      "official_url": null,
+      "architect": "柴湾工业大厦内私家/非牟利主题收藏空间",
+      "building_style": "高密度珍奇柜式自然史室内微博物馆",
+      "summary": "世界小博物馆由非牟利环保组织Eco-Sys Action Foundation创立，隐匿于港岛东区柴湾。这座小而精的预约制自然史展馆集中收藏来自世界各地的稀有岩石、古生物化石及珍贵陨石标本，通过贴身讲解启发青少年关注地球地质奇观与宇宙起源。",
+      "highlights": [
+        {
+          "name": "全球岩石、化石与陨石收藏",
+          "description": "让访客得以近距离观察甚至触摸来自地球深处与地外天体的矿石。"
+        },
+        {
+          "name": "定制化小团及学校预约科普导览",
+          "description": "强调触觉感知与深度互动的微型自然史课堂。"
+        }
+      ],
+      "wikimedia_query": "The Little Museum of the World Hong Kong",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%8D%9A%E7%89%A9%E9%A4%A8%E5%88%97%E8%A1%A8"
+      ]
+    },
+    {
+      "id": "museum-of-illusions-hk",
+      "name_zh": "香港幻觉博物馆",
+      "name_original": "香港幻覺博物館",
+      "name_en": "Museum of Illusions Hong Kong",
+      "region": "hong_kong",
+      "district": "中西区",
+      "category": "特色专题",
+      "operator": "私人商业体验馆（全球连锁品牌）",
+      "founded_year": 2019,
+      "status": "开放中",
+      "address": "香港山顶道118号山顶广场G03、101-103及105号铺",
+      "coordinates": null,
+      "opening_hours": "每日（含公众假期）10:30-21:30（最后入场21:00）",
+      "admission": "收费商业门票（建议参考官网或购票平台实时票价）",
+      "official_url": null,
+      "architect": "位于山顶广场商场内部定制光学互动展馆",
+      "building_style": "高饱和度视觉错觉室内布景、倾斜房间与镜面迷宫",
+      "summary": "香港幻觉博物馆位于太平山顶广场，隶属国际连锁互动光学体验馆品牌。馆内设置数十组融合光学物理、心理学与空间错觉的互动展品（如艾姆斯变形屋、漩涡隧道、倒置房间及全息图像），主打趣味拍照及直观的大脑感知科普。",
+      "highlights": [
+        {
+          "name": "艾姆斯倾斜屋与反重力视觉装置",
+          "description": "利用透视错觉制造惊人的人体比例与重力颠倒效果。"
+        },
+        {
+          "name": "漩涡隧道与万花筒镜像空间",
+          "description": "以视觉信号干扰平衡感的经典沉浸体验。"
+        }
+      ],
+      "wikimedia_query": "The Peak Galleria Hong Kong",
+      "sources": [
+        "https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E5%8D%9A%E7%89%A9%E9%A4%A8%E5%88%97%E8%A1%A8"
+      ]
+    }
+  ]
+}
